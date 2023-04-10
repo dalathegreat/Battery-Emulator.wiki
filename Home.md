@@ -11,10 +11,13 @@ The following batteries have support:
 The following batteries are staging towards being integrated
 * Tesla Model 3 (verified using Raspberry PI, needs standard integration)
 
-## FAQ: LEAF battery
+## FAQ: Nissan LEAF battery
 Here are some frequently asked questions and good info on the LEAF batteries
 * Remember to seat the service disconnect switch. Without this fitted, the battery will not output any voltage when contactors are closed.
 * If you are using the 2011-2012 24kWh battery, you can enable INTERLOCK_REQUIRED in the software for extra safety.
 * The default %-limits for battery charging (80%) and discharging (20%) is excellent for maximizing battery life. 
 * Do not set the battery MAXPERCENTAGE over 93.0% , the LEAF BMS sometimes treats this percentage as an absolute max under some conditions
 * On a similar note, it is not recommended to set MINPERCENTAGE under 10.0%, the LEAF BMS sometimes treats the battery as absolutely empty at this percentage level.
+
+## Part numbers for Nissan LEAF batteries
+* Service disconnect switch (2013-2023 batteries): 297C1-3NF0A
