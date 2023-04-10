@@ -20,4 +20,5 @@ Here are some frequently asked questions and good info on the LEAF batteries
 * On a similar note, it is not recommended to set MINPERCENTAGE under 10.0%, the LEAF BMS sometimes treats the battery as absolutely empty at this percentage level.
 
 ## Part numbers for Nissan LEAF batteries
+Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers:
 * Service disconnect switch (2013-2023 batteries): 297C1-3NF0A
