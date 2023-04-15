@@ -22,3 +22,5 @@ Here are some frequently asked questions and good info on the LEAF batteries
 ## Part numbers for Nissan LEAF batteries
 Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers:
 * Service disconnect switch (2013-2023 batteries): 297C1-3NF0A
+* 22pin battery connector (2011-2012 batteries): 22-pin Yazaki 7283-8750-30 Buy link: https://nl.aliexpress.com/item/1005003344398420.html?spm=a2g0s.9042311.0.0.25994c4doh13qv
+* 36pin battery connector (2013-2023 batteries): 36-pin Yazaki 7287-1065-30 for connector and the pins are 7116441708. Buy link for all: https://nl.aliexpress.com/item/1005004180391674.html
