@@ -2,8 +2,8 @@ Welcome to the BYD-Battery-Emulator-For-Gen24 wiki!
 
 ## Status LED
 The board has a built in LED that is used to signal current status. With this feature, it is easy to at a glance catch what info the board is getting. It will show the current colors:
-* 🟢 if all is well and BMS is active
-* 🔴 if BMS goes into a fault state
+* Pulses 🟢 if all is well and BMS is active
+* Solid 🔴 if BMS goes into a fault state
 
 ## Supported batteries list
 The following batteries have support:
