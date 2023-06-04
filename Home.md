@@ -32,4 +32,4 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 * 36pin battery connector (2013-2023 batteries): 36-pin Yazaki 7287-1065-30 for connector and the pins are 7116441708. Buy link for all: https://nl.aliexpress.com/item/1005004180391674.html
 
 ## Alternative HV connectors
-A cheaper alternative for battery HV connectors can be found in scrapyards. Renault Zoe or Kangoo Batteries use the same connector as Leaf battery. 297A22581R is the part numbers for both car.
+Original part number for nissan leaf battery is 297A65SH1A but a cheaper alternative for battery HV connector can be found in scrapyards. Renault Zoe or Kangoo Batteries use the same connector as Leaf battery. 297A22581R is the part numbers for both car.
