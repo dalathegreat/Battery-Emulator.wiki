@@ -1,5 +1,10 @@
 Welcome to the BYD-Battery-Emulator-For-Gen24 wiki!
 
+## Where do I get the LilyGo ESP32 hardware?
+|  Product |  Product Link |
+| :--------: | :---------: |
+| T-CAN485 |  [AliExpress](https://pt.aliexpress.com/item/1005003624034092.html)   |
+
 ## Status LED
 The board has a built in LED that is used to signal current status. With this feature, it is easy to at a glance catch what info the board is getting. It will show the current colors:
 * Pulses 🟢 if all is well and BMS is active
