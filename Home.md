@@ -5,7 +5,7 @@ Welcome to the BYD-Battery-Emulator-For-Gen24 wiki!
 | :--------: | :---------: |
 | T-CAN485 |  [AliExpress](https://pt.aliexpress.com/item/1005003624034092.html)   |
 
-## Supported batteries list
+## Supported inverters list
 The following inverters have support:
 * Fronius Primo Gen24 Plus ✅
 * Fronius Symo Gen24 Plus ✅ 
