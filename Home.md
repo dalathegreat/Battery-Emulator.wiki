@@ -5,11 +5,11 @@ Welcome to the BYD-Battery-Emulator-For-Gen24 wiki!
 | :--------: | :---------: |
 | T-CAN485 |  [AliExpress](https://pt.aliexpress.com/item/1005003624034092.html)   |
 
-## Status LED
-The board has a built in LED that is used to signal current status. With this feature, it is easy to at a glance catch what info the board is getting. It will show the current colors:
-* Pulses 🟢 if all is well and BMS is active
-* Solid 🟡 if corrupted CAN messages have been detected (you should then look into shielding wires better)
-* Solid 🔴 if BMS goes into a fault state
+## Supported batteries list
+The following inverters have support:
+* Fronius Primo Gen24 Plus ✅
+* Fronius Symo Gen24 Plus ✅ 
+* Sungrow SH10RT ⚠️ (Experimental CAN support in branch)
 
 ## Supported batteries list
 The following batteries have support:
@@ -21,6 +21,12 @@ The following batteries have support:
 ## Roadmap for battery support
 The following batteries are staging towards being integrated
 * Tesla Model 3 (verified using Raspberry PI, needs standard integration)
+
+## Status LED
+The board has a built in LED that is used to signal current status. With this feature, it is easy to at a glance catch what info the board is getting. It will show the current colors:
+* Pulses 🟢 if all is well and BMS is active
+* Solid 🟡 if corrupted CAN messages have been detected (you should then look into shielding wires better)
+* Solid 🔴 if BMS goes into a fault state
 
 ## FAQ: Nissan LEAF battery
 Here are some frequently asked questions and good info on the LEAF batteries
