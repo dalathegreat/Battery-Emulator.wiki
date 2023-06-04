@@ -9,7 +9,8 @@ Welcome to the BYD-Battery-Emulator-For-Gen24 wiki!
 The following inverters have support:
 * Fronius Primo Gen24 Plus ✅
 * Fronius Symo Gen24 Plus ✅ 
-* Sungrow SH10RT ⚠️ (Experimental CAN support in branch)
+* Sungrow SH5.0/6.0/8.0/10RT ⚠️ (Experimental CAN support in feature branch)
+* Sungrow SH3.0/3.6/4.0/5.0/6.0RS ⚠️ (Experimental CAN support in feature branch)
 
 ## Supported batteries list
 The following batteries have support:
@@ -17,10 +18,7 @@ The following batteries have support:
 * 30kWh Nissan LEAF ✅
 * 40kWh Nissan LEAF ⚠️ (not tested yet but should work)
 * 62kWH Nissan LEAF ⚠️ (not tested yet but should work)
-
-## Roadmap for battery support
-The following batteries are staging towards being integrated
-* Tesla Model 3 (verified using Raspberry PI, needs standard integration)
+* Tesla Model 3 (all sizes) ⚠️ (Experimental support in feature branch)
 
 ## Status LED
 The board has a built in LED that is used to signal current status. With this feature, it is easy to at a glance catch what info the board is getting. It will show the current colors:
