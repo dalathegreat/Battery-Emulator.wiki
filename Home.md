@@ -14,11 +14,13 @@ The following inverters have support:
 
 ## Supported batteries list
 The following batteries have support:
-* 24kWh Nissan LEAF ✅
-* 30kWh Nissan LEAF ✅
-* 40kWh Nissan LEAF ⚠️ (not tested yet but should work)
-* 62kWH Nissan LEAF ⚠️ (not tested yet but should work)
-* Tesla Model 3 (all sizes) ⚠️ (Experimental support in feature branch)
+* Nissan LEAF 24kWh ✅
+* Nissan LEAF 30kWh ✅
+* Nissan LEAF 40kWh ⚠️ (not tested yet but should work)
+* Nissan LEAF 62kWH ⚠️ (not tested yet but should work)
+* Tesla Model 3 (all sizes) ⚠️ (Experimental support)
+* Renault Zoe 22kWh ⚠️ (Experimental support in feature branch)
+* Renault Kangoo 22 kWh ⚠️ (Experimental support in feature branch)
 
 ## Status LED
 The board has a built in LED that is used to signal current status. With this feature, it is easy to at a glance catch what info the board is getting. It will show the current colors:
