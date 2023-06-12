@@ -18,6 +18,8 @@ The following batteries have support:
 * Nissan LEAF 30kWh ✅
 * Nissan LEAF 40kWh ⚠️ (not tested yet but should work)
 * Nissan LEAF 62kWH ⚠️ (not tested yet but should work)
+* Nissan e-NV200 24kWH ⚠️ (not tested yet but should work)
+* Nissan e-NV200 40kWH ⚠️ (not tested yet but should work)
 * Tesla Model 3 (all sizes) ⚠️ (Experimental support)
 * Renault Zoe 22kWh ⚠️ (Experimental support in feature branch)
 * Renault Kangoo 22 kWh ⚠️ (Experimental support in feature branch)
