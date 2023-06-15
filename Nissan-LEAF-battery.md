@@ -1,0 +1,20 @@
+## FAQ: Nissan LEAF battery
+Here are some frequently asked questions and good info on the LEAF batteries
+* Remember to seat the service disconnect switch. Without this fitted, the battery will not output any voltage when contactors are closed.
+* If you are using the 2011-2012 24kWh battery, you can enable INTERLOCK_REQUIRED in the software for extra safety.
+* The default %-limits for battery charging (80%) and discharging (20%) is excellent for maximizing battery life. 
+* Do not set the battery MAXPERCENTAGE over 93.0% , the LEAF BMS sometimes treats this percentage as an absolute max under some conditions
+* On a similar note, it is not recommended to set MINPERCENTAGE under 10.0%, the LEAF BMS sometimes treats the battery as absolutely empty at this percentage level.
+
+## Part numbers for Nissan LEAF batteries
+Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
+|  Product |  Purchase Link |
+| :--------: | :---------: |
+| Service disconnect switch (2011-2012) 2971C13NA0B |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=2971C13NA0B&_sacat=0)   |
+| Service disconnect switch (2013-2023) 297C1-3NF0A |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297C1-3NF0A&_sacat=0)   |
+| 22pin battery connector (2011-2012) Yazaki 7283-8750-30 |  [AliExpress](https://nl.aliexpress.com/item/1005003344398420.html)   |
+| 36pin battery connector (2013-2023) Yazaki 7287-1065-30 |  [AliExpress](https://nl.aliexpress.com/item/1005004180391674.html)   |
+| High voltage connector 80kW 297A6-5SH1A |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A65SH1A&_sacat=0)   |
+
+## Alternative HV connectors 
+Original part number for nissan leaf battery is 297A65SH1A but a cheaper alternative for battery HV connector can be found in scrapyards. Renault Zoe or Kangoo Batteries use the same connector as Leaf battery. 297A22581R is the part numbers for both car.
