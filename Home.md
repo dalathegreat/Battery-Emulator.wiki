@@ -14,12 +14,12 @@ The following inverters have support:
 
 ## Supported batteries list
 The following batteries have support:
-* Nissan LEAF 24kWh ✅
-* Nissan LEAF 30kWh ✅
-* Nissan LEAF 40kWh ⚠️ (not tested yet but should work)
-* Nissan LEAF 62kWH ⚠️ (not tested yet but should work)
-* Nissan e-NV200 24kWH ⚠️ (not tested yet but should work)
-* Nissan e-NV200 40kWH ⚠️ (not tested yet but should work)
+* [Nissan LEAF 24kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
+* [Nissan LEAF 30kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
+* [Nissan LEAF 40kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ⚠️ (not tested yet but should work)
+* [Nissan LEAF 62kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ⚠️ (not tested yet but should work)
+* [Nissan e-NV200 24kWH](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ⚠️ (not tested yet but should work)
+* [Nissan e-NV200 40kWH](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ⚠️ (not tested yet but should work)
 * Tesla Model 3 (all sizes) ⚠️ (Experimental support)
 * Renault Zoe 22kWh ⚠️ (Experimental support in feature branch) 
 * Renault Zoe 41kWh ⚠️ (Experimental support in feature branch)
@@ -52,7 +52,6 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 
 ## Alternative HV connectors 
 Original part number for nissan leaf battery is 297A65SH1A but a cheaper alternative for battery HV connector can be found in scrapyards. Renault Zoe or Kangoo Batteries use the same connector as Leaf battery. 297A22581R is the part numbers for both car.
-
 
 ## FAQ: Renault Zoe Battery
 Renault Zoe support is still being developed.
