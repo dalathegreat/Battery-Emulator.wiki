@@ -17,5 +17,10 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 | High voltage connector 80kW 297A6-5SH1A |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A65SH1A&_sacat=0)   |
 | High voltage connector 6kW PTC 297A6 3NA0A |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A6-3NA0A&_sacat=0)   |
 
+## Communication cable AWG limits
+22 or 36pin connector are designed for 18 AWG cables. Need at least 0.7/1mm thick cable (e.g. cable + wrap) to allow correct water proof e.g. no ethernet cable can be used because too thin.
+Eth cable can go from 23 to 26 AWG. Normal AWG is usually 24 AWG that is rated for max 0.5A.
+HV battery contactors drain continuously 0.4A each one at 12v.
+
 ## Alternative HV connectors 
 Original part number for nissan leaf battery is 297A65SH1A but a cheaper alternative for battery HV connector can be found in scrapyards. Renault Zoe or Kangoo Batteries use the same connector as Leaf battery. 297A22581R is the part numbers for both car.
