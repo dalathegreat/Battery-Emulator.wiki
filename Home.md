@@ -31,3 +31,6 @@ The board has a built in LED that is used to signal current status. With this fe
 * Pulses 🟢 if all is well and BMS is active
 * Solid 🟡 if corrupted CAN messages have been detected (you should then look into shielding wires better)
 * Solid 🔴 if BMS goes into a fault state
+
+## Alternative hardware
+There is also an excellent Raspberry Pi integration available here: https://gitlab.com/pelle8/gen24 This version focues more on powerusers, that want to experiment more than the LilyGo "Set and forget" solution does. Say you want to integrate charging only during certain hours, spotpricing etc., then the Raspberry Pi solution made by Per Carlen is the way to go!
