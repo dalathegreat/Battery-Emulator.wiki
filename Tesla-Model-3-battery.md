@@ -1,1 +1,25 @@
-Info regarding connecting tesla model 3 battery goes here
+# Wiring up a Tesla Model 3 battery
+The Tesla battery contains pyro and glass fuses that can be broken if the battery comes from a crashed vehicle. For testing purposes, temporary copper cables can be used, but remember to install a proper fuse later on! The battery has many High Voltage InterLock (HVIL) checks on each high voltage connector. These HVILs need to be jumpered incase you are not using the original connectors, otherwise the battery wont start. There is a big plate covering the high voltage components, called the "penthouse".
+
+Below is the HVIL for the AC connector, jumper location is shown (not the actual jumper itself).
+IMG
+
+With the penthouse lid open, there are jumpers for the two HV-connectors. In this picture, the pyro fuse has been removed and replaced with a copper cable and a jumper.
+IMG
+
+Next, the X098 connector had a few connections itself, scroll down to see where the pins should go.
+If you want to run with the penthouse lid open, ground has to be connected to the two boltholes on each side of X098.
+IMG
+
+The connector above will need the following connections...(apart the grounding of the holes if the lid is open)
+
+Pin 1 and 3 - I have a 68 ohm resistor here (should possibly be 60 ohm, but 68 works)
+Pin 8 and 18 - To +12V
+Pin 9 - GND 
+Pin 16 and 15 - To LilyGo CAN-H and CAN-L
+
+Make sure to also hook up 12V to the two screws close to the X098
+IMG
+
+And finally, hook up the inverter + and -, and connect a capacitor (1000uF/600V works) to one of the HV connectors. Without the capacitor, the battery will not allow the internal battery contactors to close.
+IMG
