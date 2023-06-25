@@ -21,6 +21,9 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 22 or 36pin connector are designed with an hole of 2.1mm that would contain cable and included elastic ring for water proof seal.
 AWG 22 (0.5mm2) is enough cable section for the supported Amps.
 Normal cable of the above section (22AWG) have a protective rubber that is too thick (usually 2.1mm external diameter) => need to choose automotive cable that follow reduced rubber cable standard (FLRY-A or B ISO 6722) that shouldn't be thicker than 1.5/1.7mm (better 1.5) outside diameter.
+Need at least 0.7/1mm thick cable (e.g. cable + wrap) to allow correct water proof e.g. no ethernet cable can be used because too thin.
+Eth cable can go from 23 to 26 AWG. Normal AWG is usually 24 AWG that is rated for max 0.5A.
+HV battery contactors drain continuously 0.4A each one at 12v.
 BTW it's not strictly necessary to be automotive grade cable if it has enough copper diameter (0.5mm2) and outer diameter of ~1.5mm.
 
 ### NOTE about cable code
@@ -28,11 +31,6 @@ BTW it's not strictly necessary to be automotive grade cable if it has enough co
 made of PVC (Y), with regularly stranded conductor (A)
 * FLRY-B Automotive low voltage cable (FL) with reduced thickness of insulation (R)
 made of PVC (Y), with irregularly stranded conductor (B)
-
-18 AWG cables.
-Need at least 0.7/1mm thick cable (e.g. cable + wrap) to allow correct water proof e.g. no ethernet cable can be used because too thin.
-Eth cable can go from 23 to 26 AWG. Normal AWG is usually 24 AWG that is rated for max 0.5A.
-HV battery contactors drain continuously 0.4A each one at 12v.
 
 ## Alternative HV connectors 
 Original part number for nissan leaf battery is 297A65SH1A but a cheaper alternative for battery HV connector can be found in scrapyards. Renault Zoe or Kangoo Batteries use the same connector as Leaf battery. 297A22581R is the part numbers for both car.
