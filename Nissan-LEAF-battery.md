@@ -18,7 +18,18 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 | High voltage connector 6kW PTC 297A6 3NA0A |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A6-3NA0A&_sacat=0)   |
 
 ## Communication cable AWG limits
-22 or 36pin connector are designed for 18 AWG cables. Need at least 0.7/1mm thick cable (e.g. cable + wrap) to allow correct water proof e.g. no ethernet cable can be used because too thin.
+22 or 36pin connector are designed with an hole of 2.1mm that would contain cable and included elastic ring for water proof seal.
+AWG 22 (0.5mm2) is enough cable section for the supported Amps.
+Normal cable of the above section (22AWG) have a protective rubber that is too thick (usually 2.1mm external diameter) => need to choose automotive cable that follow reduced rubber cable standard (FLRY-A or B ISO 6722) that shouldn't be thicker than 1.5/1.7mm (better 1.5) outside diameter.
+
+### NOTE about cable code
+* FLRY-A Automotive low voltage cable (FL) with reduced thickness of insulation (R)
+made of PVC (Y), with regularly stranded conductor (A)
+* FLRY-B Automotive low voltage cable (FL) with reduced thickness of insulation (R)
+made of PVC (Y), with irregularly stranded conductor (B)
+
+18 AWG cables.
+Need at least 0.7/1mm thick cable (e.g. cable + wrap) to allow correct water proof e.g. no ethernet cable can be used because too thin.
 Eth cable can go from 23 to 26 AWG. Normal AWG is usually 24 AWG that is rated for max 0.5A.
 HV battery contactors drain continuously 0.4A each one at 12v.
 
