@@ -11,6 +11,8 @@ The following inverters have support:
 * Fronius Symo Gen24 Plus ✅ 
 * Sungrow SH5.0/6.0/8.0/10RT ⚠️ (Experimental CAN support in feature branch)
 * Sungrow SH3.0/3.6/4.0/5.0/6.0RS ⚠️ (Experimental CAN support in feature branch)
+* SolaX X1 Hybrid ⚠️ (Experimental CAN support in feature branch)
+* SolaX X3 Hybrid ⚠️ (Experimental CAN support in feature branch)
 
 ## Supported batteries list
 The following batteries have support:
