@@ -14,7 +14,7 @@ The following inverters have support:
 * SolaX X1 Hybrid ⚠️ (Experimental CAN* support in feature branch)
 * SolaX X3 Hybrid ⚠️ (Experimental CAN* support in feature branch)
 
-*When using CAN inverter, remove the terminating resistor from the LilyGo board
+*When using CAN inverter, remove the terminating resistor from the LilyGo board.[ See this image for instructions:](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
 
 ## Supported batteries list
 The following batteries have support:
