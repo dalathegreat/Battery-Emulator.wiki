@@ -9,10 +9,12 @@ Welcome to the BYD-Battery-Emulator-For-Gen24 wiki!
 The following inverters have support:
 * Fronius Primo Gen24 Plus ✅
 * Fronius Symo Gen24 Plus ✅ 
-* Sungrow SH5.0/6.0/8.0/10RT ⚠️ (Experimental CAN support in feature branch)
-* Sungrow SH3.0/3.6/4.0/5.0/6.0RS ⚠️ (Experimental CAN support in feature branch)
-* SolaX X1 Hybrid ⚠️ (Experimental CAN support in feature branch)
-* SolaX X3 Hybrid ⚠️ (Experimental CAN support in feature branch)
+* Sungrow SH5.0/6.0/8.0/10RT ⚠️ (Experimental CAN* support in feature branch)
+* Sungrow SH3.0/3.6/4.0/5.0/6.0RS ⚠️ (Experimental CAN* support in feature branch)
+* SolaX X1 Hybrid ⚠️ (Experimental CAN* support in feature branch)
+* SolaX X3 Hybrid ⚠️ (Experimental CAN* support in feature branch)
+
+*When using CAN inverter, remove the terminating resistor from the LilyGo board
 
 ## Supported batteries list
 The following batteries have support:
