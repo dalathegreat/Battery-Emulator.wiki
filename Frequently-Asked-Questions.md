@@ -7,7 +7,7 @@ This project is still in development and is currently at the proof of concept st
 The inverter needs to be a BYD HVS compatible inverter. A quick internet search will return [likely models](https://www.bydbatterybox.com/uploads/downloads/BYD%20Battery-Box%20Premium%20HVS&HVM%20Compatible%20Inverter%20List-V2.10-63d76b3b31b89.pdf). Currently it has been tested on Fronius Gen24 Plus inverters, and a few SunGrow inverters.
 
 ## Could I use this project to use my Leaf battery without removing it from the car?
-While technically you could potentially make this work over the CHAdeMO connector, finding a suitable connector is prohibitively expensive. The [scope of this project](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/issues/7) is battery reuse outside of a vehicle.
+While technically you could potentially make this work over the CHAdeMO connector, finding a suitable connector is prohibitively expensive. For the price of a Chademo connector alone, you can purchase ~10kWh of stationary storage! The [scope of this project](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/issues/7) is battery reuse outside of a vehicle.
 
 ## Can I buy this as an off-the-shelf unit?
 No. This is a DIY project to enable battery reuse. It should be done by competent individuals who understand the risks involved with HV batteries.
