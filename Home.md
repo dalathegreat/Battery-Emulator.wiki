@@ -37,4 +37,4 @@ The board has a built in LED that is used to signal current status. With this fe
 * Solid 🔴 if BMS goes into a fault state
 
 ## Alternative hardware
-There is also an excellent Raspberry Pi integration available here: https://gitlab.com/pelle8/gen24 This version focues more on powerusers, that want to experiment more than the LilyGo "Set and forget" solution does. Say you want to integrate charging only during certain hours, spotpricing etc., then the Raspberry Pi solution made by Per Carlen is the way to go!
+There is also an excellent Raspberry Pi integration available here: https://gitlab.com/pelle8/gen24 This version focues more on powerusers, that want to experiment more than the LilyGo "Set and forget" solution does. Say you want to integrate charging only during certain hours, spotpricing etc., then the Raspberry Pi solution made by Per Carlen is the way to go! You can also use both hardware at the same time, use LilyGo for the control, and use Raspberry for additional statistic-gathering!
