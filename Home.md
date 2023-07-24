@@ -13,6 +13,16 @@ The following inverters have support:
 * Sungrow SH3.0/3.6/4.0/5.0/6.0RS ✅
 * SolaX X1 Hybrid ⚠️ (Experimental CAN* support in feature branch)
 * SolaX X3 Hybrid ⚠️ (Experimental CAN* support in feature branch)
+* GoodWe ET/BT & EH/BH & EHB ⚠️ (Untested, works with HVS / HVM)
+* SMA Sunny Boy Storage 3.7 / 5.0 / 6.0 ⚠️ (Untested, works with HVS)
+* SMA Sunny Tripower Smart 5.0-10.0 SE ⚠️ (Untested, works with HVS / HVM)
+* VIESSMANN Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 ⚠️ (Untested, works with HVS / HVM)
+* Ingecon 3TL M / 4.5TL M / 6TL M ⚠️ (Untested, works with HVS / HVM)
+* Deye SUN-(5-20)K-SG01HP3-EU-AM2 ⚠️ (Untested, works with HVS / HVM)
+* KACO Blueplanet hybrid 6.0- 10.0 TL3 ⚠️ (Untested, works with HVS / HVM)
+* GE GEH5.0/8.6/10-1U-10 ⚠️ (Untested, works with HVS / HVM)
+* Canadian Solar CSI-TE & CSI-HE & CSI-BHE Series ⚠️ (Untested, works with HVS / HVM)
+
 
 *When using CAN inverter, remove the terminating resistor from the LilyGo board.[ See this image for instructions:](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
 
