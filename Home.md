@@ -1,4 +1,4 @@
-Welcome to the BYD-Battery-Emulator-For-Gen24 wiki!
+Welcome to the Battery-Emulator wiki!
 
 ## Where do I get the LilyGo ESP32 hardware?
 |  Product |  Product Link |
