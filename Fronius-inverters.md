@@ -10,13 +10,16 @@ The code works with the following Fronius inverters
 ℹ️ You will need a Fronius Smartmeter so that the system can measure consumption and generation. The Fronius Smart Meter models "63A-3", "TS 65A-3" and "IP"(wireless) are all compatible.
 
 To use a Fronius inverter with a used EV battery, it needs to be setup for battery operation. This is done via the "Solar.start" app, under components, add battery, and select "BYD Premium HVS/M".
-img
+
+![](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Fronius/FroniusSetup.png)
 
 After adding the battery, connect the LilyGo Modbus terminals to the inverter according to this diagram (LEAF battery example)
-img
+
+![](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Fronius/FroniusWiring.png)
 
 When the low voltage communication is handled, also connect the high voltage side (LEAF battery example)
-img
+
+![](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Fronius/HighVoltageWiringFronius.png)
 
 ## Starting and stopping the system
 When turning the system on, follow this startup procedure. Work quick, to avoid the inverter getting stuck in battery not detected mode.
@@ -39,3 +42,5 @@ When turning the system on, follow this startup procedure. Work quick, to avoid 
 ## Day to day monitoring
 The performance of the system can be tracked with the app "Solar.web". This app gives direct info on current output/input, SOC% level of battery, graphs, and more. No settings can be changed via this app, but it is a great tool for visualizations and quick status checks.
 img
+
+![](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Fronius/SolarApp.png)
