@@ -46,6 +46,7 @@ The following batteries have support:
 ## Status LED
 The board has a built in LED that is used to signal current status. With this feature, it is easy to at a glance catch what info the board is getting. It will show the current colors:
 * Pulses 🟢 if all is well and BMS is active
+* Solid 🔵 if CAN wires are disconnected, wrong polarity, or incorrect terminating resistor setup. Check wiring!
 * Solid 🟡 if corrupted CAN messages have been detected (you should then look into shielding wires better)
 * Solid 🔴 if BMS goes into a fault state
 
