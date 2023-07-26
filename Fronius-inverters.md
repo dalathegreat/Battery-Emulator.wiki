@@ -7,4 +7,35 @@ The code works with the following Fronius inverters
 * Fronius Symo Hybrid 3.0/4.0/5.0-3-S (ℹ️ no longer available for purchase)
 
 ## Setting up the Fronius inverter for DIY battery
-To use a Fronius inverter with a used EV battery, it needs to be setup for battery operation. This is done via the 
+ℹ️ You will need a Fronius Smartmeter so that the system can measure consumption and generation. The Fronius Smart Meter models "63A-3", "TS 65A-3" and "IP"(wireless) are all compatible.
+
+To use a Fronius inverter with a used EV battery, it needs to be setup for battery operation. This is done via the "Solar.start" app, under components, add battery, and select "BYD Premium HVS/M".
+img
+
+After adding the battery, connect the LilyGo Modbus terminals to the inverter according to this diagram (LEAF battery example)
+img
+
+When the low voltage communication is handled, also connect the high voltage side (LEAF battery example)
+img
+
+## Starting and stopping the system
+When turning the system on, follow this startup procedure. Work quick, to avoid the inverter getting stuck in battery not detected mode.
+### Startup
+1. First start the Fronius inverter via AC switch
+2. Turn on the Solar DC switch
+3. Turn on the Battery DC switch
+4. Start the LEAF battery BMS with 12V
+5. Start the LilyGo hardware with 5V
+6. Then either handle precharge/contactor closing manually or let the LilyGo hardware handle it automatically
+
+### Shutdown
+1. Turn off the LEAF BMS, cut the 12V supply to it. Wait 60seconds
+2. LilyGo status LED will turn red. The Fronius inverter will within 30seconds stop using the battery.
+3. After 30s has passed, turn off the contactors incase the LilyGo isn't setup to automatically handle them
+5. Turn off the Fronius inverter via AC switch
+4. Turn off the Battery DC switch
+2. Turn off the Solar DC switch
+
+## Day to day monitoring
+The performance of the system can be tracked with the app "Solar.web". This app gives direct info on current output/input, SOC% level of battery, graphs, and more. No settings can be changed via this app, but it is a great tool for visualizations and quick status checks.
+img
