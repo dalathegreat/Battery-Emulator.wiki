@@ -31,8 +31,8 @@ The following inverters have support:
 The following batteries have support:
 * [Nissan LEAF 24kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
 * [Nissan LEAF 30kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
-* [Nissan LEAF 40kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ⚠️ (not tested yet but should work)
-* [Nissan LEAF 62kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ⚠️ (not tested yet but should work)
+* [Nissan LEAF 40kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
+* [Nissan LEAF 62kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
 * [Nissan e-NV200 24kWH](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ⚠️ (not tested yet but should work)
 * [Nissan e-NV200 40kWH](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ⚠️ (not tested yet but should work)
 * [Tesla Model 3 (all sizes)](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Tesla-Model-3-battery) ⚠️ (Experimental support)
