@@ -1,0 +1,24 @@
+# Mitsubishi i-MiEV / Citroen C-Zero / Peugeot Ion battery
+Information on re-using the battery out of a "triplet" vehicle
+
+## Word of caution ⚠️ 
+The battery out of a triplet does not always contain the required parts needed for safe re-use of the battery. The early battery design (pre 2015), had the Battery Management Unit (BMU) located outside of the battery, under the rear left seat. The BMU tells the individual modules inside the battery when to perform cell balancing, and the BMU also calculates state of charge %, and measures how much energy is going in/out of the battery. So without the BMU, it is very hard to safely reuse the battery for stationary storage as-is.
+
+If possible, try to source a 2016+ battery!
+
+If you are using a 2015 and below battery with external BMU, try to also source the BMU from the same vehicle. No info on pinout exists yet.
+
+## Connection diagram
+Here is a connection diagram of a 201#? battery:
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/af512548-b3f0-490b-9d8e-0d2e21e9098f)
+Connect the following wires to the LilyGo
+
+* C26-10 CAN L - To LilyGo CAN L
+* C26-5 CAN H - To LilyGo CAN H
+* C22-4 to 12V+ supply
+* C22-5 to GND for 12V
+
+Handle precharge/contactors manually (no software support implemented yet). These pins are
+* C22-7 Precharge
+* C22-3 Positive contactor
+* C22-6 Negative contactor
