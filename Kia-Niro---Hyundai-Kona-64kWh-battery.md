@@ -9,10 +9,6 @@ The support for these 64kWh batteries are ongoing. Here are the sources used
 
 Massive thanks to Lubos, Tyrel Haveman, goev1390, Peter Lord, Projectgus, JejuSoul, Heikki Jaakkola
 
-<!--EndFragment-->
-</body>
-</html>
-
 ## Wiring info
 Connect the following wires
 * C Pin 1 red -> 12V constant
