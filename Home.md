@@ -12,10 +12,10 @@ The following inverters have support:
 * [Fronius](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Fronius-inverters) Symo Hybrid 3.0/4.0/5.0-3-S ✅
 * Sungrow SH5.0/6.0/8.0/10RT ✅
 * Sungrow SH3.0/3.6/4.0/5.0/6.0RS ✅
+* GoodWe ET/BT & EH/BH & EHB ✅
 * SolaX X1 Hybrid ⚠️ (Experimental CAN* support)
 * SolaX X3 Hybrid ⚠️ (Experimental CAN* support)
 * Solis RHI-3P(5-10)K-HVES-5G ⚠️ (Experimental CAN* support)
-* GoodWe ET/BT & EH/BH & EHB ⚠️ (Untested, works with HVS / HVM)
 * SMA Sunny Boy Storage 3.7 / 5.0 / 6.0 ⚠️ (Untested, works with HVS)
 * SMA Sunny Tripower Smart 5.0-10.0 SE ⚠️ (Untested, works with HVS / HVM)
 * VIESSMANN Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 ⚠️ (Untested, works with HVS / HVM)
