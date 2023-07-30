@@ -42,6 +42,8 @@ The following batteries have support:
 * [Renault Kangoo 22kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
 * [Renault Kangoo 33kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
 * [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/i%E2%80%90Miev-CZero-Ion-battery) ⚠️ (Experimental support for BMU equipped packs)
+* [Hyundai Kona 64kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ⚠️ (Requires significant effort)
+* [Kia e-Niro 64kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ⚠️ (Requires significant effort)
 * [CHAdeMO vehicles](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
 
 ## How do I configure the software for my inverter?
