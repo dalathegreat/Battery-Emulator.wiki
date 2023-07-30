@@ -44,7 +44,8 @@ The following batteries have support:
 * [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/i%E2%80%90Miev-CZero-Ion-battery) ⚠️ (Experimental support for BMU equipped packs)
 * [CHAdeMO vehicles](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
 
-
+## How do I configure the software for my inverter?
+All the changes to the software are done in the `Software.ino` file, located in the Software folder. At the top of this file, you can select which battery and which inverter protocol should be in use. If you are unsure which protocol you need, check the specific page for the inverter you are using linked here in the Wiki.
 
 ## Status LED
 The board has a built in LED that is used to signal current status. With this feature, it is easy to at a glance catch what info the board is getting. It will show the current colors:
