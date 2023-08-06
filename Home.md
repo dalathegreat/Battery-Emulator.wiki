@@ -24,6 +24,7 @@ The following inverters have support:
 * KACO Blueplanet hybrid 6.0- 10.0 TL3 ⚠️ (Untested, works with HVS / HVM)
 * GE GEH5.0/8.6/10-1U-10 ⚠️ (Untested, works with HVS / HVM)
 * Canadian Solar CSI-TE & CSI-HE & CSI-BHE Series ⚠️ (Untested, works with HVS / HVM)
+* FoxESS H1 🛑 Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 
 
 *When using CAN inverter, remove the terminating resistor from the LilyGo board.[ See this image for instructions:](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
