@@ -23,3 +23,6 @@ Make sure to also hook up 12V to the two screws close to the X098
 
 And finally, hook up the inverter + and -, and connect a capacitor (1000uF/600V works) to one of the HV connectors. Without the capacitor, the battery will not allow the internal battery contactors to close.
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_capacitor.jpg)
+
+## HVIL issues on some packs
+There seems to be many hardware and firmware revisions of the Tesla Model 3 battery. Not all batteries will allow for contactor closing easily. Incase you run into a battery that cannot close contactors, you can bypass the contactors to get the voltage out of the battery. The downside of this approach is that incase the battery reports a fault and requests shutdown, there wont be any mechanical disconnection of the battery
