@@ -54,9 +54,9 @@ All the changes to the software are done in the `Software.ino` file, located in 
 ## Status LED
 The board has a built in LED that is used to signal current status. With this feature, it is easy to at a glance catch what info the board is getting. It will show the current colors:
 * Pulses 🟢 if all is well and BMS is active
-* Solid 🔵 if CAN wires are disconnected, wrong polarity, or incorrect terminating resistor setup. Check wiring!
-* Solid 🟡 if corrupted CAN messages have been detected (you should then look into shielding wires better)
-* Solid 🔴 if BMS goes into a fault state
+* Pulses 🔵 if CAN wires are disconnected, wrong polarity, or incorrect terminating resistor setup. Check wiring!
+* Pulses 🟡 if battery has entered a warning state
+* Solid 🔴 if battery goes into a fault state
 
 ## Alternative hardware
 There is also an excellent Raspberry Pi integration available here: https://gitlab.com/pelle8/gen24 This version focues more on powerusers, that want to experiment more than the LilyGo "Set and forget" solution does. Say you want to integrate charging only during certain hours, spotpricing etc., then the Raspberry Pi solution made by Per Carlen is the way to go! You can also use both hardware at the same time, use LilyGo for the control, and use Raspberry for additional statistic-gathering!
