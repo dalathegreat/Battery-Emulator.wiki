@@ -24,8 +24,8 @@ When turning the system on, follow this startup procedure. Work quick, to avoid 
 
 ### Shutdown
 1. Turn off the LEAF BMS, cut the 12V supply to it. Wait 60seconds
-2. LilyGo status LED will turn red. The Fronius inverter will within 30seconds stop using the battery.
+2. LilyGo status LED will turn red. The Sungrow inverter will within 30seconds stop using the battery.
 3. After 30s has passed, turn off the contactors incase the LilyGo isn't setup to automatically handle them
-5. Turn off the Fronius inverter via AC switch
+5. Turn off the Sungrow inverter via AC switch
 4. Turn off the Battery DC switch
 2. Turn off the Solar DC switch
