@@ -10,8 +10,8 @@ The following inverters have support:
 * [Fronius](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Fronius-inverters) Primo Gen24 Plus ✅
 * [Fronius](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Fronius-inverters) Symo Gen24 Plus ✅
 * [Fronius](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Fronius-inverters) Symo Hybrid 3.0/4.0/5.0-3-S ✅
-* Sungrow SH5.0/6.0/8.0/10RT ✅
-* Sungrow SH3.0/3.6/4.0/5.0/6.0RS ✅
+* [Sungrow](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Sungrow-inverters) SH5.0/6.0/8.0/10RT ✅
+* [Sungrow](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Sungrow-inverters) SH3.0/3.6/4.0/5.0/6.0RS ✅
 * GoodWe ET/BT & EH/BH & EHB ✅
 * SolaX X1 Hybrid ⚠️ (Experimental CAN* support)
 * SolaX X3 Hybrid ⚠️ (Experimental CAN* support)
