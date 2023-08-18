@@ -25,6 +25,7 @@ The following inverters have support:
 * GE GEH5.0/8.6/10-1U-10 ⚠️ (Untested, works with HVS / HVM)
 * Canadian Solar CSI-TE & CSI-HE & CSI-BHE Series ⚠️ (Untested, works with HVS / HVM)
 * [FoxESS H1/H3](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/FoxESS-H1---H3) ⚠️⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
+* Huawei Sun2000 ⚠️ (Integration started 08/23)
 
 
 *When using CAN inverter, remove the terminating resistor from the LilyGo board.[ See this image for instructions:](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
