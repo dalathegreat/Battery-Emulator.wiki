@@ -37,6 +37,7 @@ If you do decide to proceed, you can connect the HV before the contactor, in the
 HV-
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/d7f673b4-608f-4e29-9315-f60f6e659634)
 HV+
+
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/ee4fe1c3-b16a-4836-a21f-be1299766a31)
 
 You will also have to handle precharge and contactor closing externally. This is a dangerous method, but it can be used while waiting for parts needed for proper HVIL closing.
