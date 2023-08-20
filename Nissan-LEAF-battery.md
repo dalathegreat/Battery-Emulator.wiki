@@ -33,7 +33,7 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 | 22pin battery connector (2011-2012) Yazaki 7283-8750-30 |  [AliExpress](https://nl.aliexpress.com/item/1005003344398420.html)   |
 | 36pin battery connector (2013-2023) Yazaki 7287-1065-30 |  [AliExpress](https://nl.aliexpress.com/item/1005004180391674.html)   |
 | High voltage connector 80kW 297A6-5SH1A |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A65SH1A&_sacat=0)   |
-| High voltage connector 6kW PTC 297A6 3NA0A |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A6-3NA0A&_sacat=0)   |
+| High voltage connector 6kW PTC 297A6 3NA0A |  ~~[Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A6-3NA0A&_sacat=0)~~ Is not the right cable.   |
 
 ## Communication cable AWG limits
 22 or 36pin connector are designed with an hole of 2.1mm that would contain cable and included elastic ring for water proof seal.
