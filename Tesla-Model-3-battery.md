@@ -26,3 +26,17 @@ And finally, hook up the inverter + and -, and connect a capacitor (1000uF/600V 
 
 ## HVIL issues on some packs
 There seems to be many hardware and firmware revisions of the Tesla Model 3 battery. Not all batteries will allow for contactor closing easily. Incase you run into a battery that cannot close contactors, you can bypass the contactors to get the voltage out of the battery. The downside of this approach is that incase the battery reports a fault and requests shutdown, there wont be any mechanical disconnection of the battery
+
+### I want to proceed with ignoring the HVIL ⚠️
+If you decide to skip getting the HVIL conditions satisfied, you can enable this line in the "TESLA-MODEL-3-BATTERY.h" file
+`//#define HVIL_OMITTED`
+
+This will allow you to charge and discharge the battery. NOTE ⚠️ In this mode where contactors are not used, the battery cannot signal any charge/discharge limits (they will be 0 all the time). The software then estimates the charge rates. **This has the major downside that if the battery gets out of balance, the BMS cannot signal this via requesting 0W charge.** So this is a temporary solution, and HVIL closing should be performed!
+
+If you do decide to proceed, you can connect the HV before the contactor, in these two places.
+HV-
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/d7f673b4-608f-4e29-9315-f60f6e659634)
+HV+
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/ee4fe1c3-b16a-4836-a21f-be1299766a31)
+
+You will also have to handle precharge and contactor closing externally. This is a dangerous method, but it can be used while waiting for parts needed for proper HVIL closing.
