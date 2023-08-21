@@ -33,11 +33,8 @@ If you decide to skip getting the HVIL conditions satisfied, you can enable this
 
 This will allow you to charge and discharge the battery. NOTE ⚠️ In this mode where contactors are not used, the battery cannot signal any charge/discharge limits (they will be 0 all the time). The software then estimates the charge rates. **This has the major downside that if the battery gets out of balance, the BMS cannot signal this via requesting 0W charge.** So this is a temporary solution, and HVIL closing should be performed!
 
-If you do decide to proceed, you can connect the HV before the contactor, in these two places.
-HV-
-![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/d7f673b4-608f-4e29-9315-f60f6e659634)
-HV+
+If you do decide to proceed, you can bypass the contactors either with jumper wires (marked in red), or by controlling these contactors externally
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/a94b82bf-6c93-4fc9-9aec-84338933f0a2)
 
-![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/ee4fe1c3-b16a-4836-a21f-be1299766a31)
 
 You will also have to handle precharge and contactor closing externally. This is a dangerous method, but it can be used while waiting for parts needed for proper HVIL closing.
