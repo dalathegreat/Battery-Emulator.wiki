@@ -12,6 +12,22 @@ Needs to be uncommented for the software to emulate the BYD protocol over CAN. N
 
 After setting this up, flash the board!
 
+## Setting up the Sungrow inverter for self-consumption mode
+ℹ️ If you want to limit export power into the grid (feed-in) you will need to use Sungrow Smartmeter.
+
+It is needed so that the system can measure consumption and generation.
+ 
+Sungrow Smart Meter model "DTSU666" that comes with the SH10RT is compatible.
+
+Adjust the parameters in Winet-S local web interface through web browser, iSolarCloud app or isolarcloud.com
+
+Settings at Winet-S local web interface
+<img width="1717" alt="sungrow_winets_energy_management_parameters" src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5539972/c067d9cf-bfa0-4b42-8e67-1f65db3fdac5">
+
+Settings at isolarcloud.com
+<img width="1724" alt="isolarcloud_energy_management_parameters" src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5539972/84b4265e-d53f-4357-b793-32b2b2a7d762">
+
+
 ## Starting and stopping the system
 When turning the system on, follow this startup procedure. Work quick, to avoid the inverter getting stuck in battery not detected mode.
 ### Startup
