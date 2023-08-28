@@ -3,9 +3,8 @@ If the inverter which likes to see only extended CAN frames sees standard automo
 
 The solution is to add a separate CAN channel, via an additional MCP2515.
 
-The software version with Dual CAN Bus support can be found in this branch:
-[Dual MCP2515 CAN](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/tree/dual-can)
-![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/6ab4de34-5f87-454e-afb9-7a515b2b5ff5)
+Software support for this mod can be enabled by uncommenting this line in Software.ino
+`#define DUAL_CAN              //Enable this line to activate an isolated secondary CAN Bus using add-on MCP2515 controller (Needed for FoxESS inverters)`
 
 The MCP2515 modules widely available have a 5V only CAN transceiver (TJA1050).
 The Lilygo has a 3.3V CAN transceiver (SN65HVD231) but also has a level shifter circuit already provisioned on board to use 5V transceivers.
