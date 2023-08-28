@@ -13,8 +13,9 @@ The following inverters have support:
 * [Sungrow](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Sungrow-inverters) SH5.0/6.0/8.0/10RT ✅
 * [Sungrow](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Sungrow-inverters) SH3.0/3.6/4.0/5.0/6.0RS ✅
 * GoodWe ET/BT & EH/BH & EHB ✅
-* SolaX X1 Hybrid ⚠️ (Experimental CAN* support)
-* SolaX X3 Hybrid ⚠️ (Experimental CAN* support)
+* SolaX X1 Hybrid ✅
+* SolaX X3 Hybrid ✅
+* [FoxESS H1/H3](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/FoxESS-H1---H3) ✅⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 * Solis RHI-3P(5-10)K-HVES-5G ⚠️ (Experimental CAN* support)
 * SMA Sunny Boy Storage 3.7 / 5.0 / 6.0 ⚠️ (Untested, works with HVS)
 * SMA Sunny Tripower Smart 5.0-10.0 SE ⚠️ (Untested, works with HVS / HVM)
@@ -24,7 +25,6 @@ The following inverters have support:
 * KACO Blueplanet hybrid 6.0- 10.0 TL3 ⚠️ (Untested, works with HVS / HVM)
 * GE GEH5.0/8.6/10-1U-10 ⚠️ (Untested, works with HVS / HVM)
 * Canadian Solar CSI-TE & CSI-HE & CSI-BHE Series ⚠️ (Untested, works with HVS / HVM)
-* [FoxESS H1/H3](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/FoxESS-H1---H3) ⚠️⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 * [Huawei Sun2000](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Huawei-SUN2000-inverters) ⚠️ (Integration started 08/23)
 
 
