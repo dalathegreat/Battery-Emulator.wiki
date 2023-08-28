@@ -4,6 +4,7 @@ If the inverter which likes to see only extended CAN frames sees standard automo
 The solution is to add a separate CAN channel, via an additional MCP2515.
 
 Software support for this mod can be enabled by uncommenting this line in Software.ino
+
 `#define DUAL_CAN              //Enable this line to activate an isolated secondary CAN Bus using add-on MCP2515 controller (Needed for FoxESS inverters)`
 
 The MCP2515 modules widely available have a 5V only CAN transceiver (TJA1050).
