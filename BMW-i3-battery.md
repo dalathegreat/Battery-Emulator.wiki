@@ -14,10 +14,10 @@ It has the following pinout:
 * Pin 2 HVIL (loop to 1)
 * Pin 4 CAN-H (WhiteYellow) - Connect to LilyGo CAN-H
 * PIN 10 CAN-L (WhiteBlue) - Connect to LilyGo CAN-L
-* Pin 9 15WUP ???
+* Pin 9 15WUP-Signal - (Connect to Pin 7 [12V] )
 * Pin 6 I_LOCK (BL/RT) (connect to Pin 12)
 * Pin 12 I_LOCK (BL/RT) (connect to Pin 6)
-* Pin 7 (RED) - Connecto to 12V, 5A fuse optional
+* Pin 7 (RED) - Connect to to 12V, 5A fuse optional
 
 
 ### High voltage connector
