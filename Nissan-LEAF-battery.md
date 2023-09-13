@@ -2,9 +2,10 @@
 Here are some frequently asked questions and good info on the LEAF batteries
 * Remember to seat the service disconnect switch. Without this fitted, the battery will not output any voltage when contactors are closed.
 * If you are using the 2011-2012 24kWh battery, you can enable INTERLOCK_REQUIRED in the software for extra safety.
-* The default %-limits for battery charging (80%) and discharging (20%) is excellent for maximizing battery life. 
-* Do not set the battery MAXPERCENTAGE over 93.0% , the LEAF BMS sometimes treats this percentage as an absolute max under some conditions
-* On a similar note, it is not recommended to set MINPERCENTAGE under 10.0%, the LEAF BMS sometimes treats the battery as absolutely empty at this percentage level.
+* LEAF battery specific limits are found in the `NISSAN-LEAF-BATTERY.h` file
+* The default %-limits for battery charging 800(80%) and discharging 200(20%) is excellent for maximizing battery life. 
+* Do not set the battery MAXPERCENTAGE over 990(99.0%). If you do you will have no high SOC% shutdown protection (but you will still have current stop request)
+* On a similar note, it is not recommended to set MINPERCENTAGE under 50(5.0%), the LEAF BMS sometimes treats the battery as absolutely empty at this percentage level.
 
 ## Precharge/Contactor closing
 Almost all EV batteries contain contactors and precharge relays. Contactors act like big relays, and are used to control electrical circuits where currents are high. They are designed to be able to break the flow of current in a safe manner without electrical arcing. There are two contactors, one for positive and one for negative. To avoid electrical arcing when turning on the battery, the initial inrush of current is led thru a precharge resistor, to allow for slow charging of the capacitors inside the inverter. If the inverter has been turned off for a long time, the capacitors inside will act almost as a dead-short, 0 ohm resistance. If you skip using the precharge, then your contactors will spark every time you close them, wearing them out prematurely. Now that we know what the contactors/precharge does, we can look at ways to control it.
