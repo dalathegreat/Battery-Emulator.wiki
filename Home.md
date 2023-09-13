@@ -15,7 +15,7 @@ The following inverters have support:
 * GoodWe ET/BT & EH/BH & EHB ✅
 * SolaX X1 Hybrid ✅
 * SolaX X3 Hybrid ✅
-* Ingeteam STORAGE 1Play TL M (3-6 kW) ✅
+* [Ingeteam](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Ingeteam-inverters) STORAGE 1Play TL M (3-6 kW) ✅
 * Deye SUN-(5-20)K-SG01HP3-EU-AM2 ✅
 * [FoxESS H1/H3](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/FoxESS-H1---H3) ✅⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 * Solis RHI-3P(5-10)K-HVES-5G ⚠️ (Experimental CAN* support)
