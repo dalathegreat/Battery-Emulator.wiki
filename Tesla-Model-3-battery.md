@@ -21,20 +21,8 @@ Pin 16 and 15 - To LilyGo CAN-H and CAN-L
 Make sure to also hook up 12V to the two screws close to the X098
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_battery_conn.jpg)
 
-And finally, hook up the inverter + and -, and connect a capacitor (1000uF/600V works) to one of the HV connectors. Without the capacitor, the battery will not allow the internal battery contactors to close.
+And finally, hook up the inverter + and -, and connect a capacitor (needs to be 1000uF/600V) to one of the HV connectors. Without the capacitor, the battery will not allow the internal battery contactors to close.
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_capacitor.jpg)
 
 ## HVIL issues on some packs
-There seems to be many hardware and firmware revisions of the Tesla Model 3 battery. Not all batteries will allow for contactor closing easily. Incase you run into a battery that cannot close contactors, you can bypass the contactors to get the voltage out of the battery. The downside of this approach is that incase the battery reports a fault and requests shutdown, there wont be any mechanical disconnection of the battery
-
-### I want to proceed with ignoring the HVIL ⚠️
-If you decide to skip getting the HVIL conditions satisfied, you can enable this line in the "TESLA-MODEL-3-BATTERY.h" file
-`//#define HVIL_OMITTED`
-
-This will allow you to charge and discharge the battery. NOTE ⚠️ In this mode where contactors are not used, the battery cannot signal any charge/discharge limits (they will be 0 all the time). The software then estimates the charge rates. **This has the major downside that if the battery gets out of balance, the BMS cannot signal this via requesting 0W charge.** So this is a temporary solution, and HVIL closing should be performed!
-
-If you do decide to proceed, you can bypass the contactors either with jumper wires (marked in red), or by controlling these contactors externally
-![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/a94b82bf-6c93-4fc9-9aec-84338933f0a2)
-
-
-You will also have to handle precharge and contactor closing externally. This is a dangerous method, but it can be used while waiting for parts needed for proper HVIL closing.
+There seems to be many hardware and firmware revisions of the Tesla Model 3 battery. Not all batteries will allow for contactor closing easily. Incase you run into a battery that cannot close contactors, you might have to tweak some resistor values.
