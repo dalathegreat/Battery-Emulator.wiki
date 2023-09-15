@@ -22,7 +22,7 @@ When the low voltage communication is handled, also connect the high voltage sid
 ![](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Fronius/HighVoltageWiringFronius.png)
 
 ## Compiling the software for Fronius inverters
-Make sure that the settings in the "Software.ino" file are correct. The line:
+Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
 `#define MODBUS_BYD      //Enable this line to emulate a "BYD 11kWh HVM battery" over Modbus RTU`
 
