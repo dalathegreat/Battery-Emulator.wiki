@@ -3,7 +3,7 @@
 ## Which packs work?
 The Tesla Model 3 packs have very many hardware/software revisions. Due to this it can be hard to know if a certain battery is compatible (or requires extra work with precharge / HVIL). Here is a list of packs we have used successfully:
 * 2019 RWD
-* 2022 RWD - China manufactured pack - LFP cells
+* 2022 RWD - China manufactured pack - LFP cells - Part number 1666969-00-C
 * ? (feel free to add specs of known working packs)
 
 ## Part numbers for Tesla Model 3 batteries
