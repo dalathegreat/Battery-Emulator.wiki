@@ -8,10 +8,10 @@ The Tesla Model 3 packs have very many hardware/software revisions. Due to this 
 
 ## Part numbers for Tesla Model 3 batteries
 Incase your battery is missing some wires/fuses, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
-|  Product |  Purchase Link |
-| :--------: | :---------: |
+|  Product | Part # | Purchase Link |
+| :--------: | :---------: | :---------: |
 | Pyrofuse |  [TODO, ADD](https://www.ebay.com) |
-| Part #1064689 106469-00-J 1064689-00 10646900J 1064689-00 | https://www.amazon.com/dp/B0CBRQJL7B?psc=1&ref=ppx_yo2ov_dt_b_product_details |
+| Pyrofuse | Part #1064689 106469-00-J 1064689-00 10646900J 1064689-00 | https://www.amazon.com/dp/B0CBRQJL7B?psc=1&ref=ppx_yo2ov_dt_b_product_details |
 
 | HV connector |  [TODO, ADD](https://www.ebay.com)
 
