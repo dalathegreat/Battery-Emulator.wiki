@@ -5,6 +5,14 @@ The Tesla Model 3 packs have very many hardware/software revisions. Due to this 
 * 2019 RWD
 * ? (feel free to add specs of known working packs)
 
+## Part numbers for Tesla Model 3 batteries
+Incase your battery is missing some wires/fuses, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
+|  Product |  Purchase Link |
+| :--------: | :---------: |
+| Pyrofuse |  [TODO, ADD](https://www.ebay.com)   |
+| HV connector |  [TODO, ADD](https://www.ebay.com)   |
+| X098 connector |  [TODO, ADD](https://www.ebay.com)   |
+
 ## High voltage wiring
 Here is a simplified picture for a Tesla Model 3 battery without the internal charger (so without internal precharge circuit)
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/1a0678af-9b86-48cc-b98b-c75444484e72)
