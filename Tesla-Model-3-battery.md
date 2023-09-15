@@ -19,7 +19,7 @@ Incase your battery is missing some wires/fuses, here are the OEM part numbers a
 Here is a simplified picture for a Tesla Model 3 battery without the internal charger (so without internal precharge circuit)
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/1a0678af-9b86-48cc-b98b-c75444484e72)
 
-Please note that the 1000uF cap can be installed inside the battery housing (aka penthouse). The capacitor needs to be 1000uF/600V. Without the capacitor, the battery will not allow the internal battery contactors to close.
+Please note that the 1000uF cap can be installed inside the battery housing (aka penthouse). The capacitor needs to be 1000uF/600V. Without the capacitor, the battery will not allow the internal battery contactors to close. The blue wire shown is actually positive connection to the extra capacitor and is connected to the red wire shown which goes to the positive of your load or inverter.   If you're using the Tesla HV connector connected outside the pack then your load or inverter will be connected to that and you will only connect the capacitor to the bolt points shown.
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_capacitor.jpg)
 
 ## Low voltage wiring
