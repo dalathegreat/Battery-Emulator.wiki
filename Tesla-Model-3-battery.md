@@ -19,10 +19,10 @@ If you want to run with the penthouse lid open, ground has to be connected to th
 
 The connector above will need the following connections...(apart the grounding of the holes if the lid is open)
 
-Pin 1 and 3 - I have a 68 ohm resistor here (should possibly be 60 ohm, but 68 works)
-Pin 8 and 18 - To +12V
-Pin 9 - GND 
-Pin 16 and 15 - To LilyGo CAN-H and CAN-L
+* Pin 1 and 3 - I have a 68 ohm resistor here (should possibly be 60 ohm, but 68 works)
+* Pin 8 and 18 - To +12V
+* Pin 9 - GND 
+* Pin 16 and 15 - To LilyGo CAN-H and CAN-L
 
 Make sure to also hook up 12V to the two screws close to the X098
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_battery_conn.jpg)
