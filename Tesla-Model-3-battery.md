@@ -12,8 +12,7 @@ Incase your battery is missing some wires/fuses, here are the OEM part numbers a
 | :--------: | :---------: | :---------: |
 | Pyrofuse | 1064689 106469-00-J 1064689-00 10646900J 1064689-00 | https://www.amazon.com/dp/B0CBRQJL7B?psc=1&ref=ppx_yo2ov_dt_b_product_details |
 | HV connector |  [TODO, ADD](https://www.ebay.com)
-| X098 connector |  [TODO, ADD](https://www.ebay.com)   |
-| X098 connector | 13 Pin Sumitomo 6189-7077 Sealed Female  -  https://www.aliexpress.com/item/1005003491557509.html?spm=a2g0o.order_list.order_list_main.11.21ef1802JIEhLs  |
+| X098 connector | 6189-7077 13 Pin Sumitomo Sealed Female | https://www.aliexpress.com/item/1005003491557509.html?spm=a2g0o.order_list.order_list_main.11.21ef1802JIEhLs  |
 
 
 ## High voltage wiring
