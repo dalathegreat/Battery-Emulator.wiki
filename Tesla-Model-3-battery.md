@@ -1,5 +1,10 @@
 # Wiring up a Tesla Model 3 battery
 
+## Which packs work?
+The Tesla Model 3 packs have very many hardware/software revisions. Due to this it can be hard to know if a certain battery is compatible (or requires extra work with precharge / HVIL). Here is a list of packs we have used successfully:
+* 2019 RWD
+* ? (feel free to add specs of known working packs)
+
 ## High voltage wiring
 Here is a simplified picture for a Tesla Model 3 battery without the internal charger (so without internal precharge circuit)
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/1a0678af-9b86-48cc-b98b-c75444484e72)
