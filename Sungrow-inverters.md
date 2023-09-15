@@ -2,7 +2,7 @@
 The Sungrow inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time, the terminating resistor needs to be removed from the board.[See this picture for location](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
 
 ## Compiling the software for Sungrow inverters
-Make sure that the settings in the "Software.ino" file are correct. The line:
+Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
 `#define CAN_BYD       //Enable this line to emulate a "BYD Battery-Box Premium HVS" over CAN Bus`
 
