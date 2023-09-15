@@ -1,4 +1,10 @@
 # Wiring up a Tesla Model 3 battery
+
+## High voltage wiring
+Here is a simplified picture for a Tesla Model 3 battery without the internal charger (so without internal precharge circuit)
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/1a0678af-9b86-48cc-b98b-c75444484e72)
+Please note that the 1000uF cap can be installed inside the battery housing (aka penthouse).
+
 The Tesla battery contains pyro and glass fuses that can be broken if the battery comes from a crashed vehicle. For testing purposes, temporary copper cables can be used, but remember to install a proper fuse later on! The battery has many High Voltage InterLock (HVIL) checks on each high voltage connector. These HVILs need to be jumpered incase you are not using the original connectors, otherwise the battery wont start. There is a big plate covering the high voltage components, called the "penthouse".
 
 Below is the HVIL for the AC connector, jumper location is shown (not the actual jumper itself).
