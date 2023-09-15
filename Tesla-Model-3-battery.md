@@ -21,7 +21,7 @@ Here is a simplified picture for a Tesla Model 3 battery without the internal ch
 
 Please note that the 1000uF cap can be installed inside the battery housing (aka penthouse). The capacitor needs to be 1000uF/600V. Without the capacitor, the battery will not allow the internal battery contactors to close.
 
-The blue wire shown is actually positive connection to the extra capacitor and is connected to the red wire shown which goes to the positive of your load or inverter.   If you're using the Tesla HV connector connected outside the pack then your load or inverter will be connected to that and you will only connect the capacitor to the bolt points shown.
+The blue wire shown is actually positive connection to the extra capacitor and is connected to the same location as the red wire shown here, which in this case also goes to the positive of your load or inverter.   If you're using the Tesla HV connector connected outside the pack then your load or inverter will be connected to that HV connector and you will only connect the capacitor to the bolt points shown.
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_capacitor.jpg)
 
 ## Low voltage wiring
