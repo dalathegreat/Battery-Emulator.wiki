@@ -24,7 +24,7 @@ The connector above will need the following connections...(apart the grounding o
 * Pin 9 - GND 
 * Pin 16 and 15 - To LilyGo CAN-H and CAN-L
 
-Make sure to also hook up 12V to the two screws close to the X098
+Make sure to also hook up 12V to the two screws close to the X098. Some new Tesla packs might be 16V, but if you use a fully charged lead acid battery, which sits at 13-14V, it should be enough!
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_battery_conn.jpg)
 
 ## High voltage interlock circuit (HVIL)
