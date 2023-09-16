@@ -49,4 +49,4 @@ With the penthouse lid open, there are jumpers for the two HV-connectors. In thi
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_hvils_and_pyro_fuse.jpg)
 
 ## HVIL issues on some packs
-There seems to be many hardware and firmware revisions of the Tesla Model 3 battery. Not all batteries will allow for contactor closing easily. Incase you run into a battery that cannot close contactors, you might have to tweak some resistor values.
+There seems to be many hardware and firmware revisions of the Tesla Model 3 battery. Not all batteries will allow for contactor closing easily. Incase you run into a battery that cannot close contactors, you might have to tweak some resistor values between pin 1 and 3
