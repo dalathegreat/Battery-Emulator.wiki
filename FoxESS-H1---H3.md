@@ -18,3 +18,7 @@ Detailed steps of the chip swap between LilyGo and MCP2515 module:
 ![lilygo-schematic](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5718629/483451a0-827f-46b6-9deb-1360956be7dd)
 ![lilygo](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5718629/4b91b1f3-b13c-49f9-b67e-cbf3ff60e732)
 
+End result, extra CAN channel added:
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/ba7ab43f-1db0-42d0-a2f6-20d82601652e)
+
+
