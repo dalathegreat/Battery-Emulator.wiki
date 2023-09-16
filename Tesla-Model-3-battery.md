@@ -20,6 +20,8 @@ Here is a simplified picture for the high voltage wiring on the Tesla battery. D
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/cbbc8b2d-3761-45db-b3cf-d3b60cb57834)
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/6b7d9115-b94d-4dbb-82a0-402989a7aa13)
 
+⚠️ Please note that the non-PCS version is much more dangerous if handled incorrectly. Manually precharging the circuit is very dangerous, since it requires redistributing 400V during the procedure ⚠️ If possible, try to opt for a battery that has the PCS intact.
+
 Please note that the 1000uF cap can be installed inside the battery housing (aka penthouse). The capacitor needs to be 1000uF/600V. Without the capacitor, the battery will not allow the internal battery contactors to close.
 
 The blue wire shown is actually positive connection to the extra capacitor and is connected to the same location as the red wire shown here, which in this case also goes to the positive of your load or inverter.   If you're using the Tesla HV connector connected outside the pack then your load or inverter will be connected to that HV connector and you will only connect the capacitor to the bolt points shown.
