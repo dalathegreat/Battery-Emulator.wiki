@@ -59,5 +59,26 @@ The board has a built in LED that is used to signal current status. With this fe
 * Pulses 🟡 if battery has entered a warning state
 * Solid 🔴 if battery goes into a fault state
 
+## What about safety?
+The code performs a few safety functions for safe charging and discharging. Apart from this, the data sent to the Inverter is also processed on the inverter side, and depending on which inverter is used a few additional safety checks are performed there. Here is a list of all safety functionalites that are in the system. Do note that all actual limits are battery/inverter specific, the values here are only used for example purposes.
+
+Safety features run on inverter side:
+- Battery sends max total voltage allowed for charging. Incase this value is reached, inverter stops charging. (For instance 404V)
+- Battery sends min total voltage allowed for discharging. Incase this value is reached, inverter stops discharge (For instance 300V)
+- Battery sends max cell temperature. Incase this value goes too high, inverter stops charge/discharge (For instance 40*C)
+- Battery sends min cell temperature. Incase this value goes too low, inverter stops charge/discharge (For instance -15*C)
+- Battery sends max allowed charge in Watts. Incase this goes to 0W, no further charging is possible. (This can happen when battery is full)
+- Battery sends max allowed discharge in Watts. Incase this goes to 0W, no further discharge is possible. (This can happen when battery is completely empty)
+- Battery sends state of health %. Incase this value drops too low, the inverter will alert the user that it is time to recycle the battery.
+
+Safety features run on Battery-Emulator side:
+- If the code enters FAULT state, inverter gets notified, all charging/discharging stops, and contactors are opened (if they are controlled via software).
+- If CAN communication is lost between emulator and battery for more than 60s, the code enters FAULT state.
+- Minimum cell voltage is sampled, and if one cell goes too low the code enters FAULT state. (For instance <2900mV)
+- Maximum cell voltage is sampled, and if one cell goes too high the code enters FAULT state. (For instance >4250mV) 
+- Battery state of health % is sampled, if it is below 25% the code stops and informs the user that it is time to recycle the battery.
+- BMS fault codes are sampled, if any serious code is set, the code enters FAULT state (For instance LB_Failsafe_Status on LEAF packs)
+- High voltage wiring is unhooked during operation. This will trigger interlock messages, and the code enters FAULT state
+
 ## Alternative hardware
 There is also an excellent Raspberry Pi integration available here: https://gitlab.com/pelle8/gen24 This version focues more on powerusers, that want to experiment more than the LilyGo "Set and forget" solution does. Say you want to integrate charging only during certain hours, spotpricing etc., then the Raspberry Pi solution made by Per Carlen is the way to go! You can also use both hardware at the same time, use LilyGo for the control, and use Raspberry for additional statistic-gathering!
