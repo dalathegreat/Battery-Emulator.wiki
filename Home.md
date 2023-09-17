@@ -59,8 +59,8 @@ The board has a built in LED that is used to signal current status. With this fe
 * Pulses 🟡 if battery has entered a warning state
 * Solid 🔴 if battery goes into a fault state
 
-## What about safety?
-The code performs a few safety functions for safe charging and discharging. Apart from this, the data sent to the Inverter is also processed on the inverter side, and depending on which inverter is used a few additional safety checks are performed there. Here is a list of all safety functionalites that are in the system. Do note that all actual limits are battery/inverter specific, the values here are only used for example purposes.
+## What about safety? ⚠️ ℹ️
+Reusing old often crashed EV packs always comes with risks. The system performs a few safety functions for safer charging and discharging. Apart from this, the data sent to the Inverter is also processed on the inverter side, and depending on which inverter is used a few additional safety checks are performed there. Here is a list of all safety functionalites that are in the system. Note that almost all safety features rely on communication data, so a physical error (damaged cell casings, ruptured/leaking cells, corrosion etc.) wont be detecable via software. At the end of the day, you are responsible for the system.
 
 Safety features run on inverter side:
 - Battery sends max total voltage allowed for charging. Incase this value is reached, inverter stops charging. (For instance 404V)
@@ -70,6 +70,7 @@ Safety features run on inverter side:
 - Battery sends max allowed charge in Watts. Incase this goes to 0W, no further charging is possible. (This can happen when battery is full)
 - Battery sends max allowed discharge in Watts. Incase this goes to 0W, no further discharge is possible. (This can happen when battery is completely empty)
 - Battery sends state of health %. Incase this value drops too low, the inverter will alert the user that it is time to recycle the battery.
+- Inverter analyzes insulation resistance of the battery connection. Incase a leakage to ground is detected, the system stops.
 
 Safety features run on Battery-Emulator side:
 - If the code enters FAULT state, inverter gets notified, all charging/discharging stops, and contactors are opened (if they are controlled via software).
@@ -77,8 +78,11 @@ Safety features run on Battery-Emulator side:
 - Minimum cell voltage is sampled, and if one cell goes too low the code enters FAULT state. (For instance <2900mV)
 - Maximum cell voltage is sampled, and if one cell goes too high the code enters FAULT state. (For instance >4250mV) 
 - Battery state of health % is sampled, if it is below 25% the code stops and informs the user that it is time to recycle the battery.
-- BMS fault codes are sampled, if any serious code is set, the code enters FAULT state (For instance LB_Failsafe_Status on LEAF packs)
+- BMS fault codes are sampled, if any serious code is set, the code enters FAULT state (For instance LB_Failsafe_Status on Nissan LEAF packs)
 - High voltage wiring is unhooked during operation. This will trigger interlock messages, and the code enters FAULT state
+- Incase of a high voltage leak to battery casing (Protective earth), the code enters FAULT state (For instance LB_Failsafe_Status on Nissan LEAF packs)
+
+Do note that all actual limits are battery/inverter specific, the values here are only used for example purposes. The amount of safeties will vary depending on your choice of battery.
 
 ## Alternative hardware
 There is also an excellent Raspberry Pi integration available here: https://gitlab.com/pelle8/gen24 This version focues more on powerusers, that want to experiment more than the LilyGo "Set and forget" solution does. Say you want to integrate charging only during certain hours, spotpricing etc., then the Raspberry Pi solution made by Per Carlen is the way to go! You can also use both hardware at the same time, use LilyGo for the control, and use Raspberry for additional statistic-gathering!
