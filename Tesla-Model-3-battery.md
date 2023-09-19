@@ -53,3 +53,7 @@ With the penthouse lid open, there are jumpers for the two HV-connectors. In thi
 
 ## HVIL issues on some packs
 There seems to be many hardware and firmware revisions of the Tesla Model 3 battery. Not all batteries will allow for contactor closing easily. Incase you run into a battery that cannot close contactors, you might have to tweak some resistor values between pin 1 and 3
+
+An alternative way is to solder 2 wires on the back of this PCB board:
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/31fd5fd6-4a6e-4397-92ad-6a149c6b5b23)
+The downside of this is that you will never have any shutdown incase a high voltage cable gets unplugged while the system runs. Do not go for this method if possible!
