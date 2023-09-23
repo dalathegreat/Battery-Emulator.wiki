@@ -38,7 +38,7 @@ The following batteries have support:
 * [Nissan LEAF 62kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
 * [Nissan e-NV200 24kWH](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
 * [Nissan e-NV200 40kWH](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
-* [Tesla Model 3 (all sizes)](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Tesla-Model-3-battery) ✅
+* [Tesla Model 3 & Y (all sizes)](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Tesla-Model-3-battery) ✅
 * [BMW i3 (all sizes)](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/BMW-i3-battery) ⚠️ (Should work as soon as pinout for plugs is added to wiki)
 * [Renault Zoe 22kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support) 
 * [Renault Zoe 41kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
@@ -60,7 +60,7 @@ The board has a built in LED that is used to signal current status. With this fe
 * Solid 🔴 if battery goes into a fault state
 
 ## What about safety? ⚠️ ℹ️
-Reusing old often crashed EV packs always comes with risks. The system performs a few safety functions for safer charging and discharging. Apart from this, the data sent to the Inverter is also processed on the inverter side, and depending on which inverter is used a few additional safety checks are performed there. Here is a list of all safety functionalites that are in the system. Note that almost all safety features rely on communication data, so a physical error (damaged cell casings, ruptured/leaking cells, corrosion etc.) wont be detecable via software. At the end of the day, you are responsible for the system.
+Reusing old often crashed EV packs always comes with risks. The system performs a few safety functions for safer charging and discharging. Apart from this, the data sent to the Inverter is also processed on the inverter side, and depending on which inverter is used a few additional safety checks are performed there. Here is a list of all safety functionalities that are in the system. Note that almost all safety features rely on communication data, so a physical error (damaged cell casings, ruptured/leaking cells, corrosion etc.) wont be detectable via software. At the end of the day, you are responsible for the system.
 
 Safety features run on inverter side:
 - Battery sends max total voltage allowed for charging. Incase this value is reached, inverter stops charging. (For instance 404V)
@@ -85,4 +85,4 @@ Safety features run on Battery-Emulator side:
 Do note that all actual limits are battery/inverter specific, the values here are only used for example purposes. The amount of safeties will vary depending on your choice of battery.
 
 ## Alternative hardware
-There is also an excellent Raspberry Pi integration available here: https://gitlab.com/pelle8/gen24 This version focues more on powerusers, that want to experiment more than the LilyGo "Set and forget" solution does. Say you want to integrate charging only during certain hours, spotpricing etc., then the Raspberry Pi solution made by Per Carlen is the way to go! You can also use both hardware at the same time, use LilyGo for the control, and use Raspberry for additional statistic-gathering!
+There is also an excellent Raspberry Pi integration available here: https://gitlab.com/pelle8/gen24 This version focuses more on power users that want to experiment more than the LilyGo "Set and forget" solution does. Say you want to integrate charging only during certain hours, spotpricing etc., then the Raspberry Pi solution made by Per Carlen is the way to go! You can also use both hardware at the same time, use LilyGo for the control, and use Raspberry for additional statistic-gathering!
