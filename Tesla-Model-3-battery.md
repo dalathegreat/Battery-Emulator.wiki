@@ -86,8 +86,8 @@ Connections info: https://electrek.co/2017/08/24/tesla-model-3-exclusive-battery
 | 10 | HV connector to cabin heater and compressor |
 | 11 | Cabin heater, compressor and PCS DC output fuse |
 | 12 | HV connector to rear drive unit |
-| 13 | HV pyro fuse |
-| 14 | ? |
+| 13 | Shunt? |
+| 14 | HV pyro fuse |
 | 15 | HV connector to front drive unit |
 | 16 | Negative HV contactor |
 | 17 | Connector for 3 phase AC charging |
