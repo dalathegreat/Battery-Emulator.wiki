@@ -74,16 +74,20 @@ Connections info: https://electrek.co/2017/08/24/tesla-model-3-exclusive-battery
 
 | Number | Description |
 | :-----: | :---: |
-| 1 | X |
-| 1 | X |
-| 1 | X |
-| 1 | X |
-| 1 | X |
-| 1 | X |
-| 1 | X |
-| 1 | X |
-| 1 | X |
-| 1 | X |
-| 1 | X |
-| 1 | X |
-| 1 | X |
+| 1 | Charge port connector |
+| 2 | Fast charge contactor assembly |
+| 3 | Coolant line to PCS |
+| 4 | PCS – Power Conversion System |
+| 5 | HVC – High Voltage Controller |
+| 6 | Low voltage connector to HVC from the vehicle (X098 connector) |
+| 7 | 12V output from PCS |
+| 8 | Positive HV contactor |
+| 9 | Coolant line to PCS |
+| 10 | HV connector to cabin heater and compressor |
+| 11 | Cabin heater, compressor and PCS DC output fuse |
+| 12 | HV connector to rear drive unit |
+| 13 | HV pyro fuse |
+| 14 | ? |
+| 15 | HV connector to front drive unit |
+| 16 | Negative HV contactor |
+| 17 | Connector for 3 phase AC charging |
