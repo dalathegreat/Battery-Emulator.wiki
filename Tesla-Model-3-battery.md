@@ -51,7 +51,7 @@ The battery has many High Voltage InterLock (HVIL) checks on each high voltage c
 Below is the HVIL for the AC connector, jumper location is shown (not the actual jumper itself).
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_hvil_ac.jpg)
 
-With the penthouse lid open, there are jumpers for the two HV-connectors. In this picture, the pyro fuse has been removed and replaced with a copper cable and a jumper.
+With the penthouse lid open, there are jumpers for the two HV-connectors. In this picture, the pyro fuse has been removed and replaced with a copper cable and a jumper. NOTE: Some packs cannot have pyro fuse jumpered, it needs to be a proper Pyro Fuse with a certain resistance! 
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_hvils_and_pyro_fuse.jpg)
 
 ## HVIL Troubleshooting
