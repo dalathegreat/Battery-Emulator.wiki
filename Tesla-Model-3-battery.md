@@ -67,3 +67,23 @@ There seems to be many hardware and firmware revisions of the Tesla Model 3/Y ba
 If all else fails and you can not get HVIL loop to close, the last resort method is to solder 2 wires on the back of this PCB board:
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/31fd5fd6-4a6e-4397-92ad-6a149c6b5b23)
 The downside of this is that you will never have any shutdown incase a high voltage cable gets unplugged while the system runs. Do not go for this method if possible!
+
+## Penthouse components
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/417673c6-d5a5-4f7f-b688-cd9b8dbb2ae1)
+Connections info: https://electrek.co/2017/08/24/tesla-model-3-exclusive-battery-pack-architecture/
+
+| Number | Description |
+| :-----: | :---: |
+| 1 | X |
+| 1 | X |
+| 1 | X |
+| 1 | X |
+| 1 | X |
+| 1 | X |
+| 1 | X |
+| 1 | X |
+| 1 | X |
+| 1 | X |
+| 1 | X |
+| 1 | X |
+| 1 | X |
