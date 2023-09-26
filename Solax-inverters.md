@@ -1,5 +1,10 @@
-⚠️ This inverter does not handle a CAN connected EV battery on the same channel.
-If the inverter which likes to see only extended CAN frames sees standard automotive CAN frames, the inverter will enter a fault state.
+## Compatible Solax inverters
+* Solax X3 (all revisions)
+* Solax X1 (all revisions)
+
+## Note on CAN wiring
+⚠️ This inverter does not seem to handle a CAN connected EV battery on the same channel.
+If the inverter which likes to see only extended CAN frames sees standard automotive CAN frames, the inverter will reboot every 2 minutes.
 
 The solution is to add a separate CAN channel, via an additional MCP2515.
 
