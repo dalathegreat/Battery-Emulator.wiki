@@ -44,7 +44,11 @@ Make sure to also hook up 12V to the PCS (two M8 screws close to the X098). Some
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_battery_conn.jpg)
 
 ## High voltage interlock circuit (HVIL)
-The Tesla battery contains pyro and glass fuses that can be broken if the battery comes from a crashed vehicle. Do not use the battery unattended with these fuses bypassed!  For testing purposes, temporary copper cables can be used, but remember to install a proper fuse later on!
+The Tesla battery contains pyro and glass fuses that can be broken if the battery comes from a crashed vehicle. Do not use the battery unattended with these fuses bypassed !
+
+For testing purposes, temporary copper cables can be used to replace glass fuses, but you should ideally use a replacement pyro fuse as you can't simply replace that fuse with wire.  The reason is that there are 2 small pins below the pyro fuse that expect to see around 2 Ohms of resistance from the Pyro fuse so simply putting wire across where the pyro fuse would usually be be will not work.  You will need to put a resistor across the 2 pins below where the pyro fuse would normally sit, but this is definitely not recommended and you should ideally just buy a replacement pyro fuse instead of doing anything temporary.
+
+Remember, if you do anything temporary to make sure you install a proper fuse later on !!!
 
 The battery has many High Voltage InterLock (HVIL) checks on each high voltage connector. These HVILs need to be jumpered in case you are not using the original connectors, otherwise the battery wont start. There is a big plate covering the high voltage components, called the "penthouse".  If you have a complete battery pack, the only HVIL connectors that need to be jumped are those of the HV connectors that you are not using.
 
