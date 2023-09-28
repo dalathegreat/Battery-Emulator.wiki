@@ -23,7 +23,8 @@ Massive thanks to Lubos, Tyrel Haveman, goev1390, Peter Lord, Projectgus, JejuSo
 
 ## Wiring info
 ![EB11 Pinout Kia-Kona1](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/91983073/4f4c47d5-34ea-4264-9d63-c97c7e6857f8)
-![Uploading EB11 Pinout Kia-Kona2.png…]()
+
+![EB11 Pinout Kia-Kona2 ](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/91983073/14aa7c5e-43ec-4d31-a6a5-15459a7f69d1)
 
 
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/75923b9d-3a9f-4e5a-837e-8db2b93e1cbb)
