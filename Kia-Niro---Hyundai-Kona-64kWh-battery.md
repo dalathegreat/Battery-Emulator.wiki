@@ -22,6 +22,7 @@ The support for these 64kWh batteries are ongoing. Here are the sources used
 Massive thanks to Lubos, Tyrel Haveman, goev1390, Peter Lord, Projectgus, JejuSoul, Heikki Jaakkola
 
 ## Wiring info
+![image](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/91983073/f4629992-057b-41a5-b861-a4ce7f243ec0)
 
 
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/75923b9d-3a9f-4e5a-837e-8db2b93e1cbb)
