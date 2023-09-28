@@ -3,6 +3,13 @@
 ## A word of caution 🔥
 ⚠️ The batteries manufactured by LG Chem were recalled due to fire risk. If you are using a battery from a vehicle that did not get the recall, there is a higher risk to re-use these 64kWh batteries. The recall started in 2021, so if you are using a battery from a vehicle that was crashed before 2021, there is a high probability you have an pre-recall battery. **You have been warned!**
 
+What are the affected vehicles? The subject vehicles include:
+• Approximately 4,694 model year 2019-2020 Hyundai Kona Electric vehicles produced from August 28, 2018 through March 2, 2020. 
+• Approximately 2 model year 2020 Hyundai Ioniq Electric vehicles produced from November 8, 2019 through November 11, 2019.   
+This was done under program Recall 200.  https://static.nhtsa.gov/odi/rcl/2021/RCMN-21V127-9103.pdf
+So can it be that the battery donor car is from 2020 or 2021 but has received the new battery, good to check then the battery label production date.
+
+
 ## Specifications
 * 64kWh, 98s, 352v nominal, 180Ah
 * 39kWh, 90s, 324v nominal, 120Ah
@@ -15,16 +22,7 @@ The support for these 64kWh batteries are ongoing. Here are the sources used
 Massive thanks to Lubos, Tyrel Haveman, goev1390, Peter Lord, Projectgus, JejuSoul, Heikki Jaakkola
 
 ## Wiring info
-Connect the following wires
-* C Pin 1 red -> 12V constant
-* C Pin 2 red/white -> 12V constant
-* C Pin 3 pink/red -> 12V Ign
-* C Pin 7 pink/red -> 12V Ign
-* C Pin 9 black -> Ground
-* C Pin 11 black -> Ground
-* C Pin 12 black -> Ground
-* D Pin 16 red CAN H -> LilyGo CAN-H
-* D Pin 15 blue CAN L -> LilyGo CAN-L
-* Loop all interlock pins (D1,D4,D9,D12,C6,C8,C16,C18)
+
+
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/75923b9d-3a9f-4e5a-837e-8db2b93e1cbb)
 
