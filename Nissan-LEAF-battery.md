@@ -62,3 +62,19 @@ Original part number for nissan leaf battery is 297A65SH1A but a cheaper alterna
 If you are mounting the battery indoors, you can also 3d-print a high voltage plug. This is generally not recommended, due to no IP rating, and no voltage rating. So try to source a real HV connector if possible! That said, this is a link to Pelle_C's excellent 3d-printable connector: https://gitlab.com/pelle8/3d
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/rcs800_32A.jpeg)
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/rcs800_leaf.jpeg)
+
+## Error codes in the USB output
+The LEAF battery has some additional safety checks, that can cause the software to go into warning/error states. The codes are latching, and stored as numbers. In the USB serial output, you can see these as `ERROR CODE ACTIVE IN SYSTEM. NUMBER: X`. Here are the error codes explained:
+
+| Error | Description |
+| :-----: | :---: |
+| 1 | Battery requesting immediate shutdown and contactors to be opened! |
+| 2 | Battery raised caution indicator AND requested discharge stop. Inspect battery status! |
+| 3 | Battery raised caution indicator AND requested charge stop. Inspect battery status! |
+| 4 | Battery raised caution indicator AND requested charge/discharge stop. Inspect battery status! |
+| 5 | State of health critically low. Battery internal resistance too high to continue. Consider recycling the battery |
+| 6 | Battery interlock loop broken. Check that high voltage connectors are seated. Battery will be disabled! |
+| 7 | No CAN communication detected for 60s. Shutting down battery control. |
+| 8 | CELL OVERVOLTAGE!!! Stopping battery charging and discharging. Inspect battery! |
+| 9 | CELL UNDERVOLTAGE!!! Stopping battery charging and discharging. Inspect battery! |
+| 10 | High amount of corrupted CAN messages detected. Check CAN wire shielding! |
