@@ -18,6 +18,16 @@ Detailed steps of the chip swap between LilyGo and MCP2515 module:
 ![lilygo-schematic](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5718629/483451a0-827f-46b6-9deb-1360956be7dd)
 ![lilygo](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5718629/4b91b1f3-b13c-49f9-b67e-cbf3ff60e732)
 
+Here are the pins that need to be connected via the LilyGo header and the MCP2515 chip:
+* MCP2515_SCK  -> Pin 12 (SCK input of MCP2515)
+* MCP2515_MOSI -> Pin 5  (SDI input of MCP2515)
+* MCP2515_MISO -> Pin 34 (SDO output of MCP2515 | Pin 34 is input only, without pullup/down resistors)
+* MCP2515_CS   -> Pin 18 (CS input of MCP2515)
+* MCP2515_INT  -> Pin 35 (INT output of MCP2515 |  | Pin 35 is input only, without pullup/down resistors)
+
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/4742acc7-0f0c-47fe-83c9-e1a520b5a0de)
+
+
 End result, extra CAN channel added:
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/ba7ab43f-1db0-42d0-a2f6-20d82601652e)
 
