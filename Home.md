@@ -12,7 +12,7 @@ The following inverters have support:
 * [Fronius](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Fronius-inverters) Symo Hybrid 3.0/4.0/5.0-3-S ✅
 * [Sungrow](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Sungrow-inverters) SH5.0/6.0/8.0/10RT ✅
 * [Sungrow](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Sungrow-inverters) SH3.0/3.6/4.0/5.0/6.0RS ✅
-* GoodWe ET/BT & EH/BH & EHB ✅
+* [GoodWe](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Goodwe-inverters) ET/BT & EH/BH & EHB ✅
 * [SolaX](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Solax-inverters) X1 Hybrid ✅ ⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 * [SolaX](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Solax-inverters) X3 Hybrid ✅ ⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 * [Ingeteam](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Ingeteam-inverters) STORAGE 1Play TL M (3-6 kW) ✅
