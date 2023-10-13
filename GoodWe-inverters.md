@@ -7,7 +7,7 @@
 The Goodwe inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time, the terminating resistor needs to be removed from the board.[See this picture for location](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
 
 ## Installation instructions (Updated 13/10-2023)
-1. Follow the GoodWwe inverter installation manual up to the point when you plug the comms and battery connector terminals in
+1. Follow the GoodWe inverter installation manual up to the point when you plug the comms and battery connector terminals in
 1. Unsolder the canbus terminating resistor on the Lilygo board (as per above)
 1. Connect both the BMS canbus and inverter canbus to the board
 1. Double check your code to make sure the contactors will isolate under the required fault conditions
@@ -29,3 +29,4 @@ Needs to be uncommented for the software to emulate the BYD protocol over CAN. N
 After setting this up, flash the board!
 
 ## Installation examples
+(PICTURES AND DETAILS WILL COME HERE WINTER 2023)
