@@ -1,6 +1,10 @@
+## General info
+
+⚠️ CAN LOGS WANTED FOR THIS BATTERY! ⚠️ 
+
 The Nissan Ariya battery comes in two variants
-- 87kWh
-- 63kWh
+- 87kWh - 400V Architecture
+- 63kWh - 400V Architecture
 
 ## Pinout BMS
 The Ariya battery uses the same 36-pin Yazaki connector as the Nissan LEAF, but it uses more pins:
