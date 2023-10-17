@@ -40,7 +40,7 @@ The following batteries have support:
 * [Nissan e-NV200 40kWH](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
 * [Tesla Model 3 & Y (all sizes)](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Tesla-Model-3-battery) ✅
 * [Tesla Model S & X (2020+)](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Tesla-Model-3-battery) ⚠️ (Should work)
-* [BMW i3 (all sizes)](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/BMW-i3-battery) ⚠️ (Should work as soon as pinout for plugs is added to wiki)
+* [BMW i3 (all sizes)](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/BMW-i3-battery) ⚠️ (CAN needed for contactor closing still unclear)
 * [Renault Zoe 22kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support) 
 * [Renault Zoe 41kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
 * [Renault Kangoo 22kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
