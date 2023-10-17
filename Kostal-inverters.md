@@ -8,7 +8,9 @@ The Kostal inverter works via CAN. The LilyGo board can have both a CAN battery 
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The Kostal inverters seem to support both H and HVS CAN, so see in the manual which you need. Either one of these two are needed:
 
 `#define SMA_CAN	//Enable this line to emulate a "BYD Battery-Box H 8.9kWh, 7 mod" over CAN bus`
+
 or
+
 `#define CAN_BYD       //Enable this line to emulate a "BYD Battery-Box Premium HVS" over CAN Bus`
 
 Needs to be uncommented for the software to emulate the BYD protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
