@@ -19,6 +19,7 @@ The following inverters have support:
 * [Deye](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Deye-inverters) SUN-(5-20)K-SG01HP3-EU-AM2 ✅
 * [FoxESS H1/H3](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/FoxESS-H1---H3) ✅⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 * Solis RHI-3P(5-10)K-HVES-5G ✅
+* [Sofar](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Sofar-inverters) 5K...20KTL-3PH ✅
 * [SMA Sunny Boy Storage](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/SMA-Sunny-Boy-Storage-inverters) 3.7 / 5.0 / 6.0 ⚠️ (Protocol added "SMA H", testers welcome!)
 * [Kostal Plenticore](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Kostal-inverters) ⚠️ (Testers welcome!)
 * SMA Sunny Tripower Smart 5.0-10.0 SE ⚠️ (Needs CAN logs for a SMA HVS)
