@@ -7,7 +7,7 @@ The Sofar inverter works via CAN. The LilyGo board can have both a CAN battery a
 ## Compiling the software for Sofar inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
-`#define CAN_BYD       //Enable this line to emulate a "BYD Battery-Box Premium HVS" over CAN Bus`
+`#define PYLON_CAN		 //Enable this line to emulate a "Pylontech battery" over CAN bus`
 
 Needs to be uncommented for the software to emulate the BYD protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
