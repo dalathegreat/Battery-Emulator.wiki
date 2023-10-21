@@ -90,7 +90,7 @@ The LEAF battery has some additional safety checks, that can cause the software 
 | 4 | Battery raised caution indicator AND requested charge/discharge stop. Inspect battery status! |
 | 5 | State of health critically low. Battery internal resistance too high to continue. Consider recycling the battery |
 | 6 | Battery interlock loop broken. Check that high voltage connectors are seated. Battery will be disabled! |
-| 7 | No CAN communication detected for 60s. Shutting down battery control. |
+| 7 | No CAN communication detected for 60s. Shutting down battery control. [See CAN tips](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki#can-wiring-troubleshooting) |
 | 8 | CELL OVERVOLTAGE!!! Stopping battery charging and discharging. Inspect battery! |
 | 9 | CELL UNDERVOLTAGE!!! Stopping battery charging and discharging. Inspect battery! |
 | 10 | High amount of corrupted CAN messages detected. Check CAN wire shielding! |
