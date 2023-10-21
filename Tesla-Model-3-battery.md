@@ -5,6 +5,7 @@ The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it 
 * 2019 RWD
 * 2020-2021 AWD
 * 2022 RWD - China manufactured pack - LFP cells - Part number 1666969-00-C
+* 2022 AWD - Part number 1700012-00-C
 * ? (feel free to add specs of known working packs)
 
 ## Part numbers for Tesla Model 3 batteries
