@@ -19,6 +19,26 @@ Start the LilyGo communication with the Inverter first, then battery BMS.
 1. Enable the contactors and the inverter will configure and connect if all has gone well.
 1. Configure the inverter with the battery connected (this is where the GoodWe software can be a little glitchy)
 
+## Starting and stopping the system
+When turning the system on, follow this startup procedure. Work quick, to avoid the inverter getting stuck in battery not detected mode.
+### Startup
+1. First start the GoodWe inverter via AC switch
+2. Turn ON the Solar DC safety disconnect switch
+3. Turn ON the Battery DC safety disconnect switch
+5. Start the LilyGo hardware
+4. Start the Battery BMS
+6. Then either handle precharge/contactor closing manually or let the LilyGo hardware handle it automatically
+
+### Shutdown
+1. Turn off the Battery BMS, cut the 12V supply to it. Wait 60seconds
+2. LilyGo status LED will turn red when no battery detected. The inverter will stop using the battery.
+3. After 30s has passed, turn off the power to battery contactors incase the LilyGo isn't setup to automatically open them
+4. Turn off the LilyGo board
+5. Turn off the Goodwe inverter via AC disconnect switch
+4. Turn off the Battery DC safety disconnect switch
+2. Turn off the Solar DC safety disconnect switch
+
+
 ## Compiling the software for GoodWe inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
