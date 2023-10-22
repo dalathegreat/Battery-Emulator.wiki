@@ -26,8 +26,9 @@ Here is a simplified picture for the high voltage wiring on the Tesla battery. D
 
 The 650-1000uF (500V) capacitor can be installed inside the battery housing (aka penthouse) -OR- be wired to one of the HV connectors on the battery. The capacitor simulates the presence of a driverunit, without it the battery controller will not allow the internal battery contactors to close.
 
-The blue wire shown is actually positive connection to the extra capacitor and is connected to the same location as the red wire shown here, which in this case also goes to the positive of your load or inverter.   If you're using the Tesla HV connector connected outside the pack then your load or inverter will be connected to that HV connector and you will only connect the capacitor to the bolt points shown.
-![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_capacitor.jpg)
+This picture shows how to connect the capacitor. If you're using the Tesla HV connector connected outside the pack (recommended) then your load or inverter will be connected to that HV connector and you will only connect the capacitor to the bolts inside shown here.
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/2c6033e7-963a-4193-abd4-44aacc761eec)
+
 
 ## Low voltage wiring
 The X098 connector has a few connections itself, scroll down to see where the pins should go.
