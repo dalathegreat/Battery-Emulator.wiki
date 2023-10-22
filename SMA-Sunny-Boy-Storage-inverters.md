@@ -1,5 +1,8 @@
 ## Compatible SMA inverters
-* Sunny Boy Storage 3.7 / 5.0 / 6.0
+* Sunny Boy Storage 2.5
+* Sunny Boy Storage 3.7
+* Sunny Boy Storage 5.0
+* Sunny Boy Storage 6.0
 
 ## Communication wiring
 The Sunny Boy Storage inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time, the terminating resistor needs to be removed from the board.[See this picture for location](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
