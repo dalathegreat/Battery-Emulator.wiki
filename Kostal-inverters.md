@@ -1,6 +1,11 @@
 ## Compatible Kostal inverters
-* PLENTICORE plus 4.2 / 5.5 / 7.0 / 8.5 / 10
+* PLENTICORE plus 3.0 / 4.2 / 5.5 / 7.0 / 8.5 / 10
 * PLENTICORE plus G2 4.2 / 5.5 / 7.0 / 8.5 / 10
+* Plenticore BI 5.5-13/ 5.5-26
+* Plenticore BI 10.0-26
+* Piko MP Plus 1.5-1/2.0-1/ 2.5-1
+* Piko MP Plus 3.0-1, 3.0-2, 3.5-1, 3.5-2, 4.6-2, 5.0-2
+* PIKO 6.0 BA / 8.0 BA / 10 BA
 
 ## Communication wiring
 The Kostal inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time, the terminating resistor needs to be removed from the board.[See this picture for location](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
