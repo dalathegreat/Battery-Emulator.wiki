@@ -11,6 +11,10 @@ The Ariya battery uses the same 36-pin Yazaki connector as the Nissan LEAF, but 
 
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/7fcfdb32-f449-4fc8-aef1-9adff185b62e)
 
+The high voltage connector on the right appears to be the same as LEAF:
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/71362918-7eda-48b3-b2e9-58d765b8ae46)
+
+
 ## Part numbers
 
 |  Product |  Purchase Link |
