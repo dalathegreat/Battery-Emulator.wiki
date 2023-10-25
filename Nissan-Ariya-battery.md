@@ -3,8 +3,9 @@
 ⚠️ CAN LOGS WANTED FOR THIS BATTERY! ⚠️ 
 
 The Nissan Ariya battery comes in two variants
-- 87kWh - 400V Architecture
-- 63kWh - 400V Architecture
+- 63kWh - 96S 400V Architecture - 572kg 1456x384x2099mm
+- 87kWh - 96S 400V Architecture - 451kg 1456x384x2099mm
+
 
 ## Pinout BMS
 The Ariya battery uses the same 36-pin Yazaki connector as the Nissan LEAF, but it uses more pins:
@@ -22,6 +23,27 @@ The Ariya battery uses the same 36-pin Yazaki connector as the Nissan LEAF, but 
 The high voltage connector on the right appears to be the same as LEAF:
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/71362918-7eda-48b3-b2e9-58d765b8ae46)
 
+## Precharge/Contactor closing
+Almost all EV batteries contain contactors and precharge relays. Contactors act like big relays, and are used to control electrical circuits where currents are high. They are designed to be able to break the flow of current in a safe manner without electrical arcing. There are two contactors, one for positive and one for negative. To avoid electrical arcing when turning on the battery, the initial inrush of current is led thru a precharge resistor, to allow for slow charging of the capacitors inside the inverter. If the inverter has been turned off for a long time, the capacitors inside will act almost as a dead-short, 0 ohm resistance. If you skip using the precharge, then your contactors will spark every time you close them, wearing them out prematurely. Now that we know what the contactors/precharge does, we can look at ways to control it.
+
+The Nissan Ariya battery can be used in two ways. Manual and automatic startup/shutdown of the contactors/precharge circuit.
+### Manual control 🖐️
+Using switches and manual timing, it is possible to turn on the precharge(A), negative contactor(B), and positive contactor(C). This is the simplest method, but it increases the risk of failures. Accidentally flipping the wrong switch at the wrong time may damage the battery and/or inverter. Also if you leave your battery un-attended, the battery has no way of disconnecting from the inverter incase it senses a fault. **Due to all this, the manual control method is NOT recommended.** 
+
+### Automatic control 🤖
+The LilyGo hardware can act on its own, and turn on/off the contactors/precharge resistor when the battery says it is OK and turn off when not OK to proceed. This is done via the 3.3V digital output header that is located on the board. To use these, you need to solder a 2x6 row connector onto the board. After the row connector is fitted, you can connect a flat ribbon cable between the pins, and the relays.
+
+To enable the feature in the software, uncomment the following line in the `USER_SETTINGS.h` file
+
+`#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
+
+To keep things simple, it is recommended to use Solid State Relays (SSR). These can be activated with 3Volt, and control large DC currents. Follow this schematic to complete the circuit:
+- (LilyGo) Precharge pin 25 - Precharge SSR + input
+- (LilyGo) Positive Contactor pin 32 - Positive SSR + input
+- (LilyGo) Negative Contactor pin 33 - Negative SSR + input
+- (LilyGo) GND - All 3x SSR - input
+
+- Detailed circuit picture will be placed here
 
 ## Part numbers
 
