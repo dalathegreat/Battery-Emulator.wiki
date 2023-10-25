@@ -67,3 +67,6 @@ To keep things simple, it is recommended to use Solid State Relays (SSR). These 
 |  Product |  Purchase Link |
 | :--------: | :---------: |
 | 36pin battery connector (2013-2023) Yazaki 7287-1065-30 |  [AliExpress](https://nl.aliexpress.com/item/1005004180391674.html)   |
+| High voltage connector QC 297A6-5SH1A |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A65SH1A&_sacat=0)   |
+| High voltage connector Main |  ???   |
+| Service disconnect switch |  ???   |
