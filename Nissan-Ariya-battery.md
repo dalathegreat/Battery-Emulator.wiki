@@ -9,7 +9,7 @@ The Nissan Ariya battery comes in two variants
 ## Pinout BMS
 The Ariya battery uses the same 36-pin Yazaki connector as the Nissan LEAF, but it uses more pins:
 
-![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/7fcfdb32-f449-4fc8-aef1-9adff185b62e)
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/42b159ce-0fa6-4fa2-bc50-96158ec9184c)
 
 * Pin 34 CAN-H - Connect to LilyGo CAN-H
 * Pin 35 CAN-L - Connect to LilyGo CAN-L
