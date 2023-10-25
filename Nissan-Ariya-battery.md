@@ -56,8 +56,8 @@ To enable the feature in the software, uncomment the following line in the `USER
 
 To keep things simple, it is recommended to use Solid State Relays (SSR). These can be activated with 3Volt, and control large DC currents. Follow this schematic to complete the circuit:
 - (LilyGo) Precharge pin 25 - Precharge SSR -> Pin 33 Precharge Sig on B36 connector on battery
-- (LilyGo) Positive Contactor pin 32 - Positive SSR -> Pin 19 Main relay 1 Sig
-- (LilyGo) Negative Contactor pin 33 - Negative SSR -> Pin 26 Main relay 2 Sig
+- (LilyGo) Positive Contactor pin 32 - Positive SSR -> Pin 19 Main relay 1 Sig on B36 connector on battery
+- (LilyGo) Negative Contactor pin 33 - Negative SSR -> Pin 26 Main relay 2 Sig on B36 connector on battery
 - (LilyGo) GND - All 3x SSR - input
 
 - Detailed circuit picture will be placed here
