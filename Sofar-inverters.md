@@ -14,7 +14,10 @@ Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
 `#define PYLON_CAN		 //Enable this line to emulate a "Pylontech battery" over CAN bus`
 
-Needs to be uncommented for the software to emulate the Pylon protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
+Needs to be uncommented for the software to emulate the Pylon protocol over CAN. Note also that some Sofar inverters need to have the CAN IDs ending with 1. This can be achieved by uncommenting the line SEND_1 in the PYLON-CAN.cpp file:
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/8bcb5503-9579-458f-a5b7-b03b6b4f3141)
+
+Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
 `#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
 
