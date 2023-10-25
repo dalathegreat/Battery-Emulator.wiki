@@ -19,6 +19,7 @@ The Ariya battery uses the same 36-pin Yazaki connector as the Nissan LEAF, but 
 * Pin 15 Ground - Connect to Ground
 * Pin 20 Ground - Connect to Ground
 * Pin 12 12V - Connect to 12V constant
+
 Depending on which high voltage port you use the next pins will differ. 
 If using MAIN-HV: (the safe bet, since we control both contactors)
 * Pin 1 Main relay 1 GND - Connect to Ground
@@ -27,6 +28,7 @@ If using MAIN-HV: (the safe bet, since we control both contactors)
 * Pin 33 Precharge Sig - Connect to 12V to control precharge (either manual or automatic)
 * Pin 19 Main relay 1 Sig - Connect to 12V to control contactor (either manual or automatic)
 * Pin 26 Main relay 2 Sig - Connect to 12V to control contactor (either manual or automatic)
+
 If using QC-HV: (UNCLEAR HOW THIS WORKS)
 * Pin 2 QC relay 1 GND - Connect to Ground
 * Pin 8 QC relay 2 GND - Connect to Ground
