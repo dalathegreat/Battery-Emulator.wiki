@@ -25,3 +25,7 @@ After setting this up, flash the board!
 
 ## Installation examples
 Please add examples if you have one :)
+
+## Sofar CAN
+Sofar CAN is under development. See the attached .zip file for more info on this protocol
+[SofarDocuments.zip](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/files/13260240/SofarDocuments.zip)
