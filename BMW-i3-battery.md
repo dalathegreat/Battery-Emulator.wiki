@@ -23,6 +23,6 @@ It has the following pinout:
 * Pin 1 = HV+
 * Pin 2 = HV-
 
-## HVIL part of high voltage connector (E196*01B)
+#### HVIL part of high voltage connector (E196*01B)
 * Pin 1 HVIL (loop to 2)
 * Pin 2 HVIL (loop to 1)
