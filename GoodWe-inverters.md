@@ -19,6 +19,8 @@ Start the LilyGo communication with the Inverter first, then battery BMS.
 1. Enable the contactors and the inverter will configure and connect if all has gone well.
 1. Configure the inverter with the battery connected (this is where the GoodWe software can be a little glitchy)
 
+![afbeelding_2023-11-25_153042647](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/556314b2-6b31-4b6b-b32f-239547f1fc48)
+
 ## Starting and stopping the system
 When turning the system on, follow this startup procedure. Work quick, to avoid the inverter getting stuck in battery not detected mode.
 ### Startup
