@@ -26,6 +26,8 @@ Massive thanks to Lubos, Tyrel Haveman, goev1390, Peter Lord, Projectgus, JejuSo
 
 ![EB11 Pinout Kia-Kona2 ](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/91983073/14aa7c5e-43ec-4d31-a6a5-15459a7f69d1)
 
+![pinout 2023-11-30 222912](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/91983073/bd8929a8-448d-4cb5-a705-e6927002e58b)
+
 
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/75923b9d-3a9f-4e5a-837e-8db2b93e1cbb)
 
