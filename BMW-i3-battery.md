@@ -32,3 +32,11 @@ Connect the wiring as follow:
 * Pin 12 I_LOCK (BlueRed) (connect to Pin 6)
 * Pin 3 Refrigerant valve (NOT USED)
 * Pin 8 Refrigerant valve (NOT USED)
+
+## Parts list
+
+* BMW i3 battery (60Ah, 94Ah or 120Ah)
+* BMW HV cable 61129346573 or 61126809274
+* BMW HVIL bridge 12527630408
+* BMW Connector 61139165782 (also known as 9165782) - it almost fits, you need to cut a tiny piece of plastic out.
+* 8x BMW Bushing contact MQS with cable 61130030859 (they are all the same color though, recommend to mark them)
