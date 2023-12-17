@@ -1,5 +1,8 @@
 # BMW i3 60 / 94 / 120AH battery pack info
 
+## Word of caution when buying i3 batteries ⚠️ 
+The BMS (SME) inside the i3 battery will store crash data. If the battery comes from a really hard crash that triggered enough airbags, there is a possibility that the SME has entered a locked state, and will never engage the contactors. The only way to unlock the battery is with an expensive BMW tool called "EoS Tester" that costs 10k€. You have been warned!
+
 ## Connection diagram
 
 ### High voltage connector
