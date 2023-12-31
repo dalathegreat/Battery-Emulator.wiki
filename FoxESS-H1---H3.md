@@ -3,7 +3,7 @@ If the inverter which likes to see only extended CAN frames sees standard automo
 
 This can be solved in two ways:
 
-* You can use Double Lilygo's (Explained here: https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Double-LilyGo )
-* You can add an isolated CAN channel (Explained here: https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Dual-Can-(MCP2515-add%E2%80%90on) )
+* You can use [Double Lilygo's](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Double-LilyGo)
+* You can [add an isolated MCP2515 CAN channel](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Dual-Can-(MCP2515-add%E2%80%90on))
 
 
