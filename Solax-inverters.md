@@ -6,6 +6,8 @@
 ⚠️ This inverter does not seem to handle a CAN connected EV battery on the same channel.
 If the inverter which likes to see only extended CAN frames sees standard automotive CAN frames, the inverter will reboot every 2 minutes.
 
+You can use Double Lilygo's (Explained here: https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Double-LilyGo ), or add a separate CAN channel with the instructions on this page.
+
 The solution is to add a separate CAN channel, via an additional MCP2515.
 
 Software support for this mod can be enabled by uncommenting this line in "USER_SETTINGS.h"
