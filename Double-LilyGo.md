@@ -1,0 +1,18 @@
+# Why use double LilyGo's?
+Some Inverters do not like to see automotive CAN frames on the CAN channel meant for stationary storage. When they see these messages, they enter a fault state. To get around this, we can use two LilyGo's in tandem, one interfacing only with battery, and the other interfacing only with inverter. They then talk to each other via Serial communication on the RS485 pins, to relay the data without CAN.
+
+## How to connect it
+Use twisted pair wires between the RS485 pins on both LilyGo's
+RS_A <-> RS_A
+RS_B <-> RS_B
+![34e5de10-ba9e-465d-a39c-362f6daaa2ed](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/56a8c8aa-5555-461b-8ede-149ab9a87188)
+
+
+## How to configure it
+Example configuration, using a Tesla battery with Solax inverter
+
+Inverter connected LilyGo:
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/0d1036e6-d82e-49fb-80fe-f1766d187881)
+
+Battery connected LilyGo:
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/d8ac484e-a4a2-4576-b84d-3aad9b91b869)
