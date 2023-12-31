@@ -14,16 +14,18 @@ This can be solved in two ways:
 ## Communication wiring
 The FoxESS inverter works via CAN
 
-## Compiling the software for Deye inverters
+## Compiling the software for FoxESS inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
 `#define CAN_BYD       //Enable this line to emulate a "BYD Battery-Box Premium HVS" over CAN Bus`
 
-Needs to be uncommented for the software to emulate the BYD protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
+Needs to be uncommented for the software to emulate the BYD protocol over CAN. 
+
+Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
 `#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
 
-After setting this up, flash the board!
+After setting this up, flash the board.
 
 ## Installation examples
 Feel free to add your own images here!
