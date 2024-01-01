@@ -5,6 +5,9 @@
 ## Communication wiring
 The Sungrow inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time, the terminating resistor needs to be removed from the board.[See this picture for location](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
 
+Some Sungrow inverters seem to have CAN communication issues when the battery and inverter are on the same LilyGo (known issue with SH5.0RS and Leaf battery). To resolve this, using two LilyGos to separate the inverter from the battery CAN is a good option. You can find a "how to" here (https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Double-LilyGo#how-to-connect-it)
+Note: when using two LilyGos, both LilyGos need to have their terminating resistors.
+
 ## Compiling the software for Sungrow inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
@@ -16,7 +19,7 @@ Needs to be uncommented for the software to emulate the BYD protocol over CAN. N
 
 After setting this up, flash the board!
 
-## Setting up the Sungrow inverter for self-consumption mode
+## Setting up the Sungrow inverter for self-consumption mode2
 ℹ️ If you want to limit export power into the grid (feed-in) you will need to use Sungrow Smartmeter.
 
 It is needed so that the system can measure consumption and generation.
