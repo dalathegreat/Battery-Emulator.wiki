@@ -20,3 +20,19 @@ To use the OTA feature, you need to generate a firmware binary (.bin) file from 
 
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/92eb920b-e808-4029-a163-02452c34bb3d)
 * Inside the Build folder, locate the "software.ino.bin" file. This is the file to be uploaded to the board.
+
+### Performing the OTA update
+* Start by navigating to the web address (Note that IP will be different compared to direct / router connection)
+* At the bottom of the page, click the "Perform OTA update"
+
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/ea45ba9e-3607-4f40-a9da-dd1a2b759088)
+* On the ElegantOTA page, select the "Select file" option
+
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/6307eda9-b558-4b87-8ba2-f4f65b6b6165)
+
+* Select the `Software.ino.bin` file found in the '...\BYD-Battery-Emulator-For-Gen24\Software\build\esp32.esp32.esp32\' folder, that you generated previously
+
+* Flashing will commence, once completed you will see this message:
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/15be4272-7666-45dc-88a2-1881f17436f1)
+
+* Congratulations, you have now updated the firmware remotely over the air! 🥳 
