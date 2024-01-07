@@ -44,6 +44,8 @@ The connector above will need the following connections...(apart the grounding o
 * Pin 16 and 15 - To LilyGo CAN-H and CAN-L
 
 Make sure to also hook up 12V to the PCS (two M8 screws close to the X098). Some new Tesla packs might output up to 16V, so take care to not overcharge any lead acid battery connected to them! (Fully charged lead acid can sit at up to 14V only).
+
+ℹ️ The 12V requirement is quite large for the Tesla packs. Use a high power 12V source (large fully charged lead acid battery OR 30A lab power supply). If the 12V supply is too weak, closing contactors wont be possible.
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_battery_conn.jpg)
 
 ## High voltage interlock circuit (HVIL)
