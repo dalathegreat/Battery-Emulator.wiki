@@ -13,4 +13,10 @@ To use the OTA feature, you need to generate a firmware binary (.bin) file from 
 * Open your Arduino IDE and load the project you want to update.
 * Configure your project settings, ensuring the correct battery/inverter settings is selected in the `USER_SETTINGS.h` file
 * Verify and compile your sketch.
-* Locate the generated .bin file in the Arduino IDE's temporary directory.
+* Inform the IDE that you want to generate a file, via "Sketch", "Export Compiled Binary"
+
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c5083ec7-e10f-422d-9f3c-386da669775c)
+* This will create a folder called Build where you opened the Software.ino file
+
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/92eb920b-e808-4029-a163-02452c34bb3d)
+* Inside the Build folder, locate the "software.ino.bin" file. This is the file to be uploaded to the board.
