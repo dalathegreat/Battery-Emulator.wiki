@@ -18,3 +18,8 @@ Connect the following:
 
 # Compiling the software for this battery
 In the USER_SETTINGS.h file, enable the line that contains `#define SANTA_FE_PHEV_BATTERY`. Enabling is done by removing the two `//` before the line. Then select the inverter protocol you want to use and upload to the board!
+
+# Credits
+Credits go to maciek16c for these findings!
+https://github.com/maciek16c/hyundai-santa-fe-phev-battery
+https://openinverter.org/forum/viewtopic.php?p=62256
