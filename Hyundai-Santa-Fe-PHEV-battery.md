@@ -1,0 +1,20 @@
+# Hyundai Santa Fe PHEV battery
+Information on re-using the 13.8 kWh lithium-ion polymer battery out of a 2018-Present Hyundai Santa Fe **PHEV** vehicle
+
+# Communication wiring
+![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/ae128163-d557-4e62-95fc-3feee75cd099)
+
+ℹ️ Note, the P-CAN and H-CAN networks need to be joined together. The Battery-Emulator needs to send messages towards both CAN buses for the battery to be able to close contactors.
+
+Connect the following:
+
+- P/H-CAN High -To LilyGo CAN-H
+- P/H-CAN Low - To LilyGo CAN-L
+- Pin 1 & 2 - To 12V supply
+- Pin 3 & 14 - Short together by installing the Service Plug
+- Pin 33 & 32 - To GND for 12V supply
+- Pin 12 - To 12V Supply (this is the wakeup signal) 
+
+
+# Compiling the software for this battery
+In the USER_SETTINGS.h file, enable the line that contains `#define SANTA_FE_PHEV_BATTERY`. Enabling is done by removing the two `//` before the line. Then select the inverter protocol you want to use and upload to the board!
