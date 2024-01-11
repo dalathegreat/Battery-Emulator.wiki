@@ -50,6 +50,7 @@ The following batteries have support:
 * [Renault Kangoo 33kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
 * [Nissan Ariya 87/63kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-Ariya-battery) ⚠️ (CAN logs wanted!)
 * [Hyundai Kona 64kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ⚠️ (Almost stable)
+* [Hyundai Santa Fe PHEV 14kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Hyundai-Santa-Fe-PHEV-battery) ⚠️ (Testers wanted!)
 * [Kia e-Niro 64kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ⚠️ (Almost stable)
 * [CHAdeMO vehicles](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
 
