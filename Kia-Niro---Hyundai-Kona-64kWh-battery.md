@@ -38,6 +38,8 @@ Attached below are pictures of the BMS pinouts. Connect the pins to the LilyGo a
 
 ## Credits
 Here are the sources used
+[Kona.64.kWh.contactors.log.files.zip](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/files/13322609/Kona.64.kWh.contactors.log.files.zip)
+
 * https://docs.google.com/spreadsheets/d/1dbOT9I-Aj7lU7yCiJDpXERjYRVOL_M1Tm2QFgmyYt4Y/htmlview?fbclid=IwAR3HZMGhDfGsOdJrbMfRUDkS8c-25cSwnZcwzIewC10mJ1gy6hf719BUBNM#
 * https://docs.google.com/spreadsheets/d/1-9jZafV9eZeBUnPQo7qQHbX2-_4qZfWfRVpidoF1owA/edit#gid=660740603
 Massive thanks to Lubos, Tyrel Haveman, goev1390, Peter Lord, Projectgus, JejuSoul, Heikki Jaakkola
