@@ -7,52 +7,52 @@ Welcome to the Battery-Emulator wiki!
 
 ## Supported inverters list
 The following inverters have support:
-* [Fronius](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Fronius-inverters) Primo Gen24 Plus ✅
-* [Fronius](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Fronius-inverters) Symo Gen24 Plus ✅
-* [Fronius](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Fronius-inverters) Symo Hybrid 3.0/4.0/5.0-3-S ✅
-* [Sungrow](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Sungrow-inverters) SH5.0/6.0/8.0/10RT ✅
-* [Sungrow](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Sungrow-inverters) SH3.0/3.6/4.0/5.0/6.0RS ✅
-* [GoodWe](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Goodwe-inverters) ET/BT & EH/BH & EHB ✅
-* [SolaX](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Solax-inverters) X1 Hybrid ✅ ⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
-* [SolaX](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Solax-inverters) X3 Hybrid ✅ ⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
-* [Ingeteam](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Ingeteam-inverters) STORAGE 1Play TL M (3-6 kW) ✅
-* [Deye](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Deye-inverters) SUN-(5-20)K-SG01HP3-EU-AM2 ✅
-* [FoxESS H1/H3](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/FoxESS-H1---H3) ✅⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
-* [Solis](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Solis-inverters) RHI-3P(5-10)K-HVES-5G ✅
-* [Sofar](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Sofar-inverters) 5K...20KTL-3PH ✅
-* [SMA Sunny Boy Storage](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/SMA-Sunny-Boy-Storage-inverters) 2.5 / 3.7 / 5.0 / 6.0 ⚠️ (Protocol added "SMA H", testers welcome!)
-* [Kostal Plenticore](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Kostal-inverters) ⚠️ (Testers welcome!)
+* [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) Primo Gen24 Plus ✅
+* [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) Symo Gen24 Plus ✅
+* [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) Symo Hybrid 3.0/4.0/5.0-3-S ✅
+* [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) SH5.0/6.0/8.0/10RT ✅
+* [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) SH3.0/3.6/4.0/5.0/6.0RS ✅
+* [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Goodwe-inverters) ET/BT & EH/BH & EHB ✅
+* [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) X1 Hybrid ✅ ⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
+* [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) X3 Hybrid ✅ ⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
+* [Ingeteam](https://github.com/dalathegreat/Battery-Emulator/wiki/Ingeteam-inverters) STORAGE 1Play TL M (3-6 kW) ✅
+* [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Deye-inverters) SUN-(5-20)K-SG01HP3-EU-AM2 ✅
+* [FoxESS H1/H3](https://github.com/dalathegreat/Battery-Emulator/wiki/FoxESS-H1---H3) ✅⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
+* [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Solis-inverters) RHI-3P(5-10)K-HVES-5G ✅
+* [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Sofar-inverters) 5K...20KTL-3PH ✅
+* [SMA Sunny Boy Storage](https://github.com/dalathegreat/Battery-Emulator/wiki/SMA-Sunny-Boy-Storage-inverters) 2.5 / 3.7 / 5.0 / 6.0 ⚠️ (Protocol added "SMA H", testers welcome!)
+* [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Kostal-inverters) ⚠️ (Testers welcome!)
 * SMA Sunny Tripower Smart 5.0-10.0 SE ⚠️ (Needs CAN logs for a SMA HVS)
 * VIESSMANN Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 ⚠️ (Untested, works with HVS / HVM)
 * KACO Blueplanet hybrid 6.0- 10.0 TL3 ⚠️ (Untested, works with HVS / HVM)
 * GE GEH5.0/8.6/10-1U-10 ⚠️ (Untested, works with HVS / HVM)
 * Canadian Solar CSI-TE & CSI-HE & CSI-BHE Series ⚠️ (Untested, works with HVS / HVM)
-* [Huawei Sun2000](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Huawei-SUN2000-inverters) ⚠️ (Integration started 08/23)
+* [Huawei Sun2000](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) ⚠️ (Integration started 08/23)
 
 
-*When using CAN inverter, remove the terminating resistor from the LilyGo board.[ See this image for instructions:](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
+*When using CAN inverter, remove the terminating resistor from the LilyGo board.[ See this image for instructions:](https://github.com/dalathegreat/Battery-Emulator/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
 
 ## Supported batteries list
 The following batteries have support:
-* [Nissan LEAF 24kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
-* [Nissan LEAF 30kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
-* [Nissan LEAF 40kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
-* [Nissan LEAF 62kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
-* [Nissan e-NV200 24kWH](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
-* [Nissan e-NV200 40kWH](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-LEAF-battery) ✅
-* [Tesla Model 3 & Y (all sizes)](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Tesla-Model-3-battery) ✅
-* [Tesla Model S & X (2020+)](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Tesla-Model-3-battery) ✅
-* [Kia e-Niro 64kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
-* [Hyundai Kona 64kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
-* [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/i%E2%80%90Miev-CZero-Ion-battery) ⚠️ (Ready for testing!)
-* [BMW i3 (all sizes)](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/BMW-i3-battery) ⚠️ (CAN needed for contactor closing still unclear)
-* [Renault Zoe 22kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support) 
-* [Renault Zoe 41kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
-* [Renault Kangoo 22kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
-* [Renault Kangoo 33kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
-* [Nissan Ariya 87/63kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Nissan-Ariya-battery) ⚠️ (CAN logs wanted!)
-* [Hyundai Santa Fe PHEV 14kWh](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Hyundai-Santa-Fe-PHEV-battery) ⚠️ (Testers wanted!)
-* [CHAdeMO vehicles](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
+* [Nissan LEAF 24kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
+* [Nissan LEAF 30kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
+* [Nissan LEAF 40kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
+* [Nissan LEAF 62kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
+* [Nissan e-NV200 24kWH](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
+* [Nissan e-NV200 40kWH](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
+* [Tesla Model 3 & Y (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-3-battery) ✅
+* [Tesla Model S & X (2020+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-3-battery) ✅
+* [Kia e-Niro 64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
+* [Hyundai Kona 64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
+* [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/i%E2%80%90Miev-CZero-Ion-battery) ⚠️ (Ready for testing!)
+* [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-i3-battery) ⚠️ (CAN needed for contactor closing still unclear)
+* [Renault Zoe 22kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support) 
+* [Renault Zoe 41kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
+* [Renault Kangoo 22kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
+* [Renault Kangoo 33kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
+* [Nissan Ariya 87/63kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-Ariya-battery) ⚠️ (CAN logs wanted!)
+* [Hyundai Santa Fe PHEV 14kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-Santa-Fe-PHEV-battery) ⚠️ (Testers wanted!)
+* [CHAdeMO vehicles](https://github.com/dalathegreat/Battery-Emulator/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
 
 ## How do I configure the software for my inverter?
 All the changes to the software are done in the `Software.ino` file, located in the Software folder. At the top of this file, you can select which battery and which inverter protocol should be in use. If you are unsure which protocol you need, check the specific page for the inverter you are using linked here in the Wiki.
@@ -68,7 +68,7 @@ The board has a built in LED that is used to signal current status. With this fe
 If you get a blue LED on the LilyGo board, you need to check the CAN wiring. Here are some basic tips:
 * Make sure all CAN devices are turned ON
 * Make sure the polarity of High/Low is correct. High goes to High, Low to Low
-* Make sure the terminating resistors are correct. CAN networks should have two 120 Ohm resistors in each end of the network. With everything OFF, you can measure resistance between CAN-H and CAN-L. The result should be 60 Ohm. If it shows 120 Ohm, one resistor is missing at an end. If it shows 40 Ohm, you have too many terminating resistors, and might need to remove the built in resistor on the LilyGo. [See this picture for location](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
+* Make sure the terminating resistors are correct. CAN networks should have two 120 Ohm resistors in each end of the network. With everything OFF, you can measure resistance between CAN-H and CAN-L. The result should be 60 Ohm. If it shows 120 Ohm, one resistor is missing at an end. If it shows 40 Ohm, you have too many terminating resistors, and might need to remove the built in resistor on the LilyGo. [See this picture for location](https://github.com/dalathegreat/Battery-Emulator/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
 * Make sure the cable you are using is a twisted pair cable. This is important for signal quality.
 * Make sure the cable you are using is shielded. One side of the shield should be connected to a pin labelled SHIELD (or PE if no dedicated shield exists). This improves signal quality
 
