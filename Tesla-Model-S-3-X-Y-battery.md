@@ -1,4 +1,4 @@
-# Wiring up a Tesla Model 3 battery
+# Wiring up a Tesla Model S/3/X/Y battery
 
 ## Which packs work?
 The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it can be hard to know if a certain battery is compatible (or requires extra work with pre-charge / HVIL). Here is a list of packs we have used successfully:
