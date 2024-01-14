@@ -9,22 +9,35 @@ What are the affected vehicles? The subject vehicles include:
 This was done under program Recall 200.  https://static.nhtsa.gov/odi/rcl/2021/RCMN-21V127-9103.pdf
 So can it be that the battery donor car is from 2020 or 2021 but has received the new battery, good to check then the battery label production date.
 
-
 ## Specifications
 * 64kWh, 98s, 352v nominal, 180Ah
 * 39kWh, 90s, 324v nominal, 120Ah
 
-## Development ongoing
-The support for these 64kWh batteries are ongoing. Here are the sources used
-* https://docs.google.com/spreadsheets/d/1dbOT9I-Aj7lU7yCiJDpXERjYRVOL_M1Tm2QFgmyYt4Y/htmlview?fbclid=IwAR3HZMGhDfGsOdJrbMfRUDkS8c-25cSwnZcwzIewC10mJ1gy6hf719BUBNM#
-* https://docs.google.com/spreadsheets/d/1-9jZafV9eZeBUnPQo7qQHbX2-_4qZfWfRVpidoF1owA/edit#gid=660740603
+## How to compile the software for this battery type
+Make sure that the settings in the `USER_SETTINGS.h` file are correct. The line:
 
-Massive thanks to Lubos, Tyrel Haveman, goev1390, Peter Lord, Projectgus, JejuSoul, Heikki Jaakkola
+`#define KIA_HYUNDAI_64_BATTERY`
+
+Needs to be uncommented for the software to interface correctly with the battery.
+
+Next step is then to select the inverter protocol that you intend to use. After setting this up, press compile and upload to the board!
 
 ## Wiring info
+Attached below are pictures of the BMS pinouts. Connect the pins to the LilyGo and 12V supply like this:
+
+* Pin X to LilyGo CAN - H
+* Pin X to LilyGo CAN - L
+* Pin X to 12V
+* Pin X to 12V GND
+
 ![EB11 Pinout Kia-Kona1](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/91983073/4f4c47d5-34ea-4264-9d63-c97c7e6857f8)
 
 ![pinout 2023-11-30 222912](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/91983073/bd8929a8-448d-4cb5-a705-e6927002e58b)
 
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/75923b9d-3a9f-4e5a-837e-8db2b93e1cbb)
 
+## Credits
+Here are the sources used
+* https://docs.google.com/spreadsheets/d/1dbOT9I-Aj7lU7yCiJDpXERjYRVOL_M1Tm2QFgmyYt4Y/htmlview?fbclid=IwAR3HZMGhDfGsOdJrbMfRUDkS8c-25cSwnZcwzIewC10mJ1gy6hf719BUBNM#
+* https://docs.google.com/spreadsheets/d/1-9jZafV9eZeBUnPQo7qQHbX2-_4qZfWfRVpidoF1owA/edit#gid=660740603
+Massive thanks to Lubos, Tyrel Haveman, goev1390, Peter Lord, Projectgus, JejuSoul, Heikki Jaakkola
