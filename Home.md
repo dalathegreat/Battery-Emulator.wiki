@@ -40,8 +40,8 @@ The following batteries have support:
 * [Nissan LEAF 62kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
 * [Nissan e-NV200 24kWH](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
 * [Nissan e-NV200 40kWH](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
-* [Tesla Model 3 & Y (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-3-battery) ✅
-* [Tesla Model S & X (2020+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-3-battery) ✅
+* [Tesla Model 3 & Y (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery) ✅
+* [Tesla Model S & X (2020+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery) ✅
 * [Kia e-Niro 64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
 * [Hyundai Kona 64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
 * [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/i%E2%80%90Miev-CZero-Ion-battery) ⚠️ (Ready for testing!)
