@@ -1,4 +1,10 @@
 # Wiring up a Tesla Model S/3/X/Y battery
+## Safety warning 💀 ⚡ 
+WARNING: Re-using the Tesla batteries might require opening the Penthouse to verify that fuses have not blown. To do this safely, the correct personal protective equipment (PPE) is required. The pyrofuse for instance contains a small explosive charge to be able to disconnect the high voltage quickly. When handling the inside of a Tesla battery, please make sure you check your local electrical legislation requirements. This is a good starting point when it comes to PPE:
+* Electrical safety training valid
+* Class 0 voltage gloves
+* Face shield
+* Workclothes with EN-61482 rating
 
 ## Which packs work?
 The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it can be hard to know if a certain battery is compatible (or requires extra work with pre-charge / HVIL). Here is a list of packs we have used successfully:
@@ -16,13 +22,6 @@ Incase your battery is missing some wires/fuses, here are the OEM part numbers a
 | Pyrofuse | 1064689 106469-00-J 1064689-00 10646900J 1064689-00 | https://www.amazon.com/dp/B0CBRQJL7B?psc=1&ref=ppx_yo2ov_dt_b_product_details |
 | HV connector | 1109000-00 | https://stock-tesla.com/en/1-asyhv-harnrdum3-1109000-00-d |
 | X098 connector | 6189-7077 13 Pin Sumitomo Sealed Female | https://www.aliexpress.com/item/1005003491557509.html?spm=a2g0o.order_list.order_list_main.11.21ef1802JIEhLs  |
-
-## Safety warning 💀 ⚡ 
-Re-using the Tesla batteries might require opening the Penthouse to verify that fuses have not blown. To do this safely, the correct personal protective equipment (PPE) is required. The pyrofuse for instance contains a small explosive charge to be able to disconnect the high voltage quickly. When handling the inside of a Tesla battery, please make sure you check your local electrical legislation requirements. This is a good starting point when it comes to PPE:
-* Electrical safety training valid
-* Class 0 voltage gloves
-* Face shield
-* Workclothes with EN-61482 rating
 
 ## High voltage wiring
 Here is a simplified picture for the high voltage wiring on the Tesla battery. Depending on if your battery has the pre charge system (PCS), or not, the wiring varies
