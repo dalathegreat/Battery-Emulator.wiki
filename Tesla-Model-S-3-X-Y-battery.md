@@ -17,6 +17,12 @@ Incase your battery is missing some wires/fuses, here are the OEM part numbers a
 | HV connector | 1109000-00 | https://stock-tesla.com/en/1-asyhv-harnrdum3-1109000-00-d |
 | X098 connector | 6189-7077 13 Pin Sumitomo Sealed Female | https://www.aliexpress.com/item/1005003491557509.html?spm=a2g0o.order_list.order_list_main.11.21ef1802JIEhLs  |
 
+## Safety warning 
+Re-using the Tesla batteries might require opening the Penthouse to verify that fuses have not blown. To do this safely, the correct personal protective equipment (PPE) is required. The pyrofuse for instance contains a small explosive charge to be able to disconnect the high voltage quickly. When handling the inside of a Tesla battery, please make sure you check your local electrical legislation requirements. This is a good starting point when it comes to PPE:
+* Electrical safety training valid
+* Class 0 voltage gloves
+* Face shield
+* Workclothes with EN-61482 rating
 
 ## High voltage wiring
 Here is a simplified picture for the high voltage wiring on the Tesla battery. Depending on if your battery has the pre charge system (PCS), or not, the wiring varies
