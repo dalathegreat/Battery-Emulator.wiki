@@ -86,7 +86,7 @@ Connections info: https://electrek.co/2017/08/24/tesla-model-3-exclusive-battery
 | 1 | Charge port connector |
 | 2 | Fast charge contactor assembly |
 | 3 | Coolant line to PCS |
-| 4 | PCS – Power Conversion System |
+| 4 | PCS – Power Conversion System (often refered to as OBC) |
 | 5 | HVC – High Voltage Controller |
 | 6 | Low voltage connector to HVC from the vehicle (X098 connector) |
 | 7 | 12V output from PCS |
