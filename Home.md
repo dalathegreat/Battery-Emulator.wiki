@@ -3,7 +3,7 @@ Welcome to the Battery-Emulator wiki!
 ## Where do I get the LilyGo ESP32 hardware?
 |  Product |  Product Link |
 | :--------: | :---------: |
-| T-CAN485 |  [AliExpress](https://pt.aliexpress.com/item/1005003624034092.html)   |
+| T-CAN485 |  [AliExpress](https://www.aliexpress.com/item/1005003624034092.html)   |
 
 ## Supported inverters list
 The following inverters have support:
