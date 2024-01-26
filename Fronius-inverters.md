@@ -55,3 +55,13 @@ The performance of the system can be tracked with the app "Solar.web". This app 
 img
 
 ![](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Fronius/SolarApp.png)
+
+## Troubleshooting
+If you see Battery not detected in the Fronius apps;
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/ac6efc54-96fc-4345-948b-7cf0565bae5d)
+
+Then check the following
+- Make sure High Voltage is present on inverter battery input
+- Make sure the Battery-Emulator has a good modbus connection to the Inverter
+   - Use shielded wires for a stable connection
+   - If you see "ModbusServerRTU.cpp  [ 252] serve: RTU receive: E5 - Packet length error" in the USB output on the LilyGo, it is an indication that wiring is not perfect
