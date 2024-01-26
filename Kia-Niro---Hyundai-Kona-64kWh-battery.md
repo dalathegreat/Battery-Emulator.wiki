@@ -4,9 +4,13 @@
 ⚠️ The batteries manufactured by LG Chem were recalled due to fire risk. If you are using a battery from a vehicle that did not get the recall, there is a higher risk to re-use these 64kWh batteries. The recall started in 2021, so if you are using a battery from a vehicle that was crashed before 2021, there is a high probability you have an pre-recall battery. **You have been warned!**
 
 What are the affected vehicles? The subject vehicles include:
+
 • Approximately 4,694 model year 2019-2020 Hyundai Kona Electric vehicles produced from August 28, 2018 through March 2, 2020. 
-• Approximately 2 model year 2020 Hyundai Ioniq Electric vehicles produced from November 8, 2019 through November 11, 2019.   
-This was done under program Recall 200.  https://static.nhtsa.gov/odi/rcl/2021/RCMN-21V127-9103.pdf
+
+• Approximately 2 model year 2020 Hyundai Ioniq Electric vehicles produced from November 8, 2019 through November 11, 2019.
+   
+This was done under program Recall 200 - https://static.nhtsa.gov/odi/rcl/2021/RCMN-21V127-9103.pdf
+
 So can it be that the battery donor car is from 2020 or 2021 but has received the new battery, good to check then the battery label production date.
 
 ## Specifications
