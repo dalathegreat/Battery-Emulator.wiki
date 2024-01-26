@@ -58,6 +58,7 @@ img
 
 ## Troubleshooting
 If you see Battery not detected in the Fronius apps;
+
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/ac6efc54-96fc-4345-948b-7cf0565bae5d)
 
 Then check the following
