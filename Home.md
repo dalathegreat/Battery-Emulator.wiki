@@ -44,14 +44,14 @@ The following batteries have support:
 * [Tesla Model S & X (2020+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery) ✅
 * [Kia e-Niro 64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
 * [Hyundai Kona 64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
-* [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/i%E2%80%90Miev-CZero-Ion-battery) ⚠️ (Ready for testing!)
-* [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-i3-battery) ⚠️ (CAN needed for contactor closing still unclear)
+* [Renault Kangoo 22kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Kangoo-battery) ✅
+* [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/i%E2%80%90Miev-CZero-Ion-battery) ⚠️ (Testers wanted!)
+* [Hyundai Santa Fe PHEV 14kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-Santa-Fe-PHEV-battery) ⚠️ (Testers wanted!)
+* [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-i3-battery) ⚠️ (Contactor closing still unclear)
 * [Renault Zoe 22kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support) 
 * [Renault Zoe 41kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
-* [Renault Kangoo 22kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
-* [Renault Kangoo 33kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
 * [Nissan Ariya 87/63kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-Ariya-battery) ⚠️ (CAN logs wanted!)
-* [Hyundai Santa Fe PHEV 14kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-Santa-Fe-PHEV-battery) ⚠️ (Testers wanted!)
+* Volvo XC40 / Polestar 2 78kWh ⚠️ (Integration ongoing!)
 * [CHAdeMO vehicles](https://github.com/dalathegreat/Battery-Emulator/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
 
 ## How do I configure the software for my inverter?
