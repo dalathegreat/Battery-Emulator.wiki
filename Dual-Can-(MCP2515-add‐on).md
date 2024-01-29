@@ -35,5 +35,7 @@ Here are the pins that need to be connected via the LilyGo header and the MCP251
 The extra board has either an 8Mhz or 12Mhz crystal. Be sure to set the correct value in Software.ino if needed. This line:
 `static const uint32_t QUARTZ_FREQUENCY = 8UL * 1000UL * 1000UL;  // 8 MHz` can be changed to 12UL if there is an 12Mhz crystal on the board
 
+## End result
 End result, extra CAN channel added:
+
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/ba7ab43f-1db0-42d0-a2f6-20d82601652e)
