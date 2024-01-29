@@ -82,6 +82,12 @@ There seems to be many hardware and firmware revisions of the Tesla Model 3/Y ba
 | HVIL connectors are OK but battery still does not pass “Check high voltage connectors and interlock circuit!” | Penthouse lid open? Pyro fuse defect. Replace pyro fuse |
 | Your battery seems to be working and your contactors close, but at some point something happens and you can hear your pack contactors opening and closing every 30 - 60 seconds.   When you look on the Lilygo console it shows that Negative contactor open and Positive contactor is closed, then after 30 - 60 seconds you hear the contactors clunk and now it's showing the opposite, Negative contactor is closed and Positive is Open and it continues over and over” | Only solution for this issue so far is to remove the x098 cable from the pack and also remove the power cables from the PCS which are attached to the outside of the pack.    Anything left plugged in seems to supply power to the logic boards inside the Penthouse and won't allow it to reset.   This will remove 12v power to the whole pack as well as CANBUS connection.  Leave pack unplugged for at least a minute (sometimes longer is needed) and then plug the x098 connector and bolt PCS 12V cables back onto the pack and reset your Lilygo and the pack should close both contactors as expected again.   |
 
+If the battery gets really stuck, removing the yellow connector here for a few minutes also helps:
+
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/3b1674be-fa61-45e2-958b-bed228bc335f)
+
+
+
 If all else fails and you can not get HVIL loop to close, the last resort method is to solder 2 wires on the back of this PCB board:
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/31fd5fd6-4a6e-4397-92ad-6a149c6b5b23)
 The downside of this is that you will never have any shutdown incase a high voltage cable gets unplugged while the system runs. Do not go for this method if possible!
