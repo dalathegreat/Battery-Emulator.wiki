@@ -26,6 +26,14 @@ Needs to be uncommented for the software to interface correctly with the battery
 
 Next step is then to select the inverter protocol that you intend to use. After setting this up, press compile and upload to the board!
 
+## Part numbers
+Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
+|  Product |  Purchase Link |
+| :--------: | :---------: |
+| Service disconnect switch E437586000 |  [Ebay](https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2332490.m570.l1313&_nkw=E437586000&_sacat=0)   |
+| High voltage cable |  x   |
+
+
 ## Wiring info
 Attached below are pictures of the BMS pinouts. Connect the pins to the LilyGo and 12V supply like this:
 
