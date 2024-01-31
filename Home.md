@@ -54,6 +54,10 @@ The following batteries have support:
 * Volvo XC40 / Polestar 2 78kWh ⚠️ (Integration ongoing!)
 * [CHAdeMO vehicles](https://github.com/dalathegreat/Battery-Emulator/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
 
+## Supported chargers list (optional)
+Emergency charging batteries via a generator, supported via the following standalone chargers:
+* Chevrolet Volt Gen1
+
 ## How do I configure the software for my inverter?
 All the changes to the software are done in the `Software.ino` file, located in the Software folder. At the top of this file, you can select which battery and which inverter protocol should be in use. If you are unsure which protocol you need, check the specific page for the inverter you are using linked here in the Wiki.
 
