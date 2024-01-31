@@ -24,11 +24,11 @@ When the low voltage communication is handled, also connect the high voltage sid
 ## Compiling the software for Fronius inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
-`#define MODBUS_BYD      //Enable this line to emulate a "BYD 11kWh HVM battery" over Modbus RTU`
+`#define BYD_MODBUS       //Enable this line to emulate a "BYD 11kWh HVM battery" over Modbus RTU`
 
 Needs to be uncommented for the software to emulate the BYD protocol over Modbus. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
-`#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
+`#define NISSAN_LEAF_BATTERY`
 
 After setting this up, flash the board!
 
