@@ -6,7 +6,7 @@ Welcome to the Battery-Emulator wiki!
 | T-CAN485 |  [AliExpress](https://www.aliexpress.com/item/1005003624034092.html)   |
 
 ## Supported inverters list
-The following inverters have support:
+The following solar inverters have support:
 * [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) Primo Gen24 Plus ✅
 * [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) Symo Gen24 Plus ✅
 * [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) Symo Hybrid 3.0/4.0/5.0-3-S ✅
@@ -33,7 +33,7 @@ The following inverters have support:
 *When using CAN inverter, remove the terminating resistor from the LilyGo board.[ See this image for instructions:](https://github.com/dalathegreat/Battery-Emulator/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
 
 ## Supported batteries list
-The following batteries have support:
+The following EV batteries have support:
 * [Nissan LEAF 24kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
 * [Nissan LEAF 30kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
 * [Nissan LEAF 40kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
