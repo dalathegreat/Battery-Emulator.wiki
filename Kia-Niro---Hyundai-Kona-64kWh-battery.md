@@ -14,8 +14,8 @@ This was done under program Recall 200 - https://static.nhtsa.gov/odi/rcl/2021/R
 So can it be that the battery donor car is from 2020 or 2021 but has received the new battery, good to check then the battery label production date.
 
 ## Specifications
-* 64kWh, 98s, 352v nominal, 180Ah
-* 39kWh, 90s, 324v nominal, 120Ah
+* 64kWh, 98s, 352v nominal, 180Ah (Approx size 147cm w x 197cm l x 33cm)
+* 39kWh, 90s, 324v nominal, 120Ah (Approx size 147cm w x 197cm l x 33cm)
 
 ## How to compile the software for this battery type
 Make sure that the settings in the `USER_SETTINGS.h` file are correct. The line:
