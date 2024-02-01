@@ -17,6 +17,7 @@ The following solar inverters have support:
 * [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) X3 Hybrid ✅ ⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 * [Ingeteam](https://github.com/dalathegreat/Battery-Emulator/wiki/Ingeteam-inverters) STORAGE 1Play TL M (3-6 kW) ✅
 * [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Deye-inverters) SUN-(5-20)K-SG01HP3-EU-AM2 ✅
+* [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Deye-inverters) SUN-(29.9-50)K-SG01HP3-EU-BM3 ✅
 * [FoxESS H1/H3](https://github.com/dalathegreat/Battery-Emulator/wiki/FoxESS-H1---H3) ✅⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 * [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Solis-inverters) RHI-3P(5-10)K-HVES-5G ✅
 * [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Sofar-inverters) 5K...20KTL-3PH ✅
