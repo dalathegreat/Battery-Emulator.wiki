@@ -1,6 +1,6 @@
 Welcome to the Battery-Emulator wiki!
 
-## Where do I get the LilyGo ESP32 hardware?
+## Where do I get the hardware?
 |  Product |  Product Link |
 | :--------: | :---------: |
 | T-CAN485 |  [AliExpress](https://www.aliexpress.com/item/1005003624034092.html)   |
