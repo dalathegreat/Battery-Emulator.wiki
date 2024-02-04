@@ -100,3 +100,6 @@ Ideas for usage would be charge/discharge automation (if your inverter supports 
 
 - [Home Assistant MQTT Sensor](https://www.home-assistant.io/integrations/sensor.mqtt/)
   Explains manual (non-discovery) setup of MQTT related sensors. In a way offers more control over details compared to using Discovery, but requires more work
+
+- [PubSubClient](https://github.com/knolleary/pubsubclient)
+  The library currently used for MQTT
