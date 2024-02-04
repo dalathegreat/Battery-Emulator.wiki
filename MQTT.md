@@ -1,6 +1,17 @@
 # Introduction
 v5.0.0 introduces basic MQTT support. The battery emulator can now be configured to publish data to your MQTT broker and then be used in whatever way you choose. You can modify the battery emulator code to publish more data, less data, or other data, as well as subscribing to MQTT topics.
 
+Main purpose for this implementation is better integration with popular home automation platforms such as Home Assistant, in order to for example keep track of battery temperature and cell deviation. If "MQTT" and "Home Assistant" are not familiar words, you will likely not benefit from this until you're up to speed on the current state of home automation.
+
+- [Published data](#published-data)
+  - [Custom publishing](#custom-publishing)
+  - [Discovery](#discovery)
+- [Subscriptions](#subscriptions)
+  - [Usage](#usage)
+- [Limitations](#limitations)
+- [Future improvements](#future-improvements)
+- [References](#references)
+
 # Published data
 Out of the box, the MQTT implementation publishes to a battery/info topic that holds SOC, SOH, min/max temperature and min/max cell voltage. On select battery implementations that update cell voltage data, all cell voltages are published in a separate battery/spec_data topic. By default, all data is published with the ```retain``` flag set, which simplifies having e.g. MQTT Sensors in Home Assistant.
 
@@ -66,5 +77,26 @@ homeassistant/sensor/battery-emulator/cell_voltage96/config example payload:
 }
 ```
 
+⚠️ NOTE: Entity availability (or rather unavailability) with discovery has not been tested
+
 # Subscriptions
 Subscriptions are defined in ```USER_SETTINGS.h``` and all data lands in the ```mqtt.cpp:callback()``` function. Reactions to data is TBD.
+
+## Usage
+Ideas for usage would be charge/discharge automation (if your inverter supports charge/discharge limits from the battery), manipulating other functionality that the battery emulator has control over, or simply overriding data. Be creative but careful 😺 
+
+# Limitations
+- Publishing is limited to QoS 0
+- Subscription is limited to QoS 0 or 1
+- Last Will and Testament (LWT) is not supported (Birth could be, but doesn't help much)
+
+# Future improvments
+- Changing to a more complete MQTT library
+- Investigating availability when using discovery without LWT, which might be solved in your MQTT Broker instead
+
+# References
+- [Home Assistant MQTT overview](https://www.home-assistant.io/integrations/mqtt/)
+  Covers brokers, discovery, various configuration and Home Assistant services related to MQTT
+
+- [Home Assistant MQTT Sensor](https://www.home-assistant.io/integrations/sensor.mqtt/)
+  Explains manual (non-discovery) setup of MQTT related sensors. In a way offers more control over details compared to using Discovery, but requires more work
