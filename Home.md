@@ -58,6 +58,7 @@ The following EV batteries have support:
 ## Supported chargers list (optional)
 Emergency charging batteries via a generator, supported via the following standalone chargers:
 * [Chevrolet Volt Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Charger:-Chevrolet-Volt-Gen1)
+* [Nissan LEAF 2013-2024 PDM](https://github.com/dalathegreat/Battery-Emulator/wiki/Charger:-Nissan-LEAF-PDM)
 
 ## How do I configure the software for my inverter?
 All the changes to the software are done in the `USER_SETTINGS.h` file, located in the Software folder. At the top of this file, you can select which battery and which inverter protocol should be in use. If you are unsure which protocol you need, check the specific page for the inverter you are using linked here in the Wiki.
