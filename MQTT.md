@@ -36,6 +36,35 @@ mqtt_publish_retain("category/subcategory/topic");
 See online documentation for snprintf to understand the details. For one-shot messages there's nothing to consider, but when you need to build your message cumulatively/iteratively (for example with a loop or just line by line for some reason), basically with several calls to ```snprintf()``` you need to be careful with the two first parameters. See ```mqtt.cpp:publish_cell_data()```, in the ```else``` clause for more info and a tricky example with cell voltages.
 
 ## Discovery
-If you want to implement discovery topics for your data, an example can be found in ```mqtt.cpp:publish_cell_data()```, in the block below ```if (mqtt_first_transmission == true)```. The example is a bit complex since it publishes discovery topics for a dynamic amount of cell voltages
+If you want to implement discovery topics for your data, an example can be found in ```mqtt.cpp:publish_cell_data()```, in the block below ```if (mqtt_first_transmission == true)```. The example is a bit complex since it publishes discovery topics for a dynamic amount of cell voltages, but it should sink in after staring at it for a few minutes. The current discovery topic is hardcoded to ```homeassistant/...``` which should probably be configurable in the future.
+
+homeassistant/sensor/battery-emulator/cell_voltage96/config example payload:
+```
+{
+  "device": {
+    "identifiers": [
+      "battery-emulator"
+    ],
+    "manufacturer": "DalaTech",
+    "model": "BatteryEmulator",
+    "name": "BatteryEmulator"
+  },
+  "device_class": "voltage",
+  "enabled_by_default": true,
+  "object_id": "sensor_battery_voltage_cell96",
+  "origin": {
+    "name": "BatteryEmulator",
+    "sw": "4.4.0-mqtt",
+    "url": "https://github.com/dalathegreat/Battery-Emulator"
+  },
+  "state_class": "measurement",
+  "name": "Battery Cell Voltage 96",
+  "state_topic": "battery/spec_data",
+  "unique_id": "battery-emulator_battery_voltage_cell96",
+  "unit_of_measurement": "V",
+  "value_template": "{{ value_json.cell_voltages[95] }}"
+}
+```
 
 # Subscriptions
+Subscriptions are defined in ```USER_SETTINGS.h``` and all data lands in the ```mqtt.cpp:callback()``` function. Reactions to data is TBD.
