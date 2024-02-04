@@ -1,1 +1,41 @@
-Info on why/how to use MQTT goes here :) Nice examples also a plus!
+# Introduction
+v5.0.0 introduces basic MQTT support. The battery emulator can now be configured to publish data to your MQTT broker and then be used in whatever way you choose. You can modify the battery emulator code to publish more data, less data, or other data, as well as subscribing to MQTT topics.
+
+# Published data
+Out of the box, the MQTT implementation publishes to a battery/info topic that holds SOC, SOH, min/max temperature and min/max cell voltage. On select battery implementations that update cell voltage data, all cell voltages are published in a separate battery/spec_data topic. By default, all data is published with the ```retain``` flag set, which simplifies having e.g. MQTT Sensors in Home Assistant.
+
+battery/info example payload:
+```
+{
+  "SOC": 63.300,
+  "StateOfHealth": 92.000,
+  "temperature_min": 5.800,
+  "temperature_max": 7.400,
+  "cell_max_voltage": 3787,
+  "cell_min_voltage": 3765
+}
+```
+
+battery/spec_data example payload:
+```
+{
+"cell_voltages": [3779, 3780, 3782, 3767, 3783, 3769, 3782, 3768, 3782, 3777, 3782, 3776, 3781, 3776, 3775, 3765, 3782, 3776, 3782, 3777, 3773, 3765, 3774, 3768, 3773, 3765, 3772, 3771, 3773, 3772, 3772, 3768, 3773, 3772, 3772, 3767, 3772, 3778, 3784, 3778, 3773, 3769, 3773, 3767, 3783, 3769, 3782, 3769, 3779, 3777, 3775, 3777, 3774, 3774, 3780, 3767, 3773, 3770, 3773, 3769, 3775, 3765, 3777, 3777, 3783, 3774, 3787, 3776, 3776, 3775, 3784, 3767, 3778, 3763, 3776, 3763, 3784, 3773, 3778, 3767, 3777, 3771, 3787, 3775, 3783, 3774, 3784, 3772, 3781, 3773, 3780, 3773, 3773, 3766, 3773, 3765]
+}
+```
+
+## Custom publishing
+The SW supports publishing of whatever data you have to whatever topic you want, whenever and where ever you want (with some caveats). To avoid clashes in publications you should only publish from the main/loop() thread, i.e. only from functions that have their origin in the loop() function of Software.ino. This is because the current MQTT implementation uses a common global message buffer, so if you access it from another thread for some reason, it might clash with the recurring publication of general data.
+
+To implement your own publishing code, use the ```mqtt_publish_retain()``` and ```snprintf()``` functions along with the ```mqtt_msg``` global buffer:
+```
+float my_float = 1.234f;
+snprintf(mqtt_msg, sizeof(mqtt_msg), "{\"some_float_data\": %.3f}", my_float);
+mqtt_publish_retain("category/subcategory/topic");
+```
+
+See online documentation for snprintf to understand the details. For one-shot messages there's nothing to consider, but when you need to build your message cumulatively/iteratively (for example with a loop or just line by line for some reason), basically with several calls to ```snprintf()``` you need to be careful with the two first parameters. See ```mqtt.cpp:publish_cell_data()```, in the ```else``` clause for more info and a tricky example with cell voltages.
+
+## Discovery
+If you want to implement discovery topics for your data, an example can be found in ```mqtt.cpp:publish_cell_data()```, in the block below ```if (mqtt_first_transmission == true)```. The example is a bit complex since it publishes discovery topics for a dynamic amount of cell voltages
+
+# Subscriptions
