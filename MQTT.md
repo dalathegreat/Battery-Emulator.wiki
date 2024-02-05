@@ -143,6 +143,7 @@ Ideas for usage would be charge/discharge automation (if your inverter supports 
 - Investigating availability when using discovery without LWT, which might be solved in your MQTT Broker instead
 
 # Inspiration
+A fairly complex Home Assistant example that uses MQTT for cell voltages, SOC and temperature
 ![HA_prt_sc](https://github.com/dalathegreat/Battery-Emulator/assets/81711263/f548ba20-a303-4d05-b805-cbd9a69956f2)
 
 # References
