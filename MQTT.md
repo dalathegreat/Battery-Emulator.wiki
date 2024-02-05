@@ -15,7 +15,7 @@ Main purpose for this implementation is better integration with popular home aut
 # Published data
 Out of the box, the MQTT implementation publishes to a battery/info topic that holds SOC, SOH, min/max temperature and min/max cell voltage. On select battery implementations that update cell voltage data, all cell voltages are published in a separate battery/spec_data topic. By default, all data is published with the ```retain``` flag set, which simplifies having e.g. MQTT Sensors in Home Assistant.
 
-battery/info example payload:
+battery/info example payload (:warning: Discovery not yet implemented, see [MQTT Sensor](#mqtt-sensor) for instructions):
 ```
 {
   "SOC": 63.300,
@@ -78,6 +78,53 @@ homeassistant/sensor/battery-emulator/cell_voltage96/config example payload:
 ```
 
 ⚠️ NOTE: Entity availability (or rather unavailability) with discovery has not been tested
+
+## MQTT Sensor
+The general information topic ```battery/info``` does not yet have a discovery topic. For now, you can until that happens or set up MQTT sensors in Home Assistant as follows:
+
+configuration.yaml:
+```
+mqtt: !include mqtt.yaml
+```
+
+mqtt.yaml:
+```
+sensor:
+  - name: "Battery Cell Voltage Max"
+    state_topic: "battery/info"
+    unit_of_measurement: "mV"
+    unique_id: battery_cell_max_mqtt
+    value_template: "{{ value_json.cell_max_voltage | int }}"
+    expire_after: 60
+  - name: "Battery Cell Voltage Min"
+    state_topic: "battery/info"
+    unit_of_measurement: "mV"
+    unique_id: battery_cell_min_mqtt
+    value_template: "{{ value_json.cell_min_voltage | int }}"
+    expire_after: 60
+  - name: "Battery Temperature Max"
+    state_topic: "battery/info"
+    unit_of_measurement: "°C"
+    unique_id: battery_temp_max_mqtt
+    value_template: "{{ value_json.temperature_max | float }}"
+  - name: "Battery Temperature Min"
+    state_topic: "battery/info"
+    unit_of_measurement: "°C"
+    unique_id: battery_temp_min_mqtt
+    value_template: "{{ value_json.temperature_min | float }}"
+  - name: "Battery SOH"
+    state_topic: "battery/info"
+    unit_of_measurement: "%"
+    unique_id: battery_soh_mqtt
+    value_template: "{{ value_json.StateOfHealth | float }}"
+  - name: "Battery SOC"
+    state_topic: "battery/info"
+    unit_of_measurement: "%"
+    unique_id: battery_soc_mqtt
+    value_template: "{{ value_json.SOC | float }}"
+```
+
+You can use this for inspiration on how to implement your own MQTT data publishing and integrate it into Home Assistant without using discovery.
 
 # Subscriptions
 Subscriptions are defined in ```USER_SETTINGS.h``` and all data lands in the ```mqtt.cpp:callback()``` function. Reactions to data is TBD.
