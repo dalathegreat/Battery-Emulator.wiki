@@ -10,6 +10,7 @@ Main purpose for this implementation is better integration with popular home aut
   - [Usage](#usage)
 - [Limitations](#limitations)
 - [Future improvements](#future-improvements)
+- [Inspiration](#inspiration)
 - [References](#references)
 
 # Published data
