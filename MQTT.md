@@ -15,7 +15,7 @@ Main purpose for this implementation is better integration with popular home aut
 # Published data
 Out of the box, the MQTT implementation publishes to a battery/info topic that holds SOC, SOH, min/max temperature and min/max cell voltage. On select battery implementations that update cell voltage data, all cell voltages are published in a separate battery/spec_data topic. By default, all data is published with the ```retain``` flag set, which simplifies having e.g. MQTT Sensors in Home Assistant.
 
-battery/info example payload (:warning: Discovery not yet implemented, see [MQTT Sensor](#mqtt-sensor) for instructions):
+battery/info example payload (⚠️ Discovery not yet implemented, see [MQTT Sensor](#mqtt-sensor) for instructions):
 ```
 {
   "SOC": 63.300,
