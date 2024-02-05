@@ -141,6 +141,9 @@ Ideas for usage would be charge/discharge automation (if your inverter supports 
 - Changing to a more complete MQTT library
 - Investigating availability when using discovery without LWT, which might be solved in your MQTT Broker instead
 
+# Inspiration
+![HA_prt_sc](https://github.com/dalathegreat/Battery-Emulator/assets/81711263/f548ba20-a303-4d05-b805-cbd9a69956f2)
+
 # References
 - [Home Assistant MQTT overview](https://www.home-assistant.io/integrations/mqtt/)
   Covers brokers, discovery, various configuration and Home Assistant services related to MQTT
