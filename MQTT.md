@@ -124,7 +124,7 @@ sensor:
     value_template: "{{ value_json.SOC | float }}"
 ```
 
-You can use this for inspiration on how to implement your own MQTT data publishing and integrate it into Home Assistant without using discovery.
+You can use this for inspiration on how to implement your own MQTT data publishing and integrate it into Home Assistant without using discovery. Also, see the [References](#references) section.
 
 # Subscriptions
 Subscriptions are defined in ```USER_SETTINGS.h``` and all data lands in the ```mqtt.cpp:callback()``` function. Reactions to data is TBD.
