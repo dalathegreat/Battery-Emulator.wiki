@@ -44,7 +44,7 @@ Attached below are pictures of the BMS pinouts. Connect the pins to the LilyGo a
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/93bcaec2-ae2d-4070-94a3-f604ddbdc88d)
 
-
+NOTE THE PINOUT IS MIRRORED, SEE WHICH PINS ARE MISSING FOR CORRECT ORIENTATION
 ![EB11 Pinout Kia-Kona1](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/91983073/4f4c47d5-34ea-4264-9d63-c97c7e6857f8)
 
 ![pinout 2023-11-30 222912](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/91983073/bd8929a8-448d-4cb5-a705-e6927002e58b)
