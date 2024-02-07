@@ -37,10 +37,12 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 ## Wiring info
 Attached below are pictures of the BMS pinouts. Connect the pins to the LilyGo and 12V supply like this:
 
-* Pin X to LilyGo CAN - H
-* Pin X to LilyGo CAN - L
-* Pin X to 12V
-* Pin X to 12V GND
+* Pin 10 to LilyGo CAN - H
+* Pin 11 to LilyGo CAN - L
+* Pin 1/2 to 12V
+* Pin 33 to 12V GND
+* Place 12k resistor between Pin9 and Pin31
+* Place 12k resistor between Pin8 and Pin30
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/93bcaec2-ae2d-4070-94a3-f604ddbdc88d)
 
