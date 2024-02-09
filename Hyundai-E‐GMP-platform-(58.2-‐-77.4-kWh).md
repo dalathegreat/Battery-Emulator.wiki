@@ -1,0 +1,27 @@
+# Hyundai E-GMP (Electric Global Modular Platform)
+Shared between the following models - 
+* [Genesis GV60 (JW)](https://en.wikipedia.org/wiki/Genesis_GV60) (2021–present)
+* [Hyundai Ioniq 5 (NE)](https://en.wikipedia.org/wiki/Hyundai_Ioniq_5) (2021–present)
+* [Kia EV6 (CV)](https://en.wikipedia.org/wiki/Kia_EV6) (2021–present)
+* [Hyundai Ioniq 6 (CE)](https://en.wikipedia.org/wiki/Hyundai_Ioniq_6) (2022–present)
+* [Kia EV9 (MV)](https://en.wikipedia.org/wiki/Kia_EV9) (2023–present)
+* [Kia EV5 (OV)](https://en.wikipedia.org/wiki/Kia_EV5) (2023–present)
+
+## 800V battery specifications
+* Chemistry - Lithium nickel manganese cobalt oxides (NCM)
+### 58.2kWh battery
+* 144s2p, 24 modules of 6 groups
+* nominal voltage 144*3.66=527 V
+* max voltage 144*4.2=604.8 V
+
+### 72.6kWh battery
+* weight approx. 450kg
+* 180s2p, 24 modules of 6 groups
+* nominal voltage 180*3.66=659 V
+* max voltage 180*4.2=756 V
+
+### 77.4kWh battery 
+* 192s2p, 32 modules of 6 groups
+* nominal voltage 192*3.66=703 V
+* max voltage 192*4.2=806 V
+
