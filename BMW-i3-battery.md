@@ -18,7 +18,7 @@ The HV connector needs to be plugged in for the battery to be able to turn on (I
 * Pin 2 HVIL (loop to 1)
 
 ### Low voltage connector (A191*1B)
-The LV connector is located on the back of the battery pack, next to the A/C cooling port
+The LV connector is located on the back of the battery pack, next to the A/C cooling port. A/C connector is not required for operation.
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/90265223-54e6-487e-94c3-c848789b5771)
 
 It has the following pinout:
