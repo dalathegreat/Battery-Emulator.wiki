@@ -1,4 +1,4 @@
-Feel free to start adding info here
+
 
 BMU Can`t communicate over CAN only supports CAN FD!!!
 
