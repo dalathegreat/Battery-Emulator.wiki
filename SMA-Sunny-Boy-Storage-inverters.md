@@ -4,6 +4,11 @@
 * Sunny Boy Storage 5.0
 * Sunny Boy Storage 6.0
 
+## Inverter setup
+You'll need the installer password (or buy PUK from SMA) for the web interface of the inverter.
+
+Set to "BYD Battery Box H" (and not "Premium HVS").
+
 ## Communication wiring
 The Sunny Boy Storage inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time, the terminating resistor needs to be removed from the board.[See this picture for location](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
 
