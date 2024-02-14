@@ -72,12 +72,13 @@ The board has a built in LED that is used to signal current status. With this fe
 * Solid 🔴 if battery goes into a fault state
 
 ## CAN wiring troubleshooting
-If you get a blue LED on the LilyGo board, you need to check the CAN wiring. Here are some basic tips:
+If you get a 🔵 blue LED on the board (or 🔴 red for BMS missing), you need to check the CAN wiring. Here are some basic tips:
 * Make sure all CAN devices are turned ON
 * Make sure the polarity of High/Low is correct. High goes to High, Low to Low
 * Make sure the terminating resistors are correct. CAN networks should have two 120 Ohm resistors in each end of the network. With everything OFF, you can measure resistance between CAN-H and CAN-L. The result should be 60 Ohm. If it shows 120 Ohm, one resistor is missing at an end. If it shows 40 Ohm, you have too many terminating resistors, and might need to remove the built in resistor on the LilyGo. [See this picture for location](https://github.com/dalathegreat/Battery-Emulator/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
 * Make sure the cable you are using is a twisted pair cable. This is important for signal quality.
 * Make sure the cable you are using is shielded. One side of the shield should be connected to a pin labelled SHIELD (or PE if no dedicated shield exists). This improves signal quality
+* Try a different powersupply for the board. Powering it via USB from a computer can cause noise on the signal output. Powerbank or phone charger might have cleaner voltage output.
 
 ## What about safety? ⚠️ ℹ️
 Reusing old often crashed EV packs always comes with risks. The system performs a few safety functions for safer charging and discharging. Apart from this, the data sent to the Inverter is also processed on the inverter side, and depending on which inverter is used a few additional safety checks are performed there. Here is a list of all safety functionalities that are in the system. Note that almost all safety features rely on communication data, so a physical error (damaged cell casings, ruptured/leaking cells, corrosion etc.) wont be detectable via software. For this you need fuses, and periodic visual inspections. At the end of the day, you are responsible for the system.
