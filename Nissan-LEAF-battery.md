@@ -43,7 +43,7 @@ To keep things simple, it is recommended to use Solid State Relays (SSR). These 
 
 - Detailed circuit picture will be placed here
 
-NOTE: with some Leaf BMS (so far only noticed on the 30kWh 2016) the line `batteryAllowsContactorClosing = 1` is never set: https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Software/NISSAN-LEAF-BATTERY.cpp#L380 . This prevents the automatic contactor sequence. A workaround is to force the value to always 1. So if you are having problems with the contactor sequence, change the batteryAllowsContactorClosing = 0 -> 1
+NOTE: with some Leaf BMS (so far only noticed on the 30kWh 2016) the line `batteryAllowsContactorClosing = 1` is never set: https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/NISSAN-LEAF-BATTERY.cpp#L380 . This prevents the automatic contactor sequence. A workaround is to force the value to always 1. So if you are having problems with the contactor sequence, change the batteryAllowsContactorClosing = 0 -> 1
 
 ## Part numbers for Nissan LEAF batteries
 Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
