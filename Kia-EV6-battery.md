@@ -25,3 +25,6 @@ Batterie BMU/CMU Info
 Images etc.
 
 Pinout basically the same as kona 64kwh: https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery
+Similar thread: https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)
+
+Standalone battery can logs: https://docs.google.com/spreadsheets/d/152MFrFHtyuUyPXiNA6PQ4d5hSQ6sKt8bYIEs5aLj2Kw/edit?usp=sharing
