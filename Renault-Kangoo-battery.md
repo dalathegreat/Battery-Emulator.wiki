@@ -6,7 +6,7 @@ There are 2x batteries available for the Kangoo:
 * 22kWh 2011-2016
 * 33kWh 2017-2021
 
-**The pack doesn't have a negative contactor, the only way to isolate it is to pull the service disconnect.** In the contactor box there's a current sensor, pre-charge resistor, pre-charge relay, main contactor and a 275a 1000V fuse. The main contactor is 150a rated.
+**The 33kWh pack doesn't have a negative contactor, the only way to isolate it is to pull the service disconnect.** In the contactor box there's a current sensor, pre-charge resistor, pre-charge relay, main contactor and a 275a 1000V fuse. The main contactor is 150a rated.
 
 ## Part numbers for Renault Kangoo batteries
 |  Product |  Purchase Link |
