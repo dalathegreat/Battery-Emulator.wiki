@@ -14,7 +14,7 @@ There are 2x batteries available for the Kangoo:
 | Battery communication connector, Yazaki 7282-8854-30 |  [AliExpress](https://de.aliexpress.com/item/4000174903780.html)   |
 | High voltage connector 80kW 297A6-5SH1A OR 297A22581R |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A65SH1A&_sacat=0)   |
 
-There are 2 external Low voltage Connectors for the battery pack
+There are 2 external Low voltage Connectors for the 33kWh battery pack
 
 Grey Yazaki x
 
@@ -32,3 +32,15 @@ Black Yazaki 7283-8854-30
 | 3 | Green | Main Contactor (ground to close) |
 | 5 | Blue | Pre-charge relay (ground to close) |
 
+The 22kWh pack pinout (black connector)
+| Pin | Internal Wire | Function |
+| :--------: | :---------: | :---------: |
+| 1 | Red | fused +12V permanent to BMS  |
+| 3,4,5 | Black | electrical earth |
+| 6 | White | Can High |
+| 7 | Violet | fused +12V to pwer relays|
+| 8 | Orange | Power relay 1 (ground to close) |
+| 9 | Green | Power relay 2 (ground to close) |
+| 10 | Brown | Precharge relay (ground to close) |
+| 12 | Violet | Can Low |
+6 Violet and 12 White are twisted together (CAN bus)
