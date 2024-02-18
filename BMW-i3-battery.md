@@ -41,5 +41,5 @@ Connect the wiring as follow:
 * BMW i3 battery (60Ah, 94Ah or 120Ah)
 * BMW HV cable 61129346573 or 61126809274
 * BMW HVIL bridge 12527630408
-* BMW Connector 61139165782 (also known as 9165782) - it almost fits, you need to cut a tiny piece of plastic out.
+* BMW Connector 61139165781 (also known as 9165781)
 * 8x BMW Bushing contact MQS with cable 61130030859 (they are all the same color though, recommend to mark them)
