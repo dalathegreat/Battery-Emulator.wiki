@@ -39,8 +39,8 @@ The 22kWh pack pinout (black connector)
 | 3,4,5 | Black | electrical earth |
 | 6 | White | Can High |
 | 7 | Violet | fused +12V to pwer relays|
-| 8 | Orange | Power relay 1 (ground to close) |
-| 9 | Green | Power relay 2 (ground to close) |
+| 8 | Orange | Power relay 1 - positiv (ground to close) |
+| 9 | Green | Power relay 2 - negativ (ground to close) |
 | 10 | Brown | Precharge relay (ground to close) |
 | 12 | Violet | Can Low |
 6 Violet and 12 White are twisted together (CAN bus)
