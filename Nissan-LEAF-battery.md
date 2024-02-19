@@ -41,7 +41,8 @@ To keep things simple, it is recommended to use Solid State Relays (SSR). These 
 - (LilyGo) Negative Contactor pin 33 - Negative SSR + input
 - (LilyGo) GND - All 3x SSR - input
 
-- Detailed circuit picture will be placed here
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/06e007b4-bc97-4f21-a37f-34016b46ac4a)
+
 
 NOTE: with some Leaf BMS (so far only noticed on the 30kWh 2016) the line `batteryAllowsContactorClosing = true` is never set: https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/src/battery/NISSAN-LEAF-BATTERY.cpp#L452 . This prevents the automatic contactor sequence. A workaround is to force the value to always true. So if you are having problems with the contactor sequence, change the batteryAllowsContactorClosing = false -> true
 
