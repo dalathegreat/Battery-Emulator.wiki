@@ -10,6 +10,7 @@ Shared between the following models -
 ## 800V battery specifications
 * Chemistry - Lithium nickel manganese cobalt oxides (NCM)
 ### 58.2kWh battery
+* weight approx. 369 kg
 * 144s2p, 24 modules of 6 groups
 * nominal voltage 144*3.66=527 V
 * max voltage 144*4.2=604.8 V
@@ -21,6 +22,7 @@ Shared between the following models -
 * max voltage 180*4.2=756 V
 
 ### 77.4kWh battery 
+* weight approx. 477kg
 * 192s2p, 32 modules of 6 groups
 * nominal voltage 192*3.66=703 V
 * max voltage 192*4.2=806 V
