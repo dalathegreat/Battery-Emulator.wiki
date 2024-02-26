@@ -12,6 +12,7 @@ This can be solved in two ways:
 * You can [add an isolated MCP2515 CAN channel](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Dual-Can-(MCP2515-add%E2%80%90on))
 
 ℹ️ The inverter contains a 120 Ohm terminating resistor on CAN-H/L pins
+
 ℹ️ Grounding is extremely important for Solax inverters. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
 
 ## Compiling the software for Solax inverters
