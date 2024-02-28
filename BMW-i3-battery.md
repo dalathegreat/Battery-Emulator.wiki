@@ -31,8 +31,8 @@ Connect the wiring as follow:
 * Pin 2 Ground (BrownBlack) - Connect to Ground
 * Pin 4 CAN-H (WhiteYellow) - Connect to LilyGo CAN-H
 * PIN 10 CAN-L (WhiteBlue) - Connect to LilyGo CAN-L
-* Pin 6 I_LOCK (BlueRed) (connect to Pin 12)
-* Pin 12 I_LOCK (BlueRed) (connect to Pin 6)
+* Pin 6 I_LOCK (BlueRed) (connect to Pin 12 with a 33Ω resistor in between)
+* Pin 12 I_LOCK (BlueRed) (connect to Pin 6 with a 33Ω resistor in between)
 * Pin 3 Refrigerant valve (NOT USED)
 * Pin 8 Refrigerant valve (NOT USED)
 
