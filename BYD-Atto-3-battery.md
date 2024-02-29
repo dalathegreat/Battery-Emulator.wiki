@@ -7,7 +7,7 @@ Viewed from the front, left is the low voltage connector, central is two refrige
 Unplugged on scissor jack as below.
  
  
-With reference to a description of the disassembly of a battery pack (https://forums.aeva.asn.au/viewtopic.php?t=8323) the 96cm long cells are arranged parallel to each other across the breadth of the pack with BMS balancing boards covering the terminals down the driver’s side in RHD countries.  The 10 localised BMS balancing boards, comprising 3x 14s boards and 7x 12s boards, appear to be powered from the cells themselves as there are only 2 data wires coming out of the contactor block at the front and linking each board in a daisy chain fashion. Each board also has a temperature probe going into the cells. These report directly to the BMS motherboard, which lies directly behind the low-voltage connector. The red highlighted 10-pin connector is wired to the low-voltage connector at the front of the battery.
+With reference to a description of the disassembly of a battery pack (courtesy of Brendon_M on https://forums.aeva.asn.au/viewtopic.php?t=8323 & https://www.youtube.com/watch?v=x5kw-EgxRs4) the 96cm long cells are arranged parallel to each other across the breadth of the pack with BMS balancing boards covering the terminals down the driver’s side in RHD countries.  The 10 localised BMS balancing boards, comprising 3x 14s boards and 7x 12s boards, appear to be powered from the cells themselves as there are only 2 data wires coming out of the contactor block at the front and linking each board in a daisy chain fashion. Each board also has a temperature probe going into the cells. These report directly to the BMS motherboard, which lies directly behind the low-voltage connector. The red highlighted 10-pin connector is wired to the low-voltage connector at the front of the battery.
  
 
 The front connectors end of the battery also includes the contactor block. There is a well-hidden 800V/350A fuse tucked away in there, along with the BMS motherboard, 2x main contactors, a mini pre-charge contactor and a pre-charge resistor.
@@ -16,7 +16,7 @@ The front connectors end of the battery also includes the contactor block. There
 
 ## Battery specifications
 
-## Pictures
+## LV Connectors
 
 ``
 ## Connection diagram
