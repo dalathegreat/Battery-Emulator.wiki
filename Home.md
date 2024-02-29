@@ -46,7 +46,7 @@ The following EV batteries have support:
 * [Kia e-Niro 64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
 * [Hyundai Kona 64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
 * [Renault Kangoo 22kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Kangoo-battery) ✅
-* Volvo XC40 / Polestar 2 78kWh ✅
+* [Volvo XC40 / Polestar 2 78kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Volvo-XC40-Polestar2-Battery) ✅
 * [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/i%E2%80%90Miev-CZero-Ion-battery) ⚠️ (Testers wanted!)
 * [Hyundai Santa Fe PHEV 14kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-Santa-Fe-PHEV-battery) ⚠️ (Testers wanted!)
 * [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-i3-battery) ⚠️ (Contactor closing still unclear)
