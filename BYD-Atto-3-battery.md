@@ -21,8 +21,7 @@ The front connectors end of the battery also includes the contactor block. There
 ## LV Connectors
 
 ![](https://github.com/juancruz1953/Images/blob/main/4x4%20back_LVconnector.jpg)
-![](https://github.com/juancruz1953/Images/blob/main/4x4%20back_LVconnector.jpg)
-![](https://github.com/juancruz1953/Images/blob/main/Unplugged%20bat%20on%20scissorlift.png)
+![](https://github.com/juancruz1953/Images/blob/main/backAltviewLVconnector.png)
 ![](https://github.com/juancruz1953/Images/blob/main/frontplugLVconnector.png)
 ![](https://github.com/juancruz1953/Images/blob/main/backReceivingLVconnector.png)
 ![](https://github.com/juancruz1953/Images/blob/main/backAlviewReceivingLVconnector.png)
