@@ -17,6 +17,19 @@ So can it be that the battery donor car is from 2020 or 2021 but has received th
 * 64kWh, 98s, 352v nominal, 180Ah (Approx size 147cm w x 197cm l x 33cm)
 * 39kWh, 90s, 324v nominal, 120Ah (Approx size 147cm w x 197cm l x 33cm)
 
+## Part numbers for batteries
+Here is a list of Kia / Hyundai stickers. The Number K is used for Kona, and Number Q is used for Niro
+
+- 37501 K4003 is Hyundai Kona 64kWh (Note the K in the serial!)
+- 37501 G7650 is Hyundai Ioniq 40kWh
+- 37501 G7200 is Hyundai Ioniq 28kWh
+- 37501 G7250 is Hyundai Ioniq 28kWh
+- 37501 GI050 Is Hyundai Ioniq 5 72kWh
+- 37501 Q4052 is Kia eSoul 64kWh
+- 37501 Q4050 is Kia Niro 64kWh (Note the Q in the serial!)
+- 37501 CV050 is Kia EV6 78kWh
+- 37510 E4050 is Kia Soul 27kWh
+
 ## How to compile the software for this battery type
 Make sure that the settings in the `USER_SETTINGS.h` file are correct. The line:
 
