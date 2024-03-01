@@ -20,12 +20,15 @@ The front connectors end of the battery also includes the contactor block. There
 
 ## LV Connectors
 The Atto 3 HV battery is an independent domain, with its own CAN bus, which interfaces with the overall 8-in-1 integrated electronics. All technical descriptions are in Chinese which still requires availability and translation. Hence this initial attempt is based on what empirically can be identified from the LV connectors, namely the square 4x4 that connects directly to the front end of the battery, as well as the wires from the associated plug to the 10x1 connector on the battery BMS motherboard.
-
+Two views of the accessible wires into the battery through the 4x4 square connector are presented, showing a total of 7:
 ![](https://github.com/juancruz1953/Images/blob/main/4x4%20back_LVconnector.jpg)
 ![](https://github.com/juancruz1953/Images/blob/main/backAltviewLVconnector.png)
+The front pins of the connector are shown below, with 7 of the 8 pins used.
 ![](https://github.com/juancruz1953/Images/blob/main/frontplugLVconnector.png)
+The backend of the receiving connector into the battery shows that most of the wires change colour, except 12V+, which duplicates, as shown in the following two photos:
 ![](https://github.com/juancruz1953/Images/blob/main/backReceivingLVconnector.png)
 ![](https://github.com/juancruz1953/Images/blob/main/backAlviewReceivingLVconnector.png)
+The resulting 8 wires plug into a 10-pin connector, one (#4) of which is not used. Pin#1 also does not directly connect to the outer LV connector but may be associated with the contactors.
 ![](https://github.com/juancruz1953/Images/blob/main/backBMSconnector.png)
 ![](https://github.com/juancruz1953/Images/blob/main/AltviewbackBMSconnector.png)
 ``
