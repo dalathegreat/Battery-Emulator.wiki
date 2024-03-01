@@ -36,6 +36,7 @@ The resulting 8 wires plug into a 10-pin connector, one (#4) of which is not use
 ``
 ## Connection diagram
 The connection diagram is derived from the wiring in the above discussion above. Most of these wires require confirmation, although the CAN-H and CAN-L have been properly assigned.
+![](https://github.com/juancruz1953/Images/blob/main/ConnectionDiagram.jpg)
 
 
 
