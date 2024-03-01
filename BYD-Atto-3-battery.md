@@ -12,13 +12,14 @@ Unplugged on scissor jack as below.
 With reference to a description of the disassembly of a battery pack (courtesy of Brendon_M on https://forums.aeva.asn.au/viewtopic.php?t=8323 & https://www.youtube.com/watch?v=x5kw-EgxRs4) the 96cm long cells are arranged parallel to each other across the breadth of the pack with BMS balancing boards covering the terminals down the driver’s side in RHD countries.  The 10 localised BMS balancing boards, comprising 3x 14s boards and 7x 12s boards, appear to be powered from the cells themselves as there are only 2 data wires coming out of the contactor block at the front and linking each board in a daisy chain fashion. Each board also has a temperature probe going into the cells. These report directly to the BMS motherboard, which lies directly behind the low-voltage connector. The red highlighted 10-pin connector is wired to the low-voltage connector at the front of the battery.
 ![](https://github.com/juancruz1953/Images/blob/main/Marked%20BMS%20motherboard.png)
 
-The front connectors end of the battery also includes the contactor block. There is a well-hidden 800V/350A fuse tucked away in there, along with the BMS motherboard, 2x main contactors, a mini pre-charge contactor and a pre-charge resistor.
+The front connectors end of the battery also includes the contactor block. There is a well-hidden 800V/350A fuse near the positive contactor(coil:12VDC/contactor:250A) along with a mini pre-charge contactor (coil:12VDC/contactor:10A) and a pre-charge resistor. On the LHS of the block is the BMS motherboard behind the LV connector plug, alongside the negative contactor (coil:12VDC/contactor:250A). 
 ![](https://github.com/juancruz1953/Images/blob/main/FrontContactorBlock.png) 
 
 
 ## Battery specifications
 
 ## LV Connectors
+The Atto 3 HV battery is an independent domain, with its own CAN bus, which interfaces with the overall 8-in-1 integrated electronics. All technical descriptions are in Chinese which still requires availability and translation. Hence this initial attempt is based on what empirically can be identified from the LV connectors, namely the square 4x4 that connects directly to the front end of the battery, as well as the wires from the associated plug to the 10x1 connector on the battery BMS motherboard.
 
 ![](https://github.com/juancruz1953/Images/blob/main/4x4%20back_LVconnector.jpg)
 ![](https://github.com/juancruz1953/Images/blob/main/backAltviewLVconnector.png)
