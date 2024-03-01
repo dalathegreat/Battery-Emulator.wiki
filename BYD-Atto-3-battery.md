@@ -25,9 +25,11 @@ Two views of the accessible wires into the battery through the 4x4 square connec
 ![](https://github.com/juancruz1953/Images/blob/main/backAltviewLVconnector.png)
 The front pins of the connector are shown below, with 7 of the 8 pins used.
 ![](https://github.com/juancruz1953/Images/blob/main/frontplugLVconnector.png)
+
 The backend of the receiving connector into the battery shows that most of the wires change colour, except 12V+, which duplicates, as shown in the following two photos:
 ![](https://github.com/juancruz1953/Images/blob/main/backReceivingLVconnector.png)
 ![](https://github.com/juancruz1953/Images/blob/main/backAlviewReceivingLVconnector.png)
+
 The resulting 8 wires plug into a 10-pin connector, one (#4) of which is not used. Pin#1 also does not directly connect to the outer LV connector but may be associated with the contactors.
 ![](https://github.com/juancruz1953/Images/blob/main/backBMSconnector.png)
 ![](https://github.com/juancruz1953/Images/blob/main/AltviewbackBMSconnector.png)
