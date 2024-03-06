@@ -10,12 +10,17 @@ The following batteries are supported:
 ## Wiring diagram, high voltage
 
 ## Wiring diagram, low voltage
-Attached below are pictures of the BMS pinouts. Connect the pins to the LilyGo and 12V supply like this:
+Connect HVIL2_EXT_IN and HVIL2_EXT_OUT together with a cable. (this will close the HVIL loop and make BECM a bit happier)
+The BECM has a built in 120ohm resistor. (BECM = Battery Energy Control Module)
 
-* Pin X to LilyGo CAN - H
-* Pin X to LilyGo CAN - L
-* Pin X to 12V
-* Pin X GND
+Attached below are pictures of the BMS pinout. Connect the pins to the LilyGo and 12V supply like this:
+* Pin 41 to LilyGo CAN - H
+* Pin 42 to LilyGo CAN - L
+* Pin 24 & 33 to +12V
+* Pin 48 GND
+
+![Connector_BECM_PinInfo](https://github.com/dalathegreat/Battery-Emulator/assets/117033960/b0f275bc-9953-447f-98de-7f7720c0618b)
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/117033960/56981584-4efd-4f97-8180-f7b1a2977b7c)
 
 ## Part numbers
 Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
@@ -31,3 +36,5 @@ Make sure that the settings in the `USER_SETTINGS.h` file are correct. The line:
 Needs to be uncommented for the software to interface correctly with the battery.
 
 Next step is then to select the inverter protocol that you intend to use. After setting this up, press compile and upload to the board!
+
+This is early in the implement of this battery so contactor control must be performed with external relays/mosfets at the moment.
