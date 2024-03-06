@@ -16,4 +16,4 @@ The hardware used is an inexpensive chip, can be purchased [HERE](https://www.al
     GND (next to 3V3) -> Any GND pin on LilyGo
     3V3 -> VDD on LilyGo
     GND (next to 5V) -> Any GND pin on LilyGo (+ to GND on external 5V source)
-    5V -> 5V source
+    5V -> One pad on the LilyGo has 5V available, it is this one: ...(add pic)
