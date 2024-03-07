@@ -9,6 +9,7 @@ Shared between the following models -
 
 ## 800V battery specifications
 * Chemistry - Lithium nickel manganese cobalt oxides (NCM)
+* Weight - 10.5kg / module
 ### 58.2kWh battery
 * weight approx. 369 kg
 * 144s2p, 24 modules of 6 groups
