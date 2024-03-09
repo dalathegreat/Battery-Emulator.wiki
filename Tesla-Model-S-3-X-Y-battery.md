@@ -19,6 +19,9 @@ The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it 
 
 Also note that Tesla Model S/X needs to be newer than 2020+ to work with the current code!
 
+### Note on LFP
+The code autodetects incase you have an LFP battery, but the detection method can take up to 5minutes. Incase you want to speed this up for additional safety, define `LFP_CHEMISTRY` in the `TESLA-MODEL-3-BATTERY.h` file.
+
 ## Part numbers for Tesla Model 3 batteries
 Incase your battery is missing some wires/fuses, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
 |  Product | Part # | Purchase Link |
