@@ -1,6 +1,8 @@
 ## Compatible Sungrow Inverters
 * Sungrow SH5.0/6.0/8.0/10RT ✅
-* Sungrow SH3.0/3.6/4.0/5.0/6.0RS ✅
+* Sungrow SH3.0/3.6/4.0/5.0/6.0/10.0RS ✅
+* Sungrow SH8.0RS Australia ❌ No BYD support, only supports Sungrow batteries
+* Sungrow SH10RS Australia ❌ No BYD support, only supports Sungrow batteries
 
 ## Communication wiring
 The Sungrow inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time, the terminating resistor needs to be removed from the board.[See this picture for location](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
