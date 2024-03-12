@@ -32,8 +32,6 @@ The following solar inverters have support:
 
 *When using CAN inverter, remove the terminating resistor from the LilyGo board.[ See this image for instructions:](https://github.com/dalathegreat/Battery-Emulator/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
 
-*** Some reports of Sungrow removing support for BYD and LG Chem battery support, so please check with Sungrow if you're having issues or before purchase
-
 
 ## Supported batteries list
 The following EV batteries have support:
