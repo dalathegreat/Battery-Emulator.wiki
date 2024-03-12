@@ -1,6 +1,6 @@
 ## Compatible Sungrow Inverters
 * Sungrow SH5.0/6.0/8.0/10RT ✅
-* Sungrow SH3.0/3.6/4.0/5.0/6.0/10.0RS ✅
+* Sungrow SH3.0/3.6/4.0/5.0/6.0RS ✅
 * Sungrow SH8.0RS Australia ❌ No BYD support, only supports Sungrow batteries
 * Sungrow SH10RS Australia ❌ No BYD support, only supports Sungrow batteries
 
