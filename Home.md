@@ -10,8 +10,8 @@ The following solar inverters have support:
 * [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) Primo Gen24 Plus ✅
 * [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) Symo Gen24 Plus ✅
 * [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) Symo Hybrid 3.0/4.0/5.0-3-S ✅
-* [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) SH5.0/6.0/8.0/10RT ✅
-* [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) SH3.0/3.6/4.0/5.0/6.0RS ✅
+* [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) SH5.0/6.0/8.0/10RT ✅  *** See notes below ***
+* [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) SH3.0/3.6/4.0/5.0/6.0RS ✅   *** see notes below ***
 * [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Goodwe-inverters) ET/BT & EH/BH & EHB ✅
 * [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) X1 Hybrid ✅ ⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 * [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) X3 Hybrid ✅ ⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
@@ -30,8 +30,10 @@ The following solar inverters have support:
 * Canadian Solar CSI-TE & CSI-HE & CSI-BHE Series ⚠️ (Untested, works with HVS / HVM)
 * [Huawei Sun2000](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) ⚠️ (Integration started 08/23)
 
-
 *When using CAN inverter, remove the terminating resistor from the LilyGo board.[ See this image for instructions:](https://github.com/dalathegreat/Battery-Emulator/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
+
+*** Some reports of Sungrow removing support for BYD and LG Chem battery support, so please check with Sungrow if you're having issues or before purchase
+
 
 ## Supported batteries list
 The following EV batteries have support:
