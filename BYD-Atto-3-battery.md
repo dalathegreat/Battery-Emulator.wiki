@@ -1,7 +1,6 @@
 # BYD Atto 3 battery pack info
 The extended range nominal 60.48 kWh BYD Atto 3 blade battery pack is 1.2m wide by 2.1m long and 120mm high, weighing 402kg. 
 The battery chemistry is LFP (LiFePO4). The battery configuration is 126s1p, estimated capacity of fully charged pack is 126 cells at nominal 3.2V x 150Ah connected in series = 60.48 kWh. Fully charged the pack produces total voltage of 445V max (3.5V/cell) and at 10% SOC, about 405V (3.2V/cell), as measured and monitored by OBD2 CarScanner during charging.
-![](https://github.com/juancruz1953/Images/blob/main/Bat%20on%20trailer.png)
 ![](https://github.com/juancruz1953/Images/blob/main/Mounted%20bat.png)
  
 Viewed from the front, left is the low voltage connector, central is two refrigerant lines and right is the HV connector.
