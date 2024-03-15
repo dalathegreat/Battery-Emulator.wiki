@@ -83,6 +83,11 @@ If you are mounting the battery indoors, you can also 3d-print a high voltage pl
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/rcs800_32A.jpeg)
 ![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/rcs800_leaf.jpeg)
 
+The 2013+ batteries have an external high voltage heater port. The port can be plugged with silicone, and for instance a 3d-printed blockoff: https://www.thingiverse.com/thing:6534111 (Credit to machining program at William M. Davies vocational school. Lincoln, RI USA)
+
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a5390194-4a78-43bf-b764-cb2c6341721a)
+
+
 ## Error codes in the USB output
 The LEAF battery has some additional safety checks, that can cause the software to go into warning/error states. The codes are latching, and stored as numbers. In the USB serial output, you can see these as `ERROR CODE ACTIVE IN SYSTEM. NUMBER: X`. Here are the error codes explained:
 
