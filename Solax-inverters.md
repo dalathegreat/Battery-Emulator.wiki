@@ -26,5 +26,6 @@ Needs to be uncommented for the software to emulate the Solax protocol over CAN.
 
 After setting this up, flash the board!
 
-## Installation examples
-Feel free to add your own installation examples here!
+## Connection diagram
+BMS port pin 4 is CAN-H pin 5 CAN-L (for Solax X3 G4). 
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/80751510-23e9-4caa-a1ea-82eaf6f77754)
