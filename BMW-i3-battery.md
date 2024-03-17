@@ -26,7 +26,7 @@ It has the following pinout:
 
 Connect the wiring as follow:
 * Pin 1 30C - Connect to to 12V, 10A fuse optional
-* Pin 9 15WUP-Signal (Green/GreenRed) - Connect to to 12V, 5A fuse optional
+* Pin 9 15WUP-Signal (Green/GreenRed) - Connect to to 12V, 5A fuse optional. Control this pin with a Pololu Power Switch (or similar) controlled by PIN 25 in the LilyGo.
 * Pin 7 (Red) - Connect to to 12V, 5A fuse optional
 * Pin 2 Ground (BrownBlack) - Connect to Ground
 * Pin 4 CAN-H (WhiteYellow) - Connect to LilyGo CAN-H
