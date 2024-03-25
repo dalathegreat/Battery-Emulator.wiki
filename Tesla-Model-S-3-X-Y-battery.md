@@ -99,9 +99,9 @@ If all else fails and you can not get HVIL loop to close, the last resort method
 The downside of this is that you will never have any shutdown incase a high voltage cable gets unplugged while the system runs. Do not go for this method if possible!
 
 ## Penthouse components
-** To gain access to the penthouse you will need a specialist socket (listed above in parts table) **
+** To gain access to the penthouse you will need a specialist socket (example of one listed above in parts table) **
 
-![](https://media.discordapp.net/attachments/1200783499377000468/1221863441439002694/20240324_174605.jpg?ex=66142001&is=6601ab01&hm=44ab13a565dd5ce400906f20ed9c8a502b5bdab282eedbc1714a7e172446c04e&=&format=webp&width=454&height=606)
+![](https://media.discordapp.net/attachments/1200783499377000468/1221863441439002694/20240324_174605.jpg?ex=66142001&is=6601ab01&hm=44ab13a565dd5ce400906f20ed9c8a502b5bdab282eedbc1714a7e172446c04e&=&format=webp&width=318&height=424)
 
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/417673c6-d5a5-4f7f-b688-cd9b8dbb2ae1)
 Connections info: https://electrek.co/2017/08/24/tesla-model-3-exclusive-battery-pack-architecture/
