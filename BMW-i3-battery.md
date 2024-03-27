@@ -43,3 +43,5 @@ Connect the wiring as follow:
 * BMW HVIL bridge 12527630408
 * BMW Connector 61139165781 (also known as 9165781)
 * 8x BMW Bushing contact MQS with cable 61130030859 (they are all the same color though, recommend to mark them)
+* HV Capacitor. Both 470µF and 960µF works. Should be able to handle more than 500V.
+* 33Ω resistor, ¼ watt or similar is fine.
