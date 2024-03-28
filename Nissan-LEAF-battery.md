@@ -89,17 +89,4 @@ The 2013+ batteries have an external high voltage heater port. The port can be p
 
 
 ## Error codes in the USB output
-The LEAF battery has some additional safety checks, that can cause the software to go into warning/error states. The codes are latching, and stored as numbers. In the USB serial output, you can see these as `ERROR CODE ACTIVE IN SYSTEM. NUMBER: X`. Here are the error codes explained:
-
-| Error | Description |
-| :-----: | :---: |
-| 1 | Battery requesting immediate shutdown and contactors to be opened! |
-| 2 | Battery raised caution indicator AND requested discharge stop. Inspect battery status! |
-| 3 | Battery raised caution indicator AND requested charge stop. Inspect battery status! |
-| 4 | Battery raised caution indicator AND requested charge/discharge stop. Inspect battery status! |
-| 5 | State of health critically low. Battery internal resistance too high to continue. Consider recycling the battery |
-| 6 | Battery interlock loop broken. Check that high voltage connectors are seated. Battery will be disabled! |
-| 7 | No CAN communication detected for 60s. Shutting down battery control. [See CAN tips](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki#can-wiring-troubleshooting) |
-| 8 | CELL OVERVOLTAGE!!! Stopping battery charging and discharging. Inspect battery! |
-| 9 | CELL UNDERVOLTAGE!!! Stopping battery charging and discharging. Inspect battery! |
-| 10 | High amount of corrupted CAN messages detected. Check CAN wire shielding! |
+The LEAF battery has some additional safety checks, that can cause the software to go into warning/error states. See the event view in the webserver to learn more about these!
