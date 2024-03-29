@@ -43,7 +43,6 @@ To keep things simple, it is recommended to use Solid State Relays (SSR). These 
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/06e007b4-bc97-4f21-a37f-34016b46ac4a)
 
-
 NOTE: with some Leaf BMS (so far only noticed on the 30kWh 2016) the line `batteryAllowsContactorClosing = true` is never set: https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/src/battery/NISSAN-LEAF-BATTERY.cpp#L452 . This prevents the automatic contactor sequence. A workaround is to force the value to always true. So if you are having problems with the contactor sequence, change the batteryAllowsContactorClosing = false -> true
 
 ## Part numbers for Nissan LEAF batteries
@@ -69,6 +68,8 @@ Eth cable can go from 23 to 26 AWG. Normal AWG is usually 24 AWG that is rated f
 HV battery contactors drain continuously 0.4A each one at 12v.
 
 BTW it's not strictly necessary to be automotive grade cable if it has enough copper diameter (0.5mm2) and outer diameter of ~1.5mm.
+
+NOTE: If you pin your connector yourself - ensure the pins go all the way to the bottom and the pin is seated properly. If they are inserted incorrectly (not far enough, "wonky") then you won't have proper communication.
 
 ### NOTE about cable code
 * FLRY-A Automotive low voltage cable (FL) with reduced thickness of insulation (R)
