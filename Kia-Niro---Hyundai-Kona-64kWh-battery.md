@@ -72,6 +72,8 @@ NOTE THE PINOUT IS MIRRORED, SEE WHICH PINS ARE MISSING FOR CORRECT ORIENTATION
 
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/75923b9d-3a9f-4e5a-837e-8db2b93e1cbb)
 
+
+
 ## Credits
 Here are the sources used
 [Kona.64.kWh.contactors.log.files.zip](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/files/13322609/Kona.64.kWh.contactors.log.files.zip)
