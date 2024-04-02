@@ -40,6 +40,11 @@ Needs to be uncommented for the software to interface correctly with the battery
 
 Next step is then to select the inverter protocol that you intend to use. After setting this up, press compile and upload to the board!
 
+remark;
+It is possible the BMS in the battery needs a 12v powercycle for 10 ~ 20 sec , after that or at the same time boot the Lilly and contractors are closed and HIGH VOLTAGE !! is active on the battery pins.
+
+This also applies when a emergency knob/button is installed in the interlock lus. when lus is interupted the whole battery systems needs a 12v powercycle to be active again.
+
 ## Part numbers
 Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
 |  Product |  Purchase Link |
