@@ -72,6 +72,9 @@ NOTE THE PINOUT IS MIRRORED, SEE WHICH PINS ARE MISSING FOR CORRECT ORIENTATION
 
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/75923b9d-3a9f-4e5a-837e-8db2b93e1cbb)
 
+![batt-bms-connector](https://github.com/dalathegreat/Battery-Emulator/assets/32966723/3304ac08-f65f-432f-a53b-ef11828f8fc9)
+
+![bms-conn-wiring](https://github.com/dalathegreat/Battery-Emulator/assets/32966723/02aa8813-6e63-4eb5-892a-3e3a943a6ea6)
 
 
 ## Credits
