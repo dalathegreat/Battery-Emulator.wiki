@@ -17,3 +17,7 @@ The hardware used is an inexpensive chip, can be purchased [HERE](https://www.al
     3V3 -> VDD on LilyGo
     GND (next to 5V) -> Any GND pin on LilyGo (+ to GND on external 5V source)
     5V -> One pad on the LilyGo has 5V available, it is this one: ...(add pic)
+
+
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/22599331/7501e98b-f049-47a6-a5f7-d6c66c12f165)
+
