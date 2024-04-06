@@ -21,15 +21,16 @@ So can it be that the battery donor car is from 2020 or 2021 but has received th
 Here is a list of Kia / Hyundai stickers. The Number K is used for Kona, and Number Q is used for Niro
 
 - 37501 K4003 is Hyundai Kona 64kWh (Note the K in the serial!)
-- 37501 K4454 is Hyundai Kona 40kWh
+- 37501 K4054 is Hyundai Kona 64kWh ✅ 
+- 37501 K4454 is Hyundai Kona 40kWh ✅ 
 - 37501 G7650 is Hyundai Ioniq 40kWh
 - 37501 G7200 is Hyundai Ioniq 28kWh
 - 37501 G7250 is Hyundai Ioniq 28kWh
 - 37501 GI050 is Hyundai Ioniq 5 72kWh
 - 37501 Q4052 is Kia eSoul 64kWh
 - 37501 Q4050 is Kia Niro 64kWh (Note the Q in the serial!) ✅ 
-- 37501 CV050 is Kia EV6 78kWh
 - 37510 E4050 is Kia Soul 27kWh ❌ (pinout unclear)
+- 37501 CV050 is Kia EV6 78kWh (For this battery see the [EGMP page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)))
 
 ## How to compile the software for this battery type
 Make sure that the settings in the `USER_SETTINGS.h` file are correct. The line:
