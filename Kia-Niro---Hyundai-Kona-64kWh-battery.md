@@ -54,6 +54,9 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 
 
 ## Wiring info
+
+⚠️ The CAN communication has no error checking. This means it is prone to corruption if it sits close to a high voltage line. Use shielded twisted pair cables for CAN-H and CAN-L , and connect the shield to protective earth in one end of the circuit. 
+
 Attached below are pictures of the BMS pinouts. Connect the pins to the LilyGo and 12V supply like this:
 
 * Pin 10 to LilyGo CAN - H
