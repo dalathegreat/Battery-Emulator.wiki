@@ -6,7 +6,8 @@ The hardware used is an inexpensive chip, can be purchased [HERE](https://www.al
 
 ### Connecting it
 
-![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/c79fb40d-c865-47fc-b7b2-2c13094d0ef3)
+![lilygo-and-canfd](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/26c54d4e-2558-4dbf-b2ab-3f1112f54264)
+
 
     SCK -> Pin 12
     MOSI -> Pin 5
@@ -16,6 +17,6 @@ The hardware used is an inexpensive chip, can be purchased [HERE](https://www.al
     GND (next to 3V3) -> Any GND pin on LilyGo
     3V3 -> VDD on LilyGo
     GND (next to 5V) -> Any GND pin on LilyGo (+ to GND on external 5V source)
-    5V -> One pad on the LilyGo has 5V available, it is this one: ...(add pic)
+    5V -> 5V source, can be same as feeds LilyGo via the input pins
 
 
