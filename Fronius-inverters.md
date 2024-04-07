@@ -6,6 +6,10 @@ The code works with the following Fronius inverters
 * Fronius Symo Gen24 Plus (all sizes)
 * Fronius Symo Hybrid 3.0/4.0/5.0-3-S (ℹ️ no longer available for purchase)
 
+## Software limitation
+ℹ️ There is a NON-Plus variant of Gen24 available, for this you have to purchase a battery license before you can add a battery to the configuration. Contact your installer incase "Battery Operation" feature is missing!
+![Bildschirmfoto_vom_2024-04-07_10-01-43](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/b4513dd5-bacf-434a-bf83-fd66420bc0bd)
+
 ## Setting up the Fronius inverter for DIY battery
 ℹ️ You will need a Fronius Smartmeter so that the system can measure consumption and generation. The Fronius Smart Meter models "63A-3", "TS 65A-3" and "IP"(wireless) are all compatible.
 
