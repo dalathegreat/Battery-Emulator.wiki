@@ -10,6 +10,10 @@ The code works with the following Fronius inverters
 ℹ️ There is a NON-Plus variant of Gen24 available, for this you have to purchase a battery license before you can add a battery to the configuration. Contact your installer incase "Battery Operation" feature is missing!
 ![Bildschirmfoto_vom_2024-04-07_10-01-43](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/b4513dd5-bacf-434a-bf83-fd66420bc0bd)
 
+This can also be seen from the label on the inverter, incase "Plus" is missing:
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/df592149-0e24-46a9-af1c-760578fe7a6a)
+
+
 ## Setting up the Fronius inverter for DIY battery
 You will need a technician login to the inverter to make changes to the setup. Contact your solar installer incase you don't have the technician login!
 
