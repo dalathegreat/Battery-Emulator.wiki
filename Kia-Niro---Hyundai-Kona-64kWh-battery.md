@@ -20,7 +20,8 @@ So can it be that the battery donor car is from 2020 or 2021 but has received th
 ## Part numbers for batteries
 Here is a list of Kia / Hyundai stickers. The Number K is used for Kona, and Number Q is used for Niro
 
-- 37501 K4003 is Hyundai Kona 64kWh (Note the K in the serial!)
+- 37501 DD150 is Hyundai Kona 64kWh ✅ 
+- 37501 K4003 is Hyundai Kona 64kWh 
 - 37501 K4054 is Hyundai Kona 64kWh ✅ 
 - 37501 K4454 is Hyundai Kona 40kWh ✅ 
 - 37501 G7650 is Hyundai Ioniq 40kWh
