@@ -28,6 +28,9 @@ Shared between the following models -
 * nominal voltage 192*3.66=703 V
 * max voltage 192*4.2=806 V
 
+## Note on CAN-FD
+The 800V battery architecture uses CAN-FD, so incase you plan on integrating this battery, you will need to get the [CAN-FD chip add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-chip)
+
 ## Wiring diagram
 See [KIA EV6 Battery](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-EV6-battery)
 
