@@ -28,3 +28,6 @@ Shared between the following models -
 * nominal voltage 192*3.66=703 V
 * max voltage 192*4.2=806 V
 
+## Wiring diagram
+See [KIA EV6 Battery](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-EV6-battery)
+
