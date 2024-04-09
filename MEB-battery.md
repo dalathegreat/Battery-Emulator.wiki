@@ -1,1 +1,28 @@
-### TODO
+### Volkswagen MEB battery platform
+
+***
+This platform is used across the brands of the Volkswagen Group (VW/ŠKODA/CUPRA/AUDI).
+It is composed of cell modules, cell management controllers, battery management system and some auxiliary components (pyrofuse, fuse, current measuring, contactors, etc.).
+
+The capacity of the battery is determined by the number of modules. Each module has a capacity of 6.85 kWh.
+* 7 modules – 48kWh
+* 8 modules – 55kWh
+* 9 modules – 61kWh
+* 12 modules – 82kWh
+
+## LV connector
+![MEB_connector](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/9c84a1bc-9cde-47c7-a47b-0a484e8a7624)
+
+For communication with the battery, slot C must be used. 
+For this purpose, either an existing connector can be used or the new one must be purchased.
+
+![Slot_C_female](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/49a4ab06-c9c7-477e-99b5-e3e0d976b126)
+
+![Slot_C_female_type](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/ac10c88d-614e-4dcf-b79f-6df03d2ab48b)
+
+I’m not sure, if the original connector, made by TE will be available, but I found one on Aliexpress. Just look for ZSB 0-2315190-1
+
+## Wiring details
+
+![Slot_C_pin_description](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/34cc1149-653c-40c2-bc1e-9aa2f9cfefd2)
+![Slot_C_details](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/36f68cae-005d-40f2-ab2d-bfe0b73af91b)
