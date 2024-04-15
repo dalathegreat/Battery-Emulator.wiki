@@ -17,7 +17,7 @@ The FoxESS inverter works via CAN
 ## Compiling the software for FoxESS inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
-`#define SOLAX_CAN        //Enable this line to emulate a "SolaX Triple Power LFP" over CAN bus
+`#define SOLAX_CAN        //Enable this line to emulate a "SolaX Triple Power LFP" over CAN bus`
 
 Needs to be uncommented for the software to emulate the Solax protocol over CAN.
 
