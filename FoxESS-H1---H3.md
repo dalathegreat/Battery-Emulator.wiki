@@ -17,9 +17,9 @@ The FoxESS inverter works via CAN
 ## Compiling the software for FoxESS inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
-`#define CAN_BYD       //Enable this line to emulate a "BYD Battery-Box Premium HVS" over CAN Bus`
+`#define SOLAX_CAN        //Enable this line to emulate a "SolaX Triple Power LFP" over CAN bus
 
-Needs to be uncommented for the software to emulate the BYD protocol over CAN. 
+Needs to be uncommented for the software to emulate the Solax protocol over CAN.
 
 Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
