@@ -21,15 +21,15 @@ You will need a technician login to the inverter to make changes to the setup. C
 
 To use a Fronius inverter with a used EV battery, it needs to be setup for battery operation. This is done via the "Solar.start" app, under components, add battery, and select "BYD Premium HVS/M".
 
-![](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Fronius/FroniusSetup.png)
+![FroniusSetup](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a706896f-c3ec-43aa-b5c3-be199bdcea9f)
 
 After adding the battery, connect the LilyGo Modbus terminals to the inverter according to this diagram (LEAF battery example)
 
-![](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Fronius/FroniusWiring.png)
+![FroniusWiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/2f461d3b-d8ee-4bd9-84b4-c99cc4fdbe0b)
 
 When the low voltage communication is handled, also connect the high voltage side (LEAF battery example)
 
-![](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Fronius/HighVoltageWiringFronius.png)
+![HighVoltageWiringFronius](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/16d30e40-314d-45cf-88c3-c7ca73bee1c4)
 
 ## Compiling the software for Fronius inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
@@ -64,7 +64,7 @@ When turning the system on, follow this startup procedure. Work quick, to avoid 
 The performance of the system can be tracked with the app "Solar.web". This app gives direct info on current output/input, SOC% level of battery, graphs, and more. No settings can be changed via this app, but it is a great tool for visualizations and quick status checks.
 img
 
-![](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Fronius/SolarApp.png)
+![SolarApp](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/3d310bf9-1da5-40b1-aa08-de30d7fc8af0)
 
 ## Troubleshooting
 If you see Battery not detected in the Fronius apps;
