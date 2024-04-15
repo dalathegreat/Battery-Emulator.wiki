@@ -49,7 +49,7 @@ This picture shows how to connect the capacitor. If you're using the Tesla HV co
 ## Low voltage wiring
 The X098 connector has a few connections itself, scroll down to see where the pins should go.
 If you want to run with the penthouse lid open, ground has to be connected to the two boltholes on each side of X098.
-![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_X098.png)
+![Tesla_X098](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/611165cc-d7ac-4df7-9aea-ca2648ebe4a7)
 
 The connector above will need the following connections...(apart the grounding of the holes if the lid is open)
 
@@ -62,7 +62,7 @@ Make sure to also hook up 12V to the PCS (two M8 screws close to the X098). Some
 
 ℹ️ The 12V requirement is quite large for the Tesla packs. Use a high power 14V source (large fully charged lead acid battery OR 30A lab power supply set to 14-16V if you have the 16V Tesla battery). If the 12V supply is too weak, closing contactors wont be possible.
 
-![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_battery_conn.jpg)
+![Tesla_battery_conn](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/e94a35ac-076f-406e-9534-5ddfe4650973)
 
 ## High voltage interlock circuit (HVIL)
 The Tesla battery contains pyro and glass fuses that can be broken if the battery comes from a crashed vehicle. Do not use the battery unattended with these fuses bypassed !
@@ -74,10 +74,10 @@ Remember, if you do anything temporary to make sure you install a proper fuse la
 The battery has many High Voltage InterLock (HVIL) checks on each high voltage connector. These HVILs need to be jumpered in case you are not using the original connectors, otherwise the battery wont start. There is a big plate covering the high voltage components, called the "penthouse".  If you have a complete battery pack, the only HVIL connectors that need to be jumped are those of the HV connectors that you are not using.
 
 Below is the HVIL for the AC connector, jumper location is shown (not the actual jumper itself).
-![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_hvil_ac.jpg)
+![Tesla_hvil_ac](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/6d76ad3c-6100-48d6-a933-114e2bea6db6)
 
 With the penthouse lid open, there are jumpers for the two HV-connectors. In this picture, the pyro fuse has been removed and replaced with a copper cable and a jumper. NOTE: Some packs cannot have pyro fuse jumpered, it needs to be a proper Pyro Fuse with a certain resistance! Also, if your battery is coming from a crashed vehicle you should absolutely expect the pyrofuse to be blown.
-![alt text](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/Tesla_hvils_and_pyro_fuse.jpg)
+![Tesla_hvils_and_pyro_fuse](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/7b081c40-206d-447f-8319-0d39088357b5)
 
 ## HVIL Troubleshooting
 There seems to be many hardware and firmware revisions of the Tesla Model 3/Y battery. Not all batteries will allow for contactor closing easily. Incase you run into a battery that cannot close contactors, you might have to tweak some resistor values between pin 1 and 3 (try 60 and 120 ohms first).
