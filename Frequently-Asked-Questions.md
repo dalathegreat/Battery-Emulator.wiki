@@ -17,3 +17,5 @@ No. This is a DIY project to enable battery reuse. It should be done by competen
 * Some progress has been made towards using Tesla Model 3 batteries
 * Work to support Renault Zoe batteries is ongoing
 * See [Home](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki) for more.
+
+## For the Leaf data connector, do you have a 3d printable plug suitable for use with the current SSR precharge/contactor setup?
