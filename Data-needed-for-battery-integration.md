@@ -1,4 +1,4 @@
-# Data needed for battery integration
+# Introduction
 
 This page describes the values that are used in the battery emulation SW. The values can come
 from various sources, such as battery communication, data sheets, manual configuration, etc.
