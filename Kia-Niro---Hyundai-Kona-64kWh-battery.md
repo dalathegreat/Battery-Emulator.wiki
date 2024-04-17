@@ -82,12 +82,15 @@ NOTE THE PINOUT IS MIRRORED, SEE WHICH PINS ARE MISSING FOR CORRECT ORIENTATION
 
 ![bms-conn-wiring](https://github.com/dalathegreat/Battery-Emulator/assets/32966723/02aa8813-6e63-4eb5-892a-3e3a943a6ea6)
 
+![Schematic](https://github.com/dalathegreat/Battery-Emulator/assets/161759879/9ec8213f-ee43-41c5-ac3b-c0546f7a7216)
+
 ## HighVoltage Wiring
 
 see picture for positive ( red ) and negative ( black ).
 
 ![HV-pos-neg](https://github.com/dalathegreat/Battery-Emulator/assets/32966723/0de40916-e188-4b77-b3ce-c195e672c912)
 
+[Battery specs.pdf](https://github.com/dalathegreat/Battery-Emulator/files/15015806/Battery.specs.pdf)
 
 
 ## Credits
