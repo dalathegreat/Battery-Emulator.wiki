@@ -1,0 +1,45 @@
+# Data needed for battery integration
+
+This page describes the values that are used in the battery emulation SW. The values can come
+from various sources, such as battery communication, data sheets, manual configuration, etc.
+
+If you want to integrate a battery, this page will help you figure out what you need to be able to extract from the battery via CAN logs and such.
+
+Unless the communication protocol is already reverse engineered and available, the minimum battery CAN communication logs needed to integrate a new battery are:
+- CAN logs from a working vehicle
+  - Vehicle idle
+  - Vehicle startup
+  - Vehicle charging
+  - Vehicle completing charge
+- CAN logs from a standalone battery
+- (optional) CAN logs from a vehicle while driving
+
+This data is typically matched to noted values "offline", such as reading the SOC in the instrument cluster to match it with the CAN data.
+
+# Table of values
+
+This table lists the typical values used. The more values available, the better. The more values
+directly received from the battery, the better.
+
+The **Source(s)** column describes the possible origins of the value.
+- **Battery**: The value is extracted from battery communication
+- **Manual configuration**: The value is known based on battery make/model, inverter make/model, etc
+- **Estimation**: The value can be estimated based on various battery information
+
+| Value                   | Type        | Source(s)                                     | Comment                                                                                                                  |
+| ----------------------- | ----------- | --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| SOC                     | Mandatory   | Battery                                       | State of charge. Shall be given by the battery BMS or calculated based on verified methods                               |
+| DC voltage              | Mandatory   | Battery                                       | Total HV battery DC voltage                                                                                              |
+| DC current              | Mandatory   | Battery                                       | HV battery DC current                                                                                                    |
+| Pack max temperature    | Mandatory   | Battery                                       | HV battery max measured temperature                                                                                      |
+| Pack min temperature    | Mandatory   | Battery                                       | HV battery min measured temperature                                                                                      |
+| Maximum pack DC voltage | Mandatory   | Battery<br>Manual configuration               | The maximum allowed HV battery pack voltage                                                                              |
+| Minimum pack DC voltage | Mandatory   | Battery<br>Manual configuration               | The minimum allowed HV battery pack voltage                                                                              |
+| Pack capacity           | Mandatory   | Battery<br>Manual configuration               | Total HV battery pack capacity in kWh or similar                                                                         |
+| Remaining pack capacity | Mandatory   | Battery<br>Manual configuration               | Remaining HV battery pack capacity in kWh or similar                                                                     |
+| Allowed charge power    | Recommended | Battery<br>Estimation                         | The maximum allowed charge power of the HV battery. Preferably taken from battery communication, but can be estimated    |
+| Allowed discharge power | Recommended | Battery<br>Estimation                         | The minimum allowed charge power of the HV battery. Preferably taken from battery communication, but can be estimated    |
+| SOH                     | Optional    | Battery<br>Estimation<br>Manual configuration | State of health. Preferably taken from battery communication, but can be estimated                                       |
+| Cell voltages           | Optional    | Battery                                       | Voltages of individual cells in the pack. Good for extra layers of safety and for judging the overall health of the pack |
+| Number of cells         | Optional    | Battery<br>Manual configuration               | The total number of cells in the pack. Used for tracking min/max, displaying values in the web UI properly, etc          |
+| Pack chemistry type     | Optional    | Battery<br>Manual configuration               | The chemistry leads to different values for min/max voltages (both pack and cell), etc                                   |
