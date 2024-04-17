@@ -90,6 +90,8 @@ see picture for positive ( red ) and negative ( black ).
 
 ![HV-pos-neg](https://github.com/dalathegreat/Battery-Emulator/assets/32966723/0de40916-e188-4b77-b3ce-c195e672c912)
 
+![Hv cable](https://github.com/dalathegreat/Battery-Emulator/assets/161759879/4a3760ff-4479-41d2-9ad8-cf2f58985cdb)
+
 [Battery specs.pdf](https://github.com/dalathegreat/Battery-Emulator/files/15015806/Battery.specs.pdf)
 
 
