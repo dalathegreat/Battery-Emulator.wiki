@@ -5,6 +5,7 @@ from various sources, such as battery communication, data sheets, manual configu
 
 If you want to integrate a battery, this page will help you figure out what you need to be able to extract from the battery via CAN logs and such.
 
+## CAN logs needed
 Unless the communication protocol is already reverse engineered and available, the minimum battery CAN communication logs needed to integrate a new battery are:
 - CAN logs from a working vehicle
   - Vehicle idle
@@ -15,6 +16,13 @@ Unless the communication protocol is already reverse engineered and available, t
 - (optional) CAN logs from a vehicle while driving
 
 This data is typically matched to noted values "offline", such as reading the SOC in the instrument cluster to match it with the CAN data.
+
+# Reading standalone battery
+Take pictures of HV and LV connectors on the battery. Figure out the pinout with manuals found online, or behind paywalls. Add this info to wiki page for the new battery. If the wiki page for your battery does not exist yet, create a new page.
+
+Start battery by applying 12V to it, and CAN H-L pins to a CAN reader / LilyGo. Note, on some batteries you might need to satisfy interlock or airbag / crash signals before they startup.
+
+Get a CAN log of the battery in standalone operation. An example from start to finish can be seen here: https://github.com/dalathegreat/Nissan-Leaf-Battery-to-OBD2
 
 # Table of values
 
@@ -43,3 +51,6 @@ The **Source(s)** column describes the possible origins of the value.
 | Cell voltages           | Optional    | Battery                                       | Voltages of individual cells in the pack. Good for extra layers of safety and for judging the overall health of the pack |
 | Number of cells         | Optional    | Battery<br>Manual configuration               | The total number of cells in the pack. Used for tracking min/max, displaying values in the web UI properly, etc          |
 | Pack chemistry type     | Optional    | Battery<br>Manual configuration               | The chemistry leads to different values for min/max voltages (both pack and cell), etc                                   |
+
+## Creating the integration
+One the mandatory info has been found for the battery communuication, it can be integrated to the software. Create a battery .cpp and .h header, see the other batteries for how the structure should look like. If in doubt, contact the developers!
