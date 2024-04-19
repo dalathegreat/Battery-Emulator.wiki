@@ -79,7 +79,7 @@ If you get a 🔵 blue LED on the board (or 🔴 red for BMS missing), you need 
 ![RemoveThisWhenUsingCANinverter](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/eecda31b-4ce0-4e96-a696-ee78cef3ada2)
 * Make sure the cable you are using is a twisted pair cable. This is important for signal quality.
 * Make sure the cable you are using is shielded. One side of the shield should be connected to a pin labelled SHIELD (or PE if no dedicated shield exists). This improves signal quality
-* Try a different powersupply for the board. Powering it via USB from a computer can cause noise on the signal output. Powerbank or phone charger might have cleaner voltage output.
+* Try a different powersupply for the board. Powering it via USB from a computer can cause noise on the signal output. Powerbank or phone charger might have cleaner voltage output. If you see CAN_TX_FAILURE occasionally your powersupply might be noisy
 
 ## What about safety? ⚠️ ℹ️
 Reusing old often crashed EV packs always comes with risks. The system performs a few safety functions for safer charging and discharging. Apart from this, the data sent to the Inverter is also processed on the inverter side, and depending on which inverter is used a few additional safety checks are performed there. Here is a list of all safety functionalities that are in the system. Note that almost all safety features rely on communication data, so a physical error (damaged cell casings, ruptured/leaking cells, corrosion etc.) wont be detectable via software. For this you need fuses, and periodic visual inspections. At the end of the day, you are responsible for the system.
