@@ -24,6 +24,20 @@ Start battery by applying 12V to it, and CAN H-L pins to a CAN reader / LilyGo. 
 
 Get a CAN log of the battery in standalone operation. An example from start to finish can be seen here: https://github.com/dalathegreat/Nissan-Leaf-Battery-to-OBD2
 
+# Taking CAN logs with the Battery-Emulator
+
+The CAN-logging is available when using the `TEST_FAKE_BATTERY` mode. This enables easy CAN logging without expensive CAN reading hardware. When you are using this test mode, all the received CAN messages will get timestamp, ID, DLC, and data fields printed out via the Arduino IDE Serial. This can then be exported to a .txt file for later analysis. Example format:
+
+```
+7556  54A  8  10 0 70 2 0 0 0 2B 
+7558  54B  8  1 8 80 12 4 0 0 0 
+7560  54C  8  61 66 0 0 0 0 57 0 
+7590  1DC  8  6E F 8F FD C E4 E0 D1 
+7591  380  8  2 4 10 21 0 0 0 8D 
+7592  5BF  8  0 0 0 0 28 0 0 1A 
+7593  1D4  8  F7 7 0 0 47 46 0 BC 
+```
+
 # Table of values
 
 This table lists the typical values used. The more values available, the better. The more values
