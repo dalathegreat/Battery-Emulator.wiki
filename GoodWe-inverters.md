@@ -5,10 +5,13 @@
 
 ## Communication wiring
 The GoodWe inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins.
-If communication is not working, you might have to temporarily uncomment "//InitialDataSent = 1" in function send_can_byd().
+
+ℹ️ If communication is not working, you might have to temporarily uncomment "//InitialDataSent = 1" in function send_can_byd().
 Start the LilyGo communication with the Inverter first, then battery BMS.
 
-Users have run the LilyGo both with and without the resistor (121) intact. Try to run without removing resistor first. If you get CAN error - this might be the problem.
+ℹ️ Check the termination resistance of the system!
+
+ℹ️ Grounding is extremely important for GoodWe inverters. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
 
 ## Installation instructions
 1. Follow the GoodWe inverter installation manual up to the point when you plug the comms and battery connector terminals in
