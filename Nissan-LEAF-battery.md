@@ -19,6 +19,9 @@ Here's how to connect the high voltage lines
 Here's how to wire up battery low voltage wiring
 ![BatteryControlWiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/f6764cd1-7630-4ab4-af3b-98b4d5401087)
 
+An even more detailed connection diagram, with automatic contactor control via solid state relays for maximum safety:
+![Fronius_GEN24_Leaf_2013-2023_Connections](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/de62c336-6a4b-42ad-abd9-c53fed6a9c9b)
+
 ## Precharge/Contactor closing
 Almost all EV batteries contain contactors and precharge relays. Contactors act like big relays, and are used to control electrical circuits where currents are high. They are designed to be able to break the flow of current in a safe manner without electrical arcing. There are two contactors, one for positive and one for negative. To avoid electrical arcing when turning on the battery, the initial inrush of current is led thru a precharge resistor, to allow for slow charging of the capacitors inside the inverter. If the inverter has been turned off for a long time, the capacitors inside will act almost as a dead-short, 0 ohm resistance. If you skip using the precharge, then your contactors will spark every time you close them, wearing them out prematurely. Now that we know what the contactors/precharge does, we can look at ways to control it.
 
