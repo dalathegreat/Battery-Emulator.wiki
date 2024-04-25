@@ -8,7 +8,9 @@
 The Sungrow inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time, the terminating resistor needs to be removed from the board.[See this picture for location](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/RemoveThisWhenUsingCANinverter.png)
 
 Some Sungrow inverters seem to have CAN communication issues when the battery and inverter are on the same LilyGo (known issue with SH5.0RS and Leaf battery). To resolve this, using two LilyGos to separate the inverter from the battery CAN is a good option. You can find a "how to" here (https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Double-LilyGo#how-to-connect-it)
-Note: when using two LilyGos, both LilyGos need to have their terminating resistors.
+Note: when using two LilyGos, both LilyGos need to have their terminating resistors present!
+
+ℹ️ If you are using only a single LilyGo board, Sungrow has a nasty software bug. Incase the LilyGo board is disconnected while the system is running (wire break or hardware failure), the inverter will still charge/discharge the battery! This is because the Sungrow inverter sees the automotive CAN messages as the system still being alive. This can lead to a dangerous situation where the battery is over/under-charged. This can be avoided by using a Dual-LilyGo setup!
 
 ## Compiling the software for Sungrow inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
