@@ -52,9 +52,9 @@ The following EV batteries have support:
 * [Renault Zoe 22kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support) 
 * [Renault Zoe 41kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Kangoo-battery) ⚠️ (Experimental support)
 * [Nissan Ariya 87/63kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-Ariya-battery) ⚠️ (CAN logs wanted!)
-
 * [Hyundai E‐GMP platform (58.2 ‐ 77.4 kWh)](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) ⚠️ (Integration ongoing!)
 * [CHAdeMO vehicles](https://github.com/dalathegreat/Battery-Emulator/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
+* [Pylon batteries](https://github.com/dalathegreat/Battery-Emulator/wiki/Pylon-Battery) ⚠️ (Testing ongoing)
 
 ## Supported chargers list (optional)
 Emergency charging batteries via a generator, supported via the following standalone chargers:
