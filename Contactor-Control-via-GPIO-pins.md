@@ -23,7 +23,7 @@ Before the contactors turn on, both Inverter and Battery needs to give OK ✅ si
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/6763e8c1-f03f-4570-b89e-25cdcaf0a736)
 
-ℹ️ Incase the whole Battery-Emulator goes into Error state, the contactors will open, and latch open. To get them to close again, you need to restart the entire Battery-Emulator via the webserver, or power it Off-On
+ℹ️ In case the whole Battery-Emulator goes into Fault state, the contactors will open, and latch open. To get them to close again, you need to restart the entire Battery-Emulator (after having analysed the fault) via the webserver, or power it Off-On
 
 You can check the Event view in the webserver, to see if any critical Error has been encountered
 
