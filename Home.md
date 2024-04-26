@@ -95,7 +95,7 @@ Safety features run on inverter side:
 - Inverter analyzes insulation resistance of the battery connection. Incase a leakage to ground is detected, the system stops.
 
 Safety features run on Battery-Emulator side:
-- If the code enters FAULT state, inverter gets notified, all charging/discharging stops, and contactors are opened (if they are controlled via software).
+- If the code enters FAULT state, inverter gets notified, all charging/discharging stops, and contactors are opened ([if they are controlled via GPIO pins](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins)).
 - If CAN communication is lost between emulator and battery for more than 60s, the code enters FAULT state.
 - Minimum cell voltage is sampled, and if one cell goes too low the code enters FAULT state. (For instance <2900mV)
 - Maximum cell voltage is sampled, and if one cell goes too high the code enters FAULT state. (For instance >4250mV) 
