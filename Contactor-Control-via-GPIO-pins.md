@@ -1,0 +1,37 @@
+### Automatic control 🤖
+The LilyGo hardware can act on its own, and turn on/off the contactors/precharge resistor when the battery says it is OK and also turn off when a critical error is encountered. This improves safety for batteris that require manual control over the contactors.
+
+### How ❓ 
+This is done via the 3.3V digital output header that is located on the board. To use these, you need to solder a 2x6 row connector onto the board. After the row connector is fitted, you can connect a flat ribbon cable between the pins, and the relays.
+
+For instance, 3x ASR-10DD can be used.
+
+To enable the feature in the software, uncomment the following line in the `USER_SETTINGS.h` file
+
+`#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
+
+
+### Example wiring diagram 🗺️ 
+To keep things simple, it is recommended to use Solid State Relays (SSR). These can be activated with 3Volt, and control large DC currents. Follow this schematic to complete the circuit:
+- (LilyGo) Precharge pin 25 - Precharge SSR + input
+- (LilyGo) Positive Contactor pin 32 - Positive SSR + input
+- (LilyGo) Negative Contactor pin 33 - Negative SSR + input
+- (LilyGo) GND - All 3x SSR - input
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/06e007b4-bc97-4f21-a37f-34016b46ac4a)
+
+### Troubleshooting 👓 
+Before the contactors turn on, both Inverter and Battery needs to give OK ✅ signal. This can be verified via the Webinterface. In this screenshot, battery is preventing startup:
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/6763e8c1-f03f-4570-b89e-25cdcaf0a736)
+
+ℹ️ Incase the whole Battery-Emulator goes into Error state, the contactors will open, and latch open. To get them to close again, you need to restart the entire Battery-Emulator via the webserver, or power it Off-On
+
+You can check the Event view in the webserver, to see if any critical Error has been encountered
+
+### PWM control for lower power draw 🧊 
+For Advanced Users: It is also possible to reduce power consumption of keeping the big contactors engaged via PWM control. This requires Solid State Relays (SSR). The PWM signal will very quickly turn on/off the SSR, and still keep the contactor engaged. Do be careful, and test this properly before using it. It is very much depending on what SSR and battery contactor combination you use. PWM values can be tweaked in the Software.ino file
+
+To use the PWM function, uncomment both of these lines in the `USER_SETTINGS.h` file.
+
+`#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
+
+`#define PWM_CONTACTOR_CONTROL //Enable this line to use PWM logic for contactors, which lower power consumption and heat generation`
