@@ -1,5 +1,5 @@
 ### Automatic control 🤖
-The LilyGo hardware can act on its own, and turn on/off the contactors/precharge resistor when the battery says it is OK and also turn off when a critical error is encountered. This improves safety for batteris that require manual control over the contactors.
+The LilyGo hardware can act on its own, and turn on/off the contactors/precharge resistor when the battery says it is OK and also turn off when a critical error is encountered. This improves safety for batteries that require manual control over the contactors.
 
 ### How ❓ 
 This is done via the 3.3V digital output header that is located on the board. To use these, you need to solder a 2x6 row connector onto the board. After the row connector is fitted, you can connect a flat ribbon cable between the pins, and the relays.
