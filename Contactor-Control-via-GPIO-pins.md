@@ -10,7 +10,6 @@ To enable the feature in the software, uncomment the following line in the `USER
 
 `#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
 
-
 ### Example wiring diagram 🗺️ 
 To keep things simple, it is recommended to use Solid State Relays (SSR). These can be activated with 3Volt, and control large DC currents. Follow this schematic to complete the circuit:
 - (LilyGo) Precharge pin 25 - Precharge SSR + input
@@ -21,6 +20,7 @@ To keep things simple, it is recommended to use Solid State Relays (SSR). These 
 
 ### Troubleshooting 👓 
 Before the contactors turn on, both Inverter and Battery needs to give OK ✅ signal. This can be verified via the Webinterface. In this screenshot, battery is preventing startup:
+
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/6763e8c1-f03f-4570-b89e-25cdcaf0a736)
 
 ℹ️ Incase the whole Battery-Emulator goes into Error state, the contactors will open, and latch open. To get them to close again, you need to restart the entire Battery-Emulator via the webserver, or power it Off-On
