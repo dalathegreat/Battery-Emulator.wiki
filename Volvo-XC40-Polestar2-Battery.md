@@ -19,7 +19,7 @@ Attached below are pictures of the BMS pinout. Connect the pins to the LilyGo an
 * Pin 24 & 33 to +12V
 * Pin 48 GND
 
-![Connector_BECM_PinInfo](https://github.com/dalathegreat/Battery-Emulator/assets/117033960/b0f275bc-9953-447f-98de-7f7720c0618b)
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/117033960/e4ac7515-86fe-482c-b216-d205493f90d8)
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/117033960/56981584-4efd-4f97-8180-f7b1a2977b7c)
 
 ## Part numbers
