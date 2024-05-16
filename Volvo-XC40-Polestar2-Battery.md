@@ -14,8 +14,8 @@ Connect HVIL2_EXT_IN and HVIL2_EXT_OUT together with a cable. (this will close t
 The BECM has a built in 120ohm resistor. (BECM = Battery Energy Control Module)
 
 Attached below are pictures of the BMS pinout. Connect the pins to the LilyGo and 12V supply like this:
-* Pin 41 to LilyGo CAN - H
-* Pin 42 to LilyGo CAN - L
+* Pin 42 to LilyGo CAN - H
+* Pin 43 to LilyGo CAN - L
 * Pin 24 & 33 to +12V
 * Pin 48 GND
 
