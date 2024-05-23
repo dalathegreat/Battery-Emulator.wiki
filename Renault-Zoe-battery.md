@@ -10,3 +10,4 @@ There are 3x batteries available for the Zoe:
 ## Zoe 41kWh pictures and pinout
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/2adec7c4-ba11-47b0-94ea-6e67b016a88d)
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/8aa74f15-a482-4ec6-a750-12e4df960503)
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/147211335/cb0c3375-f061-43fd-b77b-60f97cf37417)
