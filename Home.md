@@ -72,6 +72,8 @@ The board has a built in LED that is used to signal current status. With this fe
 * Solid 🔴 if battery goes into a fault state
 
 ## CAN wiring troubleshooting
+ℹ️ Grounding everything is especially important for certain inverters. If you fail to ground inverter or battery casing to protective earth (PE), there might be a voltage difference between the two components, which can fry the CAN communication chips on the Battery-Emulator. Always connect everything to protective earth before turning the system on!
+
 If you get a 🔵 blue LED on the board (or 🔴 red for BMS missing), you need to check the CAN wiring. Here are some basic tips:
 * Make sure all CAN devices are turned ON
 * Make sure the polarity of High/Low is correct. High goes to High, Low to Low
