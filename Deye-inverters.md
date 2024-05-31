@@ -16,5 +16,22 @@ Needs to be uncommented for the software to emulate the BYD protocol over CAN. N
 
 After setting this up, flash the board!
 
+## Connecting the low voltage wiring
+
+* Use the BMS1 (or BMS2) port on the Deye
+    * Pin 4 CAN-H , and Pin 5 CAN-L (See Deye manual for RJ45 pinout)
+
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/25502f2c-4df9-4b06-b011-456dd22a63bc)
+
+Set the Deye to Lithium Mode, 01
+
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/99f0c18d-4c8b-4e25-9c3a-b7958bf6d3c8)
+
+If you connected everything correctly, you will see data on the display:
+
+![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a1f7d4a4-dd8d-4107-8e03-bfd86afd8d68)
+
+
+
 ## Installation examples
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/8db4bdcc-679a-4cc8-94b7-669189b3a414)
