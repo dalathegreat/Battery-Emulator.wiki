@@ -28,7 +28,9 @@ The following solar inverters have support:
 * KACO Blueplanet hybrid 6.0- 10.0 TL3 ⚠️ (Untested, works with HVS / HVM)
 * GE GEH5.0/8.6/10-1U-10 ⚠️ (Untested, works with HVS / HVM)
 * Canadian Solar CSI-TE & CSI-HE & CSI-BHE Series ⚠️ (Untested, works with HVS / HVM)
-* [Huawei Sun2000](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) ⚠️ (Integration started 08/23)
+* Afore Afore AF17K-THA 230V ⚠️ (Untested, works with BYD CAN, good option for Norway)
+* [Huawei Sun2000](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) ❌ Requires DC/DC converter
+
 
 *When using CAN inverter, remove the terminating resistor from the LilyGo board. See the CAN troubleshooting section for more info
 
