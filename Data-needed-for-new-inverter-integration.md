@@ -35,11 +35,13 @@ When logging, keep track of the parameters. SOC% start to stop, Temperatures, ch
 ## I have the logs!
 Great! Feel free to share them on the Discord / Github issues page. Then it is time to reverse engineer the data. Once the logs are present, others without the brand battery can join in to help
 
-For instance, here looking for a Hot battery, vs a Cold battery
+For instance, here looking for a Hot battery, vs a Cold battery in two CAN logs
 - 0x245, 0x01 0x00 0x02 0x19 **0x38** 0x25 0x90 0xF6
 - 0x245, 0x01 0x00 0x02 0x19 **0x36** 0x25 0x90 0xF8
+
 0x38 = 56 (offset -40deg) = 16C
-0x36 = 54 (ofset -40deg = 14C
+
+0x36 = 54 (offset -40deg = 14C
 
 Perform the same detective work for the following parameters.
 
