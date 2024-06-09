@@ -1,6 +1,6 @@
 The board can operate as a CAN logger, skipping the need for purchasing an expensive tool.
 
-To access the CAN-logging, enable the TEST_FAKE_BATTERY feature. When you are using this test mode, all the received CAN messages will get timestamp, ID, DLC, and data fields printed out via the Arduino IDE. This can then be exported to a .txt file for later analysis. Example format:
+To access the CAN-logging, enable the `TEST_FAKE_BATTERY` feature. When you are using this test mode, all the received CAN messages will get timestamp, ID, DLC, and data fields printed out via the Arduino IDE. This can then be exported to a .txt file for later analysis. Example format:
 
 ```
 7556  54A  8  10 0 70 2 0 0 0 2B 
