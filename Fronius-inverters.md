@@ -48,17 +48,19 @@ When turning the system on, follow this startup procedure. Work quick, to avoid 
 1. First start the Fronius inverter via AC switch
 2. Turn on the Solar DC switch
 3. Turn on the Battery DC switch
-4. Start the LEAF battery BMS with 12V
+4. Start the LEAF battery BMS* with 12V
 5. Start the LilyGo hardware with 5V
 6. Then either handle precharge/contactor closing manually or let the LilyGo hardware handle it automatically
 
 ### Shutdown
-1. Turn off the LEAF BMS, cut the 12V supply to it. Wait 60seconds
+1. Turn off the LEAF BMS*, cut the 12V supply to it. Wait 60seconds
 2. LilyGo status LED will turn red. The Fronius inverter will within 30seconds stop using the battery.
 3. After 30s has passed, turn off the contactors incase the LilyGo isn't setup to automatically handle them
 5. Turn off the Fronius inverter via AC switch
 4. Turn off the Battery DC switch
 2. Turn off the Solar DC switch
+
+* 12V to LEAF BMS is controlled via terminal #4 IGN in all Leaf batteries
 
 ## Day to day monitoring
 The performance of the system can be tracked with the app "Solar.web". This app gives direct info on current output/input, SOC% level of battery, graphs, and more. No settings can be changed via this app, but it is a great tool for visualizations and quick status checks.
