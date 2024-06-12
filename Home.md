@@ -4,6 +4,7 @@ Welcome to the Battery-Emulator wiki!
 |  Product |  Product Link |
 | :--------: | :---------: |
 | T-CAN485 |  [AliExpress](https://www.aliexpress.com/item/1005003624034092.html)   |
+| Stark CMR Module | Coming Soon! |
 
 ## Supported inverters list
 The following solar inverters have support:
