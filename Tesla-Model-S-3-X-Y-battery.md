@@ -35,7 +35,7 @@ Incase your battery is missing some wires/fuses, here are the OEM part numbers a
 
 
 ## High voltage wiring
-Here is a simplified picture for the high voltage wiring on the Tesla battery. Depending on if your battery has the pre charge system (PCS), or not, the wiring varies
+Here is a simplified picture for the high voltage wiring on the Tesla battery. Depending on if your battery has the Power Conversion System (PCS), or not, the wiring varies. PCS is needed for contactor closing precharge circuit. Without it, pack wont turn on via CAN.
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/cbbc8b2d-3761-45db-b3cf-d3b60cb57834)
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/6b7d9115-b94d-4dbb-82a0-402989a7aa13)
 
