@@ -4,7 +4,7 @@ The LilyGo hardware can act on its own, and turn on/off the contactors/precharge
 ### How ❓ 
 This is done via the 3.3V digital output header that is located on the board. To use these, you need to solder a 2x6 row connector onto the board. After the row connector is fitted, you can connect a flat ribbon cable between the pins, and the relays.
 
-For instance, 3x ASR-10DD can be used.
+For instance, 3x ASR-10DD can be used. ASR-M02DD is a din mounted version.
 
 To enable the feature in the software, uncomment the following line in the `USER_SETTINGS.h` file
 
