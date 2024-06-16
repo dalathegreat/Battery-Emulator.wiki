@@ -7,9 +7,9 @@ There are 2x batteries available for the Kangoo:
 * 33kWh 2017-2021
 
 Physical size;
-* Capacity 24 kWh
-   * Weight 295 kg
-   * Dimensions 1214 x 802 x 290mm
+* Weight 295 kg (22kWh)
+* Weight 260 kg (33kWh)
+* Dimensions 1214 x 802 x 290mm
 
 **The 33kWh pack doesn't have a negative contactor, the only way to isolate it is to pull the service disconnect.** In the contactor box there's a current sensor, pre-charge resistor, pre-charge relay, main contactor and a 275a 1000V fuse. The main contactor is 150a rated.
 
