@@ -144,3 +144,7 @@ Connections info: https://electrek.co/2017/08/24/tesla-model-3-exclusive-battery
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a74a574f-2237-4c74-9a5f-93e9fcddfda2)
 
+## Example integration
+Check out this excellent summary from user "k" on the Discord server 🙌 
+[Tesla_battery_for_solar_storage_-_tips_and_resources .pdf](https://github.com/user-attachments/files/15876138/Tesla_battery_for_solar_storage_-_tips_and_resources.pdf)
+
