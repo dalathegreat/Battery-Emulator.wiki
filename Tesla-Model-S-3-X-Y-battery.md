@@ -6,6 +6,8 @@ WARNING: Re-using the Tesla batteries might require opening the Penthouse to ver
 * Face shield
 * Workclothes with EN-61482 rating
 
+It is a good idea to store the battery away from your house but still protected from the weather. A separated garage, roof or garden shed would seem appropriate, provided it is well ventilated with good ducting/cable management.
+
 ## Which packs work?
 The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it can be hard to know if a certain battery is compatible (or requires extra work with pre-charge / HVIL). Here is a list of packs we have used successfully:
 * Model 3: 2019 RWD
@@ -34,6 +36,13 @@ Incase your battery is missing some wires/fuses, here are the OEM part numbers a
 | X098 connector | 6189-7077 13 Pin Sumitomo Sealed Female | https://www.aliexpress.com/item/1005003491557509.html?spm=a2g0o.order_list.order_list_main.11.21ef1802JIEhLs  |
 | Penthouse socket | Torx Socket 10EPR | https://www.fcpeuro.com/products/epr-torx-plus-socket-set-1-4-drive-5-piece-cta-manufacturing-5064  |
 
+## Replace the Pyrofuse
+The Pyrofuse is located inside penthouse cover. It blows if the car’s airbags go off, so it’s likely you’ll need to replace it. Whilst it is possible to bypass it (using a DC circuit breaker and 2 Ohm resistor across the monitoring pins) this is not recommended as the Pyro fuse self-monitors load and can trip on its own (even though the car central computer isn’t running) so it’s best to use a proper pyro fuse and retain the original safety functionality that it provides. This is probably the most dangerous part of the process. Refer to the safety section and ensure you’re wearing PPE
+and take care not to short anything with your tools. I used a plastic case around the fuse so the screws didn’t drop or touch the side. Socket was either half-inch or 13mm. After removing the fuse, always check the voltage potentials before putting in a new Pyrofuse. Check ground to each
+of the Pyrofuse connections, and also between them. Voltage between them is usually 100-180 volts but starts sagging slowly as soon as you connect the multi meter. It’s normal although a bit unintuitive. (The battery gets split into 2 halves when the pyro blows).
+
+## Pre-charge capacitor
+The battery runs a “pre charge” circuit before closing the contactors. This is done to avoid sending full power out to the drive unit instantaneously. Effectively the “pre charge” procedure involves ramping up the voltage from 0 to 350v in a relatively short space of time (approx. 1s). The battery needs to see a response from a capacitor charging otherwise it detects an issue and faults. Therefore, it is necessary to install a capacitor to simulate a motor connected, in order to complete the pre-charge procedure and close the contactors. The capacitor is installed directly across the main High Voltage cables. It can be done inside the penthouse but it’s preferable to do it outside the battery (to leave the battery unmodified) and inside an electrical box so that if the capacitor blows it doesn’t make a mess.
 
 ## High voltage wiring
 Here is a simplified picture for the high voltage wiring on the Tesla battery. Depending on if your battery has the Power Conversion System (PCS), or not, the wiring varies. PCS is needed for contactor closing precharge circuit. Without it, pack wont turn on via CAN.
