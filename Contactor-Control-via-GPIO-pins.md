@@ -35,3 +35,8 @@ To use the PWM function, uncomment both of these lines in the `USER_SETTINGS.h` 
 `#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
 
 `#define PWM_CONTACTOR_CONTROL //Enable this line to use PWM logic for contactors, which lower power consumption and heat generation`
+
+## Benefits of PWM
+* Less load on the 12V supply
+* Better for offgrid solutions where every Watt counts
+* Less heat inside battery is good for summer
