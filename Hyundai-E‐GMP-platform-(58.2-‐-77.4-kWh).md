@@ -18,7 +18,7 @@ Shared between the following models -
 
 ### 72.6kWh battery
 * weight approx. 450kg
-* 180s2p, 24 modules of 6 groups
+* 180s2p, 30 modules of 6 groups
 * nominal voltage 180*3.66=659 V
 * max voltage 180*4.2=756 V
 
