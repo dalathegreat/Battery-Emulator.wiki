@@ -54,6 +54,7 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 | :--------: | :---------: |
 | Service disconnect switch E437586000 |  [Ebay](https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2332490.m570.l1313&_nkw=E437586000&_sacat=0)   |
 | High voltage cable 91662-K4500 |  x  |
+| Low voltage connector KET MG656922-5 (requires C025 and C060 pins) |  x  |
 
 
 ## Wiring info
