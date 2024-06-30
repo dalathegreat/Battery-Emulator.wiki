@@ -11,6 +11,7 @@ If the system is CAN based, you will first have to get some hardware capable of 
 - LilyGo board (can log data in testing mode)💲
 - Arduino with CAN shield 💲
 - Raspberry PI with CAN shield 💲💲
+- USB2CAN Korlan 💲💲 [Recommended, link:](https://www.8devices.com/products/usb2can_korlan)
 - Kvaser 💲💲💲 
 - Peak PCAN 💲💲💲
 - Softing 💲💲💲
