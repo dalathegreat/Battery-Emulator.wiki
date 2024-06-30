@@ -26,7 +26,7 @@ Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 Needs to be uncommented for the software to emulate the Solax protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
 
-`#define you BATTERY_TYPE_<your setup> ( on Dual Lilly , this will be in the bopard connected to the battery BMS )
+`#define you BATTERY_TYPE_<your setup>'( on Dual Lilly , this will be in the board connected to the battery BMS )
 
 After setting this up, flash the board(s)
 
