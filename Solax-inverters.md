@@ -23,15 +23,16 @@ Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
 `#define SOLAX_CAN        //Enable this line to emulate a "SolaX Triple Power LFP" over CAN bus`
 
-Needs to be uncommented for the software to emulate the Solax protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
+Needs to be uncommented for the software to emulate the Solax protocol over CAN. 
 
+Next step is then to select the battery that you intend to use,  make sure the following line is uncommented:
 
-`#define you BATTERY_TYPE_<your setup>'( on Dual Lilly , this will be in the board connected to the battery BMS )
+`#define you BATTERY_TYPE_<your type of battery>` ( on Dual Lilly , this will be in the board connected to the battery BMS )
 
 After setting this up, flash the board(s)
 
 
-If < BattVoltFault > does happen on the inverter, check SOLAX-CAN.cpp and edit 
+If < BattVoltFault > does happen on the inverter, check SOLAX-CAN.cpp on the board connected to the inverter and edit 
 
 SOLAX_1875.data.u8[2] = (uint8_t)6;  // Number of slave batteries ( change #6 to your needs ) 
 
