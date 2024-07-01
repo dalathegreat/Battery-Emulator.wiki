@@ -1,1 +1,21 @@
-Todo
+## Supported PDMs
+There are two different 2013+ LEAF charger (PDM) variants that work with the Battery-Emulator as a charger. One is 3.3kW, and the other is 6.6kW (both are only 1-phase chargers). There is a sticker on the PDM that signals how fast it can charge.
+
+The following LEAF PDMs are supported:
+-2011 to 2012 ZE0 ❌  Not supported!
+- 2013 to 2017 AZE0 ✅ 
+- 2018 to 2024 ZE1 ✅ 
+
+## Wiring diagram
+The PDM has a 36pin Yazaki connector that handles all low voltage signals.
+
+- Pin 9 - 12V
+- Pin 10 - Ground
+- Pin 11 - CAN L on Emulator
+- Pin 18 - 12V
+- Pin 27 - CAN H on Emulator
+- Pin 29 - Connect to white wire on the Type1 port (For type 2 connect to the green wire)
+- Pin 30 - Connect to green wire on the Type1 port (For type 2 connect to the white wire)
+
+### Charging 12V battery
+The PDM will output 12V when running. You can use this to charge a 12V lead acid battery. The 12V circuit can be loaded to 1.5kW max. Connect the positive and negative lead as shown in this picture:
