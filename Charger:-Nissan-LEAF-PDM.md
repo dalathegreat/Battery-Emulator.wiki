@@ -19,7 +19,19 @@ The PDM has a 36pin Yazaki connector that handles all low voltage signals.
 - Pin 29 - Connect to white wire on the Type1 port (For type 2 connect to the green wire)
 - Pin 30 - Connect to green wire on the Type1 port (For type 2 connect to the white wire)
 
+### Cooling the charger
+The charger will get hot when in use. It has coolant ports for liquid cooling. Running the charger dry will only work for a few minutes, after that it will shut off. So having coolant circulating thru it is essential. A good waterpump option is the Nissan LEAF waterpump.
+The inlet is marked in this picture:
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/27e0b874-b0b4-407f-afbe-1a5d5256428b)
+
+Nissan LEAF waterpump pinout:
+- Brown pin 1 - 12V
+- Yellow/black pin 2 - GND
+
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/c2ee8390-c5c2-4df7-8a78-b284fb8d82a2)
+Note, the LEAF waterpump takes a few seconds to start after supplying power to it.
+
 ### Charging 12V battery
-The PDM will output 12V when running. You can use this to charge a 12V lead acid battery. The 12V circuit can be loaded to 1.5kW max. Connect the positive and negative lead as shown in this picture:
+The PDM will output 12V when running. You can use this to charge a 12V lead acid battery (or supply power to a water pump for cooling!). The 12V circuit can be loaded to 1.5kW max. Connect the positive and negative lead as shown in this picture:
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/9b8cd328-341f-44a3-a35a-d6c1fcb35d5a)
