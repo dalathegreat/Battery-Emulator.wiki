@@ -9,6 +9,8 @@ The following LEAF PDMs are supported:
 ## Wiring diagram
 The PDM has a 36pin Yazaki connector that handles all low voltage signals.
 
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/4822552d-eee6-48ca-9aa0-55c8af72c3f9)
+
 - Pin 9 - 12V
 - Pin 10 - Ground
 - Pin 11 - CAN L on Emulator
@@ -19,3 +21,5 @@ The PDM has a 36pin Yazaki connector that handles all low voltage signals.
 
 ### Charging 12V battery
 The PDM will output 12V when running. You can use this to charge a 12V lead acid battery. The 12V circuit can be loaded to 1.5kW max. Connect the positive and negative lead as shown in this picture:
+
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/9b8cd328-341f-44a3-a35a-d6c1fcb35d5a)
