@@ -11,3 +11,15 @@ Here is a list of Kia / Hyundai stickers. The Number G is used for Kia Niro HEV
 
 - 37501 G5000 is Kia Niro HEV (2016) ✅
 - Feel free to add more!
+
+## Pictures
+2016 HEV battery:
+
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/aae915ca-7ed8-4174-9c26-f0c17183311e)
+
+## Wiring diagram
+The battery can be interfaced via the 32-pin BMS connector, mentioned in the wiring diagram as BF11
+
+Wires connected to a HEV battery:
+
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/f0c9874a-5381-4f3b-8884-9c3e80e6e835)
