@@ -2,7 +2,7 @@
 There are two different 2013+ LEAF charger (PDM) variants that work with the Battery-Emulator as a charger. One is 3.3kW, and the other is 6.6kW (both are only 1-phase chargers). There is a sticker on the PDM that signals how fast it can charge.
 
 The following LEAF PDMs are supported:
--2011 to 2012 ZE0 ❌  Not supported!
+- 2011 to 2012 ZE0 ❌  Not supported!
 - 2013 to 2017 AZE0 ✅ 
 - 2018 to 2024 ZE1 ✅ 
 
@@ -20,7 +20,8 @@ The PDM has a 36pin Yazaki connector that handles all low voltage signals.
 - Pin 30 - Connect to green wire on the Type1 port (For type 2 connect to the white wire)
 
 ### Cooling the charger
-The charger will get hot when in use. It has coolant ports for liquid cooling. Running the charger dry will only work for a few minutes, after that it will shut off. So having coolant circulating thru it is essential. A good waterpump option is the Nissan LEAF waterpump.
+The charger will get hot when in use. It has coolant ports for liquid cooling. Running the charger dry will only work for a few minutes, after that it will shut off. So having coolant circulating thru it is mandatory. A good waterpump option is the Nissan LEAF waterpump, or a generic electric circulation pump.
+
 The inlet is marked in this picture:
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/27e0b874-b0b4-407f-afbe-1a5d5256428b)
@@ -42,3 +43,8 @@ The PDM will output 12V when running. You can use this to charge a 12V lead acid
 Compiling the software for LEAF PDM support is done by enabling `NISSANLEAF_CHARGER` option in the `USER_SETTINGS.h` file. After uploading the software to the board, you will have a new view in the webserver. When charging is active you can monitor the power coming from the charger.
 
 ![301633922-e3ff4a69-e536-4ff8-b651-d64d06f9a372](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a5a0f92e-1b3f-431a-ab18-b994e3255aab)
+
+### Using the charger
+To charge via the PDM, connect an EVSE to the Type1/2 port. This will activate the PDM, and it will start powertransfer into the battery. You can monitor the process via the webserver.
+
+The EVSE can be powered via grid, or via an emergency generator. Keep in mind the PDM will only use one phase, 3.3kW(16A) or 6.6kW(32A) max. If you use an EVSE with max 8A, for example the LEAF portable wallcharger, it will only consume max 8A (1.8kW).
