@@ -1,4 +1,4 @@
-## Supported PDMs
+## Supported PDMs 🏅 
 There are two different 2013+ LEAF charger (PDM) variants that work with the Battery-Emulator as a charger. One is 3.3kW, and the other is 6.6kW (both are only 1-phase chargers). There is a sticker on the PDM that signals how fast it can charge.
 
 The following LEAF PDMs are supported:
@@ -6,7 +6,7 @@ The following LEAF PDMs are supported:
 - 2013 to 2017 AZE0 ✅ 
 - 2018 to 2024 ZE1 ✅ 
 
-## Wiring diagram
+## Low voltage wiring diagram 🗺️ 
 The PDM has a 36pin Yazaki connector that handles all low voltage signals.
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/4822552d-eee6-48ca-9aa0-55c8af72c3f9)
@@ -19,7 +19,12 @@ The PDM has a 36pin Yazaki connector that handles all low voltage signals.
 - Pin 29 - Connect to white wire on the Type1 port (For type 2 connect to the green wire)
 - Pin 30 - Connect to green wire on the Type1 port (For type 2 connect to the white wire)
 
-### Cooling the charger
+## High voltage wiring diagram ⚡ 
+The PDM has two high voltage connectors, battery and A/C compressor. Both can be used to connect to the battery. If you use the A/C compressor connector, the wires are quite thin so they are not recommended for 6.6kW charging, max 3.3kW
+
+The PDM also has the AC input Type1/Type2 connector that needs to be connected to the charging port. You have to use the actual charging port, so the CP/PP logic is interpreted by the PDM. You cannot wire in AC directly to the connector.
+
+### Cooling the charger 🥵 
 The charger will get hot when in use. It has coolant ports for liquid cooling. Running the charger dry will only work for a few minutes, after that it will shut off. So having coolant circulating thru it is mandatory. A good waterpump option is the Nissan LEAF waterpump, or a generic electric circulation pump.
 
 The inlet is marked in this picture:
@@ -34,17 +39,17 @@ Nissan LEAF waterpump pinout:
 
 ℹ️ The LEAF waterpump takes 8 seconds to start after supplying power to it.
 
-### Charging 12V battery
+### Charging 12V battery 🔋 
 The PDM will output 12V when running. You can use this to charge a 12V lead acid battery (or supply power to a water pump for cooling!). The 12V circuit can be loaded to 1.5kW max. Connect the positive and negative lead as shown in this picture:
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/9b8cd328-341f-44a3-a35a-d6c1fcb35d5a)
 
-### Software setup
+### Software setup 💻 
 Compiling the software for LEAF PDM support is done by enabling `NISSANLEAF_CHARGER` option in the `USER_SETTINGS.h` file. After uploading the software to the board, you will have a new view in the webserver. When charging is active you can monitor the power coming from the charger.
 
 ![301633922-e3ff4a69-e536-4ff8-b651-d64d06f9a372](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a5a0f92e-1b3f-431a-ab18-b994e3255aab)
 
-### Using the charger
+### Using the charger 💪 
 To charge via the PDM, connect an EVSE to the Type1/2 port. This will activate the PDM, and it will start powertransfer into the battery. You can monitor the process via the webserver.
 
 The EVSE can be powered via grid, or via an emergency generator. Keep in mind the PDM will only use one phase, 3.3kW(16A) or 6.6kW(32A) max. If you use an EVSE with max 8A, for example the LEAF portable wallcharger, it will only consume max 8A (1.8kW).
