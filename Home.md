@@ -46,8 +46,9 @@ The following EV batteries have support:
 * [Nissan e-NV200 40kWH](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
 * [Tesla Model 3 & Y (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery) ✅
 * [Tesla Model S & X (2020+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery) ✅
-* [Kia e-Niro 64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
-* [Hyundai Kona 64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
+* [Kia e-Niro 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
+* [Hyundai Kona 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) ✅
+* [Kia Niro Hybrid 2kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro-Hybrid-battery) ✅
 * [Renault Kangoo 22kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Kangoo-battery) ⚠️ (Testing ongoing)
 * [Volvo XC40 / Polestar 2 78kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Volvo-XC40-Polestar2-Battery) ✅
 * [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-i3-battery) ✅
