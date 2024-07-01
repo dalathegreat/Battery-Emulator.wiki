@@ -3,7 +3,7 @@ This page contains info on how to re-use the Kia Niro Hybrid batteries (Also app
 
 ## Specifications
 There are two variants of the hybrid battery, HEV and PHEV. Currently only HEV batteries have been tested, but PHEV should also work great!
-* 2kWh, HEV, 59s, 170-250VDC operating, (Approx size Xcm w x Ycm l x Zcm) ~xxkg
+* 2kWh, HEV, 56s, 168-235VDC operating, (Approx size Xcm w x Ycm l x Zcm) ~xxkg
 * 9kWh, PHEV, ??s, XXXv nominal, (Approx size Xcm w x Ycm l x Zcm) ~xxkg
 
 ## Part numbers for batteries
