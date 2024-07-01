@@ -7,10 +7,13 @@ There are two variants of the hybrid battery, HEV and PHEV. Currently only HEV b
 * 9kWh, PHEV, ??s, XXXv nominal, (Approx size Xcm w x Ycm l x Zcm) ~xxkg
 
 ## Part numbers for batteries
-Here is a list of Kia / Hyundai stickers. The Number G is used for Kia Niro HEV
+Here is a list of Kia / Hyundai stickers. The Number G is used for Kia Niro HEV. Checkboxes are added to batteries confirmed working by users.
 
-- 37501 G5000 is Kia Niro HEV (2016) ✅
-- Feel free to add more!
+- 37501 G5000 is Kia Niro HEV 2kWh ✅
+- 37501 G2000 is Kia Niro PHEV 9kWh
+- 37503 A8BS0 is Kia Optima ?kWh
+- X X is Hyundai Kona HEV 2kWh
+- Feel free to add to this list!
 
 ## Pictures
 2016 HEV battery:
