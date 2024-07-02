@@ -26,6 +26,20 @@ After connecting your laptop/phone to this network, you can open a webbrowser an
 The front page will contain some quick information about the system. What software version the system has, Inverter protocol, Battery type, Livedata from the battery transmitted to the Inverter, along with some buttons to go to other pages. The page will be green incase all is well, go yellow incase there is an active warning, and go red incase an error is active and blocking operation. Incase there is a warning/error active, you can click the `Events` button to go to this view.
 
 ## Events
+This page contains information about events that have occured while the system has been running. All events are timestamped, and have an occurance counter so you know if many events of the same type has triggered. 
+
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/b9da57aa-77b3-4a9e-a543-074d8d3e7a08)
+
+Each event also has a description field with more info. The events are grouped into three categories:
+
+### Info ℹ️ 
+Info events contain useful information like when battery has been charged full, completely discharged, reset reason etc. Having info events present does not warranty any user action
+
+### Warning 🟡 
+Warning events contain info that users might want to act upon. The system will try to mitigate certain warnings, like incase the battery is reaching too high voltage, the system will raise a warning event and prevent further charging (only discharging will be possible). Warning events should be analyzed when spotted. The front page of the webserver, plus the LED on the board will also turn yellow when a warning event is active.
+
+### Error 🔴 
+Critical error events contain info about why the system has stopped operation. Incase it is no longer safe to continue using the battery, an error event will be generated and charging/discharging is set to 0W allowed. Check the Error event description for information on how to proceed or what to check. The front page of the webserver, plus the LED on the board will also turn red when an error event is active.
 
 ## Settings
 
