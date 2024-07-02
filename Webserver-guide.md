@@ -20,7 +20,7 @@ Once the IP of the board has been determined, open a webbrowser on a device that
 ### B: Connect to the Access Point
 By default, there is an access point broadcasted by the board, called "Battery Emulator". The default password is "123456789". This can be changed in the `USER_SETTINGS.cpp` file incase you want to improve cyber-security.
 
-After connecting your laptop/phone to this network, you can open a webbrowser and access the interface. To login , browse to the page (192.168.4.1)[192.168.4.1] , this will open the Webserver user interface 
+After connecting your laptop/phone to this network, you can open a webbrowser and access the interface. To login , browse to the page [192.168.4.1](192.168.4.1) , this will open the Webserver user interface 
 
 ## Using the Webserver
 The front page will contain some quick information about the system. What software version the system has, Inverter protocol, Battery type, Livedata from the battery transmitted to the Inverter, along with some buttons to go to other pages. The page will be green incase all is well, go yellow incase there is an active warning, and go red incase an error is active and blocking operation. Incase there is a warning/error active, you can click the `Events` button to go to this view.
@@ -76,3 +76,5 @@ Via this page you can update the software. [See the page OTA Update for more inf
 
 ## Reboot Emulator
 This button will restart the emulator. Can be useful to get out of a latched error message blocking operation (critical cell condition, etc.). Pressing the button will prompt you, "Are you sure you want to reboot?"
+
+ℹ️ Rebooting the Emulator might open contactors! If you have configured the hardware to control contactors via GPIO (see [Automatic Contactor Control](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins)), they will open during a reboot!
