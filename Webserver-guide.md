@@ -56,7 +56,7 @@ Deviations can also grow under heavy load. If you pull tens of kW out of the bat
 The system will automatically go into a warning state incase a cellvoltage goes too high or too low. If this happens, an Event will be raised (see the event page), and further charging/discharging will be halted. 
 
 ## Perform OTA Update
-Via this page you can update the software. See the page OTA Update for more info how.
+Via this page you can update the software. [See the page OTA Update for more info how](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update)
 
 ## Reboot Emulator
 This button will restart the emulator. Can be useful to get out of a latched error message blocking operation (critical cell condition, etc.). Pressing the button will prompt you, are you sure you want to reboot?
