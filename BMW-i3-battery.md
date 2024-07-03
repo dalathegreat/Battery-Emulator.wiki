@@ -29,7 +29,7 @@ Connect the wiring as follow:
 * Pin 9 15WUP-Signal (Green/GreenRed) - Connect to to 12V, 5A fuse optional. Control this pin with a Pololu Power Switch (or similar) controlled by PIN 25 in the LilyGo.
 * Pin 7 (Red) - Connect to to 12V, 5A fuse optional
 * Pin 2 Ground (BrownBlack) - Connect to Ground
-* Pin 4 CAN-H (WhiteYellow) - Connect to LilyGo CAN-H
+* Pin 4 CAN-H (WhiteYellow) - Connect to LilyGo CAN-H - twist with CAN-L cable and put a 120Ω resistor across to CAN-L. 
 * PIN 10 CAN-L (WhiteBlue) - Connect to LilyGo CAN-L
 * Pin 6 I_LOCK (BlueRed) (connect to Pin 12 with a 33Ω resistor in between)
 * Pin 12 I_LOCK (BlueRed) (connect to Pin 6 with a 33Ω resistor in between)
