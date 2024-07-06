@@ -91,10 +91,13 @@ With the penthouse lid open, there are jumpers for the two HV-connectors. In thi
 ![Tesla_hvils_and_pyro_fuse](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/7b081c40-206d-447f-8319-0d39088357b5)
 
 ## HVIL Troubleshooting
-There seems to be many hardware and firmware revisions of the Tesla Model 3/Y battery. Not all batteries will allow for contactor closing easily. Incase you run into a battery that cannot close contactors, you might have to tweak some resistor values between pin 1 and 3 (try 60 and 120 ohms first).
+There seems to be many hardware and firmware revisions of the Tesla Model 3/Y battery. Not all batteries will allow for contactor closing easily. Incase you run into a battery that cannot close contactors, you might have to tweak some resistor values between pin 1 and 3 (try 60 and 120 ohms first). 
+
+It is recommended to turn on `DEBUG_VIA_USB` in the `USER_SETTINGS.h` file to get more info why HVIL is not allowing to close. Below are some messages you can encounter, along with troubleshooting tips:
 
 | Symptom | Fix   |
 | :-----: | :---: |
+| "Solar inverter does not allow for contactor closing. Check communication connection to the inverter OR disable the inverter protocol to proceed with contactor closing" | Some inverter protocols (Solax) require approval from inverter before contactors can close. You can remove the inveter protocol while testing if the battery works. |
 | "Check high voltage connectors and interlock circuit! Closing contactor not allowed!" | Verify that all HVIL jumpers are satisfied. Verify that 60 / 120 Ohm resistor is seated |
 | All HVIL connectors are ok, but battery stuck in Pyro test ("Please wait for Pyro Connection check to finish, HV cables successfully seated!") | Pyro fuse control pins not ok. Should have 1.8-2 Ohm when the fuse is OK |
 | HVIL connectors are OK but battery still does not pass “Check high voltage connectors and interlock circuit!” | Penthouse lid open? Pyro fuse defect. Replace pyro fuse |
