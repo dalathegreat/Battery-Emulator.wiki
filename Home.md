@@ -1,6 +1,8 @@
 Welcome to the Battery-Emulator wiki!
 
 ## Where do I get the hardware needed?
+The Battery-Emulator software can be run on either of the following devices:
+
 |  Product |  Product Link |
 | :--------: | :---------: |
 | LilyGo T-CAN485 |  [AliExpress](https://www.aliexpress.com/item/1005003624034092.html)   |
