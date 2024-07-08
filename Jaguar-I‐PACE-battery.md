@@ -24,7 +24,8 @@ Some reverse engineering topics
 
 #### BECM
 - BECM CAN ID is 0x7e4, returns data on 0x7ec.
-- Appears to be in UDS format; @obbardc has compiled a [Spreadsheet containing UDS PIDs and UDS Error codes](https://docs.google.com/spreadsheets/d/1z68Okw8T8qvCoFy3QOkY0JGlpziNfyOmgKuFfwBVRm4/edit?usp=sharing)
+- Appears to be in UDS format.
+- [Spreadsheet containing UDS PIDs and UDS Error codes](https://docs.google.com/spreadsheets/d/1z68Okw8T8qvCoFy3QOkY0JGlpziNfyOmgKuFfwBVRm4/edit?usp=sharing)
 
 ### Specifications
 
