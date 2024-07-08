@@ -9,8 +9,23 @@ Some reverse engineering topics
 
 
 #### TODO
-We need to understand how the contactors are engaged. We currently think there is some CAN message which engages the contactors.
+- Engage contactors. We currently think there is some CAN message which engages the contactors. The Kia/Hyundai64 pack drivers originally used diagnostic commands that can be used to close contactors. I should find the commit where this was used!
+- Make sure all interlock pins are closed (including 2x HV sockets on top of the pack).
+- Simulate coolant sensors on top of pack?
+- ENS Crash signal (10hz 50% duty cycle)
+- Higher voltage/current for PSU to allow contactors to close. Closing contactors can have peaks up to 20-30A. Lead acid should work.
+- Poll for all cellvoltages. Not sure if there is a UDS register for this.
 
+#### Suggestions
+- Try a capacitor on the HV lines, to emulate that the vehicle is still present. So some capacitance between HV+ and HV-, in the range of 650-1000uF is typical. Tesla S/3/X/Y worked with 650-1000µF , BMW i3 worked with 470µF and 960µF. The Jag probably will work with similar sizes.
+
+#### CAN logs
+- @obbardc will upload these.
+
+#### BECM
+- BECM CAN ID is 0x7e4, returns data on 0x7ec.
+- Appears to be in UDS format; PIDs and Error codes are known (spreadsheet).
+- 
 
 ### Specifications
 
