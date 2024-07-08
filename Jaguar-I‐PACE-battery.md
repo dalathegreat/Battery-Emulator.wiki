@@ -20,7 +20,7 @@ Some reverse engineering topics
 - Try a capacitor on the HV lines, to emulate that the vehicle is still present. So some capacitance between HV+ and HV-, in the range of 650-1000uF is typical. Tesla S/3/X/Y worked with 650-1000µF , BMW i3 worked with 470µF and 960µF. The Jag probably will work with similar sizes.
 
 #### CAN logs
-- @obbardc will upload these.
+- [here](https://drive.google.com/drive/folders/17RtvvRqCqwPwhIgQzoykOObO1e_TCcdt?usp=drive_link)
 
 #### BECM
 - BECM CAN ID is 0x7e4, returns data on 0x7ec.
