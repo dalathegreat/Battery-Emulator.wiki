@@ -7,7 +7,7 @@ https://www.youtube.com/watch?v=C0RxlvLHm3Y
  - https://openinverter.org/forum/viewtopic.php?t=5124 - Connecting to standalone BECM including pinouts, UDS PIDs, UDS error codes etc. (by @obbardc)
  - https://openinverter.org/forum/viewtopic.php?t=4532 - BMS
 
- - [Car PIDs](https://docs.google.com/spreadsheets/d/1wNMtpPqMAejNeOZGsPCcgau8HODROzceFcUSfk2lVz8/edit?gid=445693275#gid=445693275)
+ - [Car PIDs spreadsheet (incl. BECM)](https://docs.google.com/spreadsheets/d/1wNMtpPqMAejNeOZGsPCcgau8HODROzceFcUSfk2lVz8/edit?gid=445693275#gid=445693275)
 
 
 #### TODO
