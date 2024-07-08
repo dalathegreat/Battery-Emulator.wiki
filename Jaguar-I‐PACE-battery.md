@@ -24,8 +24,7 @@ Some reverse engineering topics
 
 #### BECM
 - BECM CAN ID is 0x7e4, returns data on 0x7ec.
-- Appears to be in UDS format; PIDs and Error codes are known (spreadsheet).
-- 
+- Appears to be in UDS format; @obbardc has compiled a [Spreadsheet containing UDS PIDs and UDS Error codes](https://docs.google.com/spreadsheets/d/1z68Okw8T8qvCoFy3QOkY0JGlpziNfyOmgKuFfwBVRm4/edit?usp=sharing)
 
 ### Specifications
 
@@ -33,4 +32,7 @@ Some reverse engineering topics
 
 ### Wiring diagram (low voltage)
 
+- For now see [connector pinout spreadsheet](https://docs.google.com/spreadsheets/d/17EmBsm7eqVYdQGEEauHqlMVK45hghRZNUVGEhLQdNIg/edit?usp=sharing)
+
 ### High voltage wiring
+- 3x HV connectors with interlocks.
