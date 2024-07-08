@@ -21,8 +21,10 @@ The Sofar inverter works via CAN. The LilyGo board can have both a CAN battery a
 
 `#define PYLON_CAN		 //Enable this line to emulate a "Pylontech battery" over CAN bus`
 
-Needs to be uncommented for the software to emulate the Pylon protocol over CAN. Note also that Sofar inverters need to have some special flags set in the PYLON-CAN.cpp file. Uncomment both #define SEND_1 and #define INVERT_VOLTAGE
-![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/aa0c4b7c-192c-43ac-b4a0-575d31fa11c2)
+Needs to be uncommented for the software to emulate the Pylon protocol over CAN. Note also that Sofar inverters need to have some special flags set in the PYLON-CAN.cpp file. Uncomment both #define SEND_1 and #define INVERT_LOW_HIGH_BYTES and #define SET_30K_OFFSET
+
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/d62e2b82-de76-44dc-805d-167e61d4f6ae)
+
 
 Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
