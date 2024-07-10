@@ -10,6 +10,7 @@ This can be solved in two ways:
 ## Compatible FoxESS inverters
 * FoxESS H1
 * FoxESS H3
+* FoxESS AC1
 
 ## Communication wiring
 The FoxESS inverter works via CAN
