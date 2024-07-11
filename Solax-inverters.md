@@ -3,7 +3,7 @@
 * Solax X1 (all revisions)
 
 # ⚠️ Word of caution, CAN overvoltage ⚠️
-Solax inverters can burn up CAN chips if there are differences in protective earth. Use the CAN shield pin on LilyGo, and connect it to PE, Also make sure the inverter and battery have a solid connection to protective earth (PE). Failure to do this will lead to the VP231 CAN transceiver chip burning up! 🔥 
+Solax inverters can burn up CAN chips if there are differences in protective earth. Make sure the inverter and battery have a solid connection to protective earth (PE) on their casings. Also recommended to ground the communication shield wire in one end. Failure to do this will lead to the VP231 CAN transceiver chip burning up! 🔥 See [this diagram for more info how to connect PE](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting)
 
 # Word of caution, isolated CAN
 ⚠️ This inverter does not handle a CAN connected EV battery on the same channel.
