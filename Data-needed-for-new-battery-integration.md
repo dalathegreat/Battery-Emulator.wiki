@@ -17,6 +17,17 @@ Unless the communication protocol is already reverse engineered and available, t
 
 This data is typically matched to noted values "offline", such as reading the SOC in the instrument cluster to match it with the CAN data.
 
+## Hardware for logging
+You will first have to get some hardware capable of reading the communication. Here are some examples, listed from least expensive to more expensive. Do note that more expensive tools will be easier to use, since the software provided with the tools are very user friendly. Also more expensive tools will have better timing and accuracy on timestamps.
+
+    LilyGo board (can log data in testing mode!)💲
+    Arduino with CAN shield 💲
+    Raspberry PI with CAN shield 💲💲
+    USB2CAN Korlan 💲💲 [Recommended, link:](https://www.8devices.com/products/usb2can_korlan)
+    Kvaser 💲💲💲
+    Peak PCAN 💲💲💲
+    Softing 💲💲💲
+
 # Reading standalone battery
 Take pictures of HV and LV connectors on the battery. Figure out the pinout with manuals found online, or behind paywalls. Add this info to wiki page for the new battery. If the wiki page for your battery does not exist yet, create a new page.
 
@@ -24,7 +35,7 @@ Start battery by applying 12V to it, and CAN H-L pins to a CAN reader / LilyGo. 
 
 Get a CAN log of the battery in standalone operation. An example from start to finish can be seen here: https://github.com/dalathegreat/Nissan-Leaf-Battery-to-OBD2
 
-# Taking CAN logs with the Battery-Emulator
+# Taking CAN logs with the Battery-Emulator (LilyGo hardware)
 
 The CAN-logging is available when using the `TEST_FAKE_BATTERY` mode. This enables easy CAN logging without expensive CAN reading hardware. When you are using this test mode, all the received CAN messages will get timestamp, ID, DLC, and data fields printed out via the Arduino IDE Serial. This can then be exported to a .txt file for later analysis. Example format:
 
