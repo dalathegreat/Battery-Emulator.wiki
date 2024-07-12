@@ -15,6 +15,8 @@ The MCP2515 modules widely available have a 5V only CAN transceiver (TJA1050).
 The Lilygo has a 3.3V CAN transceiver (SN65HVD231) but also has a level shifter circuit already provisioned on board to use 5V transceivers.
 So, it is viable to simply swap the can transceiver IC between the Lilygo board and the MCP2515 module to avoid having an intermediary level shifter board and having to pick up 5V from a component pad in the Lilygo of from an external supply. This requires basic SMD reworking skills.
 
+:information_source: If you want to avoid soldering and just use the MCP2515 module, supply the VCC pin with 5V from the USB cable. This makes it so the following steps are unnecessary! :information_source: 
+
 Detailed steps of the chip swap between LilyGo and MCP2515 module:
 1.  Move resistor from RF to RD, since its a Zero Ohm resistor you can just remove the RF resistor and put a blob of solder or wire in RD. This will power the chip in the lilygo with 5V. Do not power up the board before swapping the chip for the 5V one.
 2.  With a hot air soldering gun remove the chip from the lilygo and swap it with the one from the MCP2515 module.
