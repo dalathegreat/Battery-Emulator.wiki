@@ -11,6 +11,7 @@ Double battery support is only available for highly stable battery types:
 - [Tesla S/3/X/Y](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery)
 - [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery)
 - [BMW i3](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-i3-battery)
+
 If your batteries are not on this list, get in touch with a developer.
 
 #### CAN communication
