@@ -29,4 +29,21 @@ If you are using Stark CMR:
 
 Note, Stark support coming soon!
 
-#### High voltage connection diagram
+### High voltage connection diagram
+:warning: Dealing with one EV battery pack can be dangerous. Using two batteries increases the risks associated with lithium batteries with 100%. Accidentally connecting together the DC side of two batteries at varying SOC% will cause massive amounts of current to be dumped between the packs. Always use fuses to limit the risk and avoid melting wires.
+
+There are two types of EV battery packs, those with CAN activated contactors, and those with externally powered contactors. The safest version to use is CAN controlled contactors (Tesla/Kia/Hyundai etc.). The one that require more caution is externally controlled (Nissan/Zoe etc.)
+
+#### CAN controller contactors
+Connect the high voltage lines like in this diagram. Remember to place fuses both between the Inverter and packs, and the interconnect between the packs.
+
+![image](https://github.com/user-attachments/assets/0b815552-1d03-4fe4-8cf6-9df94fd42047)
+
+The system will automatically close the contactors on the Battery 2, if it falls within 3.0V of the Battery 1.
+
+#### Externally controlled contactors
+This gets a bit trickier. The Battery-Emulator has automatic control over battery 1, but there is no way to automate the closing of contactors on battery 2. You could wire up both batteries to turn on at the same time, but this requires them to be equalized once manually before wiring them up. The risk with this is that if the system is powered off for a long time, the batteries might drift apart from each other in SOC% and voltage level. Then when the system is powered on again, one battery will dump massive amounts of current into the other one, blowing fuses.
+
+So for now there are two options.
+- Manually engaging the secondary battery contactors when voltage matches on both sides. (Requires large effort to start) 
+- Locking together both batteries via automated contactor control via GPIO (Riskier)
