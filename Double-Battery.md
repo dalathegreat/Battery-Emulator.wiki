@@ -19,6 +19,8 @@ If you are using LilyGo:
 * The first battery connects to CAN on the LilyGo. 
 * The second battery connects to an add-on MCP2515 chip connected via GPIO. [See this page for more info on how to set up Dual CAN.](https://github.com/dalathegreat/Battery-Emulator/wiki/Dual-Can-(MCP2515-add%E2%80%90on))
 
+![image](https://github.com/user-attachments/assets/bed487ed-a083-4195-bc95-37245bb97132)
+
 If you are using Stark CMR:
 * The first battery connects to CAN1
 * The second battery connects to CAN2
