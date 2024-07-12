@@ -4,7 +4,7 @@ Double Battery means running two battery packs at the same time. This doubles th
 ### How does it work?
 The batteries get connected in parallel. This means the voltage stays the same, but the capacity doubles.
 
-:info: The batteries need to be of the same model, and preferably as close as possible in state of health. Do not connect battery packs with too much variation in condition.
+:information_source:  The batteries need to be of the same model, and preferably as close as possible in state of health. Do not connect battery packs with too much variation in condition.
 
 :warning: Do not connect packs in series. There are no safeties implemented for operation in series connection.
 
