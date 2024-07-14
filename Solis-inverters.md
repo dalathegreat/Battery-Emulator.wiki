@@ -24,8 +24,12 @@ After setting this up, flash the board!
 
 ## Installation examples
 S6-EH1P10K-H-US-APST
+
 I am a mess at keeping documentation but I believe these are the relevant options I selected to have this US Spec inverter work.
+
 #define CAN_PYLON // Use PYLON as the battery type
+
 #define SET_30K_OFFSET // Inside of PYLON-CAN.cpp file
+
 Select Pylon_HV as the battery type inside the inverter (it will let you connect locally over bluetooth within the phone app for making this setting change or through the web interface/app)
 
