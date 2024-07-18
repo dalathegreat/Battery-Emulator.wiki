@@ -47,3 +47,5 @@ When accessing the internals of the battery, wear the appropriate safety gloves 
 https://github.com/juancruz1953/Images/blob/main/Atto3ContactorBlockRewire.pdf
 
 ## Parts list
+HV cable OEM numbers: 1364774600 & SC2EM215300A
+![](https://github.com/juancruz1953/Images/blob/main/HVcableAtto3.jpg)
