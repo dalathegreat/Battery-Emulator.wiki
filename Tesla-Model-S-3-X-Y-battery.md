@@ -149,5 +149,5 @@ Connections info: https://electrek.co/2017/08/24/tesla-model-3-exclusive-battery
 
 ## Example integration
 Check out this excellent summary from user "k" on the Discord server 🙌 
-[Tesla_battery_for_solar_storage_-_tips_and_resources .pdf](https://github.com/user-attachments/files/15876138/Tesla_battery_for_solar_storage_-_tips_and_resources.pdf)
+[Tesla battery for solar storage - tips and resources.pdf](https://github.com/user-attachments/files/16316246/Tesla.battery.for.solar.storage.-.tips.and.resources.pdf)
 
