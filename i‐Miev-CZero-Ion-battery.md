@@ -22,3 +22,9 @@ Handle precharge/contactors manually (no software support implemented yet). Thes
 * C22-7 Precharge
 * C22-3 Positive contactor
 * C22-6 Negative contactor
+
+## Example installation
+From left, Solax X3 hybrid 15d inverter, in the middle LilyGo with dual can solution, on the right on the floor i-miev battery and the grey box contains 12V 4Ah battery relays to drive contactors and mitsubishi BMU (Battery is pre 2016, so external BMU mandatory).
+
+![image](https://github.com/user-attachments/assets/eb2b710d-e4c2-4e38-a59f-4c837c621289)
+
