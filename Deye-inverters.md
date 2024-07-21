@@ -1,6 +1,7 @@
 ## Compatible Deye inverters
 * Deye SUN 5-20K-SG01HP3-EU-AM2 ✅ 
 * Deye SUN 29.9-50K SG01HP3-EU-BM3 ✅
+* Deye SUN -8/10/12/15K-SG01HP2-US-AM2 ✅️* 
 
 ## Communication wiring
 The Deye inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time that have termination resistors in all ends, the terminating resistor needs to be removed from the board. Please measure CAN termination if you have issues. This is explained in [CAN-troubleshooting](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting)
