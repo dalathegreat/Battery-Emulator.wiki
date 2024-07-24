@@ -13,6 +13,15 @@ Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
 `//#define PYLON_CAN        //Enable this line to emulate a "Pylontech battery" over CAN bus`
 
-Needs to be uncommented for the software to emulate the correct protocol. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
+Needs to be uncommented for the software to emulate the correct protocol. Additionally, we need to set some extra flags for the Pylon protocol, in the file `/Battery-Emulator/Software/src/inverter/PYLON-CAN.cpp`
+
+The following options need to be set:
+- SEND_1
+- INVERT_LOW_HIGH_BYTES
+- SET_30K_OFFSET
+
+![image](https://github.com/user-attachments/assets/7cbb0862-8810-4659-b2d1-030cd9a385ac)
+
+Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
 `#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
