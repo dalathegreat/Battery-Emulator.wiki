@@ -38,6 +38,8 @@ So to close relay/contractors you need to provide 12v to relay+ and 12v to relay
 The relay connector is located mid-front of the PRA (inside battery pack - be careful !!)
 I peeled back the line cover and snipped the two wires to provide 12v to both! (better way would be the pins on lilygo to control some extra relays so the lilygo can actually open/close contractors via relay, wired into the PRA).
 Pictures to show location below
+
+
 ![PRA1](https://github.com/user-attachments/assets/b65703f2-a1cc-462e-9123-054befd0788f)
 ![PRA2](https://github.com/user-attachments/assets/9238fd5e-8062-4a64-8d0a-9c2286d510ec)
 ![Connector1](https://github.com/user-attachments/assets/02d754a4-9b24-41f9-8c0b-0dcf9410ec69)
