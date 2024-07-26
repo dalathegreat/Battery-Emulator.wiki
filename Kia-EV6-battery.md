@@ -25,3 +25,20 @@ Batterie BMU/CMU Info
 Images etc.
 
 Similar thread: https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)
+
+***** This is a TEMPORARERY solution until we find the right commands to do so via Lilygo! ******
+Please notify JOSEE68 if you find any errors/improvements
+
+The below "hack" will make the PRA to close the contractors. 
+I have yet to see the SOC change, but it now shows Amp/Volt + battery charge/discharge status
+Basically this is bypassing the BMS as the one for closing relays in the PRA (which close contactors). 
+This "hack" just closes the contractors, thou it will also enable you to do so from lilygo if you have the relays for it (as it requires 12v!)
+I found a polish website where they point to the relay connector - via their support I established that you need to supply 12v to the relay.
+So to close relay/contractors you need to provide 12v to relay+ and 12v to relay-
+The relay connector is located mid-front of the PRA (inside battery pack - be careful !!)
+I peeled back the line cover and snipped the two wires to provide 12v to both! (better way would be the pins on lilygo to control some extra relays so the lilygo can actually open/close contractors via relay, wired into the PRA).
+Pictures to show location below
+![PRA1](https://github.com/user-attachments/assets/b65703f2-a1cc-462e-9123-054befd0788f)
+![PRA2](https://github.com/user-attachments/assets/9238fd5e-8062-4a64-8d0a-9c2286d510ec)
+![Connector1](https://github.com/user-attachments/assets/02d754a4-9b24-41f9-8c0b-0dcf9410ec69)
+![Connector2](https://github.com/user-attachments/assets/4a566259-4065-49ec-90ca-8cf9378e03af)
