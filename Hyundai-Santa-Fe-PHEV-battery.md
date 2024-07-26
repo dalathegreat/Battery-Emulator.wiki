@@ -1,6 +1,10 @@
 # Hyundai Santa Fe PHEV battery
 Information on re-using the 13.8 kWh lithium-ion polymer battery out of a 2018-Present Hyundai Santa Fe **PHEV** vehicle
 
+The battery is split up into two small packs, and joined together with a contactor box. Be sure to get all the parts needed!
+
+![image](https://github.com/user-attachments/assets/81204605-438e-4586-93a0-24e396f00437)
+
 # Communication wiring
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/ae128163-d557-4e62-95fc-3feee75cd099)
 
@@ -20,6 +24,7 @@ Connect the following:
 In the USER_SETTINGS.h file, enable the line that contains `#define SANTA_FE_PHEV_BATTERY`. Enabling is done by removing the two `//` before the line. Then select the inverter protocol you want to use and upload to the board!
 
 # Credits
-Credits go to maciek16c for these findings!
+Credits go to maciek16c for the CAN findings!
+Massive thanks to GoSmart on the Discord for testing this!
 https://github.com/maciek16c/hyundai-santa-fe-phev-battery
 https://openinverter.org/forum/viewtopic.php?p=62256
