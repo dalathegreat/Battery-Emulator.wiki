@@ -27,7 +27,7 @@ Images etc.
 Similar thread: https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)
 
 ***** This is a TEMPORARERY solution until we find the right commands to do so via Lilygo! ******
-Please notify JOSEE68 if you find any errors/improvements
+Please notify JorgenSeemann if you find any errors/improvements
 
 The below "hack" will make the PRA to close the contractors. 
 I have yet to see the SOC change, but it now shows Amp/Volt + battery charge/discharge status
