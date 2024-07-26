@@ -25,3 +25,8 @@ The following options need to be set:
 Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
 `#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
+
+![Skarmbild_2024-07-10_211612](https://github.com/user-attachments/assets/52a67f68-7b96-431f-933b-4065ee3eff7a)
+
+
+[PD10008_ESS-Power-Case-Installation-Manual_A02b.pdf](https://github.com/user-attachments/files/16394301/PD10008_ESS-Power-Case-Installation-Manual_A02b.pdf)
