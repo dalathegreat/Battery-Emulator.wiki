@@ -1,9 +1,9 @@
 # Hyundai Santa Fe PHEV battery
 Information on re-using the 13.8 kWh lithium-ion polymer battery out of a 2018-Present Hyundai Santa Fe **PHEV** vehicle
 
-The battery is split up into two small packs, and joined together with a contactor box. Be sure to get all the parts needed!
+ℹ️ The pack is separated in two packs, be sure to get both pieces!
 
-![image](https://github.com/user-attachments/assets/81204605-438e-4586-93a0-24e396f00437)
+![bild](https://github.com/user-attachments/assets/cf0fe2a8-f87c-45ff-8ee5-0b8cc4293b67)
 
 # Communication wiring
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/ae128163-d557-4e62-95fc-3feee75cd099)
@@ -18,6 +18,8 @@ Connect the following:
 - Pin 3 & 14 - Short together by installing the Service Plug
 - Pin 33 & 32 - To GND for 12V supply
 - Pin 12 - To 12V Supply (this is the wakeup signal) 
+
+![bild](https://github.com/user-attachments/assets/5eef57fc-0951-4a0a-8ff0-24c0061a00cb)
 
 
 # Compiling the software for this battery
