@@ -17,6 +17,9 @@ Double battery support is only available for highly stable battery types:
 If your batteries are not on this list, get in touch with a developer.
 
 #### CAN communication
+
+:information_source: If your inverter does not support seeing automotive CAN messages and need a separate channel, double-battery support is not available for your inverter. Inverter should be connected to same CAN channel as Battery 1
+
 If you are using LilyGo:
 * The first battery connects to CAN on the LilyGo. 
 * The second battery connects to an add-on MCP2515 chip connected via GPIO. [See this page for more info on how to set up Dual CAN.](https://github.com/dalathegreat/Battery-Emulator/wiki/Dual-Can-(MCP2515-add%E2%80%90on))
