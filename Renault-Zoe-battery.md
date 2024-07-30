@@ -11,3 +11,9 @@ There are 3x batteries available for the Zoe:
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/2adec7c4-ba11-47b0-94ea-6e67b016a88d)
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/8aa74f15-a482-4ec6-a750-12e4df960503)
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/147211335/cb0c3375-f061-43fd-b77b-60f97cf37417)
+
+## Zoe 50kWh pictures and pinout
+Credit goes to ljames28 for the excellent repo: https://github.com/ljames28/Renault-Zoe-PH2-ZE50-Canbus-LBC-Information
+![image](https://github.com/user-attachments/assets/4465c968-0313-43d3-891f-a9bffd249863)
+![image](https://github.com/user-attachments/assets/ad6e4e05-2c7d-46c1-ace9-fc0b728329da)
+
