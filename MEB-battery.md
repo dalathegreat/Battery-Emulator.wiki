@@ -28,7 +28,7 @@ I’m not sure, if the original connector, made by TE will be available, but I f
 ![Slot_C_details](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/36f68cae-005d-40f2-ab2d-bfe0b73af91b)
 
 ### Important information
-The battery control unit uses CAN-FD for its communication !!!
+The battery control unit uses **CAN-FD** for its communication !!!
 
-Another condition for the battery to function is to have a closed Pilotline circuit. Without the connection of this circuit, the control unit will not allow the contactors to be closed. It is therefore necessary to connect pins 16 and 22.
+Another condition for the battery to function is to have a closed Pilotline circuit. Without the connection of this circuit, the control unit will not allow the contactors to be closed. It is therefore necessary to connect pins **16** and **22**.
 This circuit can be used for safety functions. As soon as this circuit is interrupted, for example by a mushroom button, the battery will be disconnected.
