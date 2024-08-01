@@ -1,3 +1,6 @@
+> [!CAUTION]
+> Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
+
 # Charger Details
 ## Overview
 The Battery-Emulator project has support for the independent battery chargers starting in release 5.0. This feature is optional, intended to facilitate emergency charging from generators, supplemental charging when inverter lacks an onboard charger, or as part of battery commissioning/maintenance. 
