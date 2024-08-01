@@ -41,7 +41,7 @@ The wakeup signal needs to be actuated by the Battery-Emulator, and as soon as m
 
 Since the LilyGo board has 3.3V logic on the GPIO pins, we need to use a solid state relay in order to boost the 3.3V -> 12V. Example connection using 1x ASR-10DD solid state relay:
 
-
+![WUP](https://github.com/user-attachments/assets/454434ec-770f-4733-af2b-d6012c8ecfb5)
 
 ## Parts list
 
