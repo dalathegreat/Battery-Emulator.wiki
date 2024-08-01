@@ -86,7 +86,9 @@ The board has a built in LED that is used to signal current status. With this fe
 * Solid 🔴 if battery goes into a fault state
 
 ## CAN wiring troubleshooting
-ℹ️ Grounding everything is especially important for certain inverters. If you fail to ground inverter or battery casing to protective earth (PE), there might be a voltage difference between the two components, which can fry the CAN communication chips on the Battery-Emulator. Always connect everything to protective earth before turning the system on!
+
+> [!IMPORTANT]  
+> Grounding everything is especially important for certain inverters. If you fail to ground inverter or battery casing to protective earth (PE), there might be a voltage difference between the two components, which can fry the CAN communication chips on the Battery-Emulator. Always connect everything to protective earth before turning the system on!
 
 See this image for grounding: 
 
@@ -104,7 +106,10 @@ If you get a 🔵 blue LED on the board (or 🔴 red for BMS missing), you need 
 * Try a different powersupply for the board. Powering it via USB from a computer can cause noise on the signal output. Powerbank or phone charger might have cleaner voltage output. If you see CAN_TX_FAILURE occasionally your powersupply might be noisy
 
 ## What about safety? ⚠️ ℹ️
-Reusing old often crashed EV packs always comes with risks. The system performs a few safety functions for safer charging and discharging. Apart from this, the data sent to the Inverter is also processed on the inverter side, and depending on which inverter is used a few additional safety checks are performed there. Here is a list of all safety functionalities that are in the system. Note that almost all safety features rely on communication data, so a physical error (damaged cell casings, ruptured/leaking cells, corrosion etc.) wont be detectable via software. For this you need fuses, and periodic visual inspections. At the end of the day, you are responsible for the system.
+Reusing old often crashed EV packs always comes with risks. The system performs a few safety functions for safer charging and discharging. Apart from this, the data sent to the Inverter is also processed on the inverter side, and depending on which inverter is used a few additional safety checks are performed there. Here is a list of all safety functionalities that are in the system. Note that almost all safety features rely on communication data, so a physical error (damaged cell casings, ruptured/leaking cells, corrosion etc.) wont be detectable via software. For this you need fuses, and periodic visual inspections. 
+
+> [!CAUTION]
+> ***At the end of the day, you alone are responsible for the system.***
 
 Safety features run on inverter side:
 - Battery sends max total voltage allowed for charging. Incase this value is reached, inverter stops charging. (For instance 404V)
