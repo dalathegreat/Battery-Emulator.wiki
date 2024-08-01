@@ -1,8 +1,12 @@
+> [!CAUTION]
+> Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
+
 # Mitsubishi i-MiEV / Citroen C-Zero / Peugeot Ion battery
 Information on re-using the battery out of a "triplet" vehicle
 
-## Word of caution ⚠️ 
-The battery out of a triplet does not always contain the required parts needed for safe re-use of the battery. The early battery design (pre 2015), had the Battery Management Unit (BMU) located outside of the battery, under the rear left seat. The BMU tells the individual modules inside the battery when to perform cell balancing, and the BMU also calculates state of charge %, and measures how much energy is going in/out of the battery. So without the BMU, it is very hard to safely reuse the battery for stationary storage as-is.
+## Word of caution when buying batteries ⚠️ 
+> [!IMPORTANT]  
+> The battery out of a triplet does not always contain the required parts needed for safe re-use of the battery. The early battery design (pre 2015), had the Battery Management Unit (BMU) located outside of the battery, under the rear left seat. The BMU tells the individual modules inside the battery when to perform cell balancing, and the BMU also calculates state of charge %, and measures how much energy is going in/out of the battery. So without the BMU, it is very hard to safely reuse the battery for stationary storage as-is.
 
 If possible, try to source a 2016+ battery!
 
