@@ -36,6 +36,13 @@ Connect the wiring as follow:
 * Pin 3 Refrigerant valve (NOT USED)
 * Pin 8 Refrigerant valve (NOT USED)
 
+#### 15WUP-Signal
+The wakeup signal needs to be actuated by the Battery-Emulator, and as soon as messages start to come thru from the batter we reply. This ensures a reliable startup. Same goes for rebooting/shutting down the battery. The Battery-Emulator sets WUP to low incase we need to command the BMS off.
+
+Since the LilyGo board has 3.3V logic on the GPIO pins, we need to use a solid state relay in order to boost the 3.3V -> 12V. Example connection using 1x ASR-10DD solid state relay:
+
+
+
 ## Parts list
 
 * BMW i3 battery (60Ah, 94Ah or 120Ah)
@@ -45,3 +52,4 @@ Connect the wiring as follow:
 * 8x BMW Bushing contact MQS with cable 61130030859 (they are all the same color though, recommend to mark them)
 * HV Capacitor. Both 470µF and 960µF works. Should be able to handle more than 500V.
 * 33Ω resistor, ¼ watt or similar is fine.
+
