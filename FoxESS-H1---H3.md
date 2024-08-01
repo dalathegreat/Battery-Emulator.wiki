@@ -1,5 +1,10 @@
+> [!CAUTION]
+> Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
+
 # Word of caution, isolated CAN
-⚠️ This inverter does not handle a CAN connected EV battery on the same channel.
+
+> [!IMPORTANT]  
+> This inverter does not handle a CAN connected EV battery on the same channel.
 If the inverter which likes to see only extended CAN frames sees standard automotive CAN frames, the inverter will enter a fault state.
 
 This can be solved in two ways:
