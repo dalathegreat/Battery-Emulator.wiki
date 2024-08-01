@@ -1,12 +1,14 @@
-## FAQ: Nissan LEAF battery
+> [!CAUTION]
+> Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
+
+
+## FAQ: Nissan LEAF / e-NV200 battery
 Here are some frequently asked questions and good info on the LEAF batteries
 * The following info is valid for both LEAF and e-NV200
 * Remember to seat the service disconnect switch. Without this fitted, the battery will not output any voltage when contactors are closed.
 * If you are using the 2011-2012 24kWh battery, you can enable INTERLOCK_REQUIRED in the software for extra safety.
 * LEAF battery specific limits are found in the "USER_SETTINGS.h" file
 * The default %-limits for battery charging 800(80%) and discharging 200(20%) is excellent for maximizing battery life. 
-* Do not set the battery MAXPERCENTAGE over 990(99.0%). If you do you will have no high SOC% shutdown protection (but you will still have current stop request)
-* On a similar note, it is not recommended to set MINPERCENTAGE under 50(5.0%), the LEAF BMS sometimes treats the battery as absolutely empty at this percentage level.
 
 ## Physical size
 The battery packs (24/30/40kWh) are all the same physical size. The 62kWh battery however is 40mm taller.
