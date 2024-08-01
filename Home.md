@@ -1,7 +1,7 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-Welcome to the Battery-Emulator wiki!
+# Welcome to the Battery-Emulator wiki!
 
 ## Where do I get the hardware needed?
 The Battery-Emulator software can be run on either of the following devices:
@@ -41,9 +41,6 @@ The following solar inverters have support:
 * Canadian Solar CSI-TE & CSI-HE & CSI-BHE Series ⚠️ (Untested, works with HVS / HVM)
 * Afore Afore AF17K-THA 230V ⚠️ (Untested, works with BYD CAN, good option for Norway)
 * [Huawei Sun2000](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) ❌ Requires DC/DC converter
-
-
-*When using CAN inverter, remove the terminating resistor from the LilyGo board. See the CAN troubleshooting section for more info
 
 ## Supported batteries list
 The following EV batteries have support:
@@ -134,7 +131,8 @@ Safety features run on Battery-Emulator side:
 - High voltage wiring is unhooked during operation. This will trigger interlock messages, and the code enters FAULT state
 - Incase of a high voltage leak to battery casing (Protective earth), the code enters FAULT state (For instance LB_Failsafe_Status on Nissan LEAF packs)
 
-Do note that all actual limits are battery/inverter specific, the values here are only used for example purposes. The amount of safeties will vary depending on your choice of battery.
+> [!IMPORTANT]  
+> Do note that all actual limits are battery/inverter specific, the values here are only used for example purposes. The amount of safeties will vary depending on your choice of battery.
 
 ## Connectivity
 The board has wifi, and supports running a [Webserver that you can connect to for real time values](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide), [Over The Air updates](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update) (OTA), cellmonitoring, changing settings and more. See the [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide) page for more info on how to use the system
