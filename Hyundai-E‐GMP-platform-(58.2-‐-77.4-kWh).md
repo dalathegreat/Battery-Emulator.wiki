@@ -1,3 +1,6 @@
+> [!CAUTION]
+> Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
+
 # Hyundai E-GMP (Electric Global Modular Platform)
 Shared between the following models - 
 * [Genesis GV60 (JW)](https://en.wikipedia.org/wiki/Genesis_GV60) (2021–present)
