@@ -1,3 +1,6 @@
+> [!CAUTION]
+> Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
+
 ## Compatible Sungrow Inverters
 * Sungrow SH5.0/6.0/8.0/10RT ✅
 * Sungrow SH3.0/3.6/4.0/5.0/6.0RS ✅
