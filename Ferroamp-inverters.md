@@ -4,6 +4,12 @@
 ## Compatible Ferroamp inverters
 * FerroAmp EnergyHub
 
+## Bill of Material of FerroAmp components
+* 1x [FerroAmp EnergyHub](https://ferroamp.com/en/products/energyhub/)
+* 1x [FerroAmp DC Distribution](https://support.ferroamp.com/en/support/solutions/articles/47001258010-how-should-i-think-when-choosing-dc-distribution-)
+* 1x [FerroAmp Power Case](https://ferroamp.com/wp-content/uploads/2022/05/PD10008_ESS-Power-Case-Installation-Manual_En_A02.pdf)
+* 1x or 2x [FerroAmp ESO (Energy Storage Optimizer) Module](https://ferroamp.com/wp-content/uploads/2022/05/ESO-Module_Datasheet_En.pdf), installed inside the Power Case.
+
 ## Communication wiring
 The Ferroamp inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time that have termination resistors in all ends, the terminating resistor needs to be removed from the board. Please measure CAN termination if you have issues, or before removing the resistor. This is explained in [CAN-troubleshooting](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting)
 
