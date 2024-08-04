@@ -74,6 +74,10 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 | High voltage connector 80kW 297A22581R ZOE, also works |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A22581R&_sacat=0)   |
 | High voltage connector 6kW PTC 297A6 3NA0A |  ~~[Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A6-3NA0A&_sacat=0)~~ Is not the right cable.   |
 
+297A6 3NA0A does not fit, you have to cut a part of it to use the pins!
+
+![image](https://github.com/user-attachments/assets/af589952-4466-4759-9177-cefb77387869)
+
 ## Communication cable AWG limits
 22 or 36pin connector are designed with an hole of 2.1mm that would contain cable and included elastic ring for water proof seal.
 AWG 22 (0.5mm2) is enough cable section for the supported Amps.
