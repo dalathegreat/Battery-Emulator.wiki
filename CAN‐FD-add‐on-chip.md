@@ -5,7 +5,8 @@ Some batteries use CAN-FD insteaf of just CAN. Batteries like Kia EV6 are moving
 The hardware used is an inexpensive chip, can be purchased [HERE](https://www.aliexpress.com/item/1005006433378885.html)
 
 ### Connecting it
-ℹ️ Connecting the INT pin might cause instability. If you notice the chip locking up, remove this wire!
+> [!TIP]
+> Connecting the INT pin might cause instability. If you notice the chip locking up, remove this wire!
 
 ![lilygo-and-canfd](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/26c54d4e-2558-4dbf-b2ab-3f1112f54264)
 
@@ -20,4 +21,5 @@ The hardware used is an inexpensive chip, can be purchased [HERE](https://www.al
     GND (next to 5V) -> Any GND pin on LilyGo (+ to GND on external 5V source)
     5V -> 5V source, can be same as feeds LilyGo via the input pins
 
-
+### Software setup
+Start by enabling the `CAN_FD` flag in the `USER_SETTINGS.h` file. Then configure the battery to use this CAN interface in the `USER_SETTINGS.cpp` file. Select `CAN_ADDON_FD_MCP2518` on the component that you intend to connect to the chip.
