@@ -87,14 +87,17 @@ The board has a built in LED that is used to signal current status. With this fe
 
 ## CAN wiring troubleshooting
 
-> [!IMPORTANT]  
-> Grounding everything is especially important for certain inverters. If you fail to ground inverter or battery casing to protective earth (PE), there might be a voltage difference between the two components, which can fry the CAN communication chips on the Battery-Emulator. Always connect everything to protective earth before turning the system on!
+> [!CAUTION]  
+> Grounding everything is especially important for certain inverters. If you fail to ground inverter or battery casing to protective earth (PE), there might be a voltage difference between the two components, which can fry the CAN communication chips on the Battery-Emulator. Always connect every component, and the communication shield wire to protective earth before turning the system on!
 
 See this image for grounding: 
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/9e2324ae-c134-4244-88c5-ff3d60aafb6e)
 
-Every CAN bus must be terminated with a 120 Ohm resistor at each end of the bus. For quick testing, the exact value of the termination resistors is not always critical. Sometimes a single terminator is sufficient. For final installs, proper termination is essential. If you see strange errors, you should check the termination. ⚠️ To save yourself a lot of trouble, always terminate the CAN bus properly.
+Every CAN bus must be terminated with a 120 Ohm resistor at each end of the bus. For quick testing, the exact value of the termination resistors is not always critical. Sometimes a single terminator is sufficient. For final installs, proper termination is essential. If you see strange errors, you should check the termination.
+
+> [!IMPORTANT]  
+> To save yourself a lot of trouble, always terminate the CAN bus properly.
 
 If you get a 🔵 blue LED on the board (or 🔴 red for BMS missing), you need to check the CAN wiring. Here are some basic tips:
 * Make sure all CAN devices are turned ON
