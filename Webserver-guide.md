@@ -56,6 +56,9 @@ Increases battery life. If enabled, the system will rescale SOC% between the con
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/7fbe14b7-6e74-4aed-9db4-1b3e362618ca)
 
+> [!NOTE]
+> For some battery types, it is good to periodically let the battery charge to 100%, to allow for the BMS to re-calibrate. This can be performed once per month/half year. Check your batteries wiki for more info if this procedure is required.
+
 #### Battery charge/discharge limit
 This setting artifically limits the amount of power that can go in/out of the battery. Even though most EV packs can push out hundreds of ampere, most inverters cannot handle large amounts of current. Some inverters even stop funcitoning incase they see a large value allowed. By default this is set to 30A on charge and discharge. You can decrease this value if the wiring or any fuses in your system cannot handle the amount of power. You can also increase this value if you have a high power inverter that becomes limited by the setting.
 
