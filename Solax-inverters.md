@@ -34,17 +34,21 @@ Next step is then to select the battery that you intend to use,  make sure the f
 
 After setting this up, flash the board(s)
 
+> [!IMPORTANT]  
+> If you see a **BattVoltFault** fault code on the inverter, you need to edit the CAN data content. This can happen if you use a 60S battery instead of 96S battery. Follow the steps below
 
-If < BattVoltFault > does happen on the inverter, check SOLAX-CAN.cpp on the board connected to the inverter and edit 
+Start with modifying the **SOLAX-CAN.cpp** file with a text editor, located in the 
+`Battery-Emulator/Software/src/inverter/SOLAX-CAN.cpp` folder.
 
-SOLAX_1875.data.u8[2] = (uint8_t)6;  // Number of slave batteries ( change #6 to your needs ) 
+Change these lines
+
+`SOLAX_1875.data.u8[2] = (uint8_t)6;  // Number of slave batteries ( change #6 to your needs ) `
 
 and
 
-SOLAX_1877.data.u8[4] = (uint8_t)0x5B;  // Battery type ( change HEX 5B to your needs )
+`SOLAX_1877.data.u8[4] = (uint8_t)0x5B;  // Battery type ( change HEX 5B to your needs )`
 
-
-here is the info to that settings 
+Feel free to experiment, and post what settings worked for your voltage range. The default values are OK for a 300-400V 96S battery.
 
 Some interesting findings based on dynamically changing some of the CAN values for testing:
 
