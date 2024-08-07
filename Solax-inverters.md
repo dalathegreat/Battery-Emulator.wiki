@@ -101,8 +101,8 @@ all credits to the guys from this thread:
 https://secondlifestorage.com/index.php?threads/help-with-older-solax-x1-g4-firmware-ie07-batvoltfault.12493/
 
 
-
-
 ## Connection diagram
 BMS port pin 4 is CAN-H pin 5 CAN-L (for Solax X3 G4). 
-![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/80751510-23e9-4caa-a1ea-82eaf6f77754)
+
+![image](https://github.com/user-attachments/assets/03ea1820-8988-4d1d-a401-8b3b79f59b6c)
+
