@@ -40,13 +40,12 @@ After setting this up, flash the board(s)
 Start with modifying the **SOLAX-CAN.cpp** file with a text editor, located in the 
 `Battery-Emulator/Software/src/inverter/SOLAX-CAN.cpp` folder.
 
-Change these lines
+Change the #define rows at the top of the document to suit your setup
 
-`SOLAX_1875.data.u8[2] = (uint8_t)6;  // Number of slave batteries ( change #6 to your needs ) `
-
-and
-
-`SOLAX_1877.data.u8[4] = (uint8_t)0x5B;  // Battery type ( change HEX 5B to your needs )`
+|  96S (default) |  75S |
+| :--------: | :---------: |
+| NUMBER_OF_MODULES 0 |  NUMBER_OF_MODULES 4 |
+| BATTERY_TYPE 0x50 | BATTERY_TYPE 0x54 |
 
 Feel free to experiment, and post what settings worked for your voltage range. The default values are OK for a 300-400V 96S battery.
 
