@@ -5,10 +5,10 @@ Some batteries use CAN-FD insteaf of just CAN. Batteries like Kia EV6 are moving
 > The CAN-FD chip can also be used for normal CAN. Just enable the USE_CANFD_INTERFACE_AS_CLASSIC_CAN , and you can use the add-on chip with classic CAN batteries.
 
 ### Hardware
-The hardware used is an inexpensive chip, can be purchased [HERE](https://www.aliexpress.com/item/1005006433378885.html)
+The hardware used is an inexpensive chip, "MCP2518FD Pro", which can be purchased [HERE](https://www.aliexpress.com/item/1005006433378885.html)
 
 ### Connecting it
-> [!TIP]
+> [!WARNING]
 > Connecting the INT pin might cause instability. If you notice the chip locking up, remove this wire!
 
 ![lilygo-and-canfd](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/26c54d4e-2558-4dbf-b2ab-3f1112f54264)
