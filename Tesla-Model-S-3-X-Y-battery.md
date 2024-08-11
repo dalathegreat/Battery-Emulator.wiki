@@ -29,6 +29,8 @@ The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it 
 
 Also note that Tesla Model S/X needs to be newer than 2020+ to work with the current code!
 
+If you're looking at an existing pack and are wanting to try and decipher more information about it, you can try looking here for serial number information [Tesla Model 3 service manual](https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-70E58915-D9C5-42E4-BB41-3CA992532667.html)
+
 ### Note on LFP
 The code autodetects incase you have an LFP battery, but the detection method can take up to 5minutes. Incase you want to speed this up for additional safety, define `LFP_CHEMISTRY` in the `TESLA-MODEL-3-BATTERY.h` file. Why define LFP you might ask? Well in some rare circumstances, like say you restart everything when the battery sits at true 100% charge, it will be treated as a NCM battery for the first few minutes of boot. This might overcharge the battery, until it figures out it is an LFP pack and should use the more restricted voltage range.
 
