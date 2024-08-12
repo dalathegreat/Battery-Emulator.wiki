@@ -28,8 +28,14 @@ The following options need to be set:
 - SEND_1
 - INVERT_LOW_HIGH_BYTES
 - SET_30K_OFFSET
+- TOTAL_CELL_AMOUNT 120
+- MODULES_IN_SERIES 4
+- CELLS_PER_MODULE 30
+- VOLTAGE_LEVEL 384
+- AH_CAPACITY 37
 
-![image](https://github.com/user-attachments/assets/7cbb0862-8810-4659-b2d1-030cd9a385ac)
+![image](https://github.com/user-attachments/assets/99e784bc-0283-4135-b2b0-1742b4872be3)
+
 
 Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
