@@ -43,3 +43,4 @@ Test points for GND, VCC, Regulator input, 3V3 and VBUS
 ### Pictures
 
 ### Contact
+For more information on this board visit the project discord or contact [johan@redispose.se](mailto:johan@redispose.se)
