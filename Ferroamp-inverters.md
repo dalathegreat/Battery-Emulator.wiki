@@ -36,12 +36,12 @@ The following options need to be set:
 - SEND_1
 - INVERT_LOW_HIGH_BYTES
 - SET_30K_OFFSET
-- TOTAL_CELL_AMOUNT 420 // Edit steps of 30, as how much your battery Wh is. 30 = 3552Wh, so 420 = 49728Wh
+- TOTAL_CELL_AMOUNT 420 // Edit steps of 30, as how much your battery Wh is. 30 = 3552Wh, so 420 = 49728Wh*
 - MODULES_IN_SERIES 4
 - CELLS_PER_MODULE 30
 - VOLTAGE_LEVEL 384
 - AH_CAPACITY 37
-
+* If you want Ferroamp support to see our battery in correct way we can't change in 30 steps since the battery that matches our voltage comes in 4 modules 30x4=120. so to look good to Ferroamp support we can only change in steps of 120.
 ![image](https://github.com/user-attachments/assets/99e784bc-0283-4135-b2b0-1742b4872be3)
 
 
