@@ -33,7 +33,7 @@ The following options need to be set:
 - SEND_1
 - INVERT_LOW_HIGH_BYTES
 - SET_30K_OFFSET
-- TOTAL_CELL_AMOUNT 120
+- TOTAL_CELL_AMOUNT 420 // Edit steps of 30, as how much your battery Wh is. 30 = 3552Wh, so 420 = 49728Wh
 - MODULES_IN_SERIES 4
 - CELLS_PER_MODULE 30
 - VOLTAGE_LEVEL 384
