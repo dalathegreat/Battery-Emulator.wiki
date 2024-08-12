@@ -27,7 +27,10 @@ Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
 `//#define PYLON_CAN        //Enable this line to emulate a "Pylontech battery" over CAN bus`
 
-Needs to be uncommented for the software to emulate the correct protocol. Additionally, we need to set some extra flags for the Pylon protocol, in the file `/Battery-Emulator/Software/src/inverter/PYLON-CAN.cpp`
+Needs to be uncommented for the software to emulate the correct protocol. 
+
+> [!IMPORTANT]  
+> The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. These are tweaked in the file `/Battery-Emulator/Software/src/inverter/PYLON-CAN.cpp`
 
 The following options need to be set:
 - SEND_1
