@@ -9,7 +9,7 @@ The Battery-Emulator software can be run on either of the following devices:
 |  Product |  Product Link |
 | :--------: | :---------: |
 | LilyGo T-CAN485 |  [AliExpress](https://www.aliexpress.com/item/1005003624034092.html)   |
-| Stark CMR Module | Coming Soon! |
+| Stark CMR Module | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR) |
 
 > [!NOTE]  
 > There is no way to purchase a pre-programmed device. This is a hobbyist open source project. You will be responsible for loading the software and setting it up correctly for your components.
