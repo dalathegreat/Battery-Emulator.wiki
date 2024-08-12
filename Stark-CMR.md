@@ -1,4 +1,4 @@
-### Stark CMR hardware for Battery-Emulator
+### Stark CMR hardware compatible with Battery-Emulator
 
 <img src="https://redispose.se/images/scmr01_1.png" width="400px" alt="SCMR01"><img src="https://redispose.se/images/scmr01_5.png" width="400px" alt="SCMR01"><br>
 ## Overview of features
