@@ -30,7 +30,7 @@ Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 Needs to be uncommented for the software to emulate the correct protocol. 
 
 > [!IMPORTANT]  
-> The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. These are tweaked in the file `/Battery-Emulator/Software/src/inverter/PYLON-CAN.cpp`
+> The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. Pylon options are located in the file `/Battery-Emulator/Software/src/inverter/PYLON-CAN.cpp`
 
 The following options need to be set:
 - SEND_1
