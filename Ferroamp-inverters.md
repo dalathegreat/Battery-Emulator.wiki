@@ -17,6 +17,11 @@ The Ferroamp inverter works via CAN. The LilyGo board can have both a CAN batter
 
 ℹ️ Grounding is extremely important. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
 
+
+![Skarmbild_2024-07-10_211612](https://github.com/user-attachments/assets/52a67f68-7b96-431f-933b-4065ee3eff7a)
+
+[PD10008_ESS-Power-Case-Installation-Manual_A02b.pdf](https://github.com/user-attachments/files/16394301/PD10008_ESS-Power-Case-Installation-Manual_A02b.pdf)
+
 ## Compiling the software for Ferroamp inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
@@ -40,8 +45,3 @@ The following options need to be set:
 Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
 `#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
-
-![Skarmbild_2024-07-10_211612](https://github.com/user-attachments/assets/52a67f68-7b96-431f-933b-4065ee3eff7a)
-
-
-[PD10008_ESS-Power-Case-Installation-Manual_A02b.pdf](https://github.com/user-attachments/files/16394301/PD10008_ESS-Power-Case-Installation-Manual_A02b.pdf)
