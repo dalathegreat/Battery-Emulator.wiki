@@ -1,46 +1,36 @@
 ### Stark CMR hardware for Battery-Emulator
-This page contains information about the Stark CMR
 
-### Specifications
-
-Main features of the "Stark CMR Module"
-(Communication MOSFET Relay)
-
-Power:
-External supply (~12VDC, max 20VDC) with reverse polarity protection
-Simultaneous USB (power+data) and external supply supported
-All 3V3 logic with resetable fuse protection.
-
-Contactor and/or system power outputs, outputs the external DC supply voltage:
-1 relay channel - 10A continous, 15A max. Fuse protection 15A.
-3 mosfet channels - 0,75A continous, 1,4A max. Resetable fuse protection.
-
-Communication:
-1 RS485 channel
-1 CAN channel (esp32)
-1 CAN/CAN-FD channel (MCP2518FD)
-All protected using GDT/ESD/TVS
-DIP switch for termination on all three lines
-
-Flash / PSRAM
-8MB Flash / 2MB PSRAM
-
-Status LEDs:
-Logic power, 4x outputs, status (RGB). On board as well as on
-secondary plug-in pcb for better LED visibility.
-
-Extra headers
-6 available GPIO (5 freely usable, 1 bootstrapped)
-JTAG header (or used as part of the 6 GPIOs)
-
-Compact all-in-one solution for most setups makes for a very clean install. 
-No external hardware needed in most cases, just the ~12VDC supply.
-Mounted in DIN rail enclosure, 3 modules wide. Pluggable screw terminals.
-All crucial components are original "brand name" ones, all RoHS
-Freshly released (2024) CAN-FD transceiver with additional internal protection
-Test points for GND, VCC, Regulator input, 3V3 and VBUS
-
-### Pictures
+![SCMR01](https://redispose.se/images/scmr01_1.png)
+## Overview of features
+### Power
+Supply voltage (+5VDC - +16VDC) protected with reverse polarity circuitry 
+Operating current < 300mA @ 3,3VDC when all outputs are activated
+Simultaneous USB connection and external power supply supported
+All 3V3 logic with resettable over-current protection
+Four individually controllable power outputs, equal to the DC input voltage consisting of:
+1 relay channel, 10A maximum
+3 MOSFET channels, 0,65A continuous, 1,4A maximum with resettable over-current protection.
+### Communication
+1 x RS485 channel
+1 x CAN channel (ESP32)
+1 x CAN/CAN-FD channel (MCP2518FD)
+All of the above protected using GDT/ESD/TVS discrete components
+Easily accessible DIP switches for termination on all three lines
+### SoC
+ESP32-WROOM-32E equipped with 8MB Flash and 2MB PSRAM
+### Status LEDs
+1 x logic power indicator (blue)
+4 x outputs status indicators (green, yellow, orange, red)
+1 x programmable WS2812b (RGB)
+All except power indicator available on board as well as on secondary plug-in PCB for better visibility
+### Extra headers
+7 available GPIOs (5 freely usable, 1 bootstrapped, 1 conditioned)
+SPI/JTAG header (or used as part of the 6 GPIOs)
+Maximum current per GPIO must not exceed 20mA
+### Control / Interaction
+1 x USB-C power and data connector
+3 x DIP-switches toggling individual termination resistors for RS585, CAN and CAN/CAN-FD
+2 x Momentary switches for SoC manual reset and flash (GPIO-0 to GND) functions
 
 ### Contact
 For more information on this board visit the project discord or contact [johan@redispose.se](mailto:johan@redispose.se)
