@@ -9,6 +9,9 @@ This is done via the 3.3V digital output header that is located on the board. To
 
 For instance, 3x ASR-10DD can be used. ASR-M02DD is a din mounted version.
 
+> [!CAUTION]
+> Be sure to get a **DC** SSR. Using an AC triggered SSR will not work, these will latch while waiting for zero crossing.
+
 To enable the feature in the software, uncomment the following line in the `USER_SETTINGS.h` file
 
 `#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
