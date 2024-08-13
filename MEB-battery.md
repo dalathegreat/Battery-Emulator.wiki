@@ -16,7 +16,7 @@ The capacity of the battery is determined by the number of modules. Each module 
 The MEB platform includes the following vehicles:
 
 - Audi Q4 e-tron (2021–present)
-        Audi Q4 Sportback e-tron (2021–present)
+   - Audi Q4 Sportback e-tron (2021–present)
 - Audi Q5 e-tron (2021–present)
 - Cupra Born (2021–present)
 - Cupra Tavascan (2023–present)
