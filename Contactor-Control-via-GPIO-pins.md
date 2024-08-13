@@ -1,5 +1,8 @@
 > [!CAUTION]
-> Contactors can weld themselves together if handled improperly, which may result in high voltage being present on connectors even when the system is powered down. Always assume high voltage is present on any high voltage wiring. To ensure safety, unplug the wiring from the battery or remove safety disconnect switches before working on the system.
+> Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
+
+> [!CAUTION]
+> Contactors can weld themselves together if handled improperly, which may result in high voltage being present on connectors even when the system is powered down. Always assume high voltage is present on any high voltage wiring. To ensure safety, unplug the wiring from the battery or remove safety disconnect switches before working on the system. Then measure with a multimeter to confirm the system is off
 
 ### Automatic control 🤖
 The LilyGo hardware can act on its own, and turn on/off the contactors/precharge resistor when the battery says it is OK and also turn off when a critical error is encountered. This improves safety for batteries that require manual control over the contactors.
