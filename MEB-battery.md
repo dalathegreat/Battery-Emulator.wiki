@@ -13,6 +13,27 @@ The capacity of the battery is determined by the number of modules. Each module 
 * 9 modules – 61kWh - 108cells in series
 * 12 modules – 82kWh - 96cells in series
 
+The MEB platform includes the following vehicles:
+
+- Audi Q4 e-tron (2021–present)
+        Audi Q4 Sportback e-tron (2021–present)
+- Audi Q5 e-tron (2021–present)
+- Cupra Born (2021–present)
+- Cupra Tavascan (2023–present)
+   - Volkswagen ID. UNYX (2024–present)
+- Ford Explorer EV (2024–present)
+- Ford Capri EV (2024–present)
+- Škoda Enyaq iV (2020–present)
+   - Škoda Enyaq Coupé iV (2022–present)
+- Volkswagen ID.3 (2019–present)
+- Volkswagen ID.4 (2020–present)
+   - Volkswagen ID.5 (2021–present)
+- Volkswagen ID.6 (2021–present)
+- Volkswagen ID.7 (2023–present)
+   - Volkswagen ID.7 Tourer (2024-present)
+- Volkswagen ID. Buzz (2022–present)
+   - Volkswagen ID. Buzz Cargo (2022–present)
+
 ## LV connector
 ![MEB_connector](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/9c84a1bc-9cde-47c7-a47b-0a484e8a7624)
 
