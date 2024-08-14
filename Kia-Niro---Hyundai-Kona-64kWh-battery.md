@@ -22,7 +22,7 @@ So can it be that the battery donor car is from 2020 or 2021 but has received th
 * 39kWh, 90s, 324v nominal, 120Ah (Approx size 147cm w x 197cm l x 33cm) ~350kg
 
 ## Part numbers for batteries
-Here is a list of Kia / Hyundai stickers. The Number K is used for Kona, and Number Q is used for Niro
+Here is a list of Kia / Hyundai stickers. The Number K is used for Kona, and Number Q is used for Niro. ✅ means that someone has succesfully used the pack with the Battery-Emulator
 
 - 37501 DD150 is Hyundai Kona 64kWh ✅ 
 - 37501 K4003 is Hyundai Kona 64kWh 
@@ -33,7 +33,7 @@ Here is a list of Kia / Hyundai stickers. The Number K is used for Kona, and Num
 - 37501 G7200 is Hyundai Ioniq 28kWh
 - 37501 G7250 is Hyundai Ioniq 28kWh
 - 37501 GI050 is Hyundai Ioniq 5 72kWh
-- 37501 Q4052 is Kia eSoul 64kWh
+- 37501 Q4052 is Kia eSoul 64kWh ✅ 
 - 37501 Q4050 is Kia Niro 64kWh (Note the Q in the serial!) ✅ 
 - 37510 E4050 is Kia Soul 27kWh ❌ (pinout unclear)
 - 37501 CV050 is Kia EV6 78kWh (For this battery see the [EGMP page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)))
