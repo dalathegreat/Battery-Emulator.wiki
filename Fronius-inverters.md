@@ -78,6 +78,7 @@ If you see Battery not detected in the Fronius apps;
 
 Then check the following
 - Make sure High Voltage is present on inverter battery input
+- Try a different powersupply for the LilyGo. Powering it via USB from a computer can cause noise on the signal output. Powerbank or phone charger might have cleaner voltage output. If you see strange modbus errors, your powersupply might be noisy
 - Make sure the Battery-Emulator has a good modbus connection to the Inverter
    - Use shielded wires for a stable connection
    - If you see "ModbusServerRTU.cpp  [ 252] serve: RTU receive: E5 - Packet length error" in the USB output on the LilyGo, it is an indication that wiring is not perfect
