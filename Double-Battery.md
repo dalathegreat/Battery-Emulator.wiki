@@ -31,13 +31,11 @@ If you are using LilyGo:
 
 ![image](https://github.com/user-attachments/assets/bed487ed-a083-4195-bc95-37245bb97132)
 
-If you are using Stark CMR:
+If you are using [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR):
 * The first battery connects to CAN
 * The second battery connects to CANFD
 
 ![image](https://github.com/user-attachments/assets/c6b33738-4cb4-4c1a-8e7f-1a9e4da0925e)
-
-Note, Stark support coming soon!
 
 ### High voltage connection diagram
 :warning: Dealing with one EV battery pack can be dangerous. Using two batteries increases the risks associated with lithium batteries with 100%. Accidentally connecting together the DC side of two batteries at varying SOC% will cause massive amounts of current to be dumped between the packs. Always use fuses to limit the risk and avoid melting wires.
