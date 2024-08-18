@@ -8,14 +8,14 @@ Operating current < 300mA @ 3,3VDC when all outputs are activated<br>
 Simultaneous USB connection and external power supply supported<br>
 All 3V3 logic with resettable over-current protection<br>
 Four individually controllable power outputs, equal to the DC input voltage consisting of:<br>
-1 relay channel, 7A continuous, 12A maximum. Located on the main output 1 connector.<br>
-3 MOSFET channels, 0,65A continuous, 1,4A maximum with resettable over-current protection.<br>
+* 1 relay channel, 7A continuous, 12A maximum. Located on the main output 1 connector.<br>
+* 3 MOSFET channels, 0,65A continuous, 1,4A maximum with resettable over-current protection.<br>
 The MOSFET channels are located on the secondary output connector.<br>
 Current specifications are valid at a surrounding temperature of 25°C or below.<br>
 ### Communication
-1 x RS485 channel using Texas Instruments transceiver<br>
-1 x CAN channel using Texas Instruments transceiver<br>
-1 x CAN/CAN-FD channel using Microchip technology MCP2518FD controller and Texas Instruments transceiver<br>
+* 1 x RS485 channel using Texas Instruments transceiver<br>
+* 1 x CAN channel using Texas Instruments transceiver<br>
+* 1 x CAN/CAN-FD channel using Microchip technology MCP2518FD controller and Texas Instruments transceiver<br>
 All of the above protected using GDT/ESD/TVS discrete components<br>
 Easily accessible DIP switches for termination on all three lines<br>
 ### SoC
@@ -24,19 +24,19 @@ Xtensa® dual-core 32-bit LX6 microprocessor, up to 240 MHz<br>
 448 KB ROM, 520 KB SRAM, 16 KB SRAM in RTC<br>
 Equipped with 8MB Flash and 2MB PSRAM<br>
 ### Status LEDs
-1 x logic power indicator (Blue)<br>
-4 x outputs status indicators (Green: GPIO 25, Yellow: GPIO 33, Orange: GPIO 32, Red: GPIO 23)<br>
-1 x programmable REG WS2812B (GPIO 4)<br>
+* 1 x logic power indicator (Blue)<br>
+* 4 x outputs status indicators (Green: GPIO 25, Yellow: GPIO 33, Orange: GPIO 32, Red: GPIO 23)<br>
+* 1 x programmable REG WS2812B (GPIO 4)<br>
 All except power indicator available on board as well as on perpendicular plug-in PCB for better visibility<br>
 ### Extra headers
 7 available GPIOs (5 freely usable, 1 bootstrapped, 1 conditioned)<br>
 SPI/JTAG header (or used as part of the 6 GPIOs)<br>
 Maximum current per GPIO must not exceed 20mA<br>
 ### Physical control / Interaction
-1 x USB-C power and data connector<br>
-3 x DIP-switches toggling individual termination resistors for RS585, CAN and CAN/CAN-FD<br>
-2 x Momentary switches for SoC manual reset and flash (GPIO-0 to GND) functions<br>
-1 x JTAG header<br>
+* 1 x USB-C power and data connector<br>
+* 3 x DIP-switches toggling individual termination resistors for RS585, CAN and CAN/CAN-FD<br>
+* 2 x Momentary switches for SoC manual reset and flash (GPIO-0 to GND) functions<br>
+* 1 x JTAG header<br>
 ### WiFi
 802.11b/g/n, 802.11n up to 150 Mbps bit rate)<br>
 A-MPDU and A-MSDU aggregation, 0.4 µs guard interval support<br>
