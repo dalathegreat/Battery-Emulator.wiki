@@ -34,3 +34,6 @@ ESP32-WROOM-32E equipped with 8MB Flash and 2MB PSRAM
 
 ### Contact
 For more information on this board visit the project discord or contact [johan@redispose.se](mailto:johan@redispose.se)
+
+### Documents
+[Instruction manual 1.3](https://redispose.se/documents/Instruction%20Manual%20SCMR01%20v1.3.pdf)
