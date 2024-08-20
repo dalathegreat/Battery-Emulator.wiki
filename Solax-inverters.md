@@ -16,6 +16,7 @@ This can be solved in two ways:
 
 * You can use [Double Lilygo's](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Double-LilyGo)
 * You can [add an isolated MCP2515 CAN channel](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Dual-Can-(MCP2515-add%E2%80%90on))
+* You can use the [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR) board
 
 ℹ️ The inverter contains a 120 Ohm terminating resistor on CAN-H/L pins
 
