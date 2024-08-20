@@ -20,7 +20,7 @@ Keep the 16 volt auxiliary battery - you can use it with all the rest of the Tes
 
 # cabling
 
-connector X096 (on the CP ECU) needs to have:
+connector X096 (on the CP ECU) needs to have the following connections.  The connector is an AMP 1452349-1.
 
 | X096 pin | goes to | what |
 | -------- | --------- | --------------- |
