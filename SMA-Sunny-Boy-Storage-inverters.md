@@ -37,6 +37,12 @@ Needs to be uncommented for the software to emulate the SMA specific BYD H proto
 
 `#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
 
+Also, Contactor control is required to let the Battery-Emulator decide when to turn on/off the battery
+
+`#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
+
+The 
+
 After setting this up, flash the board!
 
 ## Installation examples
