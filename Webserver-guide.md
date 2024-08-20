@@ -17,6 +17,9 @@ When the board boots, it will attempt to connect to the wifi network you specifi
 
 Once the IP of the board has been determined, open a webbrowser on a device that is connected to the same home network, and type in the IP. This will open the Webserver user interface
 
+> [!NOTE]  
+> After v7.0.0, the board saves which Wifi it should connect to in persistent memory. Incase you later on change network, you can disable the LOAD_SAVED_SETTINGS_ON_BOOT option to allow your new network to function
+
 ### B: Connect to the Access Point
 By default, there is an access point broadcasted by the board, called "Battery Emulator". The default password is "123456789". This can be changed in the `USER_SETTINGS.cpp` file incase you want to improve cyber-security.
 
