@@ -21,8 +21,8 @@ Keep all the coolant hoses you can from the HV battery, and maybe the radiator a
 
 # Photos
 
-![IMG_0919](https://github.com/user-attachments/assets/eba401c0-22bc-4770-8e0b-896569b66a91)
-![IMG_0920](https://github.com/user-attachments/assets/84c3ce74-c1d2-4329-bde3-6f64141cb52d)
+![Charge Port flap](https://github.com/user-attachments/assets/eba401c0-22bc-4770-8e0b-896569b66a91)
+![Charge Port ECU](https://github.com/user-attachments/assets/84c3ce74-c1d2-4329-bde3-6f64141cb52d)
 ![IMG_0921](https://github.com/user-attachments/assets/3a3c9bc7-4d1c-452b-82a6-b31cf357b894)
 ![IMG_0922](https://github.com/user-attachments/assets/367e02bb-d38d-40b0-959b-8e6fc79cb530)
 
