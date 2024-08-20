@@ -50,7 +50,7 @@ Cable that goes from Charge Port to the CP ECU.  This is the bit you need to unw
 ![Charge Port cable](https://github.com/user-attachments/assets/3a3c9bc7-4d1c-452b-82a6-b31cf357b894)
 Charge Port.  Mine (Australian) is a CCS style.
 ![Charge Port](https://github.com/user-attachments/assets/367e02bb-d38d-40b0-959b-8e6fc79cb530)
-My battery, mounted outside the shed.  Note the Chareg port HV cable hanging down the right hand side.
+My battery, mounted outside the shed.  Note the Charge port HV cable hanging down the right hand side.
 ![My battery install](https://github.com/user-attachments/assets/2fddca00-3b75-4bfb-bd6c-acc384034cbd)
 Penthouse diagram, note coolant pipes 3 and 9 connected to PCS 4.
 ![tesla-model-3-battery-pack-3](https://github.com/user-attachments/assets/c7b19eda-f33e-4b8b-8210-cfee2d6d82ed)
