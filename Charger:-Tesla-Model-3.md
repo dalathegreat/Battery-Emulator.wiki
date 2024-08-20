@@ -38,10 +38,16 @@ connector X096 (on the CP ECU) needs to have:
 
 # Photos
 
+Charge Port flap, with cable that goes to CP ECU.  This is useful for weather resistance.
 ![Charge Port flap](https://github.com/user-attachments/assets/eba401c0-22bc-4770-8e0b-896569b66a91)
+Charge Port ECU.  Requires three cables to be connected
 ![Charge Port ECU](https://github.com/user-attachments/assets/84c3ce74-c1d2-4329-bde3-6f64141cb52d)
+Cable that goes from Charge Port to the CP ECU.  This is the bit you need to unwrap from the left rear wiring harness.
 ![Charge Port cable](https://github.com/user-attachments/assets/3a3c9bc7-4d1c-452b-82a6-b31cf357b894)
+Charge Port.  Mine (Australian) is a CCS style.
 ![Charge Port](https://github.com/user-attachments/assets/367e02bb-d38d-40b0-959b-8e6fc79cb530)
+My battery, mounted outside the shed.  Note the Chareg port HV cable hanging down the right hand side.
+![My battery install](https://github.com/user-attachments/assets/2fddca00-3b75-4bfb-bd6c-acc384034cbd)
 
 # Integration
 Not done yet.
@@ -51,3 +57,5 @@ There is a separate CAN bus (CP-CAN) between the Charge Port and the X098 connec
 # TODO: get it working
 
 I don't know what impact charging the battery will have to the solar inverter battery connection, ie: does one shut down while the other is in use, or can both work at the same time?  Note that normally charging will prevent the motor from spinning, but this might be via CAN bus messages, rather than HV connection shutdown.
+
+How do I open the charge port flap ?
