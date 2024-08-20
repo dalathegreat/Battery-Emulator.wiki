@@ -2,7 +2,7 @@ This is not a finished (nor working) charger, but a work in progress.
 
 If you have the full Tesla model 3 battery (with penthouse), then you have a charger built in.
 
-If you got a whole (crashed) Tesla just for the battery, you can scavenge a few extra parts from it (otherwise you will have to buy them) to get a charge port (in my case, a CCS charge port) along with the cables to connect them to the battery and the charge port ECU.
+If you got a whole (crashed) Tesla just for the battery, you can scavenge a few extra parts from it (otherwise you will have to buy them) to get a charge port (in my case, a CCS charge port) along with the cables to connect them to the HV battery and the charge port ECU, and the Charge Port ECU to the Penthouse.
 
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
@@ -10,9 +10,25 @@ If you got a whole (crashed) Tesla just for the battery, you can scavenge a few 
 # Parts Required
 Remove the lining material from the trunk so you can access the "CP ECU" (Charge Port Electronic Control Unit) plus the Charge Port itself, and the wiring harness in this area. The CP ECU has three electrical connectors and a 10mm bolt holding it in.  Remove the connectors and unbolt.  One of the connectors goes to the charge port flap, keep it and the flap.  One of the connectors appears to be bundled into the wiring harness, but actually it is self contained (it only goes between the CP ECU and the CP) - so unwrap the tape around the harness so you can keep this cable.  The last connector does disappear into the wiring harness, you will need the connector and some of the wire coming out of it so you can bond new (longer) wires to it.
 
-The charge port itself is accessed by removing three 10mm bolts, also remove the CP flap plus the manual "pull to open" charge port door lever.  The Charge Port needs to have the bigger low-voltage connector removed, so you can remove the high voltage (orange) cable bundle that goes to the penthouse.  Remove the entire HV cable - which will require removing the rear seats and miscellaneous trim to follow it all the way to the penthouse.  Keep this HV cable.
+The charge port itself is accessed by removing three 10mm bolts, and a 10mm bolt for the manual "pull to release" charge port lever.  The Charge Port needs to have the bigger low-voltage connector removed, so you can remove the high voltage (orange) cable bundle that goes to the penthouse.  Remove the entire HV cable going to the penthouse - which will require removing the rear seats and miscellaneous trim to follow it all the way to the penthouse.  Keep this HV cable.
 
-Keep all the coolant hoses you can from the HV battery, and maybe the radiator and pump and fan??
+Remove and keep the CP flap.  Possibly (if you are up for it) cut the sheet metal around the Charge Port area to make a housing. mostly I am interested in this as my HV battery (and charge port) are outdoors, so a water-resistant enclosure for the Charge Port is required.
+
+Keep all the coolant hoses you can from the HV battery, and maybe the radiator and pump and fan and coolant??  I suspect cooling will be required if you are using the AC charger to full (11kW single phase) capacity.
+
+Keep the 16 volt auxiliary battery - you can use it with all the rest of the Tesla parts, but will require a DC-DC converter to connect it to the Lilygo (I used a cheap 12-24v DC in, 5v DC out converter).
+
+# cabling
+
+connector X096 (on the CP ECU) needs to have:
+
+X096 | goes to | what
+8 | 7 on X098 | CP-CAN H
+7 | 6 on X098 | CP-CAN L
+5 | 11 on X098 | CP Latch Enable
+6 | 10 on X098 | CP Fault
+10 | 16v plus | battery
+9 | 16v minus | ground
 
 # Specs
 * Maximum power: 11000w
@@ -23,8 +39,8 @@ Keep all the coolant hoses you can from the HV battery, and maybe the radiator a
 
 ![Charge Port flap](https://github.com/user-attachments/assets/eba401c0-22bc-4770-8e0b-896569b66a91)
 ![Charge Port ECU](https://github.com/user-attachments/assets/84c3ce74-c1d2-4329-bde3-6f64141cb52d)
-![IMG_0921](https://github.com/user-attachments/assets/3a3c9bc7-4d1c-452b-82a6-b31cf357b894)
-![IMG_0922](https://github.com/user-attachments/assets/367e02bb-d38d-40b0-959b-8e6fc79cb530)
+![Charge Port cable](https://github.com/user-attachments/assets/3a3c9bc7-4d1c-452b-82a6-b31cf357b894)
+![Charge Port](https://github.com/user-attachments/assets/367e02bb-d38d-40b0-959b-8e6fc79cb530)
 
 # Integration
 Not done yet.
