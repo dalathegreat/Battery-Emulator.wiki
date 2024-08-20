@@ -22,13 +22,14 @@ Keep the 16 volt auxiliary battery - you can use it with all the rest of the Tes
 
 connector X096 (on the CP ECU) needs to have:
 
-X096 | goes to | what
-8 | 7 on X098 | CP-CAN H
-7 | 6 on X098 | CP-CAN L
-5 | 11 on X098 | CP Latch Enable
-6 | 10 on X098 | CP Fault
-10 | 16v plus | battery
-9 | 16v minus | ground
+| X096 | goes to | what |
+| ---- | --------- | --------------- |
+| 8 | 7 on X098 | CP-CAN H |
+| 7 | 6 on X098 | CP-CAN L |
+| 5 | 11 on X098 | CP Latch Enable |
+| 6 | 10 on X098 | CP Fault |
+| 10 | 16v plus | battery |
+| 9 | 16v minus | ground |
 
 # Specs
 * Maximum power: 11000w
