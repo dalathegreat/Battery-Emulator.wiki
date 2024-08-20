@@ -31,6 +31,10 @@ connector X096 (on the CP ECU) needs to have:
 | 9 | 16v minus | ground |
 | 10 | 16v plus | battery |
 
+# Cooling
+
+As the PCS (Power Conversion System, in the penthouse) might be handling a lot of kW (up to 11kW) it might need cooling.  Ports 3 and 9 (in the imageof the penthouse below) connect to PCS, and we might need to connect a cooling system to these ports - a pump, a radiator, maybe a fan; all powered from the Tesla 16v battery via a relay or switch (triggering mechanism yet to be decided).
+
 # Specs
 * Maximum power: 11000w
 * Input AC Voltage: 240V single or three phase
@@ -48,6 +52,8 @@ Charge Port.  Mine (Australian) is a CCS style.
 ![Charge Port](https://github.com/user-attachments/assets/367e02bb-d38d-40b0-959b-8e6fc79cb530)
 My battery, mounted outside the shed.  Note the Chareg port HV cable hanging down the right hand side.
 ![My battery install](https://github.com/user-attachments/assets/2fddca00-3b75-4bfb-bd6c-acc384034cbd)
+Penthouse diagram, note coolant pipes 3 and 9 connected to PCS 4.
+![tesla-model-3-battery-pack-3](https://github.com/user-attachments/assets/c7b19eda-f33e-4b8b-8210-cfee2d6d82ed)
 
 # Integration
 Not done yet.
@@ -59,3 +65,5 @@ There is a separate CAN bus (CP-CAN) between the Charge Port and the X098 connec
 I don't know what impact charging the battery will have to the solar inverter battery connection, ie: does one shut down while the other is in use, or can both work at the same time?  Note that normally charging will prevent the motor from spinning, but this might be via CAN bus messages, rather than HV connection shutdown.
 
 How do I open the charge port flap ?
+
+What triggers the cooling system (pump and maybe fan) for the PCS?
