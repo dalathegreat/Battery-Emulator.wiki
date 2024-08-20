@@ -33,7 +33,7 @@ connector X096 (on the CP ECU) needs to have:
 
 # Specs
 * Maximum power: 11000w
-* Input AC Voltage: 120V, 240V single or three phase
+* Input AC Voltage: 240V single or three phase
 * Device is water-cooled using glycol mix.
 
 # Photos
@@ -48,4 +48,6 @@ Not done yet.
 
 There is a separate CAN bus (CP-CAN) between the Charge Port and the X098 connector on the penthouse.  I assume that we do not need to connect into this CAN bus, and that (if required) command and control will go through the existing Vehicle CAN connection.  If connecting to the CP-CAN is required, in at least my case (due to physical layout) I will need to cut out the 60 ohm resistor on one end of that bus (the CP ECU is the physically easiest and safest to access).
 
-# TODO photos, diagrams, and get it working
+# TODO: get it working
+
+I don't know what impact charging the battery will have to the solar inverter battery connection, ie: does one shut down while the other is in use, or can both work at the same time?  Note that normally charging will prevent the motor from spinning, but this might be via CAN bus messages, rather than HV connection shutdown.
