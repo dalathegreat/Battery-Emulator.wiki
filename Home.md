@@ -31,8 +31,8 @@ The following solar inverters have support:
 * [FoxESS H1/H3](https://github.com/dalathegreat/Battery-Emulator/wiki/FoxESS-H1---H3) ✅⁉️ Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 * [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Solis-inverters) RHI-3P(5-10)K-HVES-5G ✅ / S6-EH1P10K-H-US-APST ✅
 * [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Sofar-inverters) 5K...20KTL-3PH ✅
+* [SMA Sunny Boy Storage](https://github.com/dalathegreat/Battery-Emulator/wiki/SMA-Sunny-Boy-Storage-inverters) 2.5 / 3.7 / 5.0 / 6.0 ✅
 * [Growatt](https://github.com/dalathegreat/Battery-Emulator/wiki/Growatt-inverters) ⚠️ (Testing ongoing!)
-* [SMA Sunny Boy Storage](https://github.com/dalathegreat/Battery-Emulator/wiki/SMA-Sunny-Boy-Storage-inverters) 2.5 / 3.7 / 5.0 / 6.0 ⚠️ (Protocol added "SMA H", testers welcome!)
 * [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Kostal-inverters) ⚠️ (Testers welcome!)
 * SMA Sunny Tripower Smart 5.0-10.0 SE ⚠️ (Protocol added "SMA Tripower", testers welcome!)
 * VIESSMANN Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 ⚠️ (Untested, works with HVS / HVM)
