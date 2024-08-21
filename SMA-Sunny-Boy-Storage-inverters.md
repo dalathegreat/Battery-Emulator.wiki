@@ -7,13 +7,6 @@
 * Sunny Boy Storage 5.0
 * Sunny Boy Storage 6.0
 
-## Inverter setup
-You'll need the installer password (or buy PUK from SMA) for the web interface of the inverter.
-
-Set battery type to "BYD Battery Box HVS"
-
-Connect the Enable line and CAN communication to the Battery-Emulator.
-
 # Word of caution, isolated CAN
 ⚠️ This inverter does not handle a CAN connected EV battery on the same channel.
 If the inverter which likes to see only BYD CAN frames sees standard automotive CAN frames, the inverter will enter a fault state.
@@ -41,9 +34,21 @@ Also, Contactor control is required to let the Battery-Emulator decide when to t
 
 `#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
 
-The 
+The inverter needs to allow when to turn on the contactors for the pairing to work. Apart from contactor control needed via GPIO, one of the pins will need to be used as an input, and "Allow contactors to close" signal from the inverter, also called the Enable line. This Enable line is connected to GPIO 5 on the LilyGo board. 
+
 
 After setting this up, flash the board!
+
+## Inverter setup
+You'll need the installer password (or buy PUK from SMA) for the web interface of the inverter.
+
+Set battery type to "BYD Battery Box HVS"
+
+Connect the Enable line and CAN communication to the Battery-Emulator. When starting the system and pairing, make sure the Inverter checkbox goes :heavy_check_mark: 
+![image](https://github.com/user-attachments/assets/ee3bb60e-e72f-400e-92d6-490c0502314c)
+
+Let the pairing run until it completes. In worst case, it can take up to 45minutes for the pairing to complete. Once done, it will look like this:
+![image](https://github.com/user-attachments/assets/8210128f-dc30-4bf3-a40d-603064c0a16b)
 
 ## Installation examples
 Please feel free to add!
