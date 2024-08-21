@@ -2,14 +2,14 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Compatible SMA inverters
-* Sunny Boy Storage 2.5
-* Sunny Boy Storage 3.7
-* Sunny Boy Storage 5.0
-* Sunny Boy Storage 6.0
+* Sunny Boy Storage 2.5 (SBS-2.5)
+* Sunny Boy Storage 3.7 (SBS-3.7)
+* Sunny Boy Storage 5.0 (SBS-5.0)
+* Sunny Boy Storage 6.0 (SBS-6.0)
 
-# Word of caution, isolated CAN
-⚠️ This inverter does not handle a CAN connected EV battery on the same channel.
-If the inverter which likes to see only BYD CAN frames sees standard automotive CAN frames, the inverter will enter a fault state.
+# Word of caution, isolated CAN ⚠️
+This inverter does not handle a CAN connected EV battery on the same channel.
+If the inverter, which likes to see only BYD CAN frames, sees standard automotive CAN frames, the inverter will enter a fault state.
 
 This can be solved in three ways:
 
@@ -17,9 +17,14 @@ This can be solved in three ways:
 * You can [add an isolated MCP2515 CAN channel](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Dual-Can-(MCP2515-add%E2%80%90on))
 * You can use the [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR) board
 
-ℹ️ The inverter contains a 120 Ohm terminating resistor on CAN-H/L pins
+Keep in mind that you will also need automated contactor control via GPIO, or a battery that has CAN controllable on/off contactors. This is due to a complicated pairing process when taking the battery in to use, when the inverter will command on/off the battery in order to succeed with pairing.
 
-ℹ️ Grounding is extremely important for all inverters. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
+> [!NOTE]  
+> The inverter contains a 120 Ohm terminating resistor on CAN-H/L pins
+
+> [!IMPORTANT]  
+> Grounding is extremely important for all inverters. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
+
 
 ## Compiling the software for SMA Sunny Boy Storage inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
@@ -35,7 +40,6 @@ Also, Contactor control is required to let the Battery-Emulator decide when to t
 `#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
 
 The inverter needs to allow when to turn on the contactors for the pairing to work. Apart from contactor control needed via GPIO, one of the pins will need to be used as an input, and "Allow contactors to close" signal from the inverter, also called the Enable line. This Enable line is connected to GPIO 5 on the LilyGo board. 
-
 
 After setting this up, flash the board!
 
