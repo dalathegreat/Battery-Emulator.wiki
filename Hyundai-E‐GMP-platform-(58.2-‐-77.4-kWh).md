@@ -11,8 +11,12 @@ Shared between the following models -
 * [Kia EV5 (OV)](https://en.wikipedia.org/wiki/Kia_EV5) (2023–present)
 
 ## 800V battery specifications
+* Manufacturer - SK Innovation
 * Chemistry - Lithium nickel manganese cobalt oxides (NCM)
-* Weight - 10.5kg / module
+* Format - Pouch
+* Weight 
+  * 10.5kg / module
+  * 0.8625kg / cell
 ### 58.2kWh battery
 * weight approx. 369 kg
 * 144s2p, 24 modules of 6 groups
@@ -26,14 +30,24 @@ Shared between the following models -
 * max voltage 180*4.2=756 V
 
 ### 77.4kWh battery 
-* weight approx. 477kg
+* weight 
+  * pack 477 kg
+  * cells 331 kg
 * 192s2p, 32 modules of 6 groups
 * nominal voltage 192*3.66=703 V
+* nominal capacity = 111.11 Ah
 * max voltage 192*4.2=806 V
+* energy density 162 Wh/kg
+* power
+  * peak 239 kW (10 sec)
+  * continuous 188 kW 
 
 ## Note on CAN-FD
 The 800V battery architecture uses CAN-FD, so incase you plan on integrating this battery, you will need to get the [CAN-FD chip add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-chip)
 
 ## Wiring diagram
 See [KIA EV6 Battery](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-EV6-battery)
+
+### More information about battery and it's internals
+https://www.batterydesign.net/2022-kia-ev6/
 
