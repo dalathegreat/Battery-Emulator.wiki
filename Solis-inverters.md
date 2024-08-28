@@ -33,6 +33,9 @@ Next step is then to select the battery that you intend to use, for instance if 
 
 After setting this up, flash the board!
 
+## Startup example
+The sequence that seems to work most reliably is to get the battery up and running but still disconnected from the power supply to the inverter (I have a pair of inline DC 32A breakers for this). Once the battery is awake, go into the inverter menu and select Pylontech from the battery menu. Then select 'Battery Wakeup'. The alarm light on the inverter should now go out, and the lilygo will be pulsing green on its led. You can now flip the DC breakers to connect the battery power to the inverter. 
+
 ## Installation examples
 S6-EH1P10K-H-US-APST
 
