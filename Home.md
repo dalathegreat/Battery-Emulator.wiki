@@ -41,7 +41,7 @@ The following solar inverters have support:
 * Canadian Solar CSI-TE & CSI-HE & CSI-BHE Series ⚠️ (Untested, works with HVS / HVM)
 * Afore Afore AF17K-THA 230V ⚠️ (Untested, works with BYD CAN, good option for Norway)
 * [Huawei Sun2000](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) ❌ Requires DC/DC converter
-* [FerroAmp](https://github.com/dalathegreat/Battery-Emulator/wiki/Ferroamp-inverters)
+* [FerroAmp](https://github.com/dalathegreat/Battery-Emulator/wiki/Ferroamp-inverters) ✅
 
 ## Supported batteries list
 The following EV batteries have support:
