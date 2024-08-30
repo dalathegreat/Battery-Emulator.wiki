@@ -32,8 +32,8 @@ The following solar inverters have support:
 * [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Solis-inverters) RHI-3P(5-10)K-HVES-5G ✅ / S6-EH1P10K-H-US-APST ✅
 * [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Sofar-inverters) 5K...20KTL-3PH ✅
 * [SMA Sunny Boy Storage](https://github.com/dalathegreat/Battery-Emulator/wiki/SMA-Sunny-Boy-Storage-inverters) 2.5 / 3.7 / 5.0 / 6.0 ✅
-* [Growatt](https://github.com/dalathegreat/Battery-Emulator/wiki/Growatt-inverters) ⚠️ (Testing ongoing!)
-* [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Kostal-inverters) ⚠️ (Testers welcome!)
+* [Growatt](https://github.com/dalathegreat/Battery-Emulator/wiki/Growatt-inverters) ⚠️ :zap: (Testing ongoing!)
+* [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Kostal-inverters) ⚠️ :zap: (Testing ongoing!)
 * SMA Sunny Tripower Smart 5.0-10.0 SE ⚠️ (Protocol added "SMA Tripower", testers welcome!)
 * VIESSMANN Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 ⚠️ (Untested, works with HVS / HVM)
 * KACO Blueplanet hybrid 6.0- 10.0 TL3 ⚠️ (Untested, works with HVS / HVM)
@@ -41,7 +41,6 @@ The following solar inverters have support:
 * Canadian Solar CSI-TE & CSI-HE & CSI-BHE Series ⚠️ (Untested, works with HVS / HVM)
 * Afore Afore AF17K-THA 230V ⚠️ (Untested, works with BYD CAN, good option for Norway)
 * [Huawei Sun2000](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) ❌ Requires DC/DC converter
-* [FerroAmp](https://github.com/dalathegreat/Battery-Emulator/wiki/Ferroamp-inverters) ✅
 
 ## Supported batteries list
 The following EV batteries have support:
