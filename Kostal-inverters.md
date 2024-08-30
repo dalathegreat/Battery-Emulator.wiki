@@ -1,9 +1,9 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-## Experimental Support Coming Soon!
+## Experimental Support, development ongoing
 
-Kostal uses a proprietary protocol.
+Kostal uses a proprietary RS485 protocol. PR is active in https://github.com/dalathegreat/Battery-Emulator/pull/426
 
 ## Compatible Kostal inverters 
 * PLENTICORE plus 3.0 / 4.2 / 5.5 / 7.0 / 8.5 / 10
