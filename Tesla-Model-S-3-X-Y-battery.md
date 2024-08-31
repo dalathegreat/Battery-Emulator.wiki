@@ -56,7 +56,7 @@ Here is a simplified picture for the high voltage wiring on the Tesla battery. D
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/cbbc8b2d-3761-45db-b3cf-d3b60cb57834)
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/6b7d9115-b94d-4dbb-82a0-402989a7aa13)
 
-⚠️ Please note that the non-PCS version is much more dangerous if handled incorrectly. Manually pre-charging the circuit is very dangerous, since it requires redistributing 400V during the procedure ⚠️ If possible, try to opt for a battery that has the PCS intact.
+⚠️ Please note that the non-PCS version is much more dangerous if handled incorrectly. Manually pre-charging the circuit is very dangerous, since it requires redistributing 400V during the procedure ⚠️ If possible, try to opt for a battery that has the PCS intact, or add a PCS if your battery is missing one. Also note, that on non-PCS packs, you have to manually write an allowed discharge value, [like explained here](https://github.com/dalathegreat/Battery-Emulator/issues/429).
 
 The 650-1000uF (500V) capacitor can be installed inside the battery housing (aka penthouse) -OR- be wired to one of the HV connectors on the battery. The capacitor simulates the presence of a driverunit, without it the battery controller will not allow the internal battery contactors to close.
 
