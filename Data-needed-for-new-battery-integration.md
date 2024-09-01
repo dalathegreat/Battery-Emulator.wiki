@@ -21,7 +21,7 @@ This data is typically matched to noted values "offline", such as reading the SO
 You will first have to get some hardware capable of reading the communication. Here are some examples, listed from least expensive to more expensive. Do note that more expensive tools will be easier to use, since the software provided with the tools are very user friendly. Also more expensive tools will have better timing and accuracy on timestamps.
 
     LilyGo board (can log data in testing mode!)💲
-    Arduino with CAN shield 💲
+    USBCAN PCAN close 💲 [Recommended, link:](https://discord.com/channels/775038294655762433/776885425708728350/1279735777651064963)
     Raspberry PI with CAN shield 💲💲
     USB2CAN Korlan 💲💲 [Recommended, link:](https://www.8devices.com/products/usb2can_korlan)
     Kvaser 💲💲💲
