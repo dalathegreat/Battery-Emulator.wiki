@@ -96,6 +96,9 @@ See this image for grounding:
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/9e2324ae-c134-4244-88c5-ff3d60aafb6e)
 
+> [!CAUTION]  
+> Never connect the signal wire shields in both sides. This creates a ground loop. One side of the shield should be freefloating, like shown in the above picture.
+
 Every CAN bus must be terminated with a 120 Ohm resistor at each end of the bus. For quick testing, the exact value of the termination resistors is not always critical. Sometimes a single terminator is sufficient. For final installs, proper termination is essential. If you see strange errors, you should check the termination.
 
 > [!IMPORTANT]  
