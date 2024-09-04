@@ -54,11 +54,11 @@ Lightning strikes can also affect the power supply used by the Battery-Emulator,
 
 Bad protective earth grounding or improper surge protection increases the vulnerability of your equipment to electrical surges.
 
-##Preventative Measures
+## Preventative Measures
 
 While it’s impossible to completely eliminate the risk of lightning damage, you can take steps to protect your system from electrical surges:
 
 1. Disconnect During Storms: When thunderstorms are imminent, unplug your equipment from both power and communication networks.
 2. Proper PE Grounding: Ensure that all components are properly grounded, and that there is a solid ground connection to divert surges safely away from sensitive equipment. Both Inverter, Battery and communication wire shield should have a good connection to PE
-3. Opto coupler circuits. You can fit CAN opto couplers to the system to get an air-gap between the components
+3. Opto-coupler circuits. You can fit CAN opto couplers to the system to get an air-gap between the components. If you have components you have used successfully for this, feel free to add info to this wiki!
 
