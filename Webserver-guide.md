@@ -1,6 +1,9 @@
 ## Webserver
 You can interact with the Battery-Emulator via the built in Webserver. Here you can check battery status, change battery settings, update the software over-the-air, check active events, monitor cellvoltages plus much more! It is the preffered way to monitor a newly setup battery system.
 
+> [!IMPORTANT]  
+> Never expose the Battery-Emulator to the internet. If cybersecurity is a concern, you can remove the entire `#define WEBSERVER`. This disables everything related to Webserver/Wifi/OTA etc.
+
 ## Prerequisites
 ℹ️ To be able to use the Webserver, make sure that `#define WEBSERVER` is enabled in the `USER_SETTINGS.h` file. This is enabled by default, but incase you made changes to the file it is always good to verify that it is set!
 
