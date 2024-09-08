@@ -154,7 +154,13 @@ Ideas for usage would be charge/discharge automation (if your inverter supports 
 
 # Inspiration
 A fairly complex Home Assistant example that uses MQTT for cell voltages, SOC and temperature. Other graphs are based on a mix of MQTT, Fronius Modbus TCP and an internal Fronius API:
+
 ![HA_prt_sc](https://github.com/dalathegreat/Battery-Emulator/assets/81711263/f548ba20-a303-4d05-b805-cbd9a69956f2)
+
+Another Battery-Emulator dashboard on Home Assistant:
+
+![image](https://github.com/user-attachments/assets/b063ad70-56e9-4fd9-83a4-e091500ef5da)
+
 
 # References
 - [Home Assistant MQTT overview](https://www.home-assistant.io/integrations/mqtt/)
