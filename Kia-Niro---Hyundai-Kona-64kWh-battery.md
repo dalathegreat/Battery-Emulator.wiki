@@ -101,6 +101,21 @@ see picture for positive ( red ) and negative ( black ).
 
 [Battery specs.pdf](https://github.com/dalathegreat/Battery-Emulator/files/15015806/Battery.specs.pdf)
 
+## HVIL
+The battery packs has interlock monitoring on all high voltage connections. To get the contactors to engage, the battery needs to see that all plugs have been seated. If you dont have the original plugs, these are the HVIL connectors that need to be connected together to make the battery think the connectors are seated:
+
+Low voltage side: Pin 3 and 14 must be connected on data plug
+
+These two pins on the high voltage plug:
+![image](https://github.com/user-attachments/assets/52da5cce-7783-4ed8-acff-d81cfd9f021b)
+
+Two pins on the heater plug must be joined:
+![image](https://github.com/user-attachments/assets/cf2117b4-67db-495c-8c0f-521c0f7d6f65)
+
+If the service disconnect switch is missing, these two small pins must be shorted together.
+![image](https://github.com/user-attachments/assets/4fe24689-10fc-4920-9b28-b304b5a6ac28)
+
+Plus, the HV side must be connected together (diagram missing for running without service disconnect plug). Due to this, it is recommended to get the OEM service disconnect plug before continuing.
 
 ## Credits
 Here are the sources used
