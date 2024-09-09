@@ -90,3 +90,7 @@ Via this page you can update the software. [See the page OTA Update for more inf
 This button will restart the emulator. Can be useful to get out of a latched error message blocking operation (critical cell condition, etc.). Pressing the button will prompt you, "Are you sure you want to reboot?"
 
 ℹ️ Rebooting the Emulator might open contactors! If you have configured the hardware to control contactors via GPIO (see [Automatic Contactor Control](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins)), they will open during a reboot!
+
+## Web Server Authentication
+This protection level is not particularly robust (Digest access authentication), however, it is sufficient to prevent non-malicious usage within the internal network on which it operates and the username and password are not sent in clear text. 
+To force web server authentication, you need to configure WEBSERVER_AUTH_REQUIRED to true in USER_SETTINGS.h and specify http_username and http_password in USER_SETTINGS.cpp
