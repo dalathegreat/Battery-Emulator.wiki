@@ -25,6 +25,7 @@ The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it 
 * Model Y: 2022 AWD - 1700012-00-B
 * Model Y: 2023 AWD - 1700012-99-B
 * Model Y: 2023 1733002-D2-B Berlin "Bladerunner"
+* Model X: 2023
 * ? (feel free to add specs of your known working packs)
 
 Also note that Tesla Model S/X needs to be newer than 2020+ to work with the current code!
