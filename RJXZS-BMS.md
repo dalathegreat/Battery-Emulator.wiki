@@ -35,6 +35,7 @@ Start by connecting the CAN port of the BMS, to the CAN port on the Battery-Emul
 Compile the software with the `#define RJXZS_BMS` option enabled in `USER_SETTINGS.h`. After uploading the code to the Battery-Emulator, you can check cellvoltages, SOC etc. via the [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide)
 
 ![image](https://github.com/user-attachments/assets/69f44221-e610-4cc5-8ba5-832129f95183)
+
 Example of value monitoring, and cellvoltage monitoring of a 70S battery
 
 ## Example integrations
