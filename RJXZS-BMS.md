@@ -32,6 +32,14 @@ Start by connecting the CAN port of the BMS, to the CAN port on the Battery-Emul
 
 ![image](https://github.com/user-attachments/assets/3c2e7fe3-aa99-430b-9100-2d871cf0c80d)
 
+- If you have a Modbus inverter, connect it to the RS485 port of the Battery-Emulator
+- If you have a CAN inverter, you need to connect it to a separate 500kbps CAN channel, since the BMS runs at 250kbps
+   - One option is to use add on MCP2515 board
+   - Another options is to use add on CAN-FD MCP2518 board
+   - Third option is to use Stark CMR board
+   - Fourth option is to use Double LilyGo setup
+
+
 Compile the software with the `#define RJXZS_BMS` option enabled in `USER_SETTINGS.h`. After uploading the code to the Battery-Emulator, you can check cellvoltages, SOC etc. via the [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide)
 
 ![image](https://github.com/user-attachments/assets/69f44221-e610-4cc5-8ba5-832129f95183)
