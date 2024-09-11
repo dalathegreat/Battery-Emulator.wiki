@@ -13,3 +13,13 @@ The Battery-Emulator has support for the 4-192S RJXZS BMS. With this BMS you can
 
 ### Where do I get the hardware?
 - [RJXZS 192S - Aliexpress](https://www.aliexpress.com/item/1005005974343736.html?)
+
+## Setting up the BMS
+Settings are configured on the RJXZS BMS via the TOPBMS smartphone app. The most important settings are capacity (AH), low voltage cutoff, and charge end voltage.
+
+![image](https://github.com/user-attachments/assets/58842f05-ba0a-4aaa-8236-18841fec56af)
+
+- Remember to calibrate AH. Without this, the SOC% will be 0 all the time.
+
+> [!CAUTION]
+> Failure to set correct voltage cutoff according to your battery chemistry can lead to catastrophic damage. For instance an Lifepo4 cell should charge max to 3.5V. Overcharging LFP cells to >4V will cause permanent damage and/or battery fire
