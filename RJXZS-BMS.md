@@ -14,6 +14,9 @@ The Battery-Emulator has support for the 4-192S RJXZS BMS. With this BMS you can
 ### Where do I get the hardware?
 - [RJXZS 192S - Aliexpress](https://www.aliexpress.com/item/1005005974343736.html?)
 
+### How do I calculate how many cells I need?
+You need to see the voltage range of the inverter, and calculate based on the chemistry you intend to use. For instance, a Fronius Gen24 takes 160-531V on the battery input. Using the limits for NCM chemistry (3.0V empty, 4.2V full), this means the minimum viable battery configuration would be 160V empty (160V/3.0V=53S), and the largest battery configuration would be (531V/4.2V=126S). So a 53S at minimum, and a 126S config max.
+
 ## Setting up the BMS
 Settings are configured on the RJXZS BMS via the TOPBMS smartphone app. The most important settings are capacity (AH), cells in series, low voltage cutoff, and charge end voltage.
 
@@ -23,6 +26,16 @@ Settings are configured on the RJXZS BMS via the TOPBMS smartphone app. The most
 
 > [!CAUTION]
 > Failure to set correct voltage cutoff according to your battery chemistry can lead to catastrophic damage. For instance an Lifepo4 cell should charge max to 3.5V. Overcharging LFP cells to >4V will cause permanent damage and/or battery fire
+
+## Setting up the Battery-Emulator integration
+Start by connecting the CAN port of the BMS, to the CAN port on the Battery-Emulator
+
+![image](https://github.com/user-attachments/assets/3c2e7fe3-aa99-430b-9100-2d871cf0c80d)
+
+Compile the software with the `#define RJXZS_BMS` option enabled in `USER_SETTINGS.h`. After uploading the code to the Battery-Emulator, you can check cellvoltages, SOC etc. via the [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide)
+
+![image](https://github.com/user-attachments/assets/69f44221-e610-4cc5-8ba5-832129f95183)
+Example of value monitoring, and cellvoltage monitoring of a 70S battery
 
 ## Example integrations
 Feel free to add your own pictures here!
