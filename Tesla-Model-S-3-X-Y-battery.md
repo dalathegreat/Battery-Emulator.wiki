@@ -15,17 +15,17 @@ It is a good idea to store the battery away from your house but still protected 
 
 ## Which packs work?
 The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it can be hard to know if a certain battery is compatible (or requires extra work with pre-charge / HVIL). Here is a list of packs we have used successfully:
-* Model 3: 2019 RWD
-* Model 3: 2020-2021 AWD
-* Model 3: 2022 RWD - China manufactured pack - LFP cells - Part number 1666969-00-C
-* Model 3: 2022 RWD - China manufactured pack - LFP cells - Part number 1666969-00-D
-* Model 3: 2021 RWD - China manufactured pack - LFP cells - Part number 1567439-00-D
-* Model 3: RWD - China manufactured pack - LFP cells - Part number 1567439-00-C
-* Model 3: 2022 AWD - Part number 1700012-00-C
-* Model Y: 2022 AWD - 1700012-00-B
-* Model Y: 2023 AWD - 1700012-99-B
-* Model Y: 2023 1733002-D2-B Berlin "Bladerunner"
-* Model X: 2023
+* Model 3Y: 2019 RWD
+* Model 3/Y: 2020-2021 AWD
+* Model 3/Y: 2022 RWD - China manufactured pack - LFP cells - Part number 1666969-00-C
+* Model 3/Y: 2022 RWD - China manufactured pack - LFP cells - Part number 1666969-00-D
+* Model 3/Y: 2021 RWD - China manufactured pack - LFP cells - Part number 1567439-00-D
+* Model 3/Y: RWD - China manufactured pack - LFP cells - Part number 1567439-00-C
+* Model 3/Y: 2022 AWD - Part number 1700012-00-C
+* Model 3/Y: 2022 AWD - 1700012-00-B
+* Model 3/Y: 2023 AWD - 1700012-99-B
+* Model 3/Y: 2023 1733002-D2-B Berlin "Bladerunner"
+* Model S/X: 2023
 * ? (feel free to add specs of your known working packs)
 
 Also note that Tesla Model S/X needs to be newer than 2020+ to work with the current code!
