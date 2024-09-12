@@ -25,7 +25,7 @@ Settings are configured on the RJXZS BMS via the TOPBMS smartphone app. The most
 
 ![image](https://github.com/user-attachments/assets/ceef8e37-ab23-4fbe-97ba-eeb79211d7a6)
 
-- Remember to calibrate AH. Without this, the SOC% will be 0 all the time.
+- Remember to calibrate Ah. Without this, the SOC% will be 0 all the time. The best way is to charge battery to its maximum and set Battery used capacity in Top BMS APP to 0 Ah. 
 
 > [!CAUTION]
 > Failure to set correct voltage cutoff according to your battery chemistry can lead to catastrophic damage. For instance an Lifepo4 cell should charge max to 3.5V. Overcharging LFP cells to >4V will cause permanent damage and/or battery fire
