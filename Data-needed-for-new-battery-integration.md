@@ -48,6 +48,9 @@ The CAN-logging is available when using the `TEST_FAKE_BATTERY` mode. This enabl
 7592  5BF  8  0 0 0 0 28 0 0 1A 
 7593  1D4  8  F7 7 0 0 47 46 0 BC 
 ```
+> [!NOTE]  
+> If your serial monitor is filled with strange symbols "???!"?¤¤%" , change the baud rate in the serial monitor window from 9600 -> 115200  
+
 
 # Table of values
 
