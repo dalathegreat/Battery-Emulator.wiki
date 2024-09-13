@@ -165,5 +165,5 @@ Connections info: https://electrek.co/2017/08/24/tesla-model-3-exclusive-battery
 Check out this excellent summary from user "k" on the Discord server 🙌 
 [Tesla battery for solar storage - tips and resources.pdf](https://github.com/user-attachments/files/16316246/Tesla.battery.for.solar.storage.-.tips.and.resources.pdf)
 
-Or this installation option, with reference to teh Charge Port ECU: 
+Or this installation option, with reference to tehe Charge Port ECU: 
 [Battery installation.pdf](https://github.com/user-attachments/files/16918052/Battery.installation.pdf)
