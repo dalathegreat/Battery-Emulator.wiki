@@ -92,6 +92,9 @@ BTW it's not strictly necessary to be automotive grade cable if it has enough co
 
 NOTE: If you pin your connector yourself - ensure the pins go all the way to the bottom and the pin is seated properly. If they are inserted incorrectly (not far enough, "wonky") then you won't have proper communication.
 
+Here is a nice example of a completed 22-pin 2011-2012 cable:
+![image](https://github.com/user-attachments/assets/6ae35e01-8bac-4076-9a62-c18456d088f8)
+
 ### NOTE about cable code
 * FLRY-A Automotive low voltage cable (FL) with reduced thickness of insulation (R)
 made of PVC (Y), with regularly stranded conductor (A)
