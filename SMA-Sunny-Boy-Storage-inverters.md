@@ -25,6 +25,29 @@ Keep in mind that you will also need automated contactor control via GPIO, or a 
 > [!IMPORTANT]  
 > Grounding is extremely important for all inverters. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
 
+## Connecting the Enable pin from Inverter to Battery-Emulator
+The inverter needs to be able to control the closing of the contactors. This is done via a signal, called the enable line. This Enable line is connected to GPIO 5 on the LilyGo board. Due to the signal being 12V, we need to step it down to 3.3V that the Battery-Emulator uses on its GPIO pins.
+
+This stepdown can be achieved with a resistor divider
+
+SMA Input Enable Pin
+
+|
+2k resistor
+
+|
+2k resistor
+
+|
+1k resistor - GPIO Input 5 on LilyGo
+
+|
+2k resistor
+
+|
+Ground
+
+The 1k resistor isn't technically needed but just in case there's a short it would limit the current into the LilyGo pin
 
 ## Compiling the software for SMA Sunny Boy Storage inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
