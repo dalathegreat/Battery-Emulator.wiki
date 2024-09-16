@@ -2,10 +2,10 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Compatible SMA inverters
-* Sunny Boy Storage 2.5 (SBS-2.5)
-* Sunny Boy Storage 3.7 (SBS-3.7)
-* Sunny Boy Storage 5.0 (SBS-5.0)
-* Sunny Boy Storage 6.0 (SBS-6.0)
+* Sunny Boy Storage 2.5 (SBS-2.5) :heavy_check_mark: 
+* Sunny Boy Storage 3.7 (SBS-3.7) :heavy_check_mark: 
+* Sunny Boy Storage 5.0 (SBS-5.0) :heavy_check_mark: 
+* Sunny Boy Storage 6.0 (SBS-6.0) :heavy_check_mark: 
 
 # Word of caution, isolated CAN ⚠️
 This inverter does not handle a CAN connected EV battery on the same channel.
