@@ -74,7 +74,8 @@ Set battery type to "BYD Battery Box HVS"
 Connect the Enable line and CAN communication to the Battery-Emulator. When starting the system and pairing, make sure the Inverter checkbox goes :heavy_check_mark: 
 ![image](https://github.com/user-attachments/assets/ee3bb60e-e72f-400e-92d6-490c0502314c)
 
-Let the pairing run until it completes. In worst case, it can take up to 45minutes for the pairing to complete. Once done, it will look like this:
+Let the pairing run until it completes. In worst case, it can take up to 20minutes for the pairing to complete. Once done, it will look like this:
+
 ![image](https://github.com/user-attachments/assets/8210128f-dc30-4bf3-a40d-603064c0a16b)
 
 ## Installation examples
