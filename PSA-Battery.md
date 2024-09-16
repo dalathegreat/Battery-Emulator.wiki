@@ -1,0 +1,18 @@
+### Supported PSA batteries
+The following PSA ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are currently supported
+
+- Citroen ë-C4 (2020-)
+
+### Wiring pinout PSA
+
+1 (green) - CAN H
+2 (white) - CAN L
+5 (yellow) - 12v WAKE UP
+6 (green) - unknown
+7 (red) - 12v
+10 (grey) - unknown
+11 (yellow) - unknown
+12 (pink) - unknown
+14 (light grey) - GND 
+
+![image](https://github.com/user-attachments/assets/ef0daa40-60b6-499a-aadb-470a494c0de9)
