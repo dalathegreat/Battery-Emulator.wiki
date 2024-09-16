@@ -1,12 +1,12 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-### Supported PSA batteries
-The following PSA ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are currently supported
+### Supported eCMP batteries
+The following eCMP ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are currently supported
 
 - Citroen ë-C4 (2020-)
 
-### Wiring pinout PSA
+### Wiring pinout
 The following pinout has been reverse engineered on an ë-C4
 
 - 1 (green) - CAN H
