@@ -30,22 +30,7 @@ The inverter needs to be able to control the closing of the contactors. This is 
 
 This stepdown can be achieved with a resistor divider
 
-SMA Input Enable Pin
-
-|
-2k resistor
-
-|
-2k resistor
-
-|
-1k resistor - GPIO Input 5 on LilyGo
-
-|
-2k resistor
-
-|
-Ground
+![image](https://github.com/user-attachments/assets/20cf2d59-bac6-48bb-902e-a1cda7c16191)
 
 The 1k resistor isn't technically needed but just in case there's a short it would limit the current into the LilyGo pin
 
