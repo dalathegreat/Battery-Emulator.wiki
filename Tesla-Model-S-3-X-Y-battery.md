@@ -83,7 +83,7 @@ The connector above will need the following connections...(apart the grounding o
 
 Make sure to also hook up 12V to the PCS (two M8 screws close to the X098). Some new Tesla packs might output up to 16V, so take care to not overcharge any lead acid battery connected to them! (Fully charged lead acid can sit at up to 14V only).
 
-ℹ️ The 12V requirement is quite large for the Tesla packs. Use a high power 14V source (large fully charged lead acid battery OR 30A lab power supply set to 14-16V if you have the 16V Tesla battery). If the 12V supply is too weak, closing contactors wont be possible. The cables also need to be quite thick to avoid voltage drop. 1.5mm² is too small, the cables need to be 2.5mm² at minimum!
+ℹ️ The 12V requirement is quite large for the Tesla packs. Use a high power 14V source (large fully charged lead acid battery OR 30A lab power supply set to 12-16V). If the 12V supply is too weak, closing contactors wont be possible. The cables also need to be quite thick to avoid voltage drop. 1.5mm² is too small, the cables need to be 2.5mm² at minimum!
 
 ![Tesla_battery_conn](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/e94a35ac-076f-406e-9534-5ddfe4650973)
 
