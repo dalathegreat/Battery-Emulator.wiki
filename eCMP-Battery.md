@@ -5,6 +5,9 @@
 The following eCMP ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are currently supported
 
 - Citroen ë-C4 (2020-)
+- Opel/Vauxhall Corsa-e/Mokka-e (2019-)
+- Peugeot e-208/e-2008(2020-)
+- Partner/Vivaro/Proace (2020-)
 
 ### Wiring pinout
 The following pinout has been reverse engineered on an ë-C4
