@@ -45,7 +45,11 @@ The following options need to be set:
 *If you want Ferroamp support to see our battery in correct way you can't change in 30 steps since the battery that matches EV-packs voltage comes in 4 modules 30x4=120. so to look good to Ferroamp support you can only change in steps of 120.
 ![image](https://github.com/user-attachments/assets/99e784bc-0283-4135-b2b0-1742b4872be3)
 
-
 Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
 `#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
+
+## Troubleshooting
+Experiences with various troubles and solutions.
+1) ESO communications failure (Fault 2): Ask FerroAmp to update ESO to latest firmware.
+2) ESO gets stuck in "precharge" mode from time to time: Ask FerroAmp to update eHub to latest version. (5.8.6 seems to be stable!)
