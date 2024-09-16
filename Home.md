@@ -78,6 +78,14 @@ Emergency charging batteries via a generator, supported via the following standa
 ## How do I configure the software for my inverter?
 All the changes to the software are done in the `USER_SETTINGS.h` file, located in the Software folder. At the top of this file, you can select which battery and which inverter protocol should be in use. If you are unsure which protocol you need, check the specific page for the inverter you are using linked here in the Wiki.
 
+
+## How do I make changes to CAN configuration?
+For advanced setups where you add CAN channels, you will need to change which channel a component is connected to. This is done in the USER_SETTINGS.cpp file
+
+Example, you want to change which CAN channel the inverter is connected to, since you added an MCP2515 chip. We then change the line `.inverter = CAN_NATIVE,` into the correct interface, `.inverter = CAN_ADDON_MCP2515,`
+
+Example 2, you want to change which interface the battery connects to, since it needs CAN-FD add-on. We then change the line `.battery = CAN_NATIVE,` into the correct interface, `.battery = CANFD_NATIVE,`
+
 ## Status LED
 The board has a built in LED that is used to signal current status. With this feature, it is easy to at a glance catch what info the board is getting. It will show the current colors:
 * Pulses 🟢 if all is well and BMS is active
