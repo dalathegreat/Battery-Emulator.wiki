@@ -13,8 +13,8 @@ The following pinout has been reverse engineered on an ë-C4
 - 2 (white) - CAN L
 - 5 (yellow) - 12v WAKE UP
 - 6 (green) - unknown
-- 7 (red) - 12v
-- 10 (grey) - unknown
+- 7 (red) - 12v permanent
+- 10 (grey) - 12v permanent
 - 11 (yellow) - unknown
 - 12 (pink) - unknown
 - 14 (light grey) - GND 
