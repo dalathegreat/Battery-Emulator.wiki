@@ -20,3 +20,8 @@ The following pinout has been reverse engineered on an ë-C4
 - 14 (light grey) - GND 
 
 ![image](https://github.com/user-attachments/assets/ef0daa40-60b6-499a-aadb-470a494c0de9)
+
+
+Can Logs can be found here:
+
+https://drive.google.com/drive/folders/1S-Nf0dN5nZi71HhXIoM3GTydEk_VHHuM?usp=drive_link
