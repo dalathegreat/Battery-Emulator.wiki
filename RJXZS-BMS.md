@@ -47,7 +47,11 @@ Start by connecting the CAN port of the BMS, to the CAN port on the Battery-Emul
    - Fourth option is to use [Double LilyGo](https://github.com/dalathegreat/Battery-Emulator/wiki/Double-LilyGo) setup
 
 
-Compile the software with the `#define RJXZS_BMS` option enabled in `USER_SETTINGS.h`. After uploading the code to the Battery-Emulator, you can check cellvoltages, SOC etc. via the [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide)
+Compile the software with the `#define RJXZS_BMS` option enabled in `USER_SETTINGS.h`. Also remember to tweak the battery limits in `RJXZS-BMS.h` file
+
+![image](https://github.com/user-attachments/assets/fa1ffc86-26c1-425f-8842-2d6befe68d1a)
+
+After uploading the code to the Battery-Emulator, you can check cellvoltages, SOC etc. via the [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide)
 
 ![image](https://github.com/user-attachments/assets/69f44221-e610-4cc5-8ba5-832129f95183)
 
