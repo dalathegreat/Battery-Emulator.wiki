@@ -35,7 +35,7 @@ This stepdown can be achieved with a resistor divider
 The 1k resistor isn't technically needed but just in case there's a short it would limit the current into the LilyGo pin
 
 This is how the SBS should be connected to the lily/stark hardware 
-![image](https://github.com/user-attachments/assets/2fb170ab-7f91-4365-a335-4da7502d3f41)
+![image](https://github.com/user-attachments/assets/8666857d-613c-466e-995c-fb793470cb9e)
 
 
 ## Compiling the software for SMA Sunny Boy Storage inverters
