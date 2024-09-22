@@ -1,7 +1,7 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-# FAQ: Renault Zoe Battery
+# FAQ: Renault Zoe Battery Gen1
 Gen1 Zoe batteries are marked Stable in the software. However, not all values are available via CAN, there are still improvements that can be made. Some values are estimated based on others, help wanted on reverse engineering the last values. See the TODO in the Gen1.cpp file for more info
 
 ## Variants of the Zoe
