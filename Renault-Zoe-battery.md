@@ -6,9 +6,9 @@ Renault Zoe support is still being developed. The Kangoo shares a fair share of 
 
 ## Variants of the Zoe
 There are 3x batteries available for the Zoe:
-* 22kWh 2012-2019
-* 41kWh 2016-2019
-* 52kWh 2019-
+* 22kWh 2012-2019, Gen1
+* 41kWh 2016-2019, Gen1
+* 52kWh 2019-, Gen2
 
 ## Zoe 41kWh pictures and pinout
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/2adec7c4-ba11-47b0-94ea-6e67b016a88d)
