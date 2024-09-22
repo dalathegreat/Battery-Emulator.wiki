@@ -1,0 +1,17 @@
+> [!CAUTION]
+> Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
+
+## FAQ: Renault Zoe Battery Gen2
+Renault Zoe Gen2 support is still under development!
+
+## Variants of the Zoe
+There are 3x batteries available for the Zoe, This page focuses on the Gen2 52kWh battery
+* 22kWh 2012-2019, Gen1
+* 41kWh 2016-2019, Gen1
+* 52kWh 2019-, Gen2
+
+## Zoe 50kWh pictures and pinout
+Credit goes to ljames28 for the excellent repo: https://github.com/ljames28/Renault-Zoe-PH2-ZE50-Canbus-LBC-Information
+![image](https://github.com/user-attachments/assets/4465c968-0313-43d3-891f-a9bffd249863)
+![image](https://github.com/user-attachments/assets/ad6e4e05-2c7d-46c1-ace9-fc0b728329da)
+
