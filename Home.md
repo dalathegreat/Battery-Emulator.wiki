@@ -68,6 +68,9 @@ The following EV batteries have support:
 * [Renault Zoe 50kWh Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen2) ⚠️ (Testing ongoing)
 * [Nissan Ariya 87/63kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-Ariya-battery) ⚠️ (CAN logs wanted!)
 * [Hyundai E‐GMP platform (58.2 ‐ 77.4 kWh)](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) ⚠️ (Integration ongoing!)
+
+### Other batteries
+* [DIY HV battery with RJXZS BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/RJXZS-BMS) ✅
 * [CHAdeMO vehicles](https://github.com/dalathegreat/Battery-Emulator/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
 
 ## Supported chargers list (optional)
