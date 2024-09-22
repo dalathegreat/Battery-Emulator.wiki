@@ -1,14 +1,13 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-## FAQ: Renault Zoe Battery
-Renault Zoe support is still being developed. The Kangoo shares a fair share of CAN data with the Renault Zoe and Renault Fluence
+# FAQ: Renault Zoe Battery
 
 ## Variants of the Zoe
 There are 3x batteries available for the Zoe:
 * 22kWh 2012-2019, Gen1
 * 41kWh 2016-2019, Gen1
-* 52kWh 2019-, Gen2
+* [52kWh 2019-, Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen2)`
 
 ## Zoe 41kWh pictures and pinout
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/2adec7c4-ba11-47b0-94ea-6e67b016a88d)
