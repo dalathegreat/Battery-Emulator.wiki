@@ -2,6 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 # FAQ: Renault Zoe Battery
+Gen1 Zoe batteries are marked Stable in the software. However, not all values are available via CAN, there are still improvements that can be made. Some values are estimated based on others, help wanted on reverse engineering the last values. See the TODO in the Gen1.cpp file for more info
 
 ## Variants of the Zoe
 There are 3x batteries available for the Zoe, this page focuses on the Gen1 22/41kWh batteries
@@ -14,8 +15,8 @@ There are 3x batteries available for the Zoe, this page focuses on the Gen1 22/4
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/8aa74f15-a482-4ec6-a750-12e4df960503)
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/147211335/cb0c3375-f061-43fd-b77b-60f97cf37417)
 
-## Zoe 50kWh pictures and pinout
-Credit goes to ljames28 for the excellent repo: https://github.com/ljames28/Renault-Zoe-PH2-ZE50-Canbus-LBC-Information
-![image](https://github.com/user-attachments/assets/4465c968-0313-43d3-891f-a9bffd249863)
-![image](https://github.com/user-attachments/assets/ad6e4e05-2c7d-46c1-ace9-fc0b728329da)
+## Compiling the software for Gen1 Zoe
+When using the 22/41kWh Gen1 battery, be sure to enable the line `#define RENAULT_ZOE_GEN1_BATTERY` in the `USER_SETTINGS.h` file. You can also enable [Automated Contactor Control via GPIO pins](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins) to automatically turn on the conactors when the emulator turns on. 
 
+## Wiring diagrams
+Feel free to attach wiring diagrams of a completed build!
