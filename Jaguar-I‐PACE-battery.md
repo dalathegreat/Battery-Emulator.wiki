@@ -3,8 +3,13 @@
 
 ### WIP
 
-This battery is currently being reverse engineered by @obbardc and [Cory Mac - ØY Electrical](https://www.youtube.com/@corymac) (along with lots of help from @dalathegreat).
-https://www.youtube.com/watch?v=C0RxlvLHm3Y
+This battery is currently being reverse engineered by [@obbardc](https://github.com/obbardc) and [Cory Mac - ØY Electrical](https://www.youtube.com/@corymac) (along with lots of help from @dalathegreat and other community members).
+
+We made two videos about the reverse engineering:
+- [Part 1: Hacking an EV Battery From a £90,000 Car - DIY Vehicle to Grid](https://www.youtube.com/watch?v=C0RxlvLHm3Y)
+- [Part 2: Hacking a Scrapped £90,000 EV Battery to get FREE Electricity - DIY Vehicle to Grid - Part 2
+](https://www.youtube.com/watch?v=TKGAmPUtpQ0)
+
 
 #### Reverse engineering threads/links
  - https://openinverter.org/forum/viewtopic.php?t=5124 - Connecting to standalone BECM including pinouts, UDS PIDs, UDS error codes etc. (by @obbardc)
