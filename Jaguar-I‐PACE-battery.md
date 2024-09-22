@@ -3,7 +3,14 @@
 
 ### WIP
 
-This battery is currently being reverse engineered by [@obbardc](https://github.com/obbardc) and [Cory Mac - ØY Electrical](https://www.youtube.com/@corymac) (along with lots of help from @dalathegreat and other community members).
+This battery is currently being reverse engineered by [@obbardc](https://github.com/obbardc) and [Cory Mac - ØY Electrical](https://www.youtube.com/@corymac) (along with lots of help from [@dalathegreat](https://github.com/dalathegreat) and other community members).
+
+### Current state
+
+The battery has the internal contactor coils forceably controlled by the Battery-Emulator, using the `CONTACTOR_CONTROL` setting. This is because the
+
+We need to verify if the cells are being properly balanced by the iPace BMS with the contactors forcibly engaged.
+
 
 We made two videos about the reverse engineering:
 - [Part 1: Hacking an EV Battery From a £90,000 Car - DIY Vehicle to Grid](https://www.youtube.com/watch?v=C0RxlvLHm3Y)
@@ -19,15 +26,8 @@ We made two videos about the reverse engineering:
 
 
 #### TODO
-- Engage contactors. We currently think there is some CAN message which engages the contactors. The Kia/Hyundai64 pack drivers originally used diagnostic commands that can be used to close contactors. I should find the commit where this was used!
-- Make sure all interlock pins are closed (including 2x HV sockets on top of the pack).
-- Simulate coolant sensors on top of pack?
-- ENS Crash signal (10hz 50% duty cycle)
-- Higher voltage/current for PSU to allow contactors to close. Closing contactors can have peaks up to 20-30A. Lead acid should work.
-- Poll for all cellvoltages. Not sure if there is a UDS register for this.
-
-#### Suggestions
-- Try a capacitor on the HV lines, to emulate that the vehicle is still present. So some capacitance between HV+ and HV-, in the range of 650-1000uF is typical. Tesla S/3/X/Y worked with 650-1000µF , BMW i3 worked with 470µF and 960µF. The Jag probably will work with similar sizes.
+- Engage contactors by sending the right CAN messages. See [Issue: Jaguar iPace Battery Contactors do not yet close](https://github.com/dalathegreat/Battery-Emulator/issues/471) for more information.
+- Poll for all cellvoltages. There does not seem to be a UDS register/CANBUS registers for this.
 
 #### CAN logs
 - [here](https://drive.google.com/drive/folders/17RtvvRqCqwPwhIgQzoykOObO1e_TCcdt?usp=drive_link)
@@ -46,4 +46,4 @@ We made two videos about the reverse engineering:
 - For now see [connector pinout spreadsheet](https://docs.google.com/spreadsheets/d/17EmBsm7eqVYdQGEEauHqlMVK45hghRZNUVGEhLQdNIg/edit?usp=sharing)
 
 ### High voltage wiring
-- 3x HV connectors with interlocks.
+- 3x HV connectors with interlocks. TODO: Add diagram.
