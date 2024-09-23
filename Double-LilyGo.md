@@ -13,10 +13,10 @@ RS_B <-> RS_B
 ## How to configure it
 Example configuration, using a Tesla battery with Solax inverter. All configurations are done in the `USER_SETTINGS.h` file. The two new options (`#define SERIAL_LINK_RECEIVER` & `#define SERIAL_LINK_TRANSMITTER`) can be found here.
 
-Inverter connected LilyGo:
+Inverter connected LilyGo (Protocol + Receiver):
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/0d1036e6-d82e-49fb-80fe-f1766d187881)
 
-Battery connected LilyGo:
+Battery connected LilyGo (Battery + Transmitter):
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/d8ac484e-a4a2-4576-b84d-3aad9b91b869)
 
 > [!NOTE]  
