@@ -17,6 +17,11 @@ There are 3x batteries available for the Zoe, this page focuses on the Gen1 22/4
 ## Compiling the software for Gen1 Zoe
 When using the 22/41kWh Gen1 battery, be sure to enable the line `#define RENAULT_ZOE_GEN1_BATTERY` in the `USER_SETTINGS.h` file. You can also enable [Automated Contactor Control via GPIO pins](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins) to automatically turn on the conactors when the emulator turns on, skipping the need for manually supplying power to the pins.
 
+## Safety fuse/switch
+Note the battery fuse. Do not confuse it with the version from the 52kWh battery. Use OEM fuse, part no: **993B1 5333R**
+![image](https://github.com/user-attachments/assets/f416b569-c0d5-4b43-8d6c-c813ed43f15e)
+
+
 ## Wiring diagrams
 Feel free to attach wiring diagrams of a completed build!
 
