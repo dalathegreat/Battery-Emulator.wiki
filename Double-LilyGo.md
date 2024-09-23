@@ -18,3 +18,7 @@ Inverter connected LilyGo:
 
 Battery connected LilyGo:
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/d8ac484e-a4a2-4576-b84d-3aad9b91b869)
+
+> [!NOTE]  
+> If you get compilation errors, you most likely selected too many arguments on the same board. For example, SERIAL_LINK_RECEIVER + SOLAX_CAN + TESLA_MODEL_3Y_BATTERY is an invalid combination, the board configured as receiver should only have the protocol enabled ( SERIAL_LINK_RECEIVER + SOLAX_CAN )
+
