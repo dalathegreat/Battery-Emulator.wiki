@@ -11,8 +11,8 @@ The following batteries are supported:
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/4ff233b6-1e9a-4492-a166-45a6d78af3f1)
 
 ## Wiring diagram, high voltage
-Internal Contactors are not working. See https://github.com/dalathegreat/Battery-Emulator/issues/442#issuecomment-2336433533
-Can-Logs from working Polestar2: https://github.com/dalathegreat/Battery-Emulator/issues/442#issuecomment-2346737235
+* Internal Contactors are not working. See https://github.com/dalathegreat/Battery-Emulator/issues/442#issuecomment-2336433533
+* Can-Logs from working Polestar2: https://github.com/dalathegreat/Battery-Emulator/issues/442#issuecomment-2346737235
 
 ## Wiring diagram, low voltage
 Connect HVIL2_EXT_IN and HVIL2_EXT_OUT together with a cable. (this will close the HVIL loop and make BECM a bit happier)
