@@ -21,6 +21,12 @@ When using the 22/41kWh Gen1 battery, be sure to enable the line `#define RENAUL
 Note the battery fuse. Do not confuse it with the version from the 52kWh battery. Use OEM fuse, part no: **993B1 5333R**
 ![image](https://github.com/user-attachments/assets/f416b569-c0d5-4b43-8d6c-c813ed43f15e)
 
+## Part numbers for Renault Zoe 23/41kWh batteries
+|  Product |  Purchase Link |
+| :--------: | :---------: |
+| Battery communication connector, Yazaki 7282-8854-30 |  [AliExpress](https://de.aliexpress.com/item/4000174903780.html)   |
+| High voltage connector 80kW 297A6-5SH1A OR 297A22581R |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A65SH1A&_sacat=0)   |
+| Safety switch/fuse OEM Part no. 993B1 5333R |    |
 
 ## Wiring diagrams
 Feel free to attach wiring diagrams of a completed build!
