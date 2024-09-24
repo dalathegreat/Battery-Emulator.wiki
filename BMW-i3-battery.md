@@ -53,8 +53,10 @@ Since the LilyGo board has 3.3V logic on the GPIO pins, we need to use a solid s
 * BMW i3 battery (60Ah, 94Ah or 120Ah)
 * BMW HV cable 61129346573 or 61126809274
 * BMW HVIL bridge 12527630408
-* BMW Connector 61139165781 (also known as 9165781)
+* BMW Connector 61139165781 (also known as 9165781). Note: equivalent part from Kostal is # 9411204. 
 * 8x BMW Bushing contact MQS with cable 61130030859 (they are all the same color though, recommend to mark them)
 * HV Capacitor. Both 470µF and 960µF works. Should be able to handle more than 500V.
 * 33Ω resistor, ¼ watt or similar is fine.
+
+
 
