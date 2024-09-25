@@ -40,4 +40,5 @@ Similar thread: https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%
 29+30 - resistor
 31+32+33 - gnd
 
+
 You also need to shunt the 3 interconnect in the 3 HV connectors. You can measure if the shunt is connected correctly with a voltmeter. If closed correctly the shunt should measure 2.5V
