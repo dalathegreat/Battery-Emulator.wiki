@@ -30,15 +30,14 @@ Images etc.
 Similar thread: https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)
 
 ***** Below find pin connection required ******
-1,2,12 - 12v
-3+14 - shunt
-7+8 - resistor
-10+11 - can-fd (to MCP board)
-13 - 5v
-24+25 - shunt
-27+28 - resistor
-29+30 - resistor
-31+32+33 - gnd
-
-
-You also need to shunt the 3 interconnect in the 3 HV connectors. You can measure if the shunt is connected correctly with a voltmeter. If closed correctly the shunt should measure 2.5V
+> 1,2,12 - 12v
+> 3+14 - shunt
+> 7+8 - resistor
+> 10+11 - can-fd (to MCP board)
+> 13 - 5v
+> 24+25 - shunt
+> 27+28 - resistor
+> 29+30 - resistor
+> 31+32+33 - gnd
+> 
+> You also need to shunt the 3 interconnect in the 3 HV connectors. You can measure if the shunt is connected correctly with a voltmeter. If closed correctly the shunt should measure 2.5V
