@@ -22,12 +22,14 @@ Shared between the following models -
 * 144s2p, 24 modules of 6 groups
 * nominal voltage 144*3.66=527 V
 * max voltage 144*4.2=604.8 V
+* min voltage 144*3=432 V
 
 ### 72.6kWh battery
 * weight approx. 450kg
 * 180s2p, 30 modules of 6 groups
 * nominal voltage 180*3.66=659 V
 * max voltage 180*4.2=756 V
+* min voltage 180*3=540 V
 
 ### 77.4kWh battery 
 * weight 
@@ -37,6 +39,7 @@ Shared between the following models -
 * nominal voltage 192*3.66=703 V
 * nominal capacity = 111.11 Ah
 * max voltage 192*4.2=806 V
+* min voltage 192*3=676 V
 * energy density 162 Wh/kg
 * power
   * peak 239 kW (10 sec)
