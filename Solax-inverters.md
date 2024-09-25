@@ -107,3 +107,8 @@ BMS port pin 4 is CAN-H pin 5 CAN-L (for Solax X3 G4).
 
 ![image](https://github.com/user-attachments/assets/03ea1820-8988-4d1d-a401-8b3b79f59b6c)
 
+## Troubleshooting tips 
+
+|  Problem |  Possible fix |
+| :--------: | :---------: |
+| Inverter stuck in "Waiting..." | Check that high voltage is present on inverter terminals, and that polarity is right way |
