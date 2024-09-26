@@ -1,7 +1,7 @@
 # Why add another CAN channel?
 Some Inverters do not like to see automotive CAN frames on the CAN channel meant for stationary storage. When they see these messages, they enter a fault state. To get around this, we can add an additional MCP2515 chip to the LilyGo, to get an isolated secondary CAN bus.
 
-(Another option is to add another LilyGo, see this page for more info on that solution: https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Double-LilyGo
+(Another NO LONGER RECOMMENDED option is to add another LilyGo, see this page for more info on that solution: https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Double-LilyGo
 
 ## How to add an MCP2515 chip?
 
