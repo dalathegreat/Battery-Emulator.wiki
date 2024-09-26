@@ -13,7 +13,7 @@ Software support for this mod can be enabled by uncommenting this line in "USER_
 
 The MCP2515 modules widely available have a 5V only CAN transceiver (TJA1050).
 The Lilygo has a 3.3V CAN transceiver (SN65HVD231) but also has a level shifter circuit already provisioned on board to use 5V transceivers.
-So, it is viable to simply swap the can transceiver IC between the Lilygo board and the MCP2515 module to avoid having an intermediary level shifter board and having to pick up 5V from a component pad in the Lilygo of from an external supply. This requires basic SMD reworking skills.
+So, it is viable to simply swap the can transceiver IC between the Lilygo board and the MCP2515 module to avoid having an intermediary level shifter board and having to pick up 5V from a component pad in the Lilygo or from an external supply. This requires basic SMD reworking skills.
 
 :information_source: If you want to avoid soldering and just use the MCP2515 module, supply the VCC pin with 5V from the USB cable. This makes it so the following steps are unnecessary! :information_source: 
 
