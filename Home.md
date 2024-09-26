@@ -58,7 +58,6 @@ The following EV batteries have support:
 * [Volvo XC40 / Polestar 2 78kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Volvo-XC40-Polestar2-Battery) ✅
 * [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-i3-battery) ✅
 * [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/BYD-Atto-3-battery) ✅
-* [Pylon batteries](https://github.com/dalathegreat/Battery-Emulator/wiki/Pylon-Battery) ✅
 * [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/i%E2%80%90Miev-CZero-Ion-battery) ✅
 * [Renault Zoe 22/41kWh Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen1) ✅
 * [Jaguar I-PACE 90kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Jaguar-I%E2%80%90PACE-battery) ⚠️ (Testing ongoing)
@@ -70,6 +69,7 @@ The following EV batteries have support:
 * [Hyundai E‐GMP platform (58.2 ‐ 77.4 kWh)](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) ⚠️ (Integration ongoing!)
 
 ### Other batteries
+* [Pylon batteries](https://github.com/dalathegreat/Battery-Emulator/wiki/Pylon-Battery) ✅
 * [DIY HV battery with RJXZS BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/RJXZS-BMS) ✅
 * [CHAdeMO vehicles](https://github.com/dalathegreat/Battery-Emulator/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
 
