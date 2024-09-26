@@ -10,9 +10,10 @@ Any high voltage battery compatible with the Pylontech defacto standard can now 
 
 ## Example of Pylon compatible batteries
 SWA HV Batteries - With enough voltage range to be used as HV
-- SWA-204.8V50  180V-228V
-- SWA-307.2V503 270V-340V
-- SWA-409.6V50  
+- SWA-204.8V50  180V-228V :heavy_check_mark: 
+- SWA-307.2V503 270V-340V :heavy_check_mark: 
+- SWA-409.6V50 :heavy_check_mark: 
+- If you try one that works, please add it to this list!
 
 ## References used
 - https://www.eevblog.com/forum/programming/pylontech-sc0500-protocol-hacking/
