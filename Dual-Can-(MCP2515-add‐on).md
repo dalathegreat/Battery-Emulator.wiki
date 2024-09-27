@@ -11,6 +11,16 @@ Software support for this mod can be enabled by uncommenting this line in "USER_
 
 `#define DUAL_CAN              //Enable this line to activate an isolated secondary CAN Bus using add-on MCP2515 controller (Needed for FoxESS inverters)`
 
+Select the correct CAN Configuration in USER_SETTINGS.CPP
+
+`CAN_ADDON_MCP2515 = Add-on CAN MCP2515 connected to GPIO pins
+CAN_ADDON_FD_MCP2518 = Add-on CAN-FD MCP2518 connected to GPIO pins
+*/
+
+volatile CAN_Configuration can_config = {
+    .battery = CAN_ADDON_MCP2515,   // Which CAN is your battery connected to?
+    .inverter = CAN_NATIVE,  // Which CAN is your inverter connected to? (No need to configure incase you use RS485)`
+
 The MCP2515 modules widely available have a 5V only CAN transceiver (TJA1050).
 The Lilygo has a 3.3V CAN transceiver (SN65HVD231) but also has a level shifter circuit already provisioned on board to use 5V transceivers.
 So, it is viable to simply swap the can transceiver IC between the Lilygo board and the MCP2515 module to avoid having an intermediary level shifter board and having to pick up 5V from a component pad in the Lilygo or from an external supply. This requires basic SMD reworking skills.
