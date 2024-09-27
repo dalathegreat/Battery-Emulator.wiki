@@ -11,13 +11,13 @@ Software support for this mod can be enabled by uncommenting this line in "USER_
 
 `#define DUAL_CAN              //Enable this line to activate an isolated secondary CAN Bus using add-on MCP2515 controller (Needed for FoxESS inverters)`
 
-Select the correct CAN Configuration in USER_SETTINGS.CPP
+Select the correct CAN Configuration in "USER_SETTINGS.CPP":
 
 `CAN_ADDON_MCP2515 = Add-on CAN MCP2515 connected to GPIO pins
 CAN_ADDON_FD_MCP2518 = Add-on CAN-FD MCP2518 connected to GPIO pins
-*/
+*/`
 
-volatile CAN_Configuration can_config = {
+`volatile CAN_Configuration can_config = {
     .battery = CAN_ADDON_MCP2515,   // Which CAN is your battery connected to?
     .inverter = CAN_NATIVE,  // Which CAN is your inverter connected to? (No need to configure incase you use RS485)`
 
