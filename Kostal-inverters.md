@@ -16,7 +16,7 @@ Kostal uses a proprietary RS485 protocol. PR is active in https://github.com/dal
 
 ## Communication wiring
 
-The Kostal inverter works via RS485. 
+The Kostal inverter works via RS485. Connect pins A, B and GND from the kostal connector X601 to the corresponding points of the lilygo RS485 connector
 
 ℹ️ Always check the termination resistance of the system! That way you know if resistor needs to be removed or not.
 
