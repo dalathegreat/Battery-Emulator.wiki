@@ -26,10 +26,14 @@ We made two videos about the reverse engineering:
 
 
 #### TODO
-- Engage contactors by sending the right CAN messages. See [Issue: Jaguar iPace Battery Contactors do not yet close](https://github.com/dalathegreat/Battery-Emulator/issues/471) for more information.
-- Poll for all cellvoltages. There does not seem to be a UDS register/CANBUS registers for this.
+- Engage battery contactors by sending the right CAN messages. See [Issue: Jaguar iPace Battery Contactors do not yet close](https://github.com/dalathegreat/Battery-Emulator/issues/471) for more information.
+- Confirm that cells are balanced during operation.
+- Poll for all cellvoltages. There does not seem to be a UDS register/CANBUS register for this.
+- Different keepalive/other CAN messages for >2021 models.
+- LG's pouch cells in I-PACE have a habit of tabs becoming disconnected. This leads to modules becoming 3P rather than 4P. The I-PACE BMS wasn't flagging this in earlier firmware revisions leading to the module becoming overcharged and fires. Determine which models are used.
 
-#### CAN logs
+
+#### CAN logs from working vehicle
 - [here](https://drive.google.com/drive/folders/17RtvvRqCqwPwhIgQzoykOObO1e_TCcdt?usp=drive_link)
 
 #### BECM
