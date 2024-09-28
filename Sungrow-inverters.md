@@ -7,6 +7,8 @@
 * Sungrow SH8.0RS Australia ❌ No BYD support, only supports Sungrow batteries
 * Sungrow SH10RS Australia ❌ No BYD support, only supports Sungrow batteries
 
+Note, in some countried support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumored to even be dropped in the SHxRT models. In Sweden that's not the case.
+
 ## Communication wiring
 The Sungrow inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time that have termination resistors in all ends, the terminating resistor needs to be removed from the board. Please measure CAN termination if you have issues. This is explained in [CAN-troubleshooting](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting)
 
