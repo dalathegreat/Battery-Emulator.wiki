@@ -10,8 +10,11 @@ Pinout on battery
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/128810834/1d56606e-12bf-4614-af20-1a6902c143ea)
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/128810834/3ea55e29-2f9c-4ffc-a8bd-760ef8c538c1)
 
-Same as Kona(not final, we have not a working configuration)
-![image](https://github.com/dalathegreat/Battery-Emulator/assets/128810834/9f06b424-6388-4876-8e7b-9b16536f0ac7)
+![image](https://github.com/user-attachments/assets/8e4c6cac-1be5-4ddb-a2a1-3f3a55e44650)
+![image](https://github.com/user-attachments/assets/7b7d36f0-74bb-48e6-9698-83bb1b76e315)
+![image](https://github.com/user-attachments/assets/bd9c66ab-d07b-4e7e-b50c-8e8be3f65d49)
+
+
 
 
 Batterie Data (from Kia/Hyundai Service Manual)
