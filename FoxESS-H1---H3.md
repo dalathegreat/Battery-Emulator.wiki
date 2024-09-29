@@ -19,7 +19,10 @@ This can be solved in a few ways:
 * FoxESS AC1
 
 ## Communication wiring
-The FoxESS inverter works via CAN
+The FoxESS inverter works via CAN. Connect the Inverter side Pin 4 & 5 to the Battery-Emulator
+
+![image](https://github.com/user-attachments/assets/60c3b180-035d-4ebe-820c-83edeae1625e)
+
 
 ## Compiling the software for FoxESS inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
