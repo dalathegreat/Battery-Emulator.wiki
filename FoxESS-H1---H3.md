@@ -15,6 +15,7 @@ This can be solved in a few ways:
 
 ## Compatible FoxESS inverters
 * FoxESS H1
+   * Uses `SOLAX_CAN` protocol
 * FoxESS H3
    * Uses `FOXESS_CAN` protocol
 * FoxESS AC1
@@ -26,11 +27,10 @@ The FoxESS inverter works via CAN. Connect the Inverter side Pin 4 & 5 to the Ba
 
 
 ## Compiling the software for FoxESS inverters
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
+Make sure that the settings in the "USER_SETTINGS.h" file are correct. Depending on which inverter model you use, select either the Solax or the Foxess protocol.
 
 `#define SOLAX_CAN        //Enable this line to emulate a "SolaX Triple Power LFP" over CAN bus`
-
-Needs to be uncommented for the software to emulate the Solax protocol over CAN.
+`#define FOXESS_CAN       //Enable this line to emulate a "HV2600/ECS4100 battery" over CAN bus`
 
 Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
