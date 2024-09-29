@@ -7,10 +7,11 @@
 > This inverter does not handle a CAN connected EV battery on the same channel.
 If the inverter which likes to see only extended CAN frames sees standard automotive CAN frames, the inverter will enter a fault state.
 
-This can be solved in two ways:
+This can be solved in a few ways:
 
-* You can use [Double Lilygo's](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Double-LilyGo)
-* You can [add an isolated MCP2515 CAN channel](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Dual-Can-(MCP2515-add%E2%80%90on))
+   - One option is to use [add on MCP2515](https://github.com/dalathegreat/Battery-Emulator/wiki/Dual-Can-(MCP2515-add%E2%80%90on)) board
+   - Another options is to use [add on CAN-FD MCP2518](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-chip) board 
+   - Third option is to use [Stark CMR board](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR)
 
 ## Compatible FoxESS inverters
 * FoxESS H1
