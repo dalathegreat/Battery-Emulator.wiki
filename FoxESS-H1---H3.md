@@ -16,8 +16,9 @@ This can be solved in a few ways:
 ## Compatible FoxESS inverters
 * FoxESS H1
 * FoxESS H3
+   * Uses `FOXESS_CAN` protocol
 * FoxESS AC1
-
+   * Uses `SOLAX_CAN` protocol
 ## Communication wiring
 The FoxESS inverter works via CAN. Connect the Inverter side Pin 4 & 5 to the Battery-Emulator
 
