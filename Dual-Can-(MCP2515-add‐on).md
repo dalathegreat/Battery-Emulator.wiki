@@ -52,6 +52,15 @@ Here are the pins that need to be connected via the LilyGo header and the MCP251
 The extra board has either an 8Mhz or 12Mhz crystal. Be sure to set the correct value in Software.ino if needed. This line:
 `static const uint32_t QUARTZ_FREQUENCY = 8UL * 1000UL * 1000UL;  // 8 MHz` can be changed to 12UL if there is an 12Mhz crystal on the board
 
+## Software configuration
+When using the MCP2515, make sure that the can_config inside USER_SETTINGS.cpp is defined correctly. Be sure to add the CAN_ADDON_MCP2515 to the component that is connected to the add-on-CAN 
+
+![image](https://github.com/user-attachments/assets/3f0c588f-b5d8-485e-a50b-90ad33a13d1e)
+
+Also make sure the option #define DUAL_CAN is enabled in the USER_SETTINGS.h
+
+![image](https://github.com/user-attachments/assets/23849e84-004c-48b8-a1d5-5546b8050d0d)
+
 ## End result
 End result, extra CAN channel added:
 
