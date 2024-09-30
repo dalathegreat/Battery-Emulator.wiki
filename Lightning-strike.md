@@ -62,3 +62,13 @@ While it’s impossible to completely eliminate the risk of lightning damage, yo
 2. Proper PE Grounding: Ensure that all components are properly grounded, and that there is a solid ground connection to divert surges safely away from sensitive equipment. Both Inverter, Battery and communication wire shield should have a good connection to PE
 3. Opto-coupler circuits. You can fit CAN opto couplers to the system to get an air-gap between the components. If you have components you have used successfully for this, feel free to add info to this wiki!
 
+### Suggested hardware
+Below are some products you can use to increase the resilience of your CAN/RS485 network
+
+|  Product |  Purchase Link |
+| :--------: | :---------: |
+| CAN BUS Isolator/Repeater DIN mounted |  [Ebay](https://www.ebay.co.uk/itm/175524303800)   |
+| RS485 repeater |  [Aliexpress](https://www.aliexpress.com/item/1005006063614713.html)   |
+- 
+
+
