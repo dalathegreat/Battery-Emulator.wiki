@@ -79,6 +79,12 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 
 297A6 3NA0A does not fit, you have to cut a part of it to use the pins!
 
+For reference: the high voltage connector is an Aptiv HV apex280.
+Other cables which appear (unconfirmed) to use the same connector include:
+
+* Zoe HV Wiring Harness - PN: 240419193R
+* Zoe HV Engine Bay Wiring Harness - PN: 240413370R
+
 ![image](https://github.com/user-attachments/assets/af589952-4466-4759-9177-cefb77387869)
 
 ## Communication cable AWG limits
