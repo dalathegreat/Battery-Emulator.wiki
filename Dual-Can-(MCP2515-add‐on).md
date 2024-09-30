@@ -27,12 +27,15 @@ So, it is viable to simply swap the can transceiver IC between the Lilygo board 
 
 :information_source: If you want to avoid soldering and just use the MCP2515 module, supply the VCC pin with 5V from the USB cable. This makes it so the following steps are unnecessary! :information_source: 
 
+### Optional steps for making the MCP2515 module 3.3V compatible 
 Detailed steps of the chip swap between LilyGo and MCP2515 module:
 1.  Move resistor from RF to RD, since its a Zero Ohm resistor you can just remove the RF resistor and put a blob of solder or wire in RD. This will power the chip in the lilygo with 5V. Do not power up the board before swapping the chip for the 5V one.
 2.  With a hot air soldering gun remove the chip from the lilygo and swap it with the one from the MCP2515 module.
 
 ![lilygo-schematic](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5718629/483451a0-827f-46b6-9deb-1360956be7dd)
 ![lilygo](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5718629/4b91b1f3-b13c-49f9-b67e-cbf3ff60e732)
+
+## Wiring diagram
 
 Here are the pins that need to be connected via the LilyGo header and the MCP2515 chip:
 * MCP2515_SCK  -> Pin 12 (SCK input of MCP2515)
