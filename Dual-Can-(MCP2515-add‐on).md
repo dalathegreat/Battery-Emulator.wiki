@@ -8,20 +8,6 @@ Some Inverters do not like to see automotive CAN frames on the CAN channel meant
 
 The solution is to add a separate CAN channel, via an additional MCP2515.
 
-Software support for this mod can be enabled by uncommenting this line in "USER_SETTINGS.h"
-
-`#define DUAL_CAN              //Enable this line to activate an isolated secondary CAN Bus using add-on MCP2515 controller (Needed for FoxESS inverters)`
-
-Select the correct CAN Configuration in "USER_SETTINGS.CPP":
-
-`CAN_ADDON_MCP2515 = Add-on CAN MCP2515 connected to GPIO pins
-CAN_ADDON_FD_MCP2518 = Add-on CAN-FD MCP2518 connected to GPIO pins
-*/`
-
-`volatile CAN_Configuration can_config = {
-    .battery = CAN_ADDON_MCP2515,   // Which CAN is your battery connected to?
-    .inverter = CAN_NATIVE,  // Which CAN is your inverter connected to? (No need to configure incase you use RS485)`
-
 The MCP2515 modules widely available have a 5V only CAN transceiver (TJA1050).
 The Lilygo has a 3.3V CAN transceiver (SN65HVD231) but also has a level shifter circuit already provisioned on board to use 5V transceivers.
 So, it is viable to simply swap the can transceiver IC between the Lilygo board and the MCP2515 module to avoid having an intermediary level shifter board and having to pick up 5V from a component pad in the Lilygo or from an external supply. This requires basic SMD reworking skills.
@@ -61,6 +47,15 @@ When using the MCP2515, make sure that the can_config inside USER_SETTINGS.cpp i
 Also make sure the option #define DUAL_CAN is enabled in the USER_SETTINGS.h
 
 ![image](https://github.com/user-attachments/assets/23849e84-004c-48b8-a1d5-5546b8050d0d)
+
+## Troubleshooting steps
+If you are having problems with the MCP2515 add-on chip not detecting/sending any CAN messages, check the following:
+
+- CAN termination OK? 
+   - With everything off, do you have 60 Ohm between CAN-H and CAN-L? If not, add 120 Ohm termination resistors to the ends of the CAN network
+   - The MCP2515 board has a jumper (J1) which you can enable to get a 120Ohm termination resistor
+- Verify cabling is correct
+   - Take a multimeter, and flip the both boards upside down. Then with everything OFF, measure continuity for each pin pad on the bottom between MCP-LilyGo. All pins should have good continuity. If you have high resistance, you might have a corroded pin somewhere.
 
 ## End result
 End result, extra CAN channel added:
