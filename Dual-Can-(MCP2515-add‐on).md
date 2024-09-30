@@ -44,7 +44,7 @@ Here are the pins that need to be connected via the LilyGo header and the MCP251
 * MCP2515_CS   -> Pin 18 (CS input of MCP2515)
 * MCP2515_INT  -> Pin 35 (INT output of MCP2515 |  | Pin 35 is input only, without pullup/down resistors)
 * GND -> Any GND pin on LilyGo
-* VCC -> Any VDD pin on LilyGo
+* VCC -> Any VDD pin on LilyGo if you performed chip swap. If no chip swapped, this pin needs 5V
 
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/4742acc7-0f0c-47fe-83c9-e1a520b5a0de)
 
