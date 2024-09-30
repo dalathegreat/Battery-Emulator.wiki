@@ -79,7 +79,7 @@ The connector above will need the following connections...(apart the grounding o
 * Pin 1 and 3 - 60  Ohm resistor between these pins on RWD(68also works), 120 Ohm on AWD packs
 * Pin 8 and 18 - To +12V
 * Pin 9 - GND 
-* Pin 16 and 15 - To LilyGo CAN-H and CAN-L
+* Pin 16 and 15 - To LilyGo CAN-H and CAN-L (Note, you might need to add 120Ohm resistor here, depending on CAN network structure)
 
 Make sure to also hook up 12V to the PCS (two M8 screws close to the X098). Some new Tesla packs might output up to 16V, so take care to not overcharge any lead acid battery connected to them! (Fully charged lead acid can sit at up to 14V only).
 
