@@ -69,6 +69,6 @@ Below are some products you can use to increase the resilience of your CAN/RS485
 | :--------: | :---------: |
 | CAN BUS Isolator/Repeater DIN mounted |  [Ebay](https://www.ebay.co.uk/itm/175524303800)   |
 | RS485 repeater |  [Aliexpress](https://www.aliexpress.com/item/1005006063614713.html)   |
-- 
+| PHOENIX CONTACT CAN Repeater IXXAT |  [Ebay](https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2332490.m570.l1313&_nkw=PHOENIX+CONTACT+CAN+Repeater+IXXAT&_sacat=0)   |
 
 
