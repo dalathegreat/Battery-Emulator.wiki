@@ -12,6 +12,13 @@ Connect the Equipment stop button to the GPIO pins on the LilyGo
 > [!NOTE]  
 > There are not many free GPIO pins on the LilyGo board. The Pin35 might already be in use if you use some other optional functionality. If a collision happens, you can check the `Battery-Emulator/Software/src/devboard/hal/hw_lilygo.h` for free pins and remap
 
+#### Stark CMR
+
+Connect the Equipment stop button to the GPIO pins on the Stark CMR
+
+- GPIO Pin2 - Switch NC
+- VDC pin - Switch NC
+
 ### How (software)
 
 - Step 1: Enable EQUIPMENT_STOP_BUTTON in USER_SETTINGS.h
