@@ -47,6 +47,11 @@ Bluetooth V4.2 BR/EDR and Bluetooth LE specification<br/>
 Class-1, class-2 and class-3 transmitter.<br/>
 AFH, CVSD and SBC.<br/>
 
+### Flashing settings
+
+![image](https://github.com/user-attachments/assets/84606550-c159-4a21-a868-35f11da77049)
+
+
 ### Contact
 For more information on this board visit the project discord or contact [johan@redispose.se](mailto:johan@redispose.se)
 
