@@ -1,5 +1,8 @@
 ### What is Equipment Stop?
 
+**Equipment Stop**, is a critical safety feature implemented in various systems, including the battery emulator project. Its primary purpose is to halt all operations immediately in case of an emergency or potentially hazardous situation.
+The **Equipment Stop** feature is designed to enhance safety by immediately halting all operations. When activated, it opens battery contactors controlled by the emulator, interrupting high-voltage connections to prevent potential hazards. Additionally, it stops all CAN communications and signals, effectively ceasing any ongoing charging or discharging processes by setting the maximum charge and discharge values to zero.
+
 ### How (hardware)
 Equipment stop can be added via a Normally Closed (NC) latching switch. This is how most equipment/emergency stop buttons work.
 
