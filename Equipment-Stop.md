@@ -14,4 +14,23 @@ Connect the Equipment stop button to the GPIO pins on the LilyGo
 
 ### How (software)
 
+- Step 1: Enable EQUIPMENT_STOP_BUTTON in USER_SETTINGS.h
+
+To enable the Equipment Stop Button functionality, ensure the following line is uncommented in your USER_SETTINGS.h file:
+
+![image](https://github.com/user-attachments/assets/b0a7eb2d-6206-442e-996c-24efd7b0f792)
+
+This activates the functionality for an external button to stop the equipment.
+
+- Step 2: Set the Switch Behavior in USER_SETTINGS.cpp
+
+Next, configure the switch behavior in USER_SETTINGS.cpp. You need to set the STOP_BUTTON_BEHAVIOR variable to either LATCHING_SWITCH or MOMENTARY_SWITCH, depending on your desired button action.
+
+![image](https://github.com/user-attachments/assets/57c18a8f-03e9-44b4-9801-8972c5f19c37)
+
+LATCHING_SWITCH: A normally closed (NC) latching switch. When the switch is pressed, it activates the equipment stop and keeps the stop active as long as the physical switch remains in the pressed position. The stop will only deactivate when the switch is manually returned to its normal (closed) state.
+
+MOMENTARY_SWITCH: A normally closed (NC) push switch. A short press activates the equipment stop. To deactivate, press and hold the button for 15 seconds. This mode keeps the stop state persistent between reboots.
+
+
 ### Why
