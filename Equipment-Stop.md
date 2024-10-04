@@ -24,7 +24,7 @@ Connect the Equipment stop button to the GPIO pins on the Stark CMR
 
 ### How (software)
 
-- Step 1: Enable EQUIPMENT_STOP_BUTTON in USER_SETTINGS.h
+- **Step 1**: Enable EQUIPMENT_STOP_BUTTON in USER_SETTINGS.h
 
 To enable the Equipment Stop Button functionality, ensure the following line is uncommented in your USER_SETTINGS.h file:
 
@@ -32,7 +32,7 @@ To enable the Equipment Stop Button functionality, ensure the following line is 
 
 This activates the functionality for an external button to stop the equipment.
 
-- Step 2: Set the Switch Behavior in USER_SETTINGS.cpp
+- **Step 2**: Set the Switch Behavior in USER_SETTINGS.cpp
 
 Next, configure the switch behavior in USER_SETTINGS.cpp. You need to set the STOP_BUTTON_BEHAVIOR variable to either LATCHING_SWITCH or MOMENTARY_SWITCH, depending on your desired button action.
 
