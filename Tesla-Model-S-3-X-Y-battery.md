@@ -17,6 +17,8 @@ It is a good idea to store the battery away from your house but still protected 
 The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it can be hard to know if a certain battery is compatible (or requires extra work with pre-charge / HVIL). Here is a list of packs we have used successfully:
 * Model 3Y: 2019 RWD
 * Model 3/Y: 2020-2021 AWD
+* Model 3/Y: 1666968-00-C
+* Model 3/Y: 1522312-00-D
 * Model 3/Y: 2022 RWD - China manufactured pack - LFP cells - Part number 1666969-00-C
 * Model 3/Y: 2022 RWD - China manufactured pack - LFP cells - Part number 1666969-00-D
 * Model 3/Y: 2021 RWD - China manufactured pack - LFP cells - Part number 1567439-00-D
