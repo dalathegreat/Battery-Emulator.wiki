@@ -31,6 +31,28 @@ Connect the Equipment stop button to the GPIO pins on the Stark CMR
 - GPIO Pin2 - Switch NC
 - VDC pin - Switch NC
 
+### External Pull Resistors for Emergency Stop Button
+
+<table >
+  <tr>
+    <td style="text-align: center;" width="175">
+      <img src="https://github.com/user-attachments/assets/4d372469-8f85-4732-970b-94dc68f77818"/>
+    </td>
+    <td style="padding-left: 20px;">
+      <p>In our system, we use external pull resistors to ensure stable and reliable readings from the emergency stop button. Specifically, we use a 2kΩ resistor between the switch and VCC (3.3V) and a 10kΩ resistor between the GPIO pin and GND. This configuration creates a pull-down circuit, which stabilizes the signal and prevents floating values when the button is not pressed.</p>
+<br/>
+<ul>
+  <li>The 2kΩ resistor ensures that when the button is pressed, the GPIO pin receives a strong, reliable high signal (3.3V) without excessive current flow.</li>
+  <li>The 10kΩ pull-down resistor ensures that when the button is released, the GPIO pin is safely pulled to ground, preventing it from floating, which could otherwise cause false triggers.</li>
+</ul>
+    </td>
+  </tr>
+</table>
+
+
+
+
+
 ### How (software)
 
 - **Step 1**: Enable EQUIPMENT_STOP_BUTTON in USER_SETTINGS.h
