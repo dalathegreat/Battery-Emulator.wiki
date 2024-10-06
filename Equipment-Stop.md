@@ -31,7 +31,7 @@ Connect the Equipment stop button to the GPIO pins on the Stark CMR
 - GPIO Pin2 - Switch NC
 - VDC pin - Switch NC
 
-### External Pull Resistors for Equipment Stop Button
+<b>External Pull Resistors for Equipment Stop Button</b>
 
 <table >
   <tr>
@@ -50,10 +50,6 @@ Connect the Equipment stop button to the GPIO pins on the Stark CMR
     </td>
   </tr>
 </table>
-
-
-
-
 
 ### How (software)
 
@@ -75,6 +71,10 @@ LATCHING_SWITCH: A normally closed (NC) latching switch. When the switch is pres
 
 MOMENTARY_SWITCH: A normally closed (NC) push switch. A short press activates the equipment stop. To deactivate, press and hold the button for 15 seconds. This mode keeps the stop state persistent between reboots.
 
+
+<b>Internal Debounce Module</b>
+
+We have also implemented an internal software debounce module for handling button inputs more reliably, preventing false triggers caused by mechanical noise. 
 
 ### Why
 
