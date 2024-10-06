@@ -42,8 +42,8 @@ Connect the Equipment stop button to the GPIO pins on the Stark CMR
       <p>In our system, we use external pull resistors to ensure stable and reliable readings from the equipment stop button. Specifically, we use a 2kΩ resistor between the switch and VCC (3.3V) and a 10kΩ resistor between the GPIO pin and GND. This configuration creates a pull-down circuit, which stabilizes the signal and prevents floating values when the button is not pressed.</p>
 <br/>
 <ul>
-  <li>The 2kΩ resistor ensures that when the button is pressed, the GPIO pin receives a strong, reliable high signal (3.3V) without excessive current flow.</li>
-  <li>The 10kΩ pull-down resistor ensures that when the button is released, the GPIO pin is safely pulled to ground, preventing it from floating, which could otherwise cause false triggers.</li>
+  <li>The <b>2kΩ resistor</b> ensures that when the button is in its <b>normal (released) state</b> (NC circuit closed), the GPIO pin is pulled to a reliable high signal (3.3V) without excessive current flow.</li>
+  <li>The <b>10kΩ pull-down resistor</b> ensures that when the button is <b>pressed</b> (NC circuit open), the GPIO pin is pulled to ground, preventing it from floating and avoiding false triggers.</li>
 </ul>
 <br/>
 <b>Important:</b> Users must add these external resistors to their setup to ensure proper functionality of the button. Without these resistors, the GPIO pin may experience unstable readings or false triggers.
