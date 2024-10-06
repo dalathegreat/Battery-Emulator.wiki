@@ -36,8 +36,10 @@ Here are the pins that need to be connected via the LilyGo header and the MCP251
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/4742acc7-0f0c-47fe-83c9-e1a520b5a0de)
 
 ## ℹ️ Note on crystal
-The extra board has either an 8Mhz or 12Mhz crystal. Be sure to set the correct value in Software.ino if needed. This line:
-`static const uint32_t QUARTZ_FREQUENCY = 8UL * 1000UL * 1000UL;  // 8 MHz` can be changed to 12UL if there is an 12Mhz crystal on the board
+The extra board has either an 8Mhz or 12Mhz crystal. Be sure to set the correct value in USER_SETTINGS.h if needed. This line:
+`#define CRYSTAL_FREQUENCY_MHZ 8  //DUAL_CAN option, what is your MCP2515 add-on boards crystal frequency?` can be changed to 12 if there is an 12Mhz crystal on the board
+
+![bild](https://github.com/user-attachments/assets/f22a8532-128c-45ca-a3f4-ece018d06908)
 
 ## Software configuration
 When using the MCP2515, make sure that the can_config inside USER_SETTINGS.cpp is defined correctly. Be sure to add the CAN_ADDON_MCP2515 to the component that is connected to the add-on-CAN 
