@@ -4,6 +4,7 @@
 ## Compatible Solis inverters
 * RHI-3P(5-10)K-HVES-5G ✅
 * S6-EH1P10K-H-US-APST ✅
+* S6-EH1P(3.8-11.4)K-H-US ✅
 * S6-EH3P(3-10)K-H-EU (testers wanted, please report back!)
 * S6-EH3P(3-10)K2-H (testers wanted, please report back!)
 
