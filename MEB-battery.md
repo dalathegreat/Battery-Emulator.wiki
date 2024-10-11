@@ -54,7 +54,9 @@ I’m not sure, if the original connector, made by TE will be available, but I f
 ### Important information
 The battery control unit uses **CAN-FD** for its communication !!!
 
+The service disconnect switch needs to be fitted to the battery for it to be able to start. If this switch is missing, the Battery-Emulator raises an event.
+
 Another condition for the battery to function is to have a closed Pilotline circuit. Without the connection of this circuit, the control unit will not allow the contactors to be closed. It is therefore necessary to connect pins **16** and **22**.
-This circuit can be used for safety functions. As soon as this circuit is interrupted, for example by a mushroom button, the battery will be disconnected.
+This circuit can be used for safety functions. As soon as this circuit is interrupted, for example by a mushroom button, the battery will be disconnected. If this Pilotline circuit is broken, the Battery-Emulator raises an event.
 
 Another requirement from the BMS, it evaluates the presence of voltage on the external terminals of the battery before closing the contactors. Under normal circumstances in the car, the main inverter starts generating the nominal voltage (approx. 350V) from the 12V battery. The battery controller detects this external voltage and, if everything else is OK, the battery is switched on. This is to prevent arcing of the contactors, an alternative to precharge resistor. The same approach is required when the battery is outside the car and you want to turn it on. You need an external voltage source that connects to the battery terminals (output to the motor inverter). Then it is only possible to switch on the battery by command via the CAN bus.
