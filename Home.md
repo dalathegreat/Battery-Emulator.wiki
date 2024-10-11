@@ -41,7 +41,7 @@ The following solar inverters have support:
 | SMA Sunny Tripower | Smart 5.0-10.0 SE | ⚠️ | Protocol added "SMA Tripower", testers welcome!
 | VIESSMANN | Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 | ⚠️ | Untested, works with HVS / HVM
 | KACO | Blueplanet hybrid 6.0- 10.0 TL3 | ⚠️ | Untested, works with HVS / HVM
-| GE GEH5.0/8.6/10-1U-10 | ⚠️ | Untested, works with HVS / HVM
+| GE GEH5.0/8.6/10-1U-10 | | ⚠️ | Untested, works with HVS / HVM
 | Canadian Solar | CSI-TE & CSI-HE & CSI-BHE Series | ⚠️ | Untested, works with HVS / HVM
 | Afore | Afore AF17K-THA 230V | ⚠️ | Untested, works with BYD CAN, good option for Norway
 | [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) | SUN2000 | ❌ Requires DC/DC converter, NOT supported
