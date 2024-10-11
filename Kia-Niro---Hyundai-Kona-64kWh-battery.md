@@ -34,10 +34,10 @@ Here is a list of Kia / Hyundai stickers. The Number K is used for Kona, and Num
 - 37501 G7250 is Hyundai Ioniq 28kWh
 - 37501 GI050 is Hyundai Ioniq 5 72kWh (For this battery see the [EGMP page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)))
 - 37501 Q4052 is Kia eSoul 64kWh ✅ 
-- 37501 Q4053 is Kia eSoul 64kWh ✅ 
+- 37501 Q4053 is Kia eSoul/Niro 64kWh ✅ 
 - 37501 Q4050 is Kia Niro 64kWh ✅ 
 - 37501 Q4000 is Kia Niro 64kWh ✅ 
-- 37501 Q4151 is Kia Niro 64kWh
+- 37501 Q4151 is Kia Niro 64kWh ✅ 
 - 37510 E4050 is Kia Soul 27kWh ❌ (pinout unclear)
 - 37501 CV050 is Kia EV6 78kWh (For this battery see the [EGMP page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)))
 
