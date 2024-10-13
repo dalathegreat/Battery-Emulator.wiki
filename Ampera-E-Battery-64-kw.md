@@ -1,3 +1,18 @@
+
+![aansluitingen hoogspannings kabels ](https://github.com/user-attachments/assets/c1a3dd81-34a6-44f7-af43-0535cb41e57c)
+![activeren seriele gegevens ](https://github.com/user-attachments/assets/c4ac15b5-5e65-49e3-a087-2d056ca1be83)
+![activeren seriele gegevens canbus ](https://github.com/user-attachments/assets/fa36a9c4-f6fe-4292-99b5-b2324622052e)
+![blokkeerlus](https://github.com/user-attachments/assets/cf5db385-6801-4288-87d9-aaf27944f5a2)
+![bus hoogspanning beheer](https://github.com/user-attachments/assets/adb23647-387c-4f7d-90d9-3a4972b9663b)
+![canbus in schakelen ](https://github.com/user-attachments/assets/f1c24a8f-b8ec-40fa-b148-a41e4818ca91)
+![contactors hoogsanning regeling ](https://github.com/user-attachments/assets/1f4fdff4-e223-4172-96c9-23f7283a75d5)
+![contactors hoogspanning regeling](https://github.com/user-attachments/assets/93c92af1-0c91-477b-8bbe-c4b401ed51a0)
+![contactors negatief](https://github.com/user-attachments/assets/caf9f3ea-3d71-49b4-9ebc-823a6c22e853)
+![contactors positief](https://github.com/user-attachments/assets/350ee2fe-27a8-4603-bd9b-ab3f4a12c50b)
+![Hi speed 1](https://github.com/user-attachments/assets/3928259c-f96c-4ee4-8aa4-0918a6836008)
+![Hi speed 2](https://github.com/user-attachments/assets/a967d61d-b220-45e6-ae84-a97c8668127d)
+![voeding en massa HV accu 2 ](https://github.com/user-attachments/assets/52bcf277-b7e6-4239-b833-40336a79cefc)
+![voeding en massa HV accu](https://github.com/user-attachments/assets/8a9c1f2a-3f25-4a61-8b78-cea669f68e61)
 Stekker X 357 OEM 33472-1259 Service Connector 19333239
 * X357
 ![x357](https://github.com/user-attachments/assets/f8606e24-79bf-44c7-be57-06f41eca5868)
