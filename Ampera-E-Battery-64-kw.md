@@ -1,4 +1,8 @@
 
+![AC laden](https://github.com/user-attachments/assets/395ed2a6-af3b-4a25-9b1a-461fb95f7f39)
+![DC laden](https://github.com/user-attachments/assets/749eeaf7-9cc6-4c11-a8b3-3ec8cc63684c)
+![temperatuur regeling accu verwarming ](https://github.com/user-attachments/assets/57b218a0-c6cc-4ee2-a134-856f44f86c7c)
+
 ![aansluitingen hoogspannings kabels ](https://github.com/user-attachments/assets/c1a3dd81-34a6-44f7-af43-0535cb41e57c)
 ![activeren seriele gegevens ](https://github.com/user-attachments/assets/c4ac15b5-5e65-49e3-a087-2d056ca1be83)
 ![activeren seriele gegevens canbus ](https://github.com/user-attachments/assets/fa36a9c4-f6fe-4292-99b5-b2324622052e)
