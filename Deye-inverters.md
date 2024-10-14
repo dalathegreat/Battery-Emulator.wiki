@@ -43,3 +43,10 @@ If you connected everything correctly, you will see data on the display:
 
 ## Installation examples
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/8db4bdcc-679a-4cc8-94b7-669189b3a414)
+
+## Special notes
+
+> [!NOTE]  
+> If you intend on using BYD-CAN with the BMW i3, the battery needs to be on a separate CAN bus. The BMW i3 is using the same CAN IDs as BYD do, so if you try to run them both on the same bus the IDs will collide and values get interpreted wrong
+
+
