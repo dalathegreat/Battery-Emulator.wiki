@@ -14,10 +14,12 @@ The batteries get connected in parallel. This means the voltage stays the same, 
 > Do not connect packs in series. There are no safeties implemented for operation in series connection!
 
 ### Which batteries are supported?
-Double battery support is only available for highly stable battery types:
+Double battery support is only available for highly stable battery types. The ones with checkmark have been confirmed working well.
+
 - [Tesla S/3/X/Y](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery)
-- [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery)
+- [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
 - [BMW i3](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-i3-battery)
+- [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/BYD-Atto-3-battery) ✅
 
 If your batteries are not on this list, get in touch with a developer.
 
