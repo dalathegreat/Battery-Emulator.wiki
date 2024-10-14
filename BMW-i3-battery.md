@@ -58,5 +58,8 @@ Since the LilyGo board has 3.3V logic on the GPIO pins, we need to use a solid s
 * HV Capacitor. Both 470µF and 960µF works. Should be able to handle more than 500V.
 * 33Ω resistor, ¼ watt or similar is fine.
 
+## Software setup
 
+> [!NOTE]  
+> If you intend on using BYD-CAN with the BMW i3, the battery needs to be on a separate CAN bus. The BMW i3 is using the same CAN IDs as BYD do, so if you try to run them both on the same bus the IDs will collide and values get interpreted wrong
 
