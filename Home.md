@@ -30,7 +30,7 @@ The following solar inverters have support:
 | [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) |X3 Hybrid|✅| Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 | [Ingeteam](https://github.com/dalathegreat/Battery-Emulator/wiki/Ingeteam-inverters) | STORAGE 1Play TL M (3-6 kW)|✅||
 | [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Deye-inverters) | SUN-(5-20)K-SG01HP3-EU-AM2 |✅||
-| [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Deye-inverters) | SUN-(29.9-50)K-SG01HP3-EU-BM3 | ✅ | Tested with BYD-CAN emulation and dual CAN/double Lilygo. May also work with RS485 by emulating BYD-Modbus
+| [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Deye-inverters) | SUN-(29.9-50)K-SG01HP3-EU-BM3 | ✅ |Both BYD_CAN and PYLON_CAN work|
 | [FoxESS H1/H3](https://github.com/dalathegreat/Battery-Emulator/wiki/FoxESS-H1---H3) | FoxESS H1 .. H3 | ✅ | Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 | [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Solis-inverters) | RHI-3P(5-10)K-HVES-5G | ✅ / S6-EH1P10K-H-US-APST 
 | [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Solis-inverters) | RHI-3P(5-10)K-HVES-5G | ✅ / S6-EH3P-(5-10.0K)-H-EU 
