@@ -37,7 +37,7 @@ The following solar inverters have support:
 | [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Sofar-inverters) | 5K...20KTL-3PH | ✅
 | [SMA Sunny Boy Storage](https://github.com/dalathegreat/Battery-Emulator/wiki/SMA-Sunny-Boy-Storage-inverters) | 2.5 / 3.7 / 5.0 / 6.0 | ✅
 | [Growatt](https://github.com/dalathegreat/Battery-Emulator/wiki/Growatt-inverters) | N/A | ⚠️ :zap: | Testing ongoing!
-| [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Kostal-inverters) | N/A | ⚠️ :zap: | Testing ongoing!
+| [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Kostal-inverters) | N/A | :zap: | Testing ongoing!| 120-650V
 | SMA Sunny Tripower | Smart 5.0-10.0 SE | ⚠️ | Protocol added "SMA Tripower", testers welcome!
 | VIESSMANN | Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 | ⚠️ | Untested, works with HVS / HVM
 | KACO | Blueplanet hybrid 6.0- 10.0 TL3 | ⚠️ | Untested, works with HVS / HVM
