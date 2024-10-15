@@ -26,12 +26,12 @@ The following solar inverters have support:
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) | SH5.0/6.0/8.0/10RT |✅| Some AU models not supported
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) | SH3.0/3.6/4.0/5.0/6.0RS |✅| Some AU models not supported
 | [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Goodwe-inverters) | ET/BT & EH/BH & EHB |✅||
-| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) |X1 Hybrid|✅| Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
-| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) |X3 Hybrid|✅| Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
+| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) |X1 Hybrid|✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
+| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) |X3 Hybrid|✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
 | [Ingeteam](https://github.com/dalathegreat/Battery-Emulator/wiki/Ingeteam-inverters) | STORAGE 1Play TL M (3-6 kW)|✅||
 | [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Deye-inverters) | SUN-(5-20)K-SG01HP3-EU-AM2 |✅||
 | [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Deye-inverters) | SUN-(29.9-50)K-SG01HP3-EU-BM3 | ✅ |Both BYD_CAN and PYLON_CAN work|
-| [FoxESS H1/H3](https://github.com/dalathegreat/Battery-Emulator/wiki/FoxESS-H1---H3) | FoxESS H1 .. H3 | ✅ | Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
+| [FoxESS H1/H3](https://github.com/dalathegreat/Battery-Emulator/wiki/FoxESS-H1---H3) | FoxESS H1 .. H3 | ✅ | Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
 | [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Solis-inverters) | RHI-3P(5-10)K-HVES-5G | ✅ / S6-EH1P10K-H-US-APST 
 | [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Solis-inverters) | RHI-3P(5-10)K-HVES-5G | ✅ / S6-EH3P-(5-10.0K)-H-EU 
 | [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Sofar-inverters) | 5K...20KTL-3PH | ✅
