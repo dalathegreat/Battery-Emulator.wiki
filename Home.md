@@ -56,21 +56,21 @@ The following solar inverters have support:
 | Tesla |  [Tesla Model S & X (2020+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery) | All | ✅ | 310-460V
 | Kia | [Kia e-Niro 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) | 39/64 | ✅ | 230-410V*
 | Hundai | [Hyundai Kona 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) | 39/64 | ✅| 230-410V*
-| Hyundai | [Hyundai Santa Fe PHEV 14kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-Santa-Fe-PHEV-battery) | 14 | ✅| 290-400V
+| Hyundai | [Santa Fe PHEV](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-Santa-Fe-PHEV-battery) | 14 | ✅| 290-400V
 | Volvo | [Volvo XC40](https://github.com/dalathegreat/Battery-Emulator/wiki/Volvo-XC40-Polestar2-Battery) | 78 | ✅| 290-450V
 | Polestar | [Polestar 2](https://github.com/dalathegreat/Battery-Emulator/wiki/Volvo-XC40-Polestar2-Battery) | 78 | ✅| 290-450V
 | BMW | [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-i3-battery) | All | ✅ | 270-400V
 | BYD | [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/BYD-Atto-3-battery) | All | ✅ | 380-440V
 | Mitsubishi | [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/i%E2%80%90Miev-CZero-Ion-battery) | ? | ✅ | 310-370V
-| Renault | [Renault Zoe 22/41kWh Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen1) | 22/41 | ✅
+| Renault | [Renault Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen1) | 22/41 | ✅
 | Renault | [Twizy](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Twizy) | 6.1 | (Testing ongoing)
-| Jaguar | [Jaguar I-PACE 90kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Jaguar-I%E2%80%90PACE-battery) || ⚠️ Testing ongoing | 
-| Kia | [Kia Niro Hybrid 2/9kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro-Hybrid-battery) || ⚠️ Testing ongoing | 
-| Hyundai | [Hyundai Kona Hybrid 2kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro-Hybrid-battery) || ⚠️ Testing ongoing | 
-| Renault | [Renault Kangoo 22kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Kangoo-battery) || ⚠️ Testing ongoing | 
-| Renault | [Renault Zoe 50kWh Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen2) || ⚠️ Testing ongoing | 
-| Nissan |  [Nissan Ariya 87/63kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-Ariya-battery) || ⚠️ (CAN logs wanted!) | 
-| Hyundai |  [Hyundai E‐GMP platform (58.2 ‐ 77.4 kWh)](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) || ⚠️ (Integration ongoing!) | 
+| Jaguar | [Jaguar I-PACE](https://github.com/dalathegreat/Battery-Emulator/wiki/Jaguar-I%E2%80%90PACE-battery) | 90 | ⚠️ Testing ongoing | 
+| Kia | [Niro Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro-Hybrid-battery) | 2/9 | ⚠️ Testing ongoing | 
+| Hyundai | [Kona Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro-Hybrid-battery) | 2 | ⚠️ Testing ongoing | 
+| Renault | [Kangoo](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Kangoo-battery) | 22 | ⚠️ Testing ongoing | 
+| Renault | [Renault Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen2) | 50 | ⚠️ Testing ongoing | 
+| Nissan |  [Ariya](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-Ariya-battery) | 87/63 | ⚠️ (CAN logs wanted!) | 
+| Hyundai |  [E‐GMP platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) |58.2 / 77.4| ⚠️ (Integration ongoing!) | 
 
 ### Other batteries
 * [Pylon batteries](https://github.com/dalathegreat/Battery-Emulator/wiki/Pylon-Battery) ✅
