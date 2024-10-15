@@ -22,7 +22,7 @@ The following solar inverters have support:
 | [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) | Primo Gen24 Plus |✅||150-455V
 | [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) | Symo Gen24 Plus |✅||150-455V
 | [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) | Symo Hybrid 3.0/4.0/5.0-3-S |✅||150-455V
-| [Ferroamp](https://github.com/dalathegreat/Battery-Emulator/wiki/Ferroamp-inverters) | EnergyHub |✅|
+| [Ferroamp](https://github.com/dalathegreat/Battery-Emulator/wiki/Ferroamp-inverters) | EnergyHub |✅||174-432V
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) | SH5.0/6.0/8.0/10RT |✅| Some AU models not supported
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) | SH3.0/3.6/4.0/5.0/6.0RS |✅| Some AU models not supported
 | [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Goodwe-inverters) | ET/BT & EH/BH & EHB |✅||
