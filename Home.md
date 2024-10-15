@@ -50,12 +50,8 @@ The following solar inverters have support:
 
 |  (Car) Manufacturer |  Product Name | # kWh | Supported | Voltage range |
 | :--------: | :---------: | :---------: | :---------: |:---------: |
-| Nissan | [Nissan LEAF 24kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) | 24 | ✅ | 300-400V
-| Nissan | [Nissan LEAF 30kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) | 30 | ✅ | 300-400V
-| Nissan | [Nissan LEAF 40kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) | 40 |✅ | 300-400V
-| Nissan | [Nissan LEAF 62kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) | 62 |✅ | 300-400V
-| Nissan | [Nissan e-NV200 24kWH](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) | 24 |✅ | 300-400V
-| Nissan | [Nissan e-NV200 40kWH](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) | 40 |✅ | 300-400V
+| Nissan | [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) | 24/30/40/62 | ✅ | 300-400V
+| Nissan | [Nissan e-NV200](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) | 24/40 |✅ | 300-400V
 | Tesla | [Tesla Model 3 & Y (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery) | All | ✅ | 280-400V
 | Tesla |  [Tesla Model S & X (2020+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery) | All | ✅ | 310-460V
 | Kia | [Kia e-Niro 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) | 39/64 | ✅ | 230-410V*
