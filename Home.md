@@ -17,21 +17,21 @@ The Battery-Emulator software can be run on either of the following devices:
 ## Supported inverters list
 The following solar inverters have support:
 
-|  Vendor |  Product Name | Supported | Notes |
-| :--------: | :---------: | :---------: | :---------: |
-| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) | Primo Gen24 Plus | ✅
-| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) | Symo Gen24 Plus | ✅
-| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) | Symo Hybrid 3.0/4.0/5.0-3-S | ✅
-| [Ferroamp](https://github.com/dalathegreat/Battery-Emulator/wiki/Ferroamp-inverters) | EnergyHub | ✅
+|  Vendor |  Product Name | Supported | Notes | Battery voltage |
+| :--------: | :---------: | :---------: | :---------: | :---------: |
+| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) | Primo Gen24 Plus |✅||150-455V
+| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) | Symo Gen24 Plus |✅||150-455V
+| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) | Symo Hybrid 3.0/4.0/5.0-3-S |✅|
+| [Ferroamp](https://github.com/dalathegreat/Battery-Emulator/wiki/Ferroamp-inverters) | EnergyHub |✅|
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) | SH5.0/6.0/8.0/10RT | ✅ | Some AU models not supported
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) | SH3.0/3.6/4.0/5.0/6.0RS | ✅ | Some AU models not supported
 | [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Goodwe-inverters) | ET/BT & EH/BH & EHB | ✅
-| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) | X1 Hybrid | ✅ ⁉️ | Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
-| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) | X3 Hybrid | ✅ ⁉️ | Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
+| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) | X1 Hybrid | ✅ | Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
+| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) | X3 Hybrid | ✅ | Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 | [Ingeteam](https://github.com/dalathegreat/Battery-Emulator/wiki/Ingeteam-inverters) | STORAGE 1Play TL M (3-6 kW) | ✅
 | [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Deye-inverters) | SUN-(5-20)K-SG01HP3-EU-AM2 | ✅
 | [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Deye-inverters) | SUN-(29.9-50)K-SG01HP3-EU-BM3 | ✅ | Tested with BYD-CAN emulation and dual CAN/double Lilygo. May also work with RS485 by emulating BYD-Modbus
-| [FoxESS H1/H3](https://github.com/dalathegreat/Battery-Emulator/wiki/FoxESS-H1---H3) | FoxESS H1 .. H3 | ✅ ⁉️ | Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
+| [FoxESS H1/H3](https://github.com/dalathegreat/Battery-Emulator/wiki/FoxESS-H1---H3) | FoxESS H1 .. H3 | ✅ | Not compatible with single CAN board. Needs double CAN to avoid having EV pack on same CAN channel.
 | [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Solis-inverters) | RHI-3P(5-10)K-HVES-5G | ✅ / S6-EH1P10K-H-US-APST 
 | [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Solis-inverters) | RHI-3P(5-10)K-HVES-5G | ✅ / S6-EH3P-(5-10.0K)-H-EU 
 | [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Sofar-inverters) | 5K...20KTL-3PH | ✅
