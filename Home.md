@@ -66,6 +66,7 @@ The following solar inverters have support:
 | BYD | [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/BYD-Atto-3-battery) | All |✅
 | Mitsubishi | [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/i%E2%80%90Miev-CZero-Ion-battery) | ? | ✅
 | Renault | [Renault Zoe 22/41kWh Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen1) | 22/41 | ✅
+| Renault | [Twizy](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Twizy) | 48V | (Testing ongoing)
 | Jaguar | [Jaguar I-PACE 90kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Jaguar-I%E2%80%90PACE-battery) || ⚠️ | (Testing ongoing)
 | Kia | [Kia Niro Hybrid 2/9kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro-Hybrid-battery) || ⚠️ | (Testing ongoing)
 | Hyundai | [Hyundai Kona Hybrid 2kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro-Hybrid-battery) || ⚠️ | (Testing ongoing)
