@@ -43,10 +43,10 @@ Start with modifying the **SOLAX-CAN.cpp** file with a text editor, located in t
 
 Change the #define rows at the top of the document to suit your setup
 
-|  96S (default) |  75S | 56S |
-| :--------: | :---------: | :---------: |
-| NUMBER_OF_MODULES 0 |  NUMBER_OF_MODULES 4 | NUMBER_OF_MODULES 6 |
-| BATTERY_TYPE 0x50 | BATTERY_TYPE 0x54 | BATTERY_TYPE 0x5B |
+|  98S |  96S (default) |  75S | 56S |
+| :--------: | :--------: | :---------: | :---------: |
+| NUMBER_OF_MODULES 7 | NUMBER_OF_MODULES 0 |  NUMBER_OF_MODULES 4 | NUMBER_OF_MODULES 6 |
+| BATTERY_TYPE 0x83 | BATTERY_TYPE 0x50 | BATTERY_TYPE 0x54 | BATTERY_TYPE 0x5B |
 
 Feel free to experiment, and post what settings worked for your voltage range. The default values are OK for a 300-400V 96S battery.
 
