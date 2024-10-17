@@ -29,7 +29,7 @@ The external BMS connector differs. Tesla engineers used an extension adapter:
 
 The connector on the battery has the following pinout relative to the connector on the BMS itself:
 
-<img width="1204" alt="pinout-min" src="https://github.com/user-attachments/assets/601ac6bc-454b-481e-8689-2086b5612f4e">
+<img width="827" alt="pinout-min" src="https://github.com/user-attachments/assets/438d6ba6-bffe-4c58-9b11-d2261a0d3eac">
 
 Unlike M3/Y, only the positive PCS contact comes out of the battery, while the negative is now the battery casing itself. A special connector is used to connect the positive terminal:
 
@@ -49,7 +49,7 @@ You need to short the signal contacts on all connectors, as this forms a single 
 
 General connection scheme to Battery Emulator:
 
-<img width="2644" alt="Untitled-min" src="https://github.com/user-attachments/assets/e8b704d1-0882-44c5-8c88-e1b5564a0b5f">
+<img width="2376" alt="scheme-min" src="https://github.com/user-attachments/assets/d48efa23-62de-4d8d-b485-b54265be01b3">
 
 Precharge capacitors are still required, as nothing changes compared to connecting M3/Y batteries [see the article on connecting M3/Y](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery).
 
