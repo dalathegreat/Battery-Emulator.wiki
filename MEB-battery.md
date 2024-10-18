@@ -47,7 +47,7 @@ For this purpose, either an existing connector can be used or the new one must b
 
 ![Slot_C_female_type](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/ac10c88d-614e-4dcf-b79f-6df03d2ab48b)
 
-I’m not sure, if the original connector, made by TE will be available, but I found one on Aliexpress or Alibaba (note some will arrive witout terminals/receptacles ). Just look for ZSB 0-2315190-1, 1-2177909-1 and 7-1452671-1. (note: pins can be request directly from TE.com as sample)
+The original TE connector is restricted, no information will be given by TE, but it can be found via Aliexpress or Alibaba (some will arrive without terminals/receptacles, ask the seller up front). Just look for ZSB 0-2315190-1, 1-2177909-1 and 7-1452671-1. The pins can also be requested directly from TE.com as (free) sample.
 
 ## Wiring details
 
