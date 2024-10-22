@@ -43,7 +43,7 @@ The following solar inverters have support. Remember to double check that the vo
 | KACO | Blueplanet hybrid 6.0- 10.0 TL3 | ⚠️ | Untested, works with HVS / HVM
 | GE GEH5.0/8.6/10-1U-10 | | ⚠️ | Untested, works with HVS / HVM
 | Canadian Solar | CSI-TE & CSI-HE & CSI-BHE Series | ⚠️ | Untested, works with HVS / HVM
-| [Afore](https://github.com/dalathegreat/Battery-Emulator/wiki/Afore-inverters)  | Afore AF17K-THA 230V | ⚠️ | Testing ongoing :zap: , good option for Norway
+| [Afore](https://github.com/dalathegreat/Battery-Emulator/wiki/Afore-inverters)  | Afore AF17K-THA 230V | ⚠️ | Testing ongoing :zap: , good option for Norway | 150–800V
 | [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) | SUN2000 | ❌ Requires DC/DC converter, NOT supported
 
 ## Supported batteries list
