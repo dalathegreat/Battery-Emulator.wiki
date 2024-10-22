@@ -15,7 +15,7 @@ The Battery-Emulator software can be run on either of the following devices:
 > There is no way to purchase a pre-programmed device. This is a hobbyist open source project. You will be responsible for loading the software and setting it up correctly for your components.
 
 ## Supported inverters list
-The following solar inverters have support:
+The following solar inverters have support. Remember to double check that the voltage range of your inverter matches the battery you intend to use.
 
 |  Vendor |  Product Name | Supported | Notes | Battery voltage |
 | :--------: | :---------: | :---------: | :---------: | :---------: |
