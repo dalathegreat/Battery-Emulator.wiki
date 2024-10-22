@@ -6,7 +6,7 @@
 * Sungrow SH3.0/3.6/4.0/5.0/6.0RS ✅ (BYD_CAN)
 * Sungrow SH8.0RS Australia :question: No BYD support, use SUNGROW_CAN instead
 * Sungrow SH10RS Australia :question: No BYD support, use SUNGROW_CAN instead
-* Sungrow SH15T :question: Unclear which protocol to use
+* Sungrow SH15/20/25T :question: Unclear which protocol to use
 
 Note, in some countried support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumored to even be dropped in the SHxRT models. If you have a model that cannot use BYD_CAN, try to use SUNGROW_CAN to emulate a Sungrow SBR064 battery instead.
 
