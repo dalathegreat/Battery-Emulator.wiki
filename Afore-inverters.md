@@ -1,8 +1,9 @@
-### WIP
-Testing ongoing with Afore inverters in PR
+> [!CAUTION]
+> Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-### Compatible Afore Inverters
+## Compatible Afore Inverters
 - AF17K-THA 230V :warning: Testing ongoing (Works with BYD_CAN or AFORE_CAN)
+   - Depending on software version, you might need to do an inverter firwmare update to get the BYD CAN option
 
 ## Communication wiring
 The Afore inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time that have termination resistors in all ends, the terminating resistor needs to be removed from the board. Please measure CAN termination if you have issues. This is explained in [CAN-troubleshooting](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting)
