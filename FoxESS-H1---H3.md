@@ -4,8 +4,10 @@
 # Word of caution, isolated CAN
 
 > [!IMPORTANT]  
-> This inverter does not handle a CAN connected EV battery on the same channel.
+> This inverter* does not handle a CAN connected EV battery on the same channel.
 If the inverter which likes to see only extended CAN frames sees standard automotive CAN frames, the inverter will enter a fault state.
+
+*Only applies to `SOLAX_CAN` protocol
 
 This can be solved in a few ways:
 
