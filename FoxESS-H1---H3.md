@@ -17,7 +17,7 @@ This can be solved in a few ways:
 * FoxESS H1
    * Uses `SOLAX_CAN` protocol
 * FoxESS H3
-   * Uses `FOXESS_CAN` protocol
+   * Uses `FOXESS_CAN` protocol (Which is OK for co-existing on same CAN as EV battery)
 * FoxESS AC1
    * Uses `SOLAX_CAN` protocol
 ## Communication wiring
