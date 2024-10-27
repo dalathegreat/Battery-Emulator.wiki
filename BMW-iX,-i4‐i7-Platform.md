@@ -3,7 +3,7 @@
 
 # BMW Gen5 BEV Platform - (iX, i4, i5, i7)
 
-BMW Use a shared modular platform across various vehicles. i4 for example has the SE26 or SE27 configuration.
+BMW uses a shared modular platform across various vehicles with a common BMS (SME). BMW i4 for example has the SE26 or SE27 configuration.
 Gen5 now uses CAN-FD on the external side, and ISO-SPI between SME > Cell modules.
 
 | Technical data                                      | SE26                                         | SE27                                         |
