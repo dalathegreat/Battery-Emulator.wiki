@@ -4,7 +4,7 @@
 # BYD Atto 3 battery pack information
 
 > [!IMPORTANT]  
-> If the Atto 3 pack is crashed, the battery could be locked, which means it will refuse to activate the contactors. In this state, the battery BMS is still alive, balancing cells and receiving and sending CAN messages. Modifying the contactors switching is possible, as per info below. If the battery is not crashed, the contactors will turn on via CAN when the Battery-Emulator is started.
+> If the Atto 3 pack is crashed, the battery could be locked, which means it will refuse to activate the contactors AND no updating of SOC%. In this state, the battery BMS is still alive, balancing cells and receiving and sending CAN messages. Modifying the contactors switching is possible, as per info below. If the battery is not crashed, the contactors will turn on via CAN when the Battery-Emulator is started. We also estimate SOC% from battery voltage to workaround this issue.
 
 The extended range nominal 60.48 kWh BYD Atto 3 blade battery pack is 1.2m wide by 2.1m long and 120mm high, weighing 402kg. 
 The battery chemistry is LFP (LiFePO4). The battery configuration is 126s1p, estimated capacity of fully charged pack is 126 cells at nominal 3.2V x 150Ah connected in series = 60.48 kWh. Fully charged the pack produces total voltage of 445V max (3.5V/cell) and at 10% SOC, about 405V (3.2V/cell), as measured and monitored by OBD2 CarScanner during charging.
