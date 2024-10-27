@@ -20,4 +20,4 @@ Gen5 now uses CAN-FD on the external side, and ISO-SPI between SME > Cell module
 
 
 ## Note on CAN-FD
-The 800V battery architecture uses CAN-FD, so incase you plan on integrating this battery, you will need to get the [CAN-FD chip add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-chip)
+The Gen5 BMW battery architecture uses CAN-FD, so if you plan on integrating this battery, you will need to get the [CAN-FD chip add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-chip)
