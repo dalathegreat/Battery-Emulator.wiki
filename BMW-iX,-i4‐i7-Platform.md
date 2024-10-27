@@ -3,6 +3,9 @@
 
 # BMW Gen5 BEV Platform - (iX, i4, i5, i7)
 
+BMW Use a shared modular platform across various vehicles. i4 for example has the SE26 or SE27 configuration.
+Gen5 now uses CAN-FD on the external side, and ISO-SPI between SME > Cell modules.
+
 | Technical data                                      | SE26                                         | SE27                                         |
 |-----------------------------------------------------|----------------------------------------------|----------------------------------------------|
 | Number of battery cells (lithium-ion battery)       | 288                                          | 324                                          |
@@ -14,3 +17,7 @@
 | Dimensions of the housing (length x width x height) | 2261 mm x 1708 mm x 285 mm                   | 2261 mm x 1708 mm x 285 mm                   |
 | Total weight                                        | 500.9 kg                                     | 561 kg                                       |
 | Cooling system                                      | Coolant                                      | Coolant                                      |
+
+
+## Note on CAN-FD
+The 800V battery architecture uses CAN-FD, so incase you plan on integrating this battery, you will need to get the [CAN-FD chip add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-chip)
