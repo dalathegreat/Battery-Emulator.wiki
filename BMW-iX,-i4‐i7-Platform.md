@@ -45,3 +45,7 @@ The Gen5 BMW battery architecture uses CAN-FD, so if you plan on integrating thi
 | 16  | M    | Ground                                 | Coolant shutoff valve 2                          |
 
 
+# Pin Assignments on BMS Internal Connector
+
+![image](https://github.com/user-attachments/assets/c0a52557-87e9-4dda-a5e3-21fc9e01ca04)
+
