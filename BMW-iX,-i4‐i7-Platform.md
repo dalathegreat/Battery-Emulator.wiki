@@ -25,6 +25,8 @@ The Gen5 BMW battery architecture uses CAN-FD, so if you plan on integrating thi
 
 # Pin Assignments at Plug Connector A332*1B
 
+Connector is a Hirschmann 805-587-545 16way 1.2 SealStar FA Connector
+
 | Pin | Type | Description / Signal Type               | Connection / Measuring Information               |
 |-----|------|----------------------------------------|-------------------------------------------------|
 | 1   | E    | Supply, terminal 30                    | Fuse F242 Power distribution box, rear           |
