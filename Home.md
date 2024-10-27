@@ -71,6 +71,7 @@ The following solar inverters have support. Remember to double check that the vo
 | Renault | [Renault Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen2) | 50 | ⚠️ Testing ongoing | 
 | Nissan |  [Ariya](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-Ariya-battery) | 87/63 | ⚠️ (CAN logs wanted!) | 
 | Hyundai |  [E‐GMP platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) |58.2 / 77.4| ⚠️ (Integration ongoing!) | 
+| BMW |  [iX & i4-7 Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-iX,-i4%E2%80%90i7-Platform) |68 / 80.7| ⚠️ (Testing ongoing!) | 270-464V
 
 ### Other batteries
 * [Pylon batteries](https://github.com/dalathegreat/Battery-Emulator/wiki/Pylon-Battery) ✅
