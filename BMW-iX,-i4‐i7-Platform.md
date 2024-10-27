@@ -22,3 +22,26 @@ Unlike i3, Gen5 now uses CAN-FD on the external side, and ISO-SPI between SME > 
 
 ## Note on CAN-FD
 The Gen5 BMW battery architecture uses CAN-FD, so if you plan on integrating this battery, you will need to get the [CAN-FD chip add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-chip)
+
+# Pin Assignments at Plug Connector A332*1B
+
+| Pin | Type | Description / Signal Type               | Connection / Measuring Information               |
+|-----|------|----------------------------------------|-------------------------------------------------|
+| 1   | E    | Supply, terminal 30                    | Fuse F242 Power distribution box, rear           |
+| 2   | M    | Ground                                 | Ground point                                    |
+| 3   | E    | Terminal 30c signal                    | High-voltage safety connector                    |
+| 4   | E/A  | Wake-up signal                         | Body Domain Controller                           |
+| 5   | --   | not used                               |                                                 |
+| 6   | --   | not used                               |                                                 |
+| 7   | E/A  | High-voltage interlock loop signal     | High-voltage safety connector                    |
+| 8   | E/A  | High-voltage interlock loop signal     | High-voltage safety connector                    |
+| 9   | E    | Crash signal                           | Crash safety module         |
+| 10  | --   | not used                               |                                                 |
+| 11  | E/A  | not all-wheel drive CAN-FD bus signal  | Combined charging unit                           |
+| 12  | E/A  | 4WD CAN-FD bus signal                  | Electrical machine electronics 2                 |
+| 13  | E/A  | not all-wheel drive CAN-FD bus signal  | Combined charging unit                           |
+| 14  | E/A  | 4WD CAN-FD bus signal                  | Electrical machine electronics 2                 |
+| 15  | A    | Activation                             | Coolant shutoff valve 2                          |
+| 16  | M    | Ground                                 | Coolant shutoff valve 2                          |
+
+
