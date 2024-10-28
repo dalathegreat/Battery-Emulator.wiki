@@ -53,6 +53,8 @@ Connector is a Hirschmann 805-587-545 16way 1.2 SealStar FA Connector
 
 # HV Connectors
 
-1 DC charge connector: Protective Cap Hv Battery 889520 - BMW (12-90-9-796-829)
-1 or 2 main connectors: Protective Cap for HV Battery 889520 - BMW (12-90-9-796-829)
-1 CCU/AC Connector (100A fused): Suitable cable is 5A2DB59-03
+| Count                                      | Connector                                         | Cable/Cap                                         |
+|-----------------------------------------------------|----------------------------------------------|----------------------------------------------|
+|1 |DC charge connector |Protective Cap Hv Battery 889520 - BMW (12-90-9-796-829)
+|1 or 2 |main connectors | Protective Cap for HV Battery 889520 - BMW (12-90-9-796-829)
+|1 |CCU/AC Connector (100A fused)| Suitable cable is 5A2DB59-03
