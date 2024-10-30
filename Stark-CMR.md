@@ -43,7 +43,9 @@ Maximum current per GPIO must not exceed 20mA<br/>
 ![image](https://github.com/user-attachments/assets/84606550-c159-4a21-a868-35f11da77049)
 
 ### Where can I get one?
-Additional information on the Stark CMR and upcoming related products is available at [redispose.se](https://redispose.se) where you also have the option to buy the unit when available. On the project discord you'll find a thread called "Stark Hardware" where you can chat to Stark CMR users. You're also welcome to contact [johan@redispose.se](mailto:johan@redispose.se) directly if you have any questions regarding the hardware.
+Additional information on the Stark CMR and upcoming related products is available at [redispose.se](https://redispose.se) where you also have the option to buy the unit when available.<br/>
+On the project discord you'll find a thread called "Stark Hardware" where you can chat to Stark CMR users.<br/>
+You're also welcome to contact [johan@redispose.se](mailto:johan@redispose.se) directly if you have any questions regarding the hardware.
 
 ### Documents
 [Instruction manual SCMR01 v1.3](https://redispose.se/documents/Instruction%20Manual%20SCMR01%20v1.3.pdf)
