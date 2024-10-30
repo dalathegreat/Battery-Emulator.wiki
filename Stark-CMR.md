@@ -37,23 +37,14 @@ Maximum current per GPIO must not exceed 20mA<br/>
 * 3 x DIP-switches toggling individual termination resistors for RS585, CAN and CAN/CAN-FD<br/>
 * 2 x Momentary switches for SoC manual reset and flash (GPIO-0 to GND) functions<br/>
 * 1 x JTAG header<br/>
-### WiFi
-802.11b/g/n, 802.11n up to 150 Mbps bit rate)<br/>
-A-MPDU and A-MSDU aggregation, 0.4 µs guard interval support<br/>
-Center frequency range of operating channel: 2412 ~ 2484 MHz<br/>
-On-board PCB antenna<br/>
-### Bluetooth
-Bluetooth V4.2 BR/EDR and Bluetooth LE specification<br/>
-Class-1, class-2 and class-3 transmitter.<br/>
-AFH, CVSD and SBC.<br/>
 
 ### Flashing settings
 
 ![image](https://github.com/user-attachments/assets/84606550-c159-4a21-a868-35f11da77049)
 
-
-### Contact
-For more information on this board visit the project discord or contact [johan@redispose.se](mailto:johan@redispose.se)
+### Where can I get one?
+Additional information on the Stark CMR and upcoming related products is available at [redispose.se](https://redispose.se) where you also have the option to buy the unit when available. On the project discord you'll find a thread called "Stark Hardware" where you can chat to Stark CMR users. You're also welcome to contact [johan@redispose.se](mailto:johan@redispose.se) directly if you have any questions regarding the hardware.
 
 ### Documents
 [Instruction manual SCMR01 v1.3](https://redispose.se/documents/Instruction%20Manual%20SCMR01%20v1.3.pdf)
+[Instruction manual SCMR02 v1.0](https://redispose.se/documents/Instruction%20Manual%20SCMR02%20v1.0.pdf)
