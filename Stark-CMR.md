@@ -1,6 +1,6 @@
 ### Stark CMR hardware compatible with Battery-Emulator
 
-<img src="https://redispose.se/image/catalog/SCMR02.jpg" width="400px" alt="SCMR02"><img src="https://redispose.se/images/scmr01_5.png" width="400px" alt="SCMR01"><br>
+<img src="https://redispose.se/image/catalog/SCMR02.jpg" width="400px" alt="SCMR02"><img src="https://redispose.se/image/catalog/scmr01_5.jpg" width="400px" alt="SCMR01"><br>
 ## Overview of features
 ### Power
 Supply voltage (+5VDC - +16VDC) protected with reverse polarity circuitry<br/>
