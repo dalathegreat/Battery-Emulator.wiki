@@ -47,4 +47,5 @@ Additional information on the Stark CMR and upcoming related products is availab
 
 ### Documents
 [Instruction manual SCMR01 v1.3](https://redispose.se/documents/Instruction%20Manual%20SCMR01%20v1.3.pdf)
+
 [Instruction manual SCMR02 v1.0](https://redispose.se/documents/Instruction%20Manual%20SCMR02%20v1.0.pdf)
