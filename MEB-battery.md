@@ -49,6 +49,10 @@ For this purpose, either an existing connector can be used or the new one must b
 
 The original TE connector is restricted, no information will be given by TE, but it can be found via Aliexpress or Alibaba (some will arrive without terminals/receptacles, ask the seller up front). Just look for ZSB 0-2315190-1, 1-2177909-1 and 7-1452671-1. The pins can also be requested directly from TE.com as (free) sample.
 
+## HV connector
+
+Cable partnr: 1EA971015T or or 1EA971015AA or 1EA973732X
+
 ## Wiring details
 
 ![Slot_C_pin_description](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/34cc1149-653c-40c2-bc1e-9aa2f9cfefd2)
