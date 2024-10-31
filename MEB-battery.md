@@ -51,7 +51,9 @@ The original TE connector is restricted, no information will be given by TE, but
 
 ## HV connector
 
-Cable partnr: 1EA971015T or or 1EA971015AA or 1EA973732X
+![MEB_connector_description](https://github.com/user-attachments/assets/bea70acd-e8af-4952-a188-0b9aba549d59)
+
+Cable partnr for the inverter connector (maybe also for dc charger): 1EA971015T or or 1EA971015AA or 1EA973732X
 
 ## Wiring details
 
