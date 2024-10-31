@@ -60,6 +60,8 @@ Cable partnr for the inverter connector (maybe also for dc charger): 1EA971015T 
 ![Slot_C_pin_description](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/34cc1149-653c-40c2-bc1e-9aa2f9cfefd2)
 ![Slot_C_details](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/36f68cae-005d-40f2-ab2d-bfe0b73af91b)
 
+For the 12V a 30W power supply has been found to work ok.
+
 ### Important information
 The battery control unit uses **CAN-FD** for its communication !!!
 
