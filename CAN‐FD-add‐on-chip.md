@@ -12,15 +12,32 @@ The hardware used is an inexpensive chip, "MCP2518FD Pro", which can be purchase
 ![lilygo-and-canfd](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/26c54d4e-2558-4dbf-b2ab-3f1112f54264)
 
 
-    SCK -> Pin 12
+    SCK  -> Pin 12
     MOSI -> Pin 5
     MISO -> Pin 34
-    CS -> Pin 18
+    CS   -> Pin 18
+    INT  -> Pin 35
+    GND (next to 3V3) -> Any GND pin on LilyGo
+    3V3  -> VDD on LilyGo
+    GND (next to 5V) -> Any GND pin on LilyGo (+ to GND on external 5V source)
+    5V   -> 5V source, can be same as feeds LilyGo via the input pins
+
+#### Alternative hardware
+[Another board](https://www.aliexpress.com/item/1005007349452566.html) built around the same "MCP2518FD Pro" chip has been shown to work once the oscillator is configured to `OSC_20MHz` - see details below
+
+The labelling on this board is slightly different:
+
+    SCK -> Pin 12
+    SDI -> Pin 5
+    SDO -> Pin 34
+    nCS -> Pin 18
     INT -> Pin 35
     GND (next to 3V3) -> Any GND pin on LilyGo
     3V3 -> VDD on LilyGo
     GND (next to 5V) -> Any GND pin on LilyGo (+ to GND on external 5V source)
     5V -> 5V source, can be same as feeds LilyGo via the input pins
+
+NB: Only one GND connector is technically required if the same ground is being used for the LilyGo
 
 ### Software setup
 Start by enabling the `CAN_FD` flag in the `USER_SETTINGS.h` file. Then configure the battery to use this CAN interface in the `USER_SETTINGS.cpp` file. Select `CAN_ADDON_FD_MCP2518` on the component that you intend to connect to the chip.
