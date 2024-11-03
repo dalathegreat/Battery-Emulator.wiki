@@ -2,7 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Compatible Afore Inverters
-- AF17K-THA 230V :warning: Testing ongoing (Works with BYD_CAN or AFORE_CAN)
+- AF17K-THA 230V :ballot_box_with_check: (Works with BYD_CAN or AFORE_CAN)
    - Depending on software version, you might need to do an inverter firwmare update to get the BYD CAN option
 
 ## Communication wiring
