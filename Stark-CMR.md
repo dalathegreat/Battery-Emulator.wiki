@@ -48,6 +48,6 @@ On the project discord you'll find a thread called "Stark Hardware" where you ca
 You're also welcome to contact [Johan](mailto:info@redispose.se) directly if you have any questions regarding the hardware.
 
 ### Documents
-[Instruction manual SCMR01 v1.3](https://redispose.se/documents/Instruction%20Manual%20SCMR01%20v1.3.pdf)
+[Latest instruction manual SCMR01](https://redispose.se/documents/latest.php?type=SCMR02)
 
-[Instruction manual SCMR02 v1.0](https://redispose.se/documents/Instruction%20Manual%20SCMR02%20v1.0.pdf)
+[Latest instruction manual SCMR02](https://redispose.se/documents/latest.php?type=SCMR02)
