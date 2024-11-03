@@ -11,22 +11,23 @@ Main purpose for this implementation is better integration with popular home aut
 - [Limitations](#limitations)
 - [Future improvements](#future-improvements)
 - [Inspiration](#inspiration)
+- [Breaking Changes](#Breaking-Changes)
 - [References](#references)
 
 # Enabling MQTT in the software
 To start using MQTT, make sure that the line `#define MQTT` is set in the USER_SETTINGS.h file. Here you can also specify the IP address for the server on the `MQTT_SERVER` line, and the port used on the `MQTT_PORT` line.
 
-![image](https://github.com/user-attachments/assets/171d7bba-f678-4a44-ac35-e0e7f3be0be8)
+![image](https://github.com/user-attachments/assets/2bf8b37d-b9c6-413d-bde9-657c843e22ea)
 
-## Setting up credentials
+## MQTT settings
 The username and password for MQTT can be set in the USER_SETTINGS.cpp file. Incase you want to use no login info, set fields to NULL
 
-![image](https://github.com/user-attachments/assets/c762671c-777e-48d9-8b33-fae1ffb8f797)
+![image](https://github.com/user-attachments/assets/0c91922f-7c1a-4dcb-adb0-9636ed05efcb)
 
 # Published data
-Out of the box, the MQTT implementation publishes to a ```battery/info``` topic that holds SOC, SOH, min/max temperature and min/max cell voltage. On select battery implementations that update cell voltage data, all cell voltages are published in a separate ```battery/spec_data``` topic. Battery emulator events are published to ```battery/events``` topic. By default, all data is published with the ```retain``` flag set, which simplifies having e.g. MQTT Sensors in Home Assistant.
+Out of the box, the MQTT implementation publishes to a ```BE/info``` topic that holds SOC, SOH, min/max temperature and min/max cell voltage. On select battery implementations that update cell voltage data, all cell voltages are published in a separate ```BE/spec_data``` topic. Battery emulator events are published to ```BE/events``` topic. By default, all data is published with the ```retain``` flag set, which simplifies having e.g. MQTT Sensors in Home Assistant.
 
-```battery/info``` example payload (sensor configuration autodiscovery topic is avalilable for each value ):
+```BE/info``` example payload (sensor configuration autodiscovery topic is avalilable for each value ):
 ```
 {
   "SOC": 63.300,
@@ -38,14 +39,14 @@ Out of the box, the MQTT implementation publishes to a ```battery/info``` topic 
 }
 ```
 
-```battery/spec_data``` example payload (has a autodiscovery topic):
+```BE/spec_data``` example payload (has a autodiscovery topic):
 ```
 {
 "cell_voltages": [3779, 3780, 3782, 3767, 3783, 3769, 3782, 3768, 3782, 3777, 3782, 3776, 3781, 3776, 3775, 3765, 3782, 3776, 3782, 3777, 3773, 3765, 3774, 3768, 3773, 3765, 3772, 3771, 3773, 3772, 3772, 3768, 3773, 3772, 3772, 3767, 3772, 3778, 3784, 3778, 3773, 3769, 3773, 3767, 3783, 3769, 3782, 3769, 3779, 3777, 3775, 3777, 3774, 3774, 3780, 3767, 3773, 3770, 3773, 3769, 3775, 3765, 3777, 3777, 3783, 3774, 3787, 3776, 3776, 3775, 3784, 3767, 3778, 3763, 3776, 3763, 3784, 3773, 3778, 3767, 3777, 3771, 3787, 3775, 3783, 3774, 3784, 3772, 3781, 3773, 3780, 3773, 3773, 3766, 3773, 3765]
 }
 ```
 
-```battery/events``` example payload (has a autodiscovery topic):
+```BE/events``` example payload (has a autodiscovery topic):
 ```
 {
 	"event_type": "RESET_SW",
@@ -74,31 +75,60 @@ See online documentation for snprintf to understand the details. For one-shot me
 ## Discovery
 If you want to implement discovery topics for your data, an example can be found in ```mqtt.cpp:publish_cell_data()```, in the block below ```if (mqtt_first_transmission == true)```. The example is a bit complex since it publishes discovery topics for a dynamic amount of cell voltages, but it should sink in after staring at it for a few minutes. The current discovery topic is hardcoded to ```homeassistant/...``` which should probably be configurable in the future.
 
-homeassistant/sensor/battery-emulator/cell_voltage96/config example payload:
+homeassistant/sensor/BE/cell_voltage96/config example payload:
 ```
 {
-  "device": {
-    "identifiers": [
-      "battery-emulator"
-    ],
-    "manufacturer": "DalaTech",
-    "model": "BatteryEmulator",
-    "name": "BatteryEmulator"
-  },
-  "device_class": "voltage",
-  "enabled_by_default": true,
-  "object_id": "sensor_battery_voltage_cell96",
-  "origin": {
-    "name": "BatteryEmulator",
-    "sw": "4.4.0-mqtt",
-    "url": "https://github.com/dalathegreat/Battery-Emulator"
-  },
-  "state_class": "measurement",
-  "name": "Battery Cell Voltage 96",
-  "state_topic": "battery/spec_data",
-  "unique_id": "battery-emulator_battery_voltage_cell96",
-  "unit_of_measurement": "V",
-  "value_template": "{{ value_json.cell_voltages[95] }}"
+	"name": "Battery Cell Voltage 96",
+	"object_id": "be_battery_voltage_cell96",
+	"unique_id": "BE_battery_voltage_cell96",
+	"device_class": "voltage",
+	"state_class": "measurement",
+	"state_topic": "BE/spec_data",
+	"unit_of_measurement": "V",
+	"enabled_by_default": true,
+	"expire_after": 240,
+	"value_template": "{{ value_json.cell_voltages[95] }}",
+	"device": {
+		"identifiers": [
+			"battery-emulator"
+		],
+		"manufacturer": "DalaTech",
+		"model": "BatteryEmulator",
+		"name": "Battery Emulator"
+	},
+	"origin": {
+		"name": "BatteryEmulator",
+		"sw": "7.6.0",
+		"url": "https://github.com/dalathegreat/Battery-Emulator"
+	}
+}
+```
+homeassistant/sensor/BE/SOC/config example payload:
+```
+{
+	"name": "SOC (scaled)",
+	"state_topic": "BE/info",
+	"unique_id": "BE_SOC",
+	"object_id": "be_SOC",
+	"value_template": "{{ value_json.SOC }}",
+	"unit_of_measurement": "%",
+	"device_class": "battery",
+	"state_class": "measurement",
+	"enabled_by_default": true,
+	"expire_after": 240,
+	"device": {
+		"identifiers": [
+			"battery-emulator"
+		],
+		"manufacturer": "DalaTech",
+		"model": "BatteryEmulator",
+		"name": "Battery Emulator"
+	},
+	"origin": {
+		"name": "BatteryEmulator",
+		"sw": "7.6.0",
+		"url": "https://github.com/dalathegreat/Battery-Emulator"
+	}
 }
 ```
 
@@ -133,6 +163,37 @@ Another Battery-Emulator dashboard on Home Assistant:
 
 ![image](https://github.com/user-attachments/assets/b063ad70-56e9-4fd9-83a4-e091500ef5da)
 
+# Breaking Changes
+
+Changes in PRs [#566](https://github.com/dalathegreat/Battery-Emulator/pull/566) and [#567](https://github.com/dalathegreat/Battery-Emulator/pull/567) introduced on v7.6.0 have introduced updates to the MQTT topic naming conventions for Home Assistant (HA), sensor names, and the addition of a prefix to the cell information. These updates bring consistency across sensor object IDs but may break compatibility for users already using MQTT in HA.
+
+For new installations, the default values are now set in usersettings.cpp as follows:
+
+const char* mqtt_topic_name = "BE";
+
+const char* mqtt_object_id_prefix = "be_";
+
+const char* mqtt_device_name = "Battery Emulator";
+
+
+To keep previous naming conventions and maintain backward compatibility, you can comment out the following line in user_settings.h:
+
+#define MQTT_MANUAL_TOPIC_OBJECT_NAME
+
+However, please note that the cell voltage sensor IDs will still change, as they now include the prefix to align with other sensors.
+
+If you prefer to maintain the current sensor configurations in HA and avoid any updates, you can disable the autodiscovery feature by commenting out the following line in user_settings.h:
+
+#define HA_AUTODISCOVERY
+
+With HA_AUTODISCOVERY commented out, configuration topics will not be sent to HA, thereby preventing the creation of new sensors.
+
+<b>Summary</b>
+To retain the existing configuration from installations before v7.6.0 in upcoming updates, comment out the following lines:
+
+#define MQTT_MANUAL_TOPIC_OBJECT_NAME
+
+#define HA_AUTODISCOVERY
 
 # References
 - [Home Assistant MQTT overview](https://www.home-assistant.io/integrations/mqtt/)
