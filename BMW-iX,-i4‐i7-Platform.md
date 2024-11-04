@@ -63,4 +63,5 @@ A332*1B is the external low voltage connection. Connector is a Hirschmann 805-58
 
 # Pin Assignments on contactor connector (Inside BMS)
 
-![image](https://github.com/user-attachments/assets/a9047820-c7e2-487d-9763-e4a08321e26f)
+![image](https://github.com/user-attachments/assets/766296e9-1509-488d-abde-d4a849110c91)
+
