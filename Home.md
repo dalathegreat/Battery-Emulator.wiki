@@ -62,8 +62,8 @@ The following solar inverters have support. Remember to double check that the vo
 | BMW | [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-i3-battery) | All | ✅ | 270-400V
 | BYD | [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/BYD-Atto-3-battery) | All | ✅ | 380-440V
 | Mitsubishi | [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/i%E2%80%90Miev-CZero-Ion-battery) | ? | ✅ | 310-370V
-| Renault | [Renault Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen1) | 22/41 | ✅
-| Renault | [Renault Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen2) | 50 | ✅ | 
+| Renault | [Renault Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen1) | 22/41 | ✅ |  300-400V
+| Renault | [Renault Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen2) | 50 | ✅ |  300-400V
 | Renault | [Twizy](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Twizy) | 6.1 | ⚠️ Testing ongoing | 48V
 | Jaguar | [Jaguar I-PACE](https://github.com/dalathegreat/Battery-Emulator/wiki/Jaguar-I%E2%80%90PACE-battery) | 90 | ⚠️ Testing ongoing | 
 | Kia | [Niro Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro-Hybrid-battery) | 2/9 | ⚠️ Testing ongoing | 
