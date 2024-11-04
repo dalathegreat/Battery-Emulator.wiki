@@ -4,6 +4,8 @@
 ## FAQ: Renault Zoe Battery Gen2
 The Renault Zoe Gen2 support was added on Nov/2024. Please update this Wiki with more info on how to use the 50kWh battery!
 
+:warning: There is still one open issue on the Zoe, see https://github.com/dalathegreat/Battery-Emulator/issues/587
+
 ## Variants of the Zoe
 There are 3x batteries available for the Zoe, This page focuses on the Gen2 52kWh battery
 * [22kWh 2012-2019, Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen1)
