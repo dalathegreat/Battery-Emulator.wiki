@@ -36,6 +36,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Solis-inverters) | RHI-3P(5-10)K-HVES-5G | ✅ / S6-EH3P-(5-10.0K)-H-EU 
 | [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Sofar-inverters) | 5K...20KTL-3PH | ✅
 | [SMA Sunny Boy Storage](https://github.com/dalathegreat/Battery-Emulator/wiki/SMA-Sunny-Boy-Storage-inverters) | 2.5 / 3.7 / 5.0 / 6.0 | ✅
+| [Afore](https://github.com/dalathegreat/Battery-Emulator/wiki/Afore-inverters)  | Afore AF17K-THA 230V | ✅ | Testing ongoing :zap: , good option for Norway | 150–800V
 | [Growatt](https://github.com/dalathegreat/Battery-Emulator/wiki/Growatt-inverters) | N/A | ⚠️ :zap: | Testing ongoing!
 | [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Kostal-inverters) | N/A | :zap: | Testing ongoing!| 120-650V
 | SMA Sunny Tripower | Smart 5.0-10.0 SE | ⚠️ | Protocol added "SMA Tripower", testers welcome!
@@ -43,7 +44,6 @@ The following solar inverters have support. Remember to double check that the vo
 | KACO | Blueplanet hybrid 6.0- 10.0 TL3 | ⚠️ | Untested, works with HVS / HVM
 | GE GEH5.0/8.6/10-1U-10 | | ⚠️ | Untested, works with HVS / HVM
 | Canadian Solar | CSI-TE & CSI-HE & CSI-BHE Series | ⚠️ | Untested, works with HVS / HVM
-| [Afore](https://github.com/dalathegreat/Battery-Emulator/wiki/Afore-inverters)  | Afore AF17K-THA 230V | ⚠️ | Testing ongoing :zap: , good option for Norway | 150–800V
 | [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) | SUN2000 | ❌ Requires DC/DC converter, NOT supported
 
 ## Supported batteries list
@@ -63,12 +63,12 @@ The following solar inverters have support. Remember to double check that the vo
 | BYD | [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/BYD-Atto-3-battery) | All | ✅ | 380-440V
 | Mitsubishi | [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/i%E2%80%90Miev-CZero-Ion-battery) | ? | ✅ | 310-370V
 | Renault | [Renault Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen1) | 22/41 | ✅
+| Renault | [Renault Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen2) | 50 | ✅ | 
 | Renault | [Twizy](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Twizy) | 6.1 | ⚠️ Testing ongoing | 48V
 | Jaguar | [Jaguar I-PACE](https://github.com/dalathegreat/Battery-Emulator/wiki/Jaguar-I%E2%80%90PACE-battery) | 90 | ⚠️ Testing ongoing | 
 | Kia | [Niro Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro-Hybrid-battery) | 2/9 | ⚠️ Testing ongoing | 
 | Hyundai | [Kona Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro-Hybrid-battery) | 2 | ⚠️ Testing ongoing | 
 | Renault | [Kangoo](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Kangoo-battery) | 22 | ⚠️ Testing ongoing | 
-| Renault | [Renault Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen2) | 50 | ⚠️ Testing ongoing | 
 | Nissan |  [Ariya](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-Ariya-battery) | 87/63 | ⚠️ (CAN logs wanted!) | 
 | Hyundai |  [E‐GMP platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) |58.2 / 77.4| ⚠️ (Integration ongoing!) | 
 | BMW |  [iX & i4-7 Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-iX,-i4%E2%80%90i7-Platform) |68 / 80.7| ⚠️ (Testing ongoing!) | 270-464V
