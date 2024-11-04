@@ -25,7 +25,7 @@ The Gen5 BMW battery architecture uses CAN-FD, so if you plan on integrating thi
 
 # Pin Assignments at Plug Connector A332*1B
 
-A332*1B is the external low voltage connection. Connector is a Hirschmann 805-587-545 16way 1.2 SealStar FA Connector
+A332*1B is the external low voltage connection. Connector is a Hirschmann 805-587-545 16way 1.2 SealStar FA Connector. Some packs have the LV connection at the front of the pack and appear to use a back to back connector instead.
 
 | Pin | Type | Description / Signal Type               | Connection / Measuring Information               |
 |-----|------|----------------------------------------|-------------------------------------------------|
