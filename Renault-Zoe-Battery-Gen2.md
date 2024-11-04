@@ -2,7 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## FAQ: Renault Zoe Battery Gen2
-Renault Zoe Gen2 support is still under development!
+The Renault Zoe Gen2 support was added on Nov/2024. Please update this Wiki with more info on how to use the 50kWh battery!
 
 ## Variants of the Zoe
 There are 3x batteries available for the Zoe, This page focuses on the Gen2 52kWh battery
