@@ -47,9 +47,7 @@ A332*1B is the external low voltage connection. Connector is a Hirschmann 805-58
 | 16  | M    | Ground                                 | Coolant shutoff valve 2                          |
 
 
-# Pin Assignments on BMS Internal Connector
 
-![image](https://github.com/user-attachments/assets/c0a52557-87e9-4dda-a5e3-21fc9e01ca04)
 
 # HV Connectors
 
@@ -58,3 +56,12 @@ A332*1B is the external low voltage connection. Connector is a Hirschmann 805-58
 |1 |DC charge connector |Protective Cap Hv Battery 889520 - BMW (12-90-9-796-829)
 |1 or 2 |main connectors | Protective Cap for HV Battery 889520 - BMW (12-90-9-796-829)
 |1 |CCU/AC Connector (100A fused)| Suitable cable is 5A2DB59-03
+
+# Pin Assignments on BMS Internal Connector
+
+![image](https://github.com/user-attachments/assets/c0a52557-87e9-4dda-a5e3-21fc9e01ca04)
+
+# Pin Assignments on contactor connector (Inside BMS)
+
+![image](https://github.com/user-attachments/assets/c0a52557-87e9-4dda-a5e3-21fc9e01ca04)
+![image](https://github.com/user-attachments/assets/a9047820-c7e2-487d-9763-e4a08321e26f)
