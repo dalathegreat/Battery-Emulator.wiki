@@ -127,5 +127,10 @@ The 2013+ batteries have an external high voltage heater port. The port can be p
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a5390194-4a78-43bf-b764-cb2c6341721a)
 
 
-## Error codes in the USB output
-The LEAF battery has some additional safety checks, that can cause the software to go into warning/error states. See the event view in the webserver to learn more about these!
+## Examples of wiring installs
+Here are some examples on how to wire up the high voltage output from the battery, into a fusebox or DC junction box.
+
+![image](https://github.com/user-attachments/assets/451a9c00-62e8-45ad-b5bc-7c5281ada27c)
+
+![image](https://github.com/user-attachments/assets/f03a88c6-2a57-446f-9f32-492c84ebf088)
+
