@@ -40,7 +40,13 @@ Maximum current per GPIO must not exceed 20mA<br/>
 
 ### Flashing settings
 
+Set the following options in the top of the Arduino IDE, Tools section
+
 ![image](https://github.com/user-attachments/assets/84606550-c159-4a21-a868-35f11da77049)
+
+Make sure that `HW_STARK` is set in the USER_SETTINGS.h file
+
+![image](https://github.com/user-attachments/assets/2137eab6-118f-4948-ae34-5f5a67d99b44)
 
 ### Where can I get one?
 Additional information on the Stark CMR and upcoming related products is available at [redispose.se](https://redispose.se) where you also have the option to buy the unit when available.<br/>
