@@ -38,10 +38,8 @@ After setting this up, flash the board(s)
 > [!IMPORTANT]  
 > If you see a **BattVoltFault** fault code on the inverter, you might need to edit the CAN data content. This can happen if you use a 60S battery instead of 96S battery. Follow the steps below
 
-Start with checking that your battery contactors are closing, and that high voltage is present on the inverter input pins. 
-
-If the inverter has voltage, but is still throwing the BattVoltFault error, begin with modifying the **SOLAX-CAN.cpp** file with a text editor, located in the 
-`Battery-Emulator/Software/src/inverter/SOLAX-CAN.cpp` folder.
+1. Start with checking that your battery contactors are closing, and that high voltage is present on the inverter input pins. 
+2. If the inverter has voltage, but is still throwing the BattVoltFault error, begin with modifying the **SOLAX-CAN.cpp** file with a text editor, located in the `Battery-Emulator/Software/src/inverter/SOLAX-CAN.cpp` folder.
 
 Change the #define rows at the top of the document to suit your setup
 
