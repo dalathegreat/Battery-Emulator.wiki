@@ -42,6 +42,15 @@ NB: Only one GND connector is technically required if the same ground is being u
 ### Software setup
 Start by enabling the `CAN_FD` flag in the `USER_SETTINGS.h` file. Then configure the battery to use this CAN interface in the `USER_SETTINGS.cpp` file. Select `CAN_ADDON_FD_MCP2518` on the component that you intend to connect to the chip.
 
+
+> [!NOTE]
+> Remember to configure crystal according to your PCB!
+
 Depending on your add-on board, there may be different oscillator crystals. On the "MCP2518FD Pro" board, it is 40MHz, while on some others, it is 20MHz. If you don’t have a 40MHz oscillator, you need to update `CAN_FD_CRYSTAL_FREQUENCY_MHZ` from `OSC_40MHz` to `OSC_20MHz` in the `USER_SETTINGS.h` file.
+
+Example picture, board with 40.0Mhz crystal:
+
+![image](https://github.com/user-attachments/assets/2eb7e828-4838-4b95-b8d4-83862c618f44)
+
 
 The default settings are 500kbit/s arbitration bit rate, and 2 Mbit/s data bit rate. Incase you have a battery that needs some other bit rate settings, this can be changed in the Software.ino file.
