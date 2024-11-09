@@ -12,9 +12,9 @@ Here are some frequently asked questions and good info on the LEAF batteries
 
 ## Physical size
 The Leaf battery packs (24/30/40kWh) are all the same physical size. The 62kWh battery however is 40mm taller.
-- 24kWh = 277kg (601pounds) 1547.0 (L) × 1188.0 (W) × 264.0 (H)
-- 30kWh = 294kg (648pounds) 1547.0 (L) × 1188.0 (W) × 264.0 (H)
-- 40kWh = 303kg (668pounds) 1547.0 (L) × 1188.0 (W) × 264.0 (H)
+- 24kWh = 277kg (601pounds) 1547.0 (L) × 1188.0 (W) × 264.0 (H) mm
+- 30kWh = 294kg (648pounds) 1547.0 (L) × 1188.0 (W) × 264.0 (H) mm
+- 40kWh = 303kg (668pounds) 1547.0 (L) × 1188.0 (W) × 264.0 (H) mm
 - 62kWh = 410kg (903pounds) 1547.0 (L) × 1188.0 (W) × 304.0 (H)
 
 ![Leaf 24/30/40kWh pack](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/4af680d7-5736-4249-9fd1-ff47b38b3532)
