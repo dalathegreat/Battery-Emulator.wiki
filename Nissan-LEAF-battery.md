@@ -21,6 +21,7 @@ The Leaf battery packs (24/30/40kWh) are all the same physical size. The 62kWh b
 
 The e-NV200 battery pack is 1578 (L) x 1102 (W) x 266 (H) mm and is packaged differently from the Leaf packs (active cooling and service disconnect at front instead of middle).
 
+![e-NV200 24/40kWh pack] (https://www-asia.nissan-cdn.net/content/dam/Nissan/hong-kong/vehicles/e-nv200/product_code/product_version/performance/nv200-performance-battery.jpg.ximg.l_12_m.smart.jpg)
 
 ## Wiring diagram
 The following pictures show an example of hooking up a LEAF battery to a Fronius Gen24 inverter.
