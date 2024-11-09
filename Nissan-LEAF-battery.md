@@ -17,9 +17,9 @@ The Leaf battery packs (24/30/40kWh) are all the same physical size. The 62kWh b
 - 40kWh = 303kg (668pounds) 1547.0 (L) × 1188.0 (W) × 264.0 (H)
 - 62kWh = 410kg (903pounds) 1547.0 (L) × 1188.0 (W) × 304.0 (H)
 
-The e-NV200 battery pack is 1578 (L) x 1102 (W) x 266 (H) mm and is packaged differently from the Leaf packs (active cooling and service disconnect at front instead of middle).
+![Leaf 24/30/40kWh pack](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/4af680d7-5736-4249-9fd1-ff47b38b3532)
 
-![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/4af680d7-5736-4249-9fd1-ff47b38b3532)
+The e-NV200 battery pack is 1578 (L) x 1102 (W) x 266 (H) mm and is packaged differently from the Leaf packs (active cooling and service disconnect at front instead of middle).
 
 
 ## Wiring diagram
