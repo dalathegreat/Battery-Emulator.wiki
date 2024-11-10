@@ -29,7 +29,6 @@ Note the battery fuse. Do not confuse it with the version from the 52kWh battery
 | Safety switch/fuse OEM Part no. 993B1 5333R |    |
 
 ## Wiring diagrams
-Feel free to attach wiring diagrams of a completed build!
+Example of contactor control via SSR relays:
 
-### Automatic contactor control wiring
-
+![image](https://github.com/user-attachments/assets/f664841e-c1fa-44af-af8a-f65001a8f356)
