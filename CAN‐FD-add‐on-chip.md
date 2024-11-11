@@ -54,3 +54,6 @@ Example picture, board with 40.0Mhz crystal:
 
 
 The default settings are 500kbit/s arbitration bit rate, and 2 Mbit/s data bit rate. Incase you have a battery that needs some other bit rate settings, this can be changed in the Software.ino file.
+
+## Logging CAN-FD messages
+It is possible to log CAN messages via USB serial, by enabling the `DEBUG_CANFD_DATA` option in USER_SETTINGS.h
