@@ -52,7 +52,7 @@ Step 1: Confirm Serial Connection
     `load:0x40080404,len:3504`
     `entry 0x400805cc`
 
-* Using Arduino IDE:
+* To perform this test; Using Arduino IDE:
    1. Open the Serial Monitor in Arduino IDE.
    2. Set the baud rate to 115200 (the default baud rate for ESP32).
    3. Press the reset button on the ESP32. If connected correctly, this should trigger output every time the reset button is pressed.
