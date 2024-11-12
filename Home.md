@@ -48,8 +48,8 @@ The following solar inverters have support. Remember to double check that the vo
 
 ## Supported batteries list
 
-|  (Car) Manufacturer |  Product Name | # kWh | Supported | Voltage range |
-| :--------: | :---------: | :---------: | :---------: |:---------: |
+|  (Car) Manufacturer |  Product Name | # kWh | Supported | Voltage range | Notes |
+| :--------: | :---------: | :---------: | :---------: |:---------: | :---------: |
 | Nissan | [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) | 24/30/40/62 | ✅ | 300-400V
 | Nissan | [Nissan e-NV200](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) | 24/40 |✅ | 300-400V
 | Tesla | [Tesla Model 3 & Y (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery) | All | ✅ | 280-400V
