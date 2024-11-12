@@ -4,17 +4,12 @@
 Following is a list of PHEV Land rover models that have lithium batteries that can (soon) be used by the Battery-Emulator
 
 ### Range Rover (L405) [2012–2021]
-13.1 kWh Lithium ion (PHEV)
-
 ### Range Rover Sport (L494) [2013–2022]
-13.1 kWh Lithium ion (PHEV)
+* 13.1 kWh Lithium ion (PHEV)
+* Software: RANGE_ROVER
 
 ### Discovery Sport 1/2 (L550)
-???
-
 ### Range Rover Evoque 2 (L551) [2019 – present]
-15 kWh Lithium ion (PHEV)
-
 ### E-Pace (X540) [2017–present]
 15 kWh Lithium ion (PHEV)
 
