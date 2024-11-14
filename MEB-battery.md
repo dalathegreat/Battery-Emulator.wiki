@@ -60,6 +60,11 @@ The pins can also be requested directly from TE.com as (free) sample.
 
 Cable partnr for the inverter connector (maybe also for dc charger): 1EA971015T or or 1EA971015AA or 1EA973732X
 
+If reusing cables from a donor car:
+- Cable to the DC charge port: 70 or 95mm<sup>2</sup>
+- Cable to motor invertor: 35 or 50mm<sup>2</sup>
+- Cable to onboard charger/airco/ptc etc.: 6mm<sup>2</sup>
+
 ## Wiring details
 
 ![Slot_C_pin_description](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/34cc1149-653c-40c2-bc1e-9aa2f9cfefd2)
