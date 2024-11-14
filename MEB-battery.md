@@ -63,7 +63,7 @@ Cable partnr for the inverter connector (maybe also for dc charger): 1EA971015T 
 If reusing cables from a donor car:
 - Cable to the DC charge port: 70 or 95mm<sup>2</sup>
 - Cable to motor invertor: 35 or 50mm<sup>2</sup>
-- Cable to onboard charger/airco/ptc etc.: 6mm<sup>2</sup>
+- Cable to onboard AC charger/airco/ptc etc.: 6mm<sup>2</sup>
 
 ## Wiring details
 
