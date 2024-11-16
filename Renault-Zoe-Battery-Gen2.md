@@ -15,5 +15,7 @@ There are 3x batteries available for the Zoe, This page focuses on the Gen2 52kW
 ## Zoe 50kWh pictures and pinout
 Credit goes to ljames28 for the excellent repo: https://github.com/ljames28/Renault-Zoe-PH2-ZE50-Canbus-LBC-Information
 ![image](https://github.com/user-attachments/assets/4465c968-0313-43d3-891f-a9bffd249863)
+![connections](https://github.com/user-attachments/assets/1d5aa171-3da0-4ca1-b13e-3038e2d1f7e9)
 ![image](https://github.com/user-attachments/assets/ad6e4e05-2c7d-46c1-ace9-fc0b728329da)
+
 
