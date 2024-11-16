@@ -22,6 +22,11 @@ The hardware used is an inexpensive chip, "MCP2518FD Pro", which can be purchase
     GND (next to 5V) -> Any GND pin on LilyGo (+ to GND on external 5V source)
     5V   -> 5V source, can be same as feeds LilyGo via the input pins
 
+#### Alternative 5V source
+The Lilygo also has a 3V3 to 5V boost switch-mode power supply (it is used for the RS485 chip on the Lilygo). It does not have an overly convenient location for connecting, but it can be connected to one side of C62 (closest to C64). The Lilygo can then be powered with 12V, which can be more convenient than powering the Lilygo with 5V. See the red wire in the image below. Of course the 5V supply on the Lilygo must be enabled for this to work.
+![image](https://github.com/user-attachments/assets/e06fe2c0-33be-4e59-8320-165280c24f28)
+
+
 #### Alternative hardware
 [Another board](https://www.aliexpress.com/item/1005007349452566.html) built around the same "MCP2518FD Pro" chip has been shown to work once the oscillator is configured to `OSC_20MHz` - see details below
 
