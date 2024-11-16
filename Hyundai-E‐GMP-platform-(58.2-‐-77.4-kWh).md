@@ -39,7 +39,7 @@ Shared between the following models -
 * nominal voltage 192*3.66=703 V
 * nominal capacity = 111.11 Ah
 * max voltage 192*4.2=806 V
-* min voltage 192*3=676 V
+* min voltage 192*3=576 V
 * energy density 162 Wh/kg
 * power
   * peak 239 kW (10 sec)
