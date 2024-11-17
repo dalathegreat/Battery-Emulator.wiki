@@ -86,6 +86,6 @@ Another requirement from the BMS, it evaluates the presence of voltage on the ex
 - Enable #define MEB_BATTERY in USER_SETTINGS.h
 - Enable #define CAN_FD in USER_SETTINGS.h
 - Set .battery = CAN_ADDON_FD_MCP2518 in USER_SETTINGS.cpp
-- It takes some time (a minute or so) for the battery to get ready. Be patient.
+- It takes some time (~20 seconds) for the battery to get ready. Be patient.
 
 
