@@ -5,13 +5,15 @@
 
 ## Battery specifications / Serial numbers
 The following batteries are available for the EX30
-* 69kWh NCM
-   * Part No: NBE661, 66KWH net, 107S , 169AH
-   * Max voltage 465V
-   * 390kg , Xcm * Ycm * Zcm
 * 55kWh LFP
-   * 51kWh net,
-   * Max voltage 438V
+   * 51kWh net, 120S
+   * Nominal voltage 392V, Max voltage 438V
+   * 409,5kg, 1569(L) x 1450(W) x 150(H)
+* 69kWh NCM Part No: NBE661
+   * 66kWh net, 107S , 169AH
+   * Nominal voltage 380V, Max voltage 465V
+   * 390kg , 1837.6(L) × 1450(W) × 150(H)
+
 
 ## Pictures
 
