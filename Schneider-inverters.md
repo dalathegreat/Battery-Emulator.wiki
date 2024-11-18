@@ -2,7 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Compatible Schneider inverters
-* Schneider XW Pro Hybrid Inverter :warning: Testing ongoing
+* Schneider XW Pro Hybrid Inverter :warning: Testing ongoing SCHNEIDER_CAN
 
 ## Communication wiring
 The Schneider inverter works via CAN. The CAN connection is done at the Gateway
