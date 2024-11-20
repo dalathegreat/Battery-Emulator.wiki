@@ -28,7 +28,7 @@ Here is a list of Kia / Hyundai stickers. The Number K is used for Kona, and Num
 - 37501 K4003 is Hyundai Kona 64kWh 
 - 37501 K4054 is Hyundai Kona 64kWh ✅ 
 - 37501 K4454 is Hyundai Kona 40kWh ✅ 
-- 37501 AO050 is Hyundai Kona / Kia e-niro 64kWh
+- 37501 AO050 is Hyundai Kona / Kia e-niro 64kWh ❌ This battery uses CAN-FD, not compatible
 - 37501 G7650 is Hyundai Ioniq 40kWh
 - 37501 G7200 is Hyundai Ioniq 28kWh
 - 37501 G7250 is Hyundai Ioniq 28kWh
