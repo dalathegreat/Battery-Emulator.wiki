@@ -1,3 +1,1 @@
-With the lilygo connected to the appropriate pins, will this output 400V from a LEAF Chademo or is further communication with the inverter needed for it to close the contactors?
-Is the chademo activation sequence something done by the lilygo? If it is done manually, is it the sequence shown in the video (precharge, negative, positive, bms)?
-Im sorry if these are improper questions, Im good with electricity but not with programming.
+rogramming.
