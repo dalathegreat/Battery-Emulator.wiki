@@ -19,6 +19,7 @@ So can it be that the battery donor car is from 2020 or 2021 but has received th
 
 ## Specifications
 * 64kWh, 98s, 352v nominal, 180Ah (Approx size 147cm w x 197cm l x 33cm) ~450kg
+   * Note: 64kWh, 96S 358V, 68kWh net ( **37501-AO050** ) 2022+ is not supported. See part numbers for more info
 * 39kWh, 90s, 324v nominal, 120Ah (Approx size 147cm w x 197cm l x 33cm) ~350kg
 
 ## Part numbers for batteries
@@ -121,6 +122,14 @@ If the service disconnect switch is missing, these two small pins must be shorte
 ![image](https://github.com/user-attachments/assets/4fe24689-10fc-4920-9b28-b304b5a6ac28)
 
 Plus, the HV side must be connected together (diagram missing for running without service disconnect plug). Due to this, it is recommended to get the OEM service disconnect plug before continuing.
+
+## Special notes on 37501-AO050 battery
+There is a 2022-2023 Hyundai Kona or Kia e-niro battery that is currently NOT SUPPORTED by the emulator. It is CATL made, it consist in 24 modules(2.835 kwh) x 4 cells(3.7v), configured 96s1p(358v in total) 64.8kwh(68.4 in total)
+
+This battery has the part number 37501-AO050 , and this battery talks CAN-FD. This battery is not yet supported by the Battery-Emulator. Log files needed from a functional vehicle that uses this battery!
+
+![image](https://github.com/user-attachments/assets/5e20fa9b-7586-4032-9b2d-74c1ffafcb0a)
+
 
 ## Credits
 Here are the sources used
