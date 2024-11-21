@@ -25,6 +25,14 @@ Generally: CHAdeMO vehicles v1.0 and forward are OK for V2X.
 | Nissan LEAF 2013-2019 | Yes | Testing | These implement CHAdeMO v1.0-1.1 V2X, albeit with some unique idiosyncrasies |
 | Mitsubishi i-MiEV | Maybe | No | |
 
+## Required major components
+ - CHAdeMO plug,
+ - Isabellenhütte IVT shunt (IVT-Modular or IVT-S),
+ - 3 x DC contactors (Precharge, Positive, Negative),
+ - Precharge resistor,
+ - 2 x DC fuses,
+ - GPIO connections, logic level converter...
+
 ## Connection diagram
 > [!CAUTION]  
 > Use only OEM CHAdeMO cables. Do not compromise your safety by using a 3d-printed connector. Your life depends on it.
@@ -33,5 +41,7 @@ Generally: CHAdeMO vehicles v1.0 and forward are OK for V2X.
 * Connect pin 9 (CAN-L) to LilyGo CAN_L
 * Connect pin 5 (HV-) to inverter -
 * Connect pin 6 (HV+) to inverter +
-* Connect pin 1 to Ground (for 12V supply)
-* Pin 2/10/7/4 should follow activation sequence for CHAdeMO (TODO add this info here)
+* Connect pin 1 (Protective conductor) to Protection Ground and Ground (for 12V supply)
+* Connect pin 7 (Connector proximity detection) to Ground (for 12V supply)
+* Connect Start/Stop switch to LilyGo GPIO - CHADEMO_PIN_7 (not connect to CHAdeMO connector)
+* Pin 2/10/4 should follow activation sequence for CHAdeMO (TODO add this info here)
