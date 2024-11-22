@@ -37,6 +37,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Sofar-inverters) | 5K...20KTL-3PH | ✅
 | [SMA Sunny Boy Storage](https://github.com/dalathegreat/Battery-Emulator/wiki/SMA-Sunny-Boy-Storage-inverters) | 2.5 / 3.7 / 5.0 / 6.0 | ✅
 | [Afore](https://github.com/dalathegreat/Battery-Emulator/wiki/Afore-inverters)  | Afore AF17K-THA 230V | ✅ | Testing ongoing :zap: , good option for Norway | 150–800V
+| [SMA Sunny Island](https://github.com/dalathegreat/Battery-Emulator/wiki/SMA-Sunny-Island-inverters) | 4.4M / 6.0H / 8.0H | ⚠️ :zap: | Testing ongoing! | 48V
 | [Schneider](https://github.com/dalathegreat/Battery-Emulator/wiki/Schneider-inverters) | XW PRO | ⚠️ :zap: | Testing ongoing! | 48V
 | [Growatt](https://github.com/dalathegreat/Battery-Emulator/wiki/Growatt-inverters) | N/A | ⚠️ :zap: | Testing ongoing!
 | [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Kostal-inverters) | N/A | :zap: | Testing ongoing!| 120-650V
