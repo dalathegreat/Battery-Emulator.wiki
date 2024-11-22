@@ -6,6 +6,9 @@
 * Sunny Island 6.0H (Testers wanted!)
 * Sunny Island 8.0H (Testers wanted!)
 
+> [!IMPORTANT]
+> The Sunny Island inverters are rated for 48V. Make sure the battery you intend to use matches the voltage requirement!
+
 ## Compiling the software for SMA Sunny Island inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
