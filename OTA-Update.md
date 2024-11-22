@@ -14,7 +14,7 @@ Before being able to use OTA, ensure you have the following prerequisites:
 ### Generating the .bin File via Arduino IDE
 To use the OTA feature, you need to generate a firmware binary (.bin) file from your Arduino IDE project. Follow these steps:
 * Open your Arduino IDE and load the new Battery-Emulator release you want to update to the board.
-* Configure your project settings, ensuring the correct battery/inverter settings is selected in the `USER_SETTINGS.h` file
+* Configure your project settings, **ensuring the correct battery/inverter settings** is selected in the `USER_SETTINGS.h` file
 * Also ensure that your CAN mappings are correct in the `USER_SETTINGS.cpp` file
 * Verify and compile your sketch.
 * Inform the IDE that you want to generate a file, via "Sketch", "Export Compiled Binary"
