@@ -62,7 +62,7 @@ There is a separate CAN bus (CP-CAN) between the Charge Port and the X098 connec
 
 # TODO: get it working
 
-I don't know what impact charging the battery will have to the solar inverter battery connection, ie: does one shut down while the other is in use, or can both work at the same time?  Note that normally charging will prevent the motor from spinning, but this might be via CAN bus messages, rather than HV connection shutdown.
+Charging the battery with a solar inverter battery connection and / or using the charge port is possible and does work. You can use solar inverter battery connection and charge port at the same time. Note that normally charging will prevent the motor from spinning, but this might be via CAN bus messages, rather than HV connection shutdown.
 
 How do I open the charge port flap ?
 
