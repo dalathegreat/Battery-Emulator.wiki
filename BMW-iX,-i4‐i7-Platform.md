@@ -57,6 +57,10 @@ A332*1B is the external low voltage connection. Connector is a Hirschmann 805-58
 |1 or 2 |main connectors | Protective Cap for HV Battery 889520 - BMW (12-90-9-796-829)
 |1 |CCU/AC Connector (100A fused)| Suitable cable is 5A2DB59-03
 
+# HV Connector Blank - 3D Printed
+
+https://grabcad.com/library/hv-cover-for-bmw-gen-5-ix-1
+
 # Pin Assignments on BMS Internal Connector
 
 ![image](https://github.com/user-attachments/assets/c0a52557-87e9-4dda-a5e3-21fc9e01ca04)
@@ -64,4 +68,5 @@ A332*1B is the external low voltage connection. Connector is a Hirschmann 805-58
 # Pin Assignments on contactor connector (Inside BMS)
 
 ![image](https://github.com/user-attachments/assets/766296e9-1509-488d-abde-d4a849110c91)
+
 
