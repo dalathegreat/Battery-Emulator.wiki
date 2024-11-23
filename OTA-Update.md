@@ -18,8 +18,7 @@ To use the OTA feature, you need to generate a firmware binary (.bin) file from 
    * Correct battery & inverter choice (`USER_SETTINGS.h`)
    * Which hardware you use (`USER_SETTINGS.h`)
    * CAN configuration (`USER_SETTINGS.cpp`)
-* Verify and compile your sketch.
-* Inform the IDE that you want to generate a file, via "Sketch", "Export Compiled Binary"
+* Generate the .bin file, via "Sketch", "Export Compiled Binary"
 
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c5083ec7-e10f-422d-9f3c-386da669775c)
 * This will create a folder called Build where you opened the Software.ino file
@@ -31,14 +30,16 @@ To use the OTA feature, you need to generate a firmware binary (.bin) file from 
 * Start by navigating to the web address (Note that IP will be different compared to direct / router connection)
 * At the bottom of the page, click the "Perform OTA update"
 
-![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/ea45ba9e-3607-4f40-a9da-dd1a2b759088)
+![image](https://github.com/user-attachments/assets/d14e3026-79b0-493f-baa8-a7765f2cca95)
+
 * On the ElegantOTA page, select the "Select file" option
 
-![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/6307eda9-b558-4b87-8ba2-f4f65b6b6165)
+![image](https://github.com/user-attachments/assets/cb8a72f1-48f5-46a6-b3b7-58abacc8ba14)
 
 * Select the `Software.ino.bin` file found in the '...\Battery-Emulator\Software\build\esp32.esp32.esp32\' folder, that you generated previously
 
 * Flashing will commence, once completed you will see this message:
+
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/15be4272-7666-45dc-88a2-1881f17436f1)
 
 * Congratulations, you have now updated the firmware remotely over the air! 🥳 
