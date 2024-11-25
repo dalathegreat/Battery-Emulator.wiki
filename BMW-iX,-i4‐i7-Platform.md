@@ -60,7 +60,7 @@ A332*1B is the external low voltage connection. Connector is a Hirschmann 805-58
 # HV Connector Blank - 3D Printed
 
 Here are some 3d printable covers for the large rear connector, smaller front connector and internal blanking covers for BMU (If you disconnect the additional HV outputs internally)
-https://grabcad.com/library/hv-cover-for-bmw-gen-5-ix-1
+https://www.thingiverse.com/thing:6845382/files
 
 # Pin Assignments on BMS Internal Connector
 
