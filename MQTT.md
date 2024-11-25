@@ -135,7 +135,7 @@ homeassistant/sensor/BE/SOC/config example payload:
 ⚠️ NOTE: Entity availability (or rather unavailability) with discovery has not been tested
 
 ## MQTT Sensor
-All data plublished has a discovery topic so you dont have to configure anything on Home assistant.
+All data plublished has a discovery topic so you dont have to configure anything on Home assistant. It's recommended your MQTT broker has persistence enabled to ensure the availability is retained when restarting HA.
 
 You can use this for inspiration on how to implement your own MQTT data publishing and integrate it into Home Assistant without using discovery. Also, see the [References](#references) section.
 
