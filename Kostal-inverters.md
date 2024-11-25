@@ -5,7 +5,9 @@
 Kostal uses a proprietary RS485 protocol. The protocol uses the RS485 pins on the Battery-Emulator hardware, which can be started by enabling the `BYD_KOSTAL_RS485` option in `USER_SETTINGS.h`
 
 ## Compatible Kostal inverters 
-* PLENTICORE plus 3.0 / 4.2 / 5.5 / 7.0 / 8.5 / 10
+A checkmark (✅) indicates that an user has reported back successfully using the Battery-Emulator.
+
+* PLENTICORE plus 3.0 / 4.2 / 5.5 / 7.0 / 8.5 / 10 ✅
 * PLENTICORE plus G2 4.2 / 5.5 / 7.0 / 8.5 / 10
 * Plenticore BI 5.5-13/ 5.5-26
 * Plenticore BI 10.0-26
