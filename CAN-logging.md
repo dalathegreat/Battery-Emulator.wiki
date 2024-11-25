@@ -1,5 +1,17 @@
-The board can operate as a CAN logger, skipping the need for purchasing an expensive tool.
+## CAN logging basics
+The board can operate as a CAN logger, skipping the need for purchasing an expensive tool. There are two ways to log CAN messages, via USB (more reliable), and via Webserver (easier).
 
+## CAN logging via Webserver
+On the main page of the Webserver interface, there is a button named "CAN logger" .When opened, the system starts logging CAN messages. This is disabled by default to not disturb the system.
+
+![image](https://github.com/user-attachments/assets/20494efb-cba7-4253-acde-0dd5960c6979)
+
+Refresh the page to get an updated list of incoming (RX) and sent (TX) CAN messages.
+
+![image](https://github.com/user-attachments/assets/16c702ea-9090-4aef-93a2-d45713932687)
+
+
+## USB CAN logging
 To access the CAN-logging, enable the `DEBUG_CAN_DATA` feature. When this is enabled, all the incoming/outgoing CAN&CAN-FD messages will get timestamp, direction, ID, DLC, and data fields printed out via the Arduino IDE serial monitor. This can then be exported to a .txt file for later analysis. 
 
 Example format, CAN log:
