@@ -56,6 +56,8 @@ Also make sure the option #define DUAL_CAN is enabled in the USER_SETTINGS.h
 ## Troubleshooting steps
 If you are having problems with the MCP2515 add-on chip not detecting/sending any CAN messages, check the following:
 
+- Check that you have the correct crystal setting!
+- Check that board is fed with 5V
 - CAN termination OK? 
    - With everything off, do you have 60 Ohm between CAN-H and CAN-L? If not, add 120 Ohm termination resistors to the ends of the CAN network
    - The MCP2515 board has a jumper (J1) which you can enable to get a 120Ohm termination resistor
