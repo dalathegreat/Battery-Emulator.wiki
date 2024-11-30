@@ -56,6 +56,7 @@ Also make sure the option #define DUAL_CAN is enabled in the USER_SETTINGS.h
 ## Troubleshooting steps
 If you are having problems with the MCP2515 add-on chip not detecting/sending any CAN messages, check the following:
 
+- Check that you have #define DUAL_CAN enabled, and the interface configured
 - Check that you have the correct crystal setting!
 - Check that board is fed with 5V
 - CAN termination OK? 
