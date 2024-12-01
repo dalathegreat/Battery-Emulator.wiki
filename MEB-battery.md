@@ -4,7 +4,7 @@
 ### Volkswagen MEB battery platform
 
 > [!IMPORTANT]  
-> The MEB batteries do not have any precharge resistors built in. They need to see ~350V on the high voltage terminals before the battery can turn on contactors. Due to this requirement the MEB batteries are harder to re-use compared to most EV batterypacks. To achieve this, a standalone lab PSU can be used to generate the high voltage needed to start the battery.
+> The MEB batteries do not have any precharge resistors built in. They need to see actual battery voltage on the high voltage terminals before the battery can turn on contactors. Due to this requirement the MEB batteries are harder to re-use compared to most EV batterypacks. To achieve this, a standalone lab PSU can be used to generate the high voltage needed to start the battery.
 
 ***
 This platform is used across the brands of the Volkswagen Group (VW/ŠKODA/CUPRA/AUDI).
