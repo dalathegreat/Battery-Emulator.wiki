@@ -6,6 +6,13 @@
 * Deye SUN 29.9-50K SG01HP3-EU-BM3 ✅
 * Deye SUN 8/10/12/15K-SG01HP2-US-AM2 ✅️ 
 
+> [!WARNING]
+> Sol-Ark manufacturer has turned on location validation in recent firmwares. This in turn disabled the inverters if they are used in the UK, US, Canada and Pakistan. Be careful with connecting your Deye inverter to the internet!
+
+Picture of remotely disabled unit in the US:
+
+![image](https://github.com/user-attachments/assets/8f350790-5f0e-4a90-bc0f-7f1fc40a01b8)
+
 ## Communication wiring
 The Deye inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time that have termination resistors in all ends, the terminating resistor needs to be removed from the board. Please measure CAN termination if you have issues. This is explained in [CAN-troubleshooting](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting)
 
