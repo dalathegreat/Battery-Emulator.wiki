@@ -129,4 +129,11 @@ You can check if your battery fulfils the required preconditions, by opening the
 - Set .battery = CAN_ADDON_FD_MCP2518 in USER_SETTINGS.cpp
 - It takes some time (~20 seconds) for the battery to get ready. Be patient.
 
+### Strange behaviors
+#### Pilotline does not function as expected:
+Disconnecting the pilot line before turning the battery on results in contactors not closing
+Disconnecting the pilot line when contactors are closed, only results in 'HVIL status: Open!' but contactors stay closed  (pilotline alone is therefore not suitable for emergency shutdown)
+In all cases the pilotline bit in 0x5A2 does not change.
+
+Alternative option may be to remove 12V from T30C (ignition), which directly results in contactors opening.
 
