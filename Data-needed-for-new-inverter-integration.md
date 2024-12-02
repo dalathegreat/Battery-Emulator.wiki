@@ -8,7 +8,7 @@ The communication between the brand inverter and brand battery can be either CAN
 
 ### CAN based system
 If the system is CAN based, you will first have to get some hardware capable of reading the communication. Here are some examples, listed from least expensive to more expensive. Do note that more expensive tools will be easier to use, since the software provided with the tools are very user friendly. Also more expensive tools will have better timing and accuracy on timestamps.
-- LilyGo board (can log data in testing mode)💲
+- LilyGo board (using [CAN logging](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging))💲
 - Arduino with CAN shield 💲
 - Raspberry PI with CAN shield 💲💲
 - USB2CAN Korlan 💲💲 [Recommended, link:](https://www.8devices.com/products/usb2can_korlan)
