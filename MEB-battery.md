@@ -71,6 +71,9 @@ If reusing cables from a donor car:
 
 ![Slot_C_pin_description](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/34cc1149-653c-40c2-bc1e-9aa2f9cfefd2)
 ![Slot_C_details](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/36f68cae-005d-40f2-ab2d-bfe0b73af91b)
+![Wiring example](https://github.com/user-attachments/assets/576db0f5-2b4d-4e7a-aae9-9ae7264e27ab)
+
+An AWG24 ethernet cable seems to work well. One pair for CAN, one for Pilotline, two pairs for 12V, where I crimped two wires together on pin 1 for GND.
 
 For the 12V a 30W power supply has been found to work ok.
 
