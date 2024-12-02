@@ -86,6 +86,11 @@ This circuit can be used for safety functions. As soon as this circuit is interr
 
 Another requirement from the BMS, it evaluates the presence of voltage on the external terminals of the battery before closing the contactors. Under normal circumstances in the car, the main inverter starts generating the nominal voltage (approx. 350V) from the 12V battery. The battery controller detects this external voltage and, if everything else is OK, the battery is switched on. This is to prevent arcing of the contactors, an alternative to precharge resistor. The same approach is required when the battery is outside the car and you want to turn it on. You need an external voltage source that connects to the battery terminals (output to the motor inverter) and puts the same voltage of the battery on those terminals to within a few volts. Then it is only possible to switch on the battery by command via the CAN bus.
 
+### High voltage boost convertor
+The HIA4V1 has been used successfully to precharge the inverter. It can be found on aliexpress. For the moment it requires manually tuning the resistor to match the voltage. Given the thin traces on the board, it is probably a good idea to put a circuit breaker between the battery and this board.
+![image](https://github.com/user-attachments/assets/b6f05eae-92d4-44cd-a668-91911b32e44e)
+
+
 You can check if your battery fulfils the required preconditions, by opening the "More Battery Info" page. This is what a functional battery looks like, with the contactors ON
 
 ![image](https://github.com/user-attachments/assets/6f33fab1-0b2c-47cf-935d-17e0c3ef423b)
