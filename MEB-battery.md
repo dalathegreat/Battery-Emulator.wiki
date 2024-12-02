@@ -67,6 +67,21 @@ If reusing cables from a donor car:
 - Cable to motor invertor: 35 or 50mm<sup>2</sup>
 - Cable to onboard AC charger/airco/ptc etc.: 6mm<sup>2</sup>
 
+Pyrofuse: If more then 3 airbags are deployed, the Pyrofuse will be activated. The pyrofuse is located inside the battery:
+
+![Pyrofuse](https://github.com/user-attachments/assets/b5b18ffb-5c67-42a6-841a-34c4626a02bd)
+
+There are 2 different length of pyrofuses used 63mm and 70mm! (screw holes center to center)
+
+63mm center to center -> 9j1915463a
+70mm center to center -> 11k915463b
+
+Note: before installing also measure with multimeter SRS sensor to confirm it's around 2 ohm resistance 
+From VW you can't order only the pyrofuse only the complete module, above pyrofuse are available on the "aftermarket"
+
+Genuine Volkswagen Sealant part nr: D454300H2 (blue sealant between the top cover of the battery)
+Oval hexagon socket head bolt part nr: WHT009218 
+
 ## Wiring details
 
 ![Slot_C_pin_description](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/34cc1149-653c-40c2-bc1e-9aa2f9cfefd2)
