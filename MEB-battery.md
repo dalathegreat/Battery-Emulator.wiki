@@ -58,7 +58,9 @@ The pins can also be requested directly from TE.com as (free) sample.
 
 ![MEB_connector_description](https://github.com/user-attachments/assets/bea70acd-e8af-4952-a188-0b9aba549d59)
 
-Cable partnr for the inverter connector (maybe also for dc charger): 1EA971015T or or 1EA971015AA or 1EA973732X
+The connector marked 'AC Charger' is wired in parallel to the 'motor invertor' port. The DC-charging port has it's own contactors.
+
+Cable partnr for the inverter connector : 1EA971015T or or 1EA971015AA or 1EA973732X
 
 If reusing cables from a donor car:
 - Cable to the DC charge port: 70 or 95mm<sup>2</sup>
@@ -82,7 +84,7 @@ The service disconnect switch needs to be fitted to the battery for it to be abl
 Another condition for the battery to function is to have a closed Pilotline circuit. Without the connection of this circuit, the control unit will not allow the contactors to be closed. It is therefore necessary to connect pins **16** and **22**.
 This circuit can be used for safety functions. As soon as this circuit is interrupted, for example by a mushroom button, the battery will be disconnected. If this Pilotline circuit is broken, the Battery-Emulator raises an event.
 
-Another requirement from the BMS, it evaluates the presence of voltage on the external terminals of the battery before closing the contactors. Under normal circumstances in the car, the main inverter starts generating the nominal voltage (approx. 350V) from the 12V battery. The battery controller detects this external voltage and, if everything else is OK, the battery is switched on. This is to prevent arcing of the contactors, an alternative to precharge resistor. The same approach is required when the battery is outside the car and you want to turn it on. You need an external voltage source that connects to the battery terminals (output to the motor inverter). Then it is only possible to switch on the battery by command via the CAN bus.
+Another requirement from the BMS, it evaluates the presence of voltage on the external terminals of the battery before closing the contactors. Under normal circumstances in the car, the main inverter starts generating the nominal voltage (approx. 350V) from the 12V battery. The battery controller detects this external voltage and, if everything else is OK, the battery is switched on. This is to prevent arcing of the contactors, an alternative to precharge resistor. The same approach is required when the battery is outside the car and you want to turn it on. You need an external voltage source that connects to the battery terminals (output to the motor inverter) and puts the same voltage of the battery on those terminals to within a few volts. Then it is only possible to switch on the battery by command via the CAN bus.
 
 You can check if your battery fulfils the required preconditions, by opening the "More Battery Info" page. This is what a functional battery looks like, with the contactors ON
 
