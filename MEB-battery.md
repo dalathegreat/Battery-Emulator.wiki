@@ -96,7 +96,7 @@ The HIA4V1 has been used successfully to precharge the inverter. It can be found
 
 You can check if your battery fulfils the required preconditions, by opening the "More Battery Info" page. This is what a functional battery looks like, with the contactors ON
 
-![image](https://github.com/user-attachments/assets/6f33fab1-0b2c-47cf-935d-17e0c3ef423b)
+<img src="https://github.com/user-attachments/assets/6f33fab1-0b2c-47cf-935d-17e0c3ef423b" alt="Status" width="250"/>
 
 ### Hardware list
 - Lilygo TCAN / Stark CMS module, see main wiki page
