@@ -98,6 +98,15 @@ You can check if your battery fulfils the required preconditions, by opening the
 
 ![image](https://github.com/user-attachments/assets/6f33fab1-0b2c-47cf-935d-17e0c3ef423b)
 
+### Hardware list
+- Lilygo TCAN / Stark CMS module, see main wiki page
+- CANFD addon board, see: [CANFD addon wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-chip)
+- HIA4V1 high voltage boost convertor, see above
+- Low voltage connector + pins, see above
+- 12V power supply, eg. Meanwell HDR-30 12V
+- High voltage connector+cable, see above for options
+- High voltage DC circuit breakers + eg. din rail clamps to go from 50mm2 to smaller diameter wire (if using the motor invertor connector)
+- Nice-to-have: Emergency/maintenance shutdown button, preferably protected against accidental turn on with a lock [Eg one of these](https://nl.aliexpress.com/item/1005006825289029.html)
 
 ### Software checklist
 - Enable #define MEB_BATTERY in USER_SETTINGS.h
