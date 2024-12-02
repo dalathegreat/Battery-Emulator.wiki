@@ -74,10 +74,10 @@ Pyrofuse: If more then 3 airbags are deployed, the Pyrofuse will be activated. T
 There are 2 different length of pyrofuses used 63mm and 70mm! (screw holes center to center)
 
 63mm center to center -> 9j1915463a
-70mm center to center -> 11k915463b
+70mm center to center -> 11k915463b (black one)
 
 Note: before installing also measure with multimeter SRS sensor to confirm it's around 2 ohm resistance 
-From VW you can't order only the pyrofuse only the complete module, above pyrofuse are available on the "aftermarket"
+From VW you can't order only the pyrofuse -> only the complete module, above pyrofuse are available on the "aftermarket"
 
 Genuine Volkswagen Sealant part nr: D454300H2 (blue sealant between the top cover of the battery)
 Oval hexagon socket head bolt part nr: WHT009218 
