@@ -21,6 +21,10 @@ With reference to a description of the disassembly of a battery pack (courtesy o
 The front connectors end of the battery also includes the contactor block. There is a well-hidden 800V/350A fuse near the positive contactor(coil:12VDC/contactor:250A) on the RHS of the block, along with a mini pre-charge contactor (coil:12VDC/contactor:10A) and a pre-charge resistor, which is underneath the HV connector. There is no Tesla-like pyro fuse that blows when airbags are deployed; the system just opens the contactors. On the LHS of the block is the BMS motherboard to the left of the LV connector plug, alongside the negative contactor (coil:12VDC/contactor:250A) situated just below the LV connector. 
 ![](https://github.com/juancruz1953/Images/blob/main/FrontContactorBlock.png) 
 
+## Video example
+Here is a great video made by "Flying Tools" showcasing how to connect the BYD Atto 3 battery
+
+https://www.youtube.com/watch?v=YBYWBapnnyM
 
 ## Battery specifications
 
