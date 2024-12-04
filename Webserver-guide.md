@@ -91,7 +91,7 @@ This button will restart the emulator. Can be useful to get out of a latched err
 
 ℹ️ Rebooting the Emulator might open contactors! If you have configured the hardware to control contactors via GPIO (see [Automatic Contactor Control](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins)), they will open during a reboot!
 
-## Reboot Emulator
+## CAN logging
 See the page about [CAN logging](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging) for more information about the CAN logging function.
 
 ## Web Server Authentication
