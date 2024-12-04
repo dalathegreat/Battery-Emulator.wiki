@@ -91,6 +91,9 @@ This button will restart the emulator. Can be useful to get out of a latched err
 
 ℹ️ Rebooting the Emulator might open contactors! If you have configured the hardware to control contactors via GPIO (see [Automatic Contactor Control](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins)), they will open during a reboot!
 
+## Reboot Emulator
+See the page about [CAN logging](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging) for more information about the CAN logging function.
+
 ## Web Server Authentication
 This protection level is not particularly robust (Digest access authentication), however, it is sufficient to prevent non-malicious usage within the internal network on which it operates and the username and password are not sent in clear text. 
 To force web server authentication, you need to configure WEBSERVER_AUTH_REQUIRED to true in USER_SETTINGS.h and specify http_username and http_password in USER_SETTINGS.cpp
