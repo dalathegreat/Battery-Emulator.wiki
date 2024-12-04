@@ -10,8 +10,7 @@ On the main page, there is a button named "CAN logger" .When opened, the system 
 
 Refresh the page to get an updated list of incoming (RX) and sent (TX) CAN messages.
 
-![image](https://github.com/user-attachments/assets/16c702ea-9090-4aef-93a2-d45713932687)
-
+![image](https://github.com/user-attachments/assets/f4d268b0-a18d-420e-9a65-8d60a3b9dec3)
 
 ## USB CAN logging
 To access the CAN-logging, enable the `DEBUG_CAN_DATA` feature. When this is enabled, all the incoming/outgoing CAN&CAN-FD messages will get timestamp, direction, ID, DLC, and data fields printed out via the Arduino IDE serial monitor. This can then be exported to a .txt file for later analysis.
