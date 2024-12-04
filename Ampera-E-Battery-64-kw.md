@@ -26,3 +26,7 @@ X358
 ![X358](https://github.com/user-attachments/assets/1d9b89e4-3cd3-4a90-88d1-94fd11e6ed30)
 
 ![X358 pin pos ](https://github.com/user-attachments/assets/71f28f61-b2d6-4017-abb8-97f3c2675204)
+
+
+Cotactors must be connected with lilygo via the GPIO pins see:
+https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins
