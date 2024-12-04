@@ -82,7 +82,7 @@ The following solar inverters have support. Remember to double check that the vo
 * [DIY HV battery with RJXZS BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/RJXZS-BMS) ✅
 * [CHAdeMO vehicles](https://github.com/dalathegreat/Battery-Emulator/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
 
-## Supported chargers list (optional)a
+## Supported chargers list (optional)
 Emergency charging batteries via a generator, supported via the following standalone chargers:
 * [Chevrolet Volt Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Charger:-Chevrolet-Volt-Gen1)
 * [Nissan LEAF 2013-2024 PDM](https://github.com/dalathegreat/Battery-Emulator/wiki/Charger:-Nissan-LEAF-PDM)
