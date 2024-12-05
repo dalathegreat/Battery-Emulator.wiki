@@ -29,4 +29,3 @@ By using the ledcWriteTone(PRECHARGE_PIN, freq); function you can now tune the v
 ledcWrite(PRECHARGE_PIN, 0); to turn the output off.
 
 Note that these values depend on the current the HIA4V1 has to provide. I also biased mine with 4 140k resistors in series across the HV output, to prevent very high output voltage in no-load situations (which may damage connected equipment).
-
