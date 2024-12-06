@@ -23,6 +23,7 @@ To do this:
 ![image](https://github.com/user-attachments/assets/7299e5d0-cd37-4e06-870f-e70b5531ad86) 
 
 By using the ledcWriteTone(PRECHARGE_PIN, freq); function you can now tune the voltage. 
+Results while powering the board with 12V:
 - 23kHz : 370V
 - 28kHz : 390V
 
