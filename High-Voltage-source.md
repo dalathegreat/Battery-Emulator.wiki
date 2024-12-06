@@ -23,10 +23,11 @@ To do this:
 ![image](https://github.com/user-attachments/assets/7299e5d0-cd37-4e06-870f-e70b5531ad86) 
 
 By using the ledcWriteTone(PRECHARGE_PIN, freq); function you can now tune the voltage. 
+
 Results while powering the board with 12V:
 - 23kHz : 370V
 - 28kHz : 390V
 
 ledcWrite(PRECHARGE_PIN, 0); to turn the output off.
 
-Note that these values depend on the current the HIA4V1 has to provide. I also biased mine with 4 140k resistors in series across the HV output, to prevent very high output voltage in no-load situations (which may damage connected equipment).
+Note that these values depend on the current the HIA4V1 has to provide. I also biased my board with 4x 140k resistors in series across the HV output (4x to increase voltage handling capability), to prevent very high output voltage in no-load situations (which may damage connected equipment).
