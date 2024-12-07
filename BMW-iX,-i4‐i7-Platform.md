@@ -35,8 +35,8 @@ A332*1B is the external low voltage connection. Connector is a Hirschmann 805-58
 | 4   | E/A  | Wake-up signal                         | Body Domain Controller                           |
 | 5   | --   | not used                               |                                                 |
 | 6   | --   | not used                               |                                                 |
-| 7   | E/A  | High-voltage interlock loop signal     | High-voltage safety connector                    |
-| 8   | E/A  | High-voltage interlock loop signal     | High-voltage safety connector                    |
+| 7   | E/A  | High-voltage interlock loop signal (loop these two via 33ohm resistor)     | High-voltage safety connector                    |
+| 8   | E/A  | High-voltage interlock loop signal (loop these two via 33ohm resistor)    | High-voltage safety connector                    |
 | 9   | E    | Crash signal                           | Crash safety module         |
 | 10  | --   | not used                               |                                                 |
 | 11  | E/A  | not all-wheel drive CAN-FD bus signal  | Combined charging unit                           |
