@@ -75,7 +75,6 @@ The following solar inverters have support. Remember to double check that the vo
 | Renault | [Kangoo](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Kangoo-battery) | 22 | ⚠️ Testing ongoing | 
 | Nissan |  [Ariya](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-Ariya-battery) | 87/63 | ⚠️ (CAN logs wanted!) | 
 | Hyundai |  [E‐GMP platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) |58.2 / 77.4| ⚠️ (Integration ongoing!) | 
-| MEB (VW)|  [MEB platform](https://github.com/dalathegreat/Battery-Emulator/wiki/MEB-battery) |55 - 84| ⚠️ (Integration ongoing!) | 300-450V | Manual precharge voltage control |
 
 ### Other batteries
 * [Pylon batteries](https://github.com/dalathegreat/Battery-Emulator/wiki/Pylon-Battery) ✅
