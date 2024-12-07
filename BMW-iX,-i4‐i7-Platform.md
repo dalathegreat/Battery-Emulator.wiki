@@ -72,7 +72,7 @@ https://www.thingiverse.com/thing:6845382/files
 
 # Example Wiring Diagram
 
-This diagram assumes using manual contactor control (you will have to make up a 4 pin passthrough inside the battery from the SME/BMU to the spare pins on the external case). 2WD and 4WD can vary for CANFD pinout - so check!
+This diagram assumes using manual contactor control (you will have to make up a 4 pin passthrough inside the battery from the SME/BMU to the spare pins on the external case). Pinout for the contactor connector is above. You can combine all 3 negative contactor connections, leaving the other 3 spare pins for the individual positives. 2WD and 4WD can vary for CANFD pinout - so check!
 
 ![example wiring](https://github.com/user-attachments/assets/341cbda5-2fc5-46bf-a674-2aa203236b29)
 
