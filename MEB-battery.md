@@ -37,6 +37,8 @@ The MEB platform includes the following vehicles:
 - Volkswagen ID. Buzz (2022–present)
    - Volkswagen ID. Buzz Cargo (2022–present)
 
+Lots of useful info at batterydesign.net: [MEB](https://www.batterydesign.net/volkswagen-meb-battery-pack-id-family/) and [ID4 82kWh](https://www.batterydesign.net/vw-id-4-82kwh-battery/).
+
 ## LV connector
 ![MEB_connector](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/9c84a1bc-9cde-47c7-a47b-0a484e8a7624)
 
