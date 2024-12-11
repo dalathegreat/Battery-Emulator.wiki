@@ -36,6 +36,13 @@ Before the contactors turn on, both Inverter and Battery needs to give OK ✅ si
 
 You can check the Event view in the webserver, to see if any critical Error has been encountered
 
+#### Overloaded GPIO pins
+Incase the current draw on the GPIO pins is exceeded, for instance incase you use an unsupported SSR, the webserver will appear this way:
+
+![image](https://github.com/user-attachments/assets/b3adce27-c1bc-4a61-aed1-be53b9947207)
+
+Note the "X" on both contactors, even though the emulator is in active state and should have contactors engaged. If you see this, remove the wires and restart the emulator, to confirm that activation of the pins is possible. Then switch to a supported SSR.
+
 ### Nissan LEAF specific info
 NOTE: with some Leaf BMS (so far only noticed on the 30kWh 2016) the line batteryAllowsContactorClosing = true is never set: https://github.com/dalathegreat/Battery-Emulator/blob/d759946cc41882576b6c27be095fffe0f47ba191/Software/src/battery/NISSAN-LEAF-BATTERY.cpp#L745 . This prevents the automatic contactor sequence. A workaround is to force the value to always true. So if you are having problems with the contactor sequence, change the above line to datalayer.system.status.battery_allows_contactor_closing = true;
 
