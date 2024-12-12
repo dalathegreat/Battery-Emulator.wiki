@@ -40,6 +40,8 @@ To keep things simple, it is recommended to use Solid State Relays (SSR). These 
 - (LilyGo) GND - All 3x SSR - input
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/06e007b4-bc97-4f21-a37f-34016b46ac4a)
 
+(Easier with the [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR), no SSR needed on this hardware since the outputs are rugged)
+
 ### Troubleshooting 👓 
 Before the contactors turn on, both Inverter and Battery needs to give OK ✅ signal. This can be verified via the Webinterface. In this screenshot, battery is preventing startup:
 
@@ -60,7 +62,7 @@ Note the "X" on both contactors, even though the emulator is in active state and
 NOTE: with some Leaf BMS (so far only noticed on the 30kWh 2016) the line batteryAllowsContactorClosing = true is never set: https://github.com/dalathegreat/Battery-Emulator/blob/d759946cc41882576b6c27be095fffe0f47ba191/Software/src/battery/NISSAN-LEAF-BATTERY.cpp#L745 . This prevents the automatic contactor sequence. A workaround is to force the value to always true. So if you are having problems with the contactor sequence, change the above line to datalayer.system.status.battery_allows_contactor_closing = true;
 
 ### PWM control for lower power draw 🧊 
-For Advanced Users: It is also possible to reduce power consumption of keeping the big contactors engaged via PWM control. This requires Solid State Relays (SSR). The PWM signal will very quickly turn on/off the SSR, and still keep the contactor engaged. Do be careful, and test this properly before using it. It is very much depending on what SSR and battery contactor combination you use. PWM values can be tweaked in the Software.ino file
+Optional: It is also possible to reduce power consumption of keeping the big contactors engaged via PWM control. This requires Solid State Relays (SSR). The PWM signal will very quickly turn on/off the SSR, and still keep the contactor engaged. Do be careful, and test this properly before using it. It is very much depending on what SSR and battery contactor combination you use. PWM values can be tweaked in the Software.ino file
 
 To use the PWM function, uncomment both of these lines in the `USER_SETTINGS.h` file.
 
