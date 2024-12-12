@@ -9,7 +9,7 @@ Start by familiarizing yourself with how contactor and precharge circuits work. 
 ## Automatic control 🤖
 The Battery-Emulator simulates an entire car to get EV batteries to turn themselves on. Some batteries have CAN controlled contactors (e.g. Tesla,Kia,Hyundai), but some require hardwired signals (e.g. LEAF, Zoe) to turn on contactors and the precharge sequence. Instead of having to wire manual on/off switches for these signals, you can have the emulator hardware perform this (feature called `CONTACTOR_CONTROL`). This will automatically handle precharge, contactor closing, and optional economization. It will also turn off when a critical error is encountered. This improves safety for batteries that require manual control over the contactors, compared to manual on/off switches that will stay in their set state when a critical FAULT occurs. So to summarize, if you have a battery that needs hardwired signals for contactors, this is highly recommended 
 
-### How ❓ 
+### Hardware requirements
 This is done via the 3.3V digital output header that is located on the board. To use these, you need to solder a 2x6 row connector onto the board (Easier with the [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR), no soldering needed there). After the row connector is fitted, you can connect cables between the pins, and the relays.
 
 For instance, 3x ASR-10DD can be used. ASR-M02DD is a din mounted version.
@@ -17,9 +17,20 @@ For instance, 3x ASR-10DD can be used. ASR-M02DD is a din mounted version.
 > [!CAUTION]
 > Be sure to get a **DC** SSR. Using an AC triggered SSR will not work, these will latch while waiting for zero crossing.
 
+### Software setup
+
 To enable the feature in the software, uncomment the following line in the `USER_SETTINGS.h` file
 
 `#define CONTACTOR_CONTROL`
+
+The precharge duration can also be configured by tuning the: 
+
+`#define PRECHARGE_TIME_MS 500`
+
+By default a 500 millisecond long precharge is performed. This value should be set to account for the resistance and capacitance of the inverter you use. 
+
+> [!NOTE]
+> Normally EVs perform a much more robust precharge, measuring motor inverter voltage and basing precharge duration based on this info, but since we dont have this info available a simple timer is used. Not optimal, but better than nothing!
 
 ### Example wiring diagram 🗺️ 
 To keep things simple, it is recommended to use Solid State Relays (SSR). These can be activated with 3Volt, and control large DC currents. Follow this schematic to complete the circuit:
