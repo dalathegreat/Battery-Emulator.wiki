@@ -2,10 +2,10 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Compatible Sungrow Inverters
-* Sungrow SH5.0/6.0/8.0/10RT: Use BYD_CAN support
-* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: Use BYD_CAN support
-* Sungrow SH3.0/3.6/4.0/5.0/6.0RS/SH8.0RS/SH10RS: Australia No BYD support, use SUNGROW_CAN instead
-* Sungrow SH15/20/25T :question: Unclear which protocol to use
+* Sungrow SH5.0/6.0/8.0/10RT: ✅ (BYD_CAN) 
+* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: ✅ (BYD_CAN)
+* Sungrow SH3.0/3.6/4.0/5.0/6.0RS/SH8.0RS/SH10RS, SH15T-25T: **Australia ** No BYD support, use SUNGROW_CAN instead
+* Sungrow SH15/20/25T: question: Unclear which protocol to use
 
 Note: In some countried support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumored to even be dropped in the SHxRT models. If you have a model that cannot use BYD_CAN, try to use SUNGROW_CAN to emulate a Sungrow SBR064 battery instead. As of June 2024, Australia has officially dropped all support for batteries other than Sungrow:
 https://service.sungrowpower.com.au/TI_20210824_Approved%20battery%20declaration%20for%20sungrow%20hybrid%20inverters_V16_EN-1.pdf
