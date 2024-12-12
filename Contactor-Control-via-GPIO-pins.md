@@ -57,6 +57,9 @@ To use the PWM function, uncomment both of these lines in the `USER_SETTINGS.h` 
 
 `#define PWM_CONTACTOR_CONTROL`
 
+![image](https://github.com/user-attachments/assets/dbe595ca-19f8-467c-9cab-6611f05b4823)
+
+
 ## Benefits of PWM
 * Less load on the 12V supply
 * Better for offgrid solutions where every Watt counts
