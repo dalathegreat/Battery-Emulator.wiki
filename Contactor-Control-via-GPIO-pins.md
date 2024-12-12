@@ -4,11 +4,13 @@
 > [!CAUTION]
 > Contactors can weld themselves together if handled improperly, which may result in high voltage being present on connectors even when the system is powered down. Always assume high voltage is present on any high voltage wiring. To ensure safety, unplug the wiring from the battery or remove safety disconnect switches before working on the system. Then measure with a multimeter to confirm the system is off
 
+Start by familiarizing yourself with how contactor and precharge circuits work. [Here is a good whitepaper](https://www.sensata.com/sites/default/files/a/sensata-how-to-design-precharge-circuits-evs-whitepaper.pdf) that explains how precharging works in great detail
+
 ### Automatic control 🤖
-The LilyGo hardware can act on its own, and turn on/off the contactors/precharge resistor when the battery says it is OK and also turn off when a critical error is encountered. This improves safety for batteries that require manual control over the contactors.
+The Battery-Emulator simulates an entire car to get EV batteries to turn themselves on. Some batteries have CAN controlled contactors (e.g. Tesla,Kia,Hyundai), but some require hardwired signals (e.g. LEAF, Zoe) to turn on contactors and the precharge sequence. Instead of having to wire manual on/off switches for these signals, you can have the emulator hardware perform this. It will automatically handle precharge, contactor closing, and economization (optional). It will also turn off when a critical error is encountered. This improves safety for batteries that require manual control over the contactors, compared to manual on/off switches.
 
 ### How ❓ 
-This is done via the 3.3V digital output header that is located on the board. To use these, you need to solder a 2x6 row connector onto the board. After the row connector is fitted, you can connect a flat ribbon cable between the pins, and the relays.
+This is done via the 3.3V digital output header that is located on the board. To use these, you need to solder a 2x6 row connector onto the board (Easier with the [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR), no soldering needed there). After the row connector is fitted, you can connect cables between the pins, and the relays.
 
 For instance, 3x ASR-10DD can be used. ASR-M02DD is a din mounted version.
 
@@ -17,7 +19,7 @@ For instance, 3x ASR-10DD can be used. ASR-M02DD is a din mounted version.
 
 To enable the feature in the software, uncomment the following line in the `USER_SETTINGS.h` file
 
-`#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
+`#define CONTACTOR_CONTROL`
 
 ### Example wiring diagram 🗺️ 
 To keep things simple, it is recommended to use Solid State Relays (SSR). These can be activated with 3Volt, and control large DC currents. Follow this schematic to complete the circuit:
@@ -51,9 +53,9 @@ For Advanced Users: It is also possible to reduce power consumption of keeping t
 
 To use the PWM function, uncomment both of these lines in the `USER_SETTINGS.h` file.
 
-`#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
+`#define CONTACTOR_CONTROL`
 
-`#define PWM_CONTACTOR_CONTROL //Enable this line to use PWM logic for contactors, which lower power consumption and heat generation`
+`#define PWM_CONTACTOR_CONTROL`
 
 ## Benefits of PWM
 * Less load on the 12V supply
