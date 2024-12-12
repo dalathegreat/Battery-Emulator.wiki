@@ -6,7 +6,9 @@
 Here are some frequently asked questions and good info on the LEAF batteries
 * The following info is valid for both LEAF and e-NV200
 * Remember to seat the service disconnect switch. Without this fitted, the battery will not output any voltage when contactors are closed.
-* If you are using the 2011-2012 24kWh battery, you can enable INTERLOCK_REQUIRED in the software for extra safety.
+* If you are using the 2011-2012 24kWh battery, you can enable INTERLOCK_REQUIRED in the software for extra safety. Then the software checks that high voltage connectors are plugged in before you can start.
+   * If you use INTERLOCK_REQUIRED on a 2013+ battery, both HV plugs need to be seated (80kW and 6kW heater)
+   * For 2013+ it is recommended to not use INTERLOCK_REQUIRED due to the inconvenience of having to source both HV connectors
 * LEAF battery specific limits are found in the "USER_SETTINGS.h" file
 * The default %-limits for battery charging 800(80%) and discharging 200(20%) is excellent for maximizing battery life. 
 
