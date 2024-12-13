@@ -27,7 +27,12 @@ Note: when using two LilyGos, both LilyGos need to have their terminating resist
 
 Sungrow Inverters have the wiring diagram on the side of the Inverter, check this, some are different. As at 2024, the inverter wiring diagram for an 'SGxxRS' Inverter is:
 
+
+
+
 ![image](https://github.com/user-attachments/assets/10559cad-8eda-4e8e-a661-1f467bddc2ac)
+
+
 
 
 ## Compiling the software for Sungrow inverters
