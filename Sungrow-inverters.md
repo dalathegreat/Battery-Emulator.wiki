@@ -25,6 +25,11 @@ Note: when using two LilyGos, both LilyGos need to have their terminating resist
 
 ℹ️ If you are using only a single LilyGo board, Sungrow has a nasty software bug. Incase the LilyGo board is disconnected while the system is running (wire break or hardware failure), the inverter will still charge/discharge the battery! This is because the Sungrow inverter sees the automotive CAN messages as the system still being alive. This can lead to a dangerous situation where the battery is over/under-charged. This can be avoided by using a Dual-LilyGo setup!
 
+Sungrow Inverters have the wiring diagram on the side of the Inverter, check this, some are different. As at 2024, the inverter wiring diagram for an 'SGxxRS' Inverter is:
+
+![image](https://github.com/user-attachments/assets/10559cad-8eda-4e8e-a661-1f467bddc2ac)
+
+
 ## Compiling the software for Sungrow inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
