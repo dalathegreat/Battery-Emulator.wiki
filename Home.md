@@ -28,7 +28,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Primo Gen24 Plus |✅||150-455V
 | [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Symo Gen24 Plus |✅||150-455V
 | [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Symo Hybrid 3.0/4.0/5.0-3-S |✅||150-455V
-| GE GEH5.0/8.6/10-1U-10 | | ⚠️ | Untested, works with HVS / HVM
+| GE | GEH5.0/8.6/10-1U-10 | ⚠️ | Untested, works with HVS / HVM
 | [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | ET/BT & EH/BH & EHB |✅||
 | [Growatt](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt) | N/A | ⚠️ :zap: | Testing ongoing!
 | [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) | SUN2000 | ❌ Requires DC/DC converter, NOT supported
