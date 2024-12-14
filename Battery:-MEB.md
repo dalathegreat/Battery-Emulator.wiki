@@ -112,7 +112,7 @@ You can check if your battery fulfils the required preconditions, by opening the
 
 ### Hardware list
 - Lilygo TCAN / Stark CMS module, see main wiki page
-- CANFD addon board, see: [CANFD addon wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-chip)
+- CANFD addon board, see: [CANFD addon wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515))
 - A high voltage boost convertor, eg. the HIA4V1, see above
 - Low voltage connector + pins, see above
 - 12V power supply, eg. Meanwell HDR-30 12V
