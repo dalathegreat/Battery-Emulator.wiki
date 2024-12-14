@@ -19,66 +19,73 @@ The following solar inverters have support. Remember to double check that the vo
 
 |  Vendor |  Product Name | Supported | Notes | Battery voltage |
 | :--------: | :---------: | :---------: | :---------: | :---------: |
-| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) | Primo Gen24 Plus |✅||150-455V
-| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) | Symo Gen24 Plus |✅||150-455V
-| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Fronius-inverters) | Symo Hybrid 3.0/4.0/5.0-3-S |✅||150-455V
-| [Ferroamp](https://github.com/dalathegreat/Battery-Emulator/wiki/Ferroamp-inverters) | EnergyHub |✅||174-432V
-| [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) | SH5.0/6.0/8.0/10RT |✅| Some AU models not supported|150-600V
-| [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Sungrow-inverters) | SH3.0/3.6/4.0/5.0/6.0RS |✅| Some AU models not supported|80-460V
-| [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Goodwe-inverters) | ET/BT & EH/BH & EHB |✅||
-| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) |X1 Hybrid|✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
-| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Solax-inverters) |X3 Hybrid|✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
-| [Ingeteam](https://github.com/dalathegreat/Battery-Emulator/wiki/Ingeteam-inverters) | STORAGE 1Play TL M (3-6 kW)|✅||
-| [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Deye-inverters) | SUN-(5-20)K-SG01HP3-EU-AM2 |✅||
-| [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Deye-inverters) | SUN-(29.9-50)K-SG01HP3-EU-BM3 | ✅ |Both BYD_CAN and PYLON_CAN work|
-| [FoxESS H1/H3](https://github.com/dalathegreat/Battery-Emulator/wiki/FoxESS-H1---H3) | FoxESS H1 .. H3 | ✅ | Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
-| [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Solis-inverters) | RHI-3P(5-10)K-HVES-5G | ✅ / S6-EH1P10K-H-US-APST 
-| [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Solis-inverters) | RHI-3P(5-10)K-HVES-5G | ✅ / S6-EH3P-(5-10.0K)-H-EU 
-| [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Sofar-inverters) | 5K...20KTL-3PH | ✅
-| [SMA Sunny Boy Storage](https://github.com/dalathegreat/Battery-Emulator/wiki/SMA-Sunny-Boy-Storage-inverters) | 2.5 / 3.7 / 5.0 / 6.0 | ✅
-| [Afore](https://github.com/dalathegreat/Battery-Emulator/wiki/Afore-inverters)  | Afore AF17K-THA 230V | ✅ | Testing ongoing :zap: , good option for Norway | 150–800V
-| [SMA Sunny Island](https://github.com/dalathegreat/Battery-Emulator/wiki/SMA-Sunny-Island-inverters) | 4.4M / 6.0H / 8.0H | ⚠️ :zap: | Testing ongoing! | 48V
-| [Schneider](https://github.com/dalathegreat/Battery-Emulator/wiki/Schneider-inverters) | XW PRO | ⚠️ :zap: | Testing ongoing! | 48V
-| [Growatt](https://github.com/dalathegreat/Battery-Emulator/wiki/Growatt-inverters) | N/A | ⚠️ :zap: | Testing ongoing!
-| [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Kostal-inverters) | N/A | :zap: | Testing ongoing!| 120-650V
-| SMA Sunny Tripower | Smart 5.0-10.0 SE | ⚠️ | Protocol added "SMA Tripower", testers welcome!
-| VIESSMANN | Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 | ⚠️ | Untested, works with HVS / HVM
-| KACO | Blueplanet hybrid 6.0- 10.0 TL3 | ⚠️ | Untested, works with HVS / HVM
-| GE GEH5.0/8.6/10-1U-10 | | ⚠️ | Untested, works with HVS / HVM
+| [Afore](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Afore)  | Afore AF17K-THA 230V | ✅ | Testing ongoing :zap: , good option for Norway | 150–800V
 | Canadian Solar | CSI-TE & CSI-HE & CSI-BHE Series | ⚠️ | Untested, works with HVS / HVM
+| [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Deye) | SUN-(5-20)K-SG01HP3-EU-AM2 |✅||
+| [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Deye) | SUN-(29.9-50)K-SG01HP3-EU-BM3 | ✅ |Both BYD_CAN and PYLON_CAN work|
+| [Ferroamp](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Ferroamp) | EnergyHub |✅||174-432V
+| [FoxESS H1/H3](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-FoxESS-H1-H3) | FoxESS H1 .. H3 | ✅ | Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
+| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Primo Gen24 Plus |✅||150-455V
+| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Symo Gen24 Plus |✅||150-455V
+| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Symo Hybrid 3.0/4.0/5.0-3-S |✅||150-455V
+| GE GEH5.0/8.6/10-1U-10 | | ⚠️ | Untested, works with HVS / HVM
+| [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | ET/BT & EH/BH & EHB |✅||
+| [Growatt](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt) | N/A | ⚠️ :zap: | Testing ongoing!
 | [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) | SUN2000 | ❌ Requires DC/DC converter, NOT supported
+| [Ingeteam](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Ingeteam) | STORAGE 1Play TL M (3-6 kW)|✅||
+| KACO | Blueplanet hybrid 6.0- 10.0 TL3 | ⚠️ | Untested, works with HVS / HVM
+| [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Kostal) | N/A | :zap: | Testing ongoing!| 120-650V
+| [Schneider](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Schneider) | XW PRO | ⚠️ :zap: | Testing ongoing! | 48V
+| [SMA Sunny Boy Storage](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-SMA-Sunny-Boy-Storage) | 2.5 / 3.7 / 5.0 / 6.0 | ✅
+| [SMA Sunny Island](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-SMA-Sunny-Island) | 4.4M / 6.0H / 8.0H | ⚠️ :zap: | Testing ongoing! | 48V
+| SMA Sunny Tripower | Smart 5.0-10.0 SE | ⚠️ | Protocol added "SMA Tripower", testers welcome!
+| [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sofar) | 5K...20KTL-3PH | ✅
+| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax) |X1 Hybrid|✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
+| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax) |X3 Hybrid|✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
+| [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solis) | RHI-3P(5-10)K-HVES-5G | ✅ / S6-EH1P10K-H-US-APST 
+| [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solis) | RHI-3P(5-10)K-HVES-5G | ✅ / S6-EH3P-(5-10.0K)-H-EU 
+| [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | SH5.0/6.0/8.0/10RT |✅| Some AU models not supported|150-600V
+| [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | SH3.0/3.6/4.0/5.0/6.0RS |✅| Some AU models not supported|80-460V
+| VIESSMANN | Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 | ⚠️ | Untested, works with HVS / HVM
 
 ## Supported batteries list
 
 |  (Car) Manufacturer |  Product Name | # kWh | Supported | Voltage range | Notes |
 | :--------: | :---------: | :---------: | :---------: |:---------: | :---------: |
-| Nissan | [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) | 24/30/40/62 | ✅ | 300-400V
-| Nissan | [Nissan e-NV200](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) | 24/40 |✅ | 300-400V
-| Tesla | [Tesla Model 3 & Y (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery) | All | ✅ | 280-400V
-| Tesla |  [Tesla Model S & X (2020+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery) | All | ✅ | 310-460V
-| Kia | [Kia e-Niro 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) | 39/64 | ✅ | 230-410V*
-| Hyundai | [Hyundai Kona 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro---Hyundai-Kona-64kWh-battery) | 39/64 | ✅| 230-410V*
-| Hyundai | [Santa Fe PHEV](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-Santa-Fe-PHEV-battery) | 14 | ✅| 290-400V
-| Volvo | [Volvo XC40](https://github.com/dalathegreat/Battery-Emulator/wiki/Volvo-XC40-Polestar2-Battery) | 78 | ✅| 290-450V | Manual contactor control
-| Volkswagen | [MEB Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/MEB-battery) | 48/55/61/82 | ✅| 252-450V* | Requires extra precharge circuit
-| Polestar | [Polestar 2](https://github.com/dalathegreat/Battery-Emulator/wiki/Volvo-XC40-Polestar2-Battery) | 78 | ✅| 290-450V | Manual contactor control
-| BMW | [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-i3-battery) | All | ✅ | 270-400V
-| BMW |  [iX & i4-7 Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-iX,-i4%E2%80%90i7-Platform) |68 / 80.7| ✅ | 270-464V | Manual contactor control
-| BYD | [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/BYD-Atto-3-battery) | All | ✅ | 380-440V
-| Mitsubishi | [Mitsubishi i-Miev / Citroen C-Zero / Peugeot Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/i%E2%80%90Miev-CZero-Ion-battery) | ? | ✅ | 310-370V
-| Renault | [Renault Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen1) | 22/41 | ✅ |  300-400V
-| Renault | [Renault Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Zoe-Battery-Gen2) | 50 | ✅ |  300-400V
-| Renault | [Twizy](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Twizy) | 6.1 | ⚠️ Testing ongoing | 48V
-| Jaguar | [Jaguar I-PACE](https://github.com/dalathegreat/Battery-Emulator/wiki/Jaguar-I%E2%80%90PACE-battery) | 90 | ⚠️ Testing ongoing | 
-| Kia | [Niro Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro-Hybrid-battery) | 2/9 | ⚠️ Testing ongoing | 
-| Hyundai | [Kona Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-Niro-Hybrid-battery) | 2 | ⚠️ Testing ongoing | 
-| Renault | [Kangoo](https://github.com/dalathegreat/Battery-Emulator/wiki/Renault-Kangoo-battery) | 22 | ⚠️ Testing ongoing | 
-| Nissan |  [Ariya](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-Ariya-battery) | 87/63 | ⚠️ (CAN logs wanted!) | 
-| Hyundai |  [E‐GMP platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) |58.2 / 77.4| ⚠️ (Integration ongoing!) | 
+| BMW | [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) | All | ✅ | 270-400V
+| BMW |  [iX & i4-7 Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-iX,-i4%E2%80%90i7-(Gen5-platform)) |68 / 80.7| ✅ | 270-464V | Manual contactor control
+| BYD | [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3) | All | ✅ | 380-440V
+| Citroen | [C-Zero](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | ? | ✅ | 310-370V
+| Hyundai |  [E‐GMP platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) |58.2 / 77.4| ⚠️ (Integration ongoing!) | 
+| Hyundai | [Kona 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh) | 39/64 | ✅ | 230-410V*
+| Hyundai | [Kona Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro-Hybrid) | 2 | ⚠️ Testing ongoing | 
+| Hyundai | [Santa Fe PHEV](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-Santa-Fe-PHEV) | 14 | ✅ | 290-400V
+| Jaguar | [I-PACE](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Jaguar-I%E2%80%90PACE) | 90 | ⚠️ Testing ongoing | 
+| Kia | [e-Niro 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh) | 39/64 | ✅ | 
+| Kia | [Niro Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro-Hybrid) | 2/9 | ⚠️ Testing ongoing | 
+| Kia | [EV6](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-EV6) | | |
+| Land Rover | [Land Rover](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Land-Rover) | | |
+| Mitsubishi | [i-Miev](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | ? | ✅ | 310-370V
+| Nissan | [Ariya](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-Ariya) | 87/63 | ⚠️ (CAN logs wanted!) | 
+| Nissan | [LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/30/40/62 | ✅ | 300-400V
+| Nissan | [e-NV200](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/40 | ✅ | 300-400V
+| Opel | [Ampera-e](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | | |
+| Peugeot | [Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | ? | ✅ | 310-370V
+| Polestar | [Polestar 2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40-Polestar2) | 78 | ✅ | 290-450V | Manual contactor control
+| Renault | [Kangoo](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Kangoo) | 22 | ⚠️ Testing ongoing | 
+| Renault | [Twizy](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Twizy) | 6.1 | ⚠️ Testing ongoing | 48V
+| Renault | [Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1) | 22/41 | ✅ |  300-400V
+| Renault | [Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen2) | 50 | ✅ |  300-400V
+| Tesla | [Model 3 & Y (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-3-X-Y) | All | ✅ | 280-400V
+| Tesla |  [Model S & X (2020+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-X) | All | ✅ | 310-460V
+230-410V*
+| Volkswagen | [MEB Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-MEB) | 48/55/61/82 | ✅ | 252-450V* | Requires extra precharge circuit
+| Volvo | [EX30](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-EX30)
+| Volvo | [XC40](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40-Polestar2) | 78 | ✅ | 290-450V | Manual contactor control
 
 ### Other batteries
-* [Pylon batteries](https://github.com/dalathegreat/Battery-Emulator/wiki/Pylon-Battery) ✅
-* [DIY HV battery with RJXZS BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/RJXZS-BMS) ✅
+* [Pylon batteries](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Pylon) ✅
+* [DIY HV battery with RJXZS BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-RJXZS-BMS) ✅
 * [CHAdeMO vehicles](https://github.com/dalathegreat/Battery-Emulator/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
 
 ## Supported chargers list (optional)
@@ -91,7 +98,7 @@ All the changes to the software are done in the `USER_SETTINGS.h` file, located 
 
 
 ## How do I make changes to CAN configuration?
-For advanced setups where you add CAN channels, you will need to change which channel a component is connected to. This is done in the USER_SETTINGS.cpp file
+For advanced setups where you add CAN channels, you will need to change which channel a component is connected to. This is done in the `USER_SETTINGS.cpp` file.
 
 Example, you want to change which CAN channel the inverter is connected to, since you added an MCP2515 chip. We then change the line `.inverter = CAN_NATIVE,` into the correct interface, `.inverter = CAN_ADDON_MCP2515,`
 
