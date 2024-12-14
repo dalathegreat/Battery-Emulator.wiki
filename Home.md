@@ -61,7 +61,7 @@ The following solar inverters have support. Remember to double check that the vo
 | Hyundai | [Kona Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro-Hybrid) | 2 | ⚠️ Testing ongoing | 
 | Hyundai | [Santa Fe PHEV](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-Santa-Fe-PHEV) | 14 | ✅ | 290-400V
 | Jaguar | [I-PACE](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Jaguar-I%E2%80%90PACE) | 90 | ⚠️ Testing ongoing | 
-| Kia | [e-Niro 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh) | 39/64 | ✅ | 
+| Kia | [e-Niro 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh) | 39/64 | ✅ | 230-410V*
 | Kia | [Niro Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro-Hybrid) | 2/9 | ⚠️ Testing ongoing | 
 | Kia | [EV6](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-EV6) | | |
 | Land Rover | [Land Rover](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Land-Rover) | | |
@@ -78,7 +78,6 @@ The following solar inverters have support. Remember to double check that the vo
 | Renault | [Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen2) | 50 | ✅ |  300-400V
 | Tesla | [Model 3 & Y (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-3-X-Y) | All | ✅ | 280-400V
 | Tesla |  [Model S & X (2020+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-X) | All | ✅ | 310-460V
-230-410V*
 | Volkswagen | [MEB Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-MEB) | 48/55/61/82 | ✅ | 252-450V* | Requires extra precharge circuit
 | Volvo | [EX30](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-EX30)
 | Volvo | [XC40](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40-Polestar2) | 78 | ✅ | 290-450V | Manual contactor control
