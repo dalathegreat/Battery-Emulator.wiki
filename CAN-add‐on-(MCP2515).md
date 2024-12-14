@@ -40,7 +40,7 @@ Here are the pins that need to be connected via the LilyGo header and the MCP251
 
 ## ℹ️ Note on crystal
 The extra board has either an 8Mhz or 12Mhz crystal. Be sure to set the correct value in USER_SETTINGS.h if needed. This line:
-`#define CRYSTAL_FREQUENCY_MHZ 8  //DUAL_CAN option, what is your MCP2515 add-on boards crystal frequency?` can be changed to 12 if there is an 12Mhz crystal on the board
+`#define CRYSTAL_FREQUENCY_MHZ 8  //CAN_ADDON option, what is your MCP2515 add-on boards crystal frequency?` can be changed to 12 if there is an 12Mhz crystal on the board
 
 ![bild](https://github.com/user-attachments/assets/f22a8532-128c-45ca-a3f4-ece018d06908)
 
@@ -49,14 +49,14 @@ When using the MCP2515, make sure that the can_config inside USER_SETTINGS.cpp i
 
 ![image](https://github.com/user-attachments/assets/3f0c588f-b5d8-485e-a50b-90ad33a13d1e)
 
-Also make sure the option #define DUAL_CAN is enabled in the USER_SETTINGS.h
+Also make sure the option #define CAN_ADDON is enabled in the USER_SETTINGS.h
 
 ![image](https://github.com/user-attachments/assets/23849e84-004c-48b8-a1d5-5546b8050d0d)
 
 ## Troubleshooting steps
 If you are having problems with the MCP2515 add-on chip not detecting/sending any CAN messages, check the following:
 
-- Check that you have #define DUAL_CAN enabled, and the interface configured
+- Check that you have #define CAN_ADDON enabled, and the interface configured
 - Check that you have the correct crystal setting!
 - Check that board is fed with 5V
 - CAN termination OK? 
