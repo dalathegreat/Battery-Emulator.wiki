@@ -71,7 +71,7 @@ The following solar inverters have support. Remember to double check that the vo
 | Nissan | [e-NV200](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/40 | ✅ | 300-400V
 | Opel | [Ampera-e](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | | |
 | Peugeot | [Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | ? | ✅ | 310-370V
-| Polestar | [Polestar 2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40-Polestar2) | 78 | ✅ | 290-450V | Manual contactor control
+| Polestar | [2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40---Polestar-2) | 78 | ✅ | 290-450V | Manual contactor control
 | Renault | [Kangoo](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Kangoo) | 22 | ⚠️ Testing ongoing | 
 | Renault | [Twizy](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Twizy) | 6.1 | ⚠️ Testing ongoing | 48V
 | Renault | [Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1) | 22/41 | ✅ |  300-400V
@@ -80,7 +80,7 @@ The following solar inverters have support. Remember to double check that the vo
 | Tesla |  [Model S & X (2020+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-X) | All | ✅ | 310-460V
 | Volkswagen | [MEB Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-MEB) | 48/55/61/82 | ✅ | 252-450V* | Requires extra precharge circuit
 | Volvo | [EX30](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-EX30)
-| Volvo | [XC40](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40-Polestar2) | 78 | ✅ | 290-450V | Manual contactor control
+| Volvo | [XC40](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40---Polestar-2) | 78 | ✅ | 290-450V | Manual contactor control
 
 ### Other batteries
 * [Pylon batteries](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Pylon) ✅
