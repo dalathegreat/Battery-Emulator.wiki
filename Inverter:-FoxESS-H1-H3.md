@@ -11,9 +11,9 @@ If the inverter which likes to see only extended CAN frames sees standard automo
 
 This can be solved in a few ways:
 
-   - One option is to use [add on MCP2515](https://github.com/dalathegreat/Battery-Emulator/wiki/Dual-Can-(MCP2515-add%E2%80%90on)) board
-   - Another options is to use [add on CAN-FD MCP2518](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-chip) board 
-   - Third option is to use [Stark CMR board](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR)
+   - One option is to use [add on MCP2515](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515)) board
+   - Another options is to use [add on CAN-FD MCP2518](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD)) board 
+   - Third option is to use [Stark CMR hardware](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR)
 
 ## Compatible FoxESS inverters
 * FoxESS H1
