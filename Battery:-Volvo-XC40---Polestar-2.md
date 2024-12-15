@@ -50,3 +50,6 @@ When using PWM control, the following parameters seem to work nicely with the Vo
 - Frequency 40000, Hold Duty 690
 
 ![image](https://github.com/user-attachments/assets/4f4786f3-fa9c-4e5e-a181-975adac0b83d)
+
+![image](https://github.com/user-attachments/assets/ef495025-c891-4963-b7b2-4ad2eb99d954)
+
