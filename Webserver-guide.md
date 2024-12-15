@@ -71,6 +71,12 @@ Increases battery life. If enabled, the system will rescale SOC% between the con
 
 This setting artifically limits the amount of power that can go in/out of the battery. Even though most EV packs can push out hundreds of ampere, most inverters cannot handle large amounts of current. Some inverters even stop funcitoning incase they see a large value allowed. By default this is set to 30A on charge and discharge. You can decrease this value if the wiring or any fuses in your system cannot handle the amount of power. You can also increase this value if you have a high power inverter that becomes limited by the setting.
 
+#### Manual charge voltage limits
+Disabled by default. This option can be enabled to manually limit min/max voltage in the system. Note that not all inverters support voltage based limits, the setting was primarily developed for BYD_CAN. If left disabled, the system will automatically use the entire voltage range of your battery (unless Rescale SOC% is enabled)
+
+![image](https://github.com/user-attachments/assets/16184922-ff83-4cc4-9705-68422cc695c4)
+
+
 ## Cellmonitor
 Via this page you can keep track of all the cells in your battery. At the top of the page there is a quick readout of Min/Max/Deviation inside the battery. The view also has a grid view of all cells and their values, along with a graph at the bottom for quick visualization on how balanced the battery is. The two cells that are lowest and highest will be highlighted red for quicker identification where they are.
 
