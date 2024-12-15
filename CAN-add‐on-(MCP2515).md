@@ -25,6 +25,7 @@ This solution reduced the need:
 - for an intermediary level shifter board to 5V
 - to pick up 5V from a component pad on the Lilygo
 - for an external supply of 5V.
+
 After the chip swap is done, another MCP2515 module can be powered from the VDD pin of the Lilygo.
 
 #### Steps for making the Lilygo use a TJA1050 CAN transceiver and supply 5V.
