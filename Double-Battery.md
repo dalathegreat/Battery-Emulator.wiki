@@ -18,10 +18,10 @@ The batteries get connected in parallel. This means the voltage stays the same, 
 ### Which batteries are supported?
 Double battery support is only available for highly stable battery types. The ones with checkmark have been confirmed working well.
 
-- [Tesla S/3/X/Y](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery)
-- [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Nissan-LEAF-battery) ✅
-- [BMW i3](https://github.com/dalathegreat/Battery-Emulator/wiki/BMW-i3-battery)
-- [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/BYD-Atto-3-battery) ✅
+- [BMW i3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3)
+- [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3) ✅
+- [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) ✅
+- [Tesla S/3/X/Y](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-3-X-Y)
 
 If your batteries are not on this list, get in touch with a developer.
 
@@ -31,11 +31,11 @@ If your batteries are not on this list, get in touch with a developer.
 
 If you are using LilyGo:
 * The first battery connects to CAN on the LilyGo. 
-* The second battery connects to an add-on MCP2515 chip connected via GPIO. [See this page for more info on how to set up Dual CAN.](https://github.com/dalathegreat/Battery-Emulator/wiki/Dual-Can-(MCP2515-add%E2%80%90on))
+* The second battery connects to an add-on MCP2515 chip connected via GPIO. [See this page for more info on how to set up Dual CAN.](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515))
 
 ![image](https://github.com/user-attachments/assets/bed487ed-a083-4195-bc95-37245bb97132)
 
-If you are using [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR):
+If you are using [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR):
 * The first battery connects to CAN
 * The second battery connects to CANFD
 
@@ -61,22 +61,22 @@ So for now there are two options.
 - Locking together both batteries via automated contactor control via GPIO (Riskier)
 
 ### Taking Double Battery into use.
-To start with, set up the USER_SETTINGS files. Here are the settings for a typical Nissan LEAF double battery setup using a [CAN MCP2515 add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/Dual-Can-(MCP2515-add%E2%80%90on)) chip.
+To start with, set up the USER_SETTINGS files. Here are the settings for a typical Nissan LEAF double battery setup using a [CAN MCP2515 add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515)) chip.
 
 In `USER_SETTINGS.h`, enable the following:
 - `#define NISSAN_LEAF_BATTERY`
 - `#define DOUBLE_BATTERY`
-- `#define DUAL_CAN`
+- `#define CAN_ADDON`
 
 In `USER_SETTINGS.cpp`, configure the following:
 - `.battery_double = CAN_ADDON_MCP2515`
 
-Here is another configuration example, this time a Double Tesla Model 3 setup using a [Stark CMR board](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR) with the secondary battery connected to the CANFD port.
+Here is another configuration example, this time a Double Tesla Model 3 setup using a [Stark CMR board](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR) with the secondary battery connected to the CANFD port.
 
 In `USER_SETTINGS.h`, enable the following:
 - `#define TESLA_MODEL_3Y_BATTERY`
 - `#define DOUBLE_BATTERY`
-- `#define CAN_FD`
+- `#define CANFD_ADDON`
 - `#define USE_CANFD_INTERFACE_AS_CLASSIC_CAN`
 
 In `USER_SETTINGS.cpp`, configure the following:
