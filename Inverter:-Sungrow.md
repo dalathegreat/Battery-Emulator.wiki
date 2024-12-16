@@ -34,6 +34,10 @@ Sungrow Inverters have the wiring diagram on the side of the Inverter, check thi
 
 
 
+Note: Sungrow inverters also have an inbuilt FUSE on the battery terminals. CHeck the data Spec sheet:
+[SH3.0_3.6_4.0_5.0_6.0RS](https://aus.sungrowpower.com/upload/file/20210816/SH3.0_3.6_4.0_5.0_6.0RS-UEN-Ver11-20210629.pdf)
+![image](https://github.com/user-attachments/assets/57f27e41-27ce-480f-aafe-d7e82b6dcb61)
+
 
 ## Compiling the software for Sungrow inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
