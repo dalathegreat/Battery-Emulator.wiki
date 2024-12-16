@@ -69,7 +69,7 @@ Settings at Winet-S local web interface
 Settings at isolarcloud.com
 <img width="1724" alt="isolarcloud_energy_management_parameters" src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5539972/84b4265e-d53f-4357-b793-32b2b2a7d762">
 
-Note, it takes approx 10-15minutes for the icloud software to update the details for the Inverter.
+Note, it takes 10-15minutes for the icloud software to update the details for the Inverter.
 
 ## Starting and stopping the system (Leaf specific)
 When turning the system on, follow this startup procedure. Work quick, to avoid the inverter getting stuck in battery not detected mode.
