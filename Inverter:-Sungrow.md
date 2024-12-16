@@ -1,7 +1,7 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
+>**DC ARC is a REAL THING - ENSURE NO LOAD** is on any DC wires before working on the system.
 
-**DC ARC is a REAL THING - ENSURE NO LOAD** is on any DC wires before working on the system.
 
 ## Compatible Sungrow Inverters
 * Sungrow SH5.0/6.0/8.0/10RT: ✅ (BYD_CAN) 
