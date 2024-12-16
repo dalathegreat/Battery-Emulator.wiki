@@ -20,6 +20,16 @@ The Sungrow inverter works via CAN. The LilyGo board can have both a CAN battery
 
 ℹ️ Grounding is extremely important. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
 
+![image](https://github.com/user-attachments/assets/a4b58301-508d-4ecf-975b-08a858a35a01)
+
+Check resistance on CAN connections (can use STP or RS465 and earth to Inverter earth). Step-by-step:
+1) Power down your system completely.
+2) Use a multimeter to measure the resistance between the CAN High (H) and CAN Low (L) wires.
+3) The expected reading should be close to 60Ω if both terminators are present (120Ω in parallel). If you get a significantly different reading, check the terminations or for potential damage along the bus.
+4) Disconnect each device, and if they contain a termination resistor, it should read 120Ω when measuring.
+
+If the inverter CAN wiring is correct and with the inverter on, you should see a voltage of over 1V (eg 1.38V) - wires plugged into the inverter only.
+
 Some Sungrow inverters seem to have CAN communication issues when the battery and inverter are on the same LilyGo (known issue with SH5.0RS and Leaf battery). To resolve this, using two LilyGos to separate the inverter from the battery CAN is a good option. You can find a "how to" here (https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/wiki/Double-LilyGo#how-to-connect-it)
 Note: when using two LilyGos, both LilyGos need to have their terminating resistors present!
 
@@ -65,8 +75,9 @@ Settings at Winet-S local web interface
 Settings at isolarcloud.com
 <img width="1724" alt="isolarcloud_energy_management_parameters" src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5539972/84b4265e-d53f-4357-b793-32b2b2a7d762">
 
+Note, it takes approx 10-15minutes for the icloud software to update the details for the Inverter.
 
-## Starting and stopping the system
+## Starting and stopping the system (Leaf specific)
 When turning the system on, follow this startup procedure. Work quick, to avoid the inverter getting stuck in battery not detected mode.
 ### Startup
 1. First start the Sungrow inverter via AC switch
