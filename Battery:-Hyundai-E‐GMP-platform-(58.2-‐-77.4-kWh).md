@@ -49,7 +49,7 @@ Shared between the following models -
 The 800V battery architecture uses CAN-FD, so incase you plan on integrating this battery, you will need to get the [CAN-FD chip add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-chip)
 
 ## Wiring diagram
-See [KIA EV6 Battery](https://github.com/dalathegreat/Battery-Emulator/wiki/Kia-EV6-battery)
+See [KIA EV6 Battery](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-EV6)
 
 ### More information about battery and it's internals
 https://www.batterydesign.net/2022-kia-ev6/
