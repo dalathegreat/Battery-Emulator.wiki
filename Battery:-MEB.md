@@ -92,7 +92,7 @@ Oval hexagon socket head bolt part nr: WHT009218
 
 An AWG24 ethernet cable seems to work well. One pair for CAN, one for Pilotline, two pairs for 12V, where I crimped two wires together on pin 1 for GND.
 
-For the 12V a 30W power supply has been found to work ok.
+For the 12V a 30W power supply has been found to work ok, the BMS draws around 21W.
 
 ### Important information
 The battery control unit uses **CAN-FD** for its communication !!!
