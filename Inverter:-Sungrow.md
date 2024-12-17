@@ -7,7 +7,7 @@
 * Sungrow SH5.0/6.0/8.0/10RT: ✅ (BYD_CAN) 
 * Sungrow SH3.0/3.6/4.0/5.0/6.0RS: ✅ (BYD_CAN)
 * Sungrow SH3.0/3.6/4.0/5.0/6.0RS: **Australia** No BYD support, use SUNGROW_CAN instead
-   * SH5.0RS AU on old inverter software works on BYD_CAN
+   * SH5.0RS AU on [old inverter software](https://github.com/dalathegreat/Battery-Emulator/issues/670#issuecomment-2546911926) works on BYD_CAN
 * Sungrow SH8.0RS/SH10RS, SH15T-25T: **Australia** No BYD support, use SUNGROW_CAN instead
 * Sungrow SH15/20/25T: question: Unclear which protocol to use
 
