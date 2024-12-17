@@ -131,6 +131,15 @@ This battery has the part number 37501-AO050 , and this battery talks CAN-FD. Th
 
 ![image](https://github.com/user-attachments/assets/5e20fa9b-7586-4032-9b2d-74c1ffafcb0a)
 
+## Troubleshooting
+
+If you see Battery Voltage being reported as 6553.5V, it means that the battery is having internal issues.
+
+- Check if all cells are visible on the Cellmonitor page
+   - If all cells are not visible, you have a blown fuse on one of the balancing lines
+   - Another user reported corrosion on one of the balance lead plugs
+   - Whatever the case, opening the battery and investigating is required if cellvoltages are missing
+
 
 ## Credits
 Here are the sources used
