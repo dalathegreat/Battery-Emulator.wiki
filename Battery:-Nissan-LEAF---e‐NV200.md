@@ -26,7 +26,11 @@ The e-NV200 battery pack is 1578 (L) x 1102 (W) x 266 (H) mm and is packaged dif
 ![e-NV200 24/40kWh battery pack](https://www-asia.nissan-cdn.net/content/dam/Nissan/hong-kong/vehicles/e-nv200/product_code/product_version/performance/nv200-performance-battery.jpg.ximg.l_12_m.smart.jpg)
 
 ## Wiring diagram
-The following pictures show an example of hooking up a LEAF battery to a Fronius Gen24 inverter.
+The following pictures show an example of hooking up a LEAF battery to a Fronius Gen24 inverter. The same diagram can be useful for planning other inverter combinations.
+
+> [!NOTE]  
+> The LEAF BMS and contactors require 1A 12V power supply to operate
+
 Here's how to wire up the communication between the components.
 ![Wiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a540bfaa-f251-4961-85c9-1a2a611f3489)
 
