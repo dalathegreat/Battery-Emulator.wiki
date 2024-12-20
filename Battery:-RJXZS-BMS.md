@@ -33,14 +33,14 @@ Settings are configured on the RJXZS BMS via the TOPBMS smartphone app. The most
 ## Setting up the Battery-Emulator integration
 
 > [!IMPORTANT]
-> The RJXZS BMS runs at 250kbps CAN speed. Due to this it cannot be connected to same CAN bus as solar inverters
+> The RJXZS BMS runs at 250kbps CAN speed. Due to this it cannot be connected to same CAN bus as solar inverters. This BMS needs to be connected to the Native CAN (Built in CAN on LilyGo, CAN1 on Stark)
 
 Start by connecting the CAN port of the BMS, to the CAN port on the Battery-Emulator
 
 ![image](https://github.com/user-attachments/assets/3c2e7fe3-aa99-430b-9100-2d871cf0c80d)
 
 - If you have a Modbus inverter, connect it to the RS485 port of the Battery-Emulator
-- If you have a CAN inverter, you need to connect it to a separate 500kbps CAN channel, since the BMS runs at 250kbps
+- If you have a CAN inverter, you need to connect it to a separate 500kbps CAN channel, since the BMS runs at 250kbps on the native CAN
    - One option is to use [add on MCP2515](https://github.com/dalathegreat/Battery-Emulator/wiki/Dual-Can-(MCP2515-add%E2%80%90on)) board
    - Another options is to use [add on CAN-FD MCP2518](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-chip) board 
    - Third option is to use [Stark CMR board](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR)
