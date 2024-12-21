@@ -27,5 +27,5 @@ The S-BOX uses the following CAN message IDs: 0x100, 0x200, 0x210, 0x220, and 0x
 You can adjust the voltage limits and relay timers by modifying the BMW-SBOX.h file.
 
 ## More info
-* [https://github.com/damienmaguire/BMW_SBox]
-* [https://openinverter.org/wiki/BMW_Hybrid_Battery_Pack#S-Box]
+* [https://github.com/damienmaguire/BMW_SBox](https://github.com/damienmaguire/BMW_SBox)
+* [https://openinverter.org/wiki/BMW_Hybrid_Battery_Pack#S-Box](https://openinverter.org/wiki/BMW_Hybrid_Battery_Pack#S-Box)
