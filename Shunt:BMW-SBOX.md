@@ -12,11 +12,11 @@ The BMW S-BOX is a safety box that includes precharge contactors as well as volt
 
 White connector:
 
- PIN 1:  CAN-H  NOTE: 120ohm internal resistor!
- PIN 10: CAN-L
- PIN 3:  GND
- PIN 12: +12V
- PIN 14: +12V
+* PIN 1:  CAN-H  NOTE: 120ohm internal resistor!
+* PIN 10: CAN-L
+* PIN 3:  GND
+* PIN 12: +12V
+* PIN 14: +12V
 
 ## Integration with DIY project
 
@@ -27,5 +27,5 @@ The S-BOX uses the following CAN message IDs: 0x100, 0x200, 0x210, 0x220, and 0x
 You can adjust the voltage limits and relay timers by modifying the BMW-SBOX.h file.
 
 ## More info
- [https://github.com/damienmaguire/BMW_SBox]
- [https://openinverter.org/wiki/BMW_Hybrid_Battery_Pack#S-Box]
+* [https://github.com/damienmaguire/BMW_SBox]
+* [https://openinverter.org/wiki/BMW_Hybrid_Battery_Pack#S-Box]
