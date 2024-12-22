@@ -1,6 +1,9 @@
 ## What
 Since some inverters need to see only certain CAN messages on the bus, we can achieve this by adding a CAN-filter between the inverter and the rest of the CAN-bus. By doing this you can use the single CAN channel LilyGo board with an inverter that usually requires a dedicated CAN channel.
 
+![image](https://github.com/user-attachments/assets/3d34c254-4d06-4719-b479-a6973ab648af)
+
+
 ## How do I get the hardware?
 We utilize the cheaply and readily available CAN filter also used for Nissan LEAF battery upgrades. It is available on Aliexpress. Below are some purchase links, please note that you need the BLUE PCB for this code to work.
 
