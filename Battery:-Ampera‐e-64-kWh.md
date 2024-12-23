@@ -11,6 +11,11 @@ The following diagrams will help you to connect to the CAN buses on the Opel/Che
 > [!NOTE]
 > These batteries have multiple CAN buses that needs to be jumpered together to form one large CAN bus
 
+Example, development environment with contactor control via GPIO, and all 3x CAN buses connected together as one single bus
+
+![image](https://github.com/user-attachments/assets/6a2346d0-837f-47a7-946c-3925cf8d6d8f)
+
+
 ![AC laden](https://github.com/user-attachments/assets/395ed2a6-af3b-4a25-9b1a-461fb95f7f39)
 ![DC laden](https://github.com/user-attachments/assets/749eeaf7-9cc6-4c11-a8b3-3ec8cc63684c)
 ![temperatuur regeling accu verwarming ](https://github.com/user-attachments/assets/57b218a0-c6cc-4ee2-a134-856f44f86c7c)
