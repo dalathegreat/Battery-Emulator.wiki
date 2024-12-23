@@ -1,4 +1,4 @@
-## What
+## What is a CAN filter?
 Since some inverters need to see only certain CAN messages on the bus, we can achieve this by adding a CAN-filter between the inverter and the rest of the CAN-bus. By doing this you can use the single CAN channel LilyGo board with an inverter that usually requires a dedicated CAN channel.
 
 ![image](https://github.com/user-attachments/assets/3d34c254-4d06-4719-b479-a6973ab648af)
@@ -11,6 +11,9 @@ We utilize the cheaply and readily available CAN filter also used for Nissan LEA
 | :--------: | :---------: |
 | 2-port budget bridge | [AliExpress "MB CAN Filter 18 in 1](https://www.aliexpress.com/item/1005003112723581.html?)   |
 | STM32 USB flasher | [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2334524.m570.l1313&_nkw=ST+link+v2&_sacat=0&LH_TitleDesc=0&_odkw=ST+link+v23&_osacat=0)   |
+
+## Where do I get the software?
+WIP
 
 ## Flashing the CAN filter
 
