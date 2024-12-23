@@ -55,6 +55,7 @@ The following solar inverters have support. Remember to double check that the vo
 | BMW | [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) | All | ✅ | 270-400V
 | BMW |  [iX & i4-7 Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-iX,-i4%E2%80%90i7-(Gen5-platform)) |68 / 80.7| ✅ | 270-464V | Manual contactor control
 | BYD | [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3) | All | ✅ | 380-440V
+| Chevrolet | [Bolt](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | 64 | ⚠️ Testing ongoing | 
 | Citroen | [C-Zero](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | ? | ✅ | 310-370V
 | Hyundai |  [E‐GMP platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) |58.2 / 77.4| ⚠️ (Integration ongoing!) | 
 | Hyundai | [Kona 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh) | 39/64 | ✅ | 230-410V*
@@ -69,7 +70,7 @@ The following solar inverters have support. Remember to double check that the vo
 | Nissan | [Ariya](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-Ariya) | 87/63 | ⚠️ (CAN logs wanted!) | 
 | Nissan | [LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/30/40/62 | ✅ | 300-400V
 | Nissan | [e-NV200](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/40 | ✅ | 300-400V
-| Opel | [Ampera-e](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | | |
+| Opel | [Ampera-e](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | 64 | |
 | Peugeot | [Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | ? | ✅ | 310-370V
 | Polestar | [2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40---Polestar-2) | 78 | ✅ | 290-450V | Manual contactor control
 | Renault | [Kangoo](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Kangoo) | 22 | ⚠️ Testing ongoing | 
