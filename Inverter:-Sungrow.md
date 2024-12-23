@@ -14,7 +14,10 @@
 Note: In some countried support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumored to even be dropped in the SHxRT models. If you have a model that cannot use BYD_CAN, try to use SUNGROW_CAN to emulate a Sungrow SBR064 battery instead. As of June 2024, Australia has officially dropped all support for batteries other than Sungrow:
 https://service.sungrowpower.com.au/TI_20210824_Approved%20battery%20declaration%20for%20sungrow%20hybrid%20inverters_V16_EN-1.pdf
 
-**SUNGROW_CAN is currently under testing, as at Dec 2024.**
+**SUNGROW_CAN is currently under testing, as of Dec 2024.**
+
+Note: SH10RT(AU) - Your LilyGO/Inverter setup may exhibit unusual behavior even when everything is connected correctly. If you encounter error codes 714 and 703 on the Isolar cloud, or an 'Inverter_missing' error on the LilyGO BMS, wait until the next day. By then, the LilyGO should show a normal status. Afterward, ensure you clear any faults in the Isolar cloud to restore full functionality. This inverter only works with BYD CAN and has been confirmed to be work with the Sungrow V8.0 Dev firmware. Additionally, note that the battery might show as 100% in the Isolar cloud, regardless of its actual charge level. This configuration has been tested with a setup involving RJXZS BMS -> CAN NATIVE-LilyGO -> CAN2515 (with J1 header jumped) -> Inverter (using PIN5, PIN7).=
+
 
 ## Communication wiring
 The Sungrow inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time that have termination resistors in all ends, the terminating resistor needs to be removed from the board. Please measure CAN termination if you have issues. This is explained in [CAN-troubleshooting](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting)
