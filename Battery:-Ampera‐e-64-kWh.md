@@ -1,10 +1,15 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
+## Software setup
+To use the Bolt/Ampera battery, enable the line `#define BOLT_AMPERA_BATTERY` setting in USER_SETTINGS
 
 ## Wiring diagrams
 
 The following diagrams will help you to connect to the CAN buses on the Opel/Chevy batteries:
+
+> [!NOTE]
+> These batteries have multiple CAN buses that needs to be jumpered together to form one large CAN bus
 
 ![AC laden](https://github.com/user-attachments/assets/395ed2a6-af3b-4a25-9b1a-461fb95f7f39)
 ![DC laden](https://github.com/user-attachments/assets/749eeaf7-9cc6-4c11-a8b3-3ec8cc63684c)
