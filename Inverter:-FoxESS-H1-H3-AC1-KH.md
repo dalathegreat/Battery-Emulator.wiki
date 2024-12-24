@@ -22,6 +22,8 @@ This can be solved in a few ways:
    * Uses `FOXESS_CAN` protocol (Which is OK for co-existing on same CAN as EV battery)
 * FoxESS AC1
    * Uses `SOLAX_CAN` protocol
+* FoxESS KH
+   * Works with both `SOLAX_CAN` and `FOXESS_CAN` protocols
 ## Communication wiring
 The FoxESS inverter works via CAN. Connect the Inverter side Pin 4 & 5 to the Battery-Emulator
 
