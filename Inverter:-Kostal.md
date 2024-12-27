@@ -15,6 +15,10 @@ A checkmark (✅) indicates that an user has reported back successfully using th
 * Piko MP Plus 3.0-1, 3.0-2, 3.5-1, 3.5-2, 4.6-2, 5.0-2
 * PIKO 6.0 BA / 8.0 BA / 10 BA
 
+Note that for some models the battery feature is optional, and needs to be activated by via an activation code that needs to be purchased first.  This code must be entered either via the onscreen menu or the web interface. On older firmware versions this was possible with the regular user login, on newer firmware versions this requires a service code. The same is true for the battery setup.
+
+[1] https://www.kostal-solar-electric.com/Guideline_PLENTICORE-BYD/
+
 ## Communication wiring
 
 The Kostal inverter works via RS485. Connect pins A, B and GND from the kostal connector X601 to the corresponding points of the lilygo RS485 connector
