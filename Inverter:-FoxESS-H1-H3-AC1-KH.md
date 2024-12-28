@@ -19,7 +19,7 @@ This can be solved in a few ways:
    * Use `FOXESS_CAN` primarily.
    * Can also use `SOLAX_CAN` protocol, but some values will be wrong
 * FoxESS H3
-   * Uses `FOXESS_CAN` protocol (Which is OK for co-existing on same CAN as EV battery)
+   * Uses `FOXESS_CAN` protocol
 * FoxESS AC1
    * Uses `SOLAX_CAN` protocol
 * FoxESS KH
