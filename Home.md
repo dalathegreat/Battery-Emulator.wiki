@@ -17,36 +17,41 @@ The Battery-Emulator software can be run on either of the following devices:
 ## Supported inverters list
 The following solar inverters have support. Remember to double check that the voltage range of your inverter matches the battery you intend to use.
 
-|  Vendor |  Product Name | Supported | Notes | Battery voltage |
-| :--------: | :---------: | :---------: | :---------: | :---------: |
-| [Afore](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Afore)  | Afore AF17K-THA 230V | ✅ | Testing ongoing :zap: , good option for Norway | 150–800V
-| Canadian Solar | CSI-TE & CSI-HE & CSI-BHE Series | ⚠️ | Untested, works with HVS / HVM
-| [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Deye) | SUN-(5-20)K-SG01HP3-EU-AM2 |✅||
-| [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Deye) | SUN-(29.9-50)K-SG01HP3-EU-BM3 | ✅ |Both BYD_CAN and PYLON_CAN work|
-| [Ferroamp](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Ferroamp) | EnergyHub |✅||174-432V
-| [FoxESS H1/H3](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-FoxESS-H1-H3) | FoxESS H1 .. H3 | ✅ | Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
-| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Primo Gen24 Plus |✅||150-455V
-| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Symo Gen24 Plus |✅||150-455V
-| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Symo Hybrid 3.0/4.0/5.0-3-S |✅||150-455V
-| GE | GEH5.0/8.6/10-1U-10 | ⚠️ | Untested, works with HVS / HVM
-| [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | ET/BT & EH/BH & EHB |✅||
-| [Growatt](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt) | N/A | ⚠️ :zap: | Testing ongoing!
-| [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) | SUN2000 | ❌ Requires DC/DC converter, NOT supported
-| [Ingeteam](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Ingeteam) | STORAGE 1Play TL M (3-6 kW)|✅||
-| KACO | Blueplanet hybrid 6.0- 10.0 TL3 | ⚠️ | Untested, works with HVS / HVM
-| [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Kostal) | N/A | :zap: | Testing ongoing!| 120-650V
-| [Schneider](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Schneider) | XW PRO | ⚠️ :zap: | Testing ongoing! | 48V
-| [SMA Sunny Boy Storage](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-SMA-Sunny-Boy-Storage) | 2.5 / 3.7 / 5.0 / 6.0 | ✅
-| [SMA Sunny Island](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-SMA-Sunny-Island) | 4.4M / 6.0H / 8.0H | ⚠️ :zap: | Testing ongoing! | 48V
-| [SMA Sunny Tripower](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-SMA-Sunny-Tripower-Smart-Energy) | Smart 5.0-10.0 SE | ✅ | | 150-600V | 
-| [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sofar) | 5K...20KTL-3PH | ✅
-| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax) |X1 Hybrid|✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
-| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax) |X3 Hybrid|✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
-| [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solis) | RHI-3P(5-10)K-HVES-5G | ✅ / S6-EH1P10K-H-US-APST 
-| [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solis) | RHI-3P(5-10)K-HVES-5G | ✅ / S6-EH3P-(5-10.0K)-H-EU 
-| [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | SH5.0/6.0/8.0/10RT |✅| Some AU models not supported|150-600V
-| [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | SH3.0/3.6/4.0/5.0/6.0RS |✅| Some AU models not supported|80-460V
-| VIESSMANN | Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 | ⚠️ | Untested, works with HVS / HVM
+|  Vendor |  Product Name | phases | Supported | Notes | Battery voltage |
+| :--------: | :---------: | :---------: | :---------: | :---------: | :---------: |
+| [Afore](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Afore)  | [Afore AF17K-THA 230V](https://www.aforenergy.com/product/three-phase-hybrid-storage-inverter-3-17-kw-delta-voltage-series/) | 3 | ✅ | Testing ongoing :zap: , good option for Norway | 150–800V
+| Canadian Solar | CSI-TE & CSI-HE & CSI-BHE Series | | ⚠️ | Untested, works with HVS / HVM
+| [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Deye) | [SUN-(5-20)K-SG01HP3-EU-AM2](https://www.deyeinverter.com/product/hybrid-inverter-1/sun5-6-8-10-12-15-20ksg01hp3euam2-520kw-three-phase-2-mppt-hybrid-inverter-high-voltage-battery.html) | 3 |✅||
+| [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Deye) | [SUN-(29.9-50)K-SG01HP3-EU-BM3](https://www.deyeinverter.com/product/hybrid-inverter-1/sun29-9-30-35-40-50ksg01hp3eubm3-4-29-950kw-three-phase-2-3-4-mppt-hybrid-inverter-hv-battery-supported-339.html) | 3 | ✅ |Both BYD_CAN and PYLON_CAN work|
+| [Ferroamp](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Ferroamp) | [EnergyHub](https://ferroamp.com/en/products/energyhub/) | 3 |✅||174-432V
+| [FoxESS H1](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-FoxESS-H1-H3) | [FoxESS H1](https://www.fox-ess.com/1-phase/) | 1 | ✅ | Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
+| [FoxESS H3](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-FoxESS-H1-H3) | [FoxESS H3](https://www.fox-ess.com/3-phase/) | 3 | ✅ | Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
+| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | [Primo Gen24 Plus](https://www.fronius.com/en-gb/uk/solar-energy/installers-partners/products-solutions/residential-energy-solutions/gen24plus-inverter-with-flexible-backup-power) | 1 ||✅||150-455V
+| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | [Symo Gen24 Plus](https://www.fronius.com/en-gb/uk/solar-energy/installers-partners/products-solutions/residential-energy-solutions/gen24plus-inverter-with-flexible-backup-power) | 3 |✅||150-455V
+| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Symo Hybrid 3.0/4.0/5.0-3-S |  |✅||150-455V
+| GE | GEH5.0/8.6/10-1U-10 | | | ⚠️ | Untested, works with HVS / HVM
+| [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [ET hybrid solar](https://en.goodwe.com/et-plus-series-three-phase-hybrid-solar-inverter) | 3 |✅||
+| [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [BT AC battery inverter](https://en.goodwe.com/bt-series-three-phase-ac-coupled-retrofit-solar-inverter) | 3 |✅||
+| [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [EH hybrid solar](https://en.goodwe.com/eh-series-single-phase-hybrid-solar-inverter) | 1 |✅||
+| [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [BH AC battery inverter](https://en.goodwe.com/bh-series-single-phase-ac-coupled-retrofit-solar-inverter) | 1 |✅||
+| [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [EHB hybrid inverter, South Africa only)](https://en.goodwe.com/ehb-series-single-phase-hybrid-solar-inverter) |✅||
+| [Growatt](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt) | N/A | | ⚠️ :zap: | Testing ongoing!
+| [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) | SUN2000 | | ❌ Requires DC/DC converter, NOT supported
+| [Ingeteam](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Ingeteam) | [STORAGE 1Play TL M (3-6 kW)](https://www.ingeteam.com/us/en-us/sectors/energy-storage/p15_57_42/storage-1play-tlm.aspx) | 1 |✅||
+| KACO | [Blueplanet hybrid 6.0- 10.0 TL3](https://kaco-newenergy.com/products/blueplanet-hybrid-100-tl3) | 3 | ⚠️ | Untested, works with HVS / HVM
+| [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Kostal) | N/A | | :zap: | Testing ongoing!| 120-650V
+| [Schneider](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Schneider) | XW PRO | | ⚠️ :zap: | Testing ongoing! | 48V
+| [SMA Sunny Boy Storage](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-SMA-Sunny-Boy-Storage) | [2.5 / 3.7 / 5.0 / 6.0](https://www.sma.de/en/products/battery-inverters/sunny-boy-storage-37-50-60) | | ✅
+| [SMA Sunny Island](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-SMA-Sunny-Island) | 4.4M / 6.0H / 8.0H | | ⚠️ :zap: | Testing ongoing! | 48V
+| [SMA Sunny Tripower](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-SMA-Sunny-Tripower-Smart-Energy) | [Smart 5.0-10.0 SE](https://www.sma.de/en/products/hybrid-inverters/sunny-tripower-smart-energy) | 3  | ✅ | | 150-600V | 
+| [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sofar) | [5K...20KTL-3PH](https://sofarsolar.eu/products/hyd-5k20ktl-3ph/) | 3 | ✅
+| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax) |[X1 Hybrid](https://uk.solaxpower.com/x1-hybrid-g4/) | 1 |✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
+| [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax) |[X3 Hybrid](https://uk.solaxpower.com/products/x3-hybrid-g4/) | 3 |✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
+| [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solis) | [RHI-3P(5-10)K-HVES-5G](https://www.solisinverters.com/uk/rhi_3pinverter1/29118.html) | 3 | ✅ / S6-EH1P10K-H-US-APST 
+| [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solis) | [RHI-3P(5-10)K-HVES-5G](https://www.solisinverters.com/uk/rhi_3pinverter1/29118.html) | 3 | ✅ / S6-EH3P-(5-10.0K)-H-EU 
+| [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH5.0/6.0/8.0/10RT](https://en.sungrowpower.com/productDetail/905/mv-power-converter-hybrid-inverter-sh5-0-6-0-8-0-10rt) | 3 |✅| Some AU models not supported|150-600V
+| [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH3.0/3.6/4.0/5.0/6.0RS](https://en.sungrowpower.com/productDetail/2444/mv-power-converter-hybrid-inverter-sh3-0-3-6-4-0-5-0-6-0rs) | 1 |✅| Some AU models not supported|80-460V
+| VIESSMANN | Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 | | ⚠️ | Untested, works with HVS / HVM
 
 ## Supported batteries list
 
