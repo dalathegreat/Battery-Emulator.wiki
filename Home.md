@@ -34,7 +34,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [BT AC battery inverter](https://en.goodwe.com/bt-series-three-phase-ac-coupled-retrofit-solar-inverter) | 3 |✅||
 | [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [EH hybrid solar](https://en.goodwe.com/eh-series-single-phase-hybrid-solar-inverter) | 1 |✅||
 | [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [BH AC battery inverter](https://en.goodwe.com/bh-series-single-phase-ac-coupled-retrofit-solar-inverter) | 1 |✅||
-| [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [EHB hybrid inverter, South Africa only)](https://en.goodwe.com/ehb-series-single-phase-hybrid-solar-inverter) |✅||
+| [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [EHB hybrid inverter, South Africa only)](https://en.goodwe.com/ehb-series-single-phase-hybrid-solar-inverter) | 1 |✅||
 | [Growatt](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt) | N/A | | ⚠️ :zap: | Testing ongoing!
 | [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) | SUN2000 | | ❌ Requires DC/DC converter, NOT supported
 | [Ingeteam](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Ingeteam) | [STORAGE 1Play TL M (3-6 kW)](https://www.ingeteam.com/us/en-us/sectors/energy-storage/p15_57_42/storage-1play-tlm.aspx) | 1 |✅||
