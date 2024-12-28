@@ -32,6 +32,7 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 |  Product |  Purchase Link |
 | :--------: | :---------: |
 | Service disconnect switch XXXXXX |  XXXXXX   |
+| Low voltage 48pin connector |  [Aliexpress](https://www.aliexpress.com/item/1005006357343030.html?)   |
 
 ## How to compile the software for this battery type
 Make sure that the settings in the `USER_SETTINGS.h` file are correct. The line:
