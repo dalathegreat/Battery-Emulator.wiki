@@ -3,6 +3,7 @@
 
 ## Compatible Solax inverters
 * Solax X3 (all revisions)
+* Solax X3 Ultra (all revisions)
 * Solax X1 (all revisions)
 
 # ⚠️ Word of caution, CAN overvoltage ⚠️
