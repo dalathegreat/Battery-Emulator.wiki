@@ -38,7 +38,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [Schneider](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Schneider) | XW PRO | ⚠️ :zap: | Testing ongoing! | 48V
 | [SMA Sunny Boy Storage](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-SMA-Sunny-Boy-Storage) | 2.5 / 3.7 / 5.0 / 6.0 | ✅
 | [SMA Sunny Island](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-SMA-Sunny-Island) | 4.4M / 6.0H / 8.0H | ⚠️ :zap: | Testing ongoing! | 48V
-| SMA Sunny Tripower | Smart 5.0-10.0 SE | ⚠️ | Protocol added "SMA Tripower", testers welcome!
+| [SMA Sunny Tripower](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-SMA-Sunny-Tripower-Smart-Energy) | Smart 5.0-10.0 SE | ✅ | | 150-600V | 
 | [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sofar) | 5K...20KTL-3PH | ✅
 | [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax) |X1 Hybrid|✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
 | [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax) |X3 Hybrid|✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
