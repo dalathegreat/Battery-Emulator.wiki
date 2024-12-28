@@ -14,10 +14,12 @@ This can be solved in a few ways:
    - One option is to use [add on MCP2515](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515)) board
    - Another options is to use [add on CAN-FD MCP2518](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD)) board 
    - Third option is to use [Stark CMR hardware](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR)
+   - Fourth option is to use a [CAN filter](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-filter-hardware) between inverter and the rest of the system 
 
 ## Compatible FoxESS inverters
 * FoxESS H1
-   * Uses `SOLAX_CAN` protocol
+   * Use `FOXESS_CAN` primarily.
+   * Can also use `SOLAX_CAN` protocol, but some values will be wrong
 * FoxESS H3
    * Uses `FOXESS_CAN` protocol (Which is OK for co-existing on same CAN as EV battery)
 * FoxESS AC1
