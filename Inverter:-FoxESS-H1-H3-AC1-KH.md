@@ -7,8 +7,6 @@
 > This inverter* does not handle a CAN connected EV battery on the same channel.
 If the inverter which likes to see only extended CAN frames sees standard automotive CAN frames, the inverter will enter a fault state.
 
-*Only applies to `SOLAX_CAN` protocol
-
 This can be solved in a few ways:
 
    - One option is to use [add on MCP2515](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515)) board
