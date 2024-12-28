@@ -13,7 +13,7 @@ We utilize the cheaply and readily available CAN filter also used for Nissan LEA
 | STM32 USB flasher | [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2334524.m570.l1313&_nkw=ST+link+v2&_sacat=0&LH_TitleDesc=0&_odkw=ST+link+v23&_osacat=0)   |
 
 ## Where do I get the software?
-WIP
+Software for the CAN filter [can be found here](https://github.com/No-Signal/Can-Filter)
 
 ## Flashing the CAN filter
 
