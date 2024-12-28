@@ -1,7 +1,7 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-### Supported eCMP batteries
+### Supported Stellantis e-CMP batteries
 The following eCMP ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are currently supported
 
 - Citroen ë-C4 (2020-)
