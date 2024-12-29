@@ -20,7 +20,8 @@ White connector:
 
 ## Integration with DIY project
 
-The S-BOX uses the following CAN message IDs: 0x100, 0x200, 0x210, 0x220, and 0x300. When connecting the S-BOX to a shared CAN bus, ensure that these IDs are not already in use by other devices on the same bus to avoid conflicts.
+The S-BOX uses the following CAN message IDs: 0x100, 0x110, 0x200, 0x210, 0x220, 0x230, 0x300, 0x310, 0x320, 0x321, 0x322, 0x410, 0x510, 0x511, 0x5F0, 0x5F1 and 0x600. 
+When connecting the S-BOX to a shared CAN bus, ensure that these IDs are not already in use by other devices on the same bus to avoid conflicts.
 
 ## Configuration:
 
