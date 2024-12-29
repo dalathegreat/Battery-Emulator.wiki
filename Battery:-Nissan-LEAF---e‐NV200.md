@@ -73,6 +73,13 @@ Before the contactors turn on, both Inverter and Battery needs to give OK ✅ si
 
 NOTE: with some Leaf BMS (so far only noticed on the 30kWh 2016) the line batteryAllowsContactorClosing = true is never set: https://github.com/dalathegreat/Battery-Emulator/blob/d759946cc41882576b6c27be095fffe0f47ba191/Software/src/battery/NISSAN-LEAF-BATTERY.cpp#L745 . This prevents the automatic contactor sequence. A workaround is to force the value to always true. So if you are having problems with the contactor sequence, change the above line to `datalayer.system.status.battery_allows_contactor_closing = true;`
 
+## Periodic restart of BMS to prevent SOC drift
+The Nissan LEAF BMS is not able to operate 24/7 under all conditions. Overtime the SOC% will become less and less accurate, and in some conditions even the GIDS (Wh remaining) becomes confused (see [Issue 86](https://github.com/dalathegreat/Battery-Emulator/issues/86) )
+
+The solution is to periodicallt reset the 12V power going into the LEAF BMS (pin IGN or IGN+BAT). This can be automated by using the PERIODIC_BMS_RESET feature available in USER_SETTINGS. When this is enabled, a GPIO pin (See the HAL file for your hardware to see which pin), will be toggled ON upon start, and after 24 hours it will turn off for 30s. When the power is cut to this pin, the emulator is put into Paused state, meaning no CAN messages will be sent towards the battery, and the charge/discharge limits will go to 0W. After the 30 seconds have passed, power is turned back on to the pin, and the emulator is unpaused. This 3.3V pin can be used to control the 12V power going into the BMS via an SSR or other type of relay.
+
+This makes it possible to use the Nissan LEAF battery continously, without any worry of SOC% drifting overtime.
+
 ## Part numbers for Nissan LEAF batteries
 Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
 |  Product |  Purchase Link |
