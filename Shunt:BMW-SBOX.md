@@ -15,8 +15,8 @@ White connector:
 * PIN 1:  CAN-H  NOTE: 120ohm internal resistor!
 * PIN 10: CAN-L
 * PIN 3:  GND
-* PIN 12: +12V
-* PIN 14: +12V
+* PIN 12: +12V (Electronics, ~250mA)
+* PIN 14: +12V (Contactors)
 
 ## Integration with DIY project
 
