@@ -7,6 +7,8 @@
 * Sunny Boy Storage 5.0 (SBS-5.0) :heavy_check_mark: 
 * Sunny Boy Storage 6.0 (SBS-6.0) :heavy_check_mark: 
 
+All these use the `SMA_BYD_HVS_CAN` setting!
+
 # Word of caution, isolated CAN ⚠️
 This inverter does not handle a CAN connected EV battery on the same channel.
 If the inverter, which likes to see only BYD CAN frames, sees standard automotive CAN frames, the inverter will enter a fault state.
