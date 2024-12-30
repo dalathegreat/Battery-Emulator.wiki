@@ -4,6 +4,8 @@
 ## Compatible SMA inverters
 * Sunny Tripower Smart Energy 5.0 / 6.0 / 8.0 / 10.0 :heavy_check_mark: 
 
+All these inverters use the `SMA_TRIPOWER_CAN` option!
+
 # Word of caution, isolated CAN ⚠️
 This inverter does not handle a CAN connected EV battery on the same channel.
 If the inverter, which likes to see only BYD CAN frames, sees standard automotive CAN frames, the inverter will enter a fault state.
