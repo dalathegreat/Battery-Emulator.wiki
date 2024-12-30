@@ -42,7 +42,7 @@ This is how the SBS should be connected to the lily/stark hardware
 ## Compiling the software for SMA Sunny Boy Storage inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
-`#define BYD_SMA   //Enable this line to emulate a SMA compatible "BYD Battery-Box HVS 10.2KW battery" over CAN bus`
+`#define SMA_BYD_HVS_CAN  //Enable this line to emulate a "BYD Battery-Box HVS 10.2KW battery" (SMA compatible) over CAN bus`
 
 Needs to be uncommented for the software to emulate the SMA specific BYD H protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
