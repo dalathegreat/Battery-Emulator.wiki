@@ -5,7 +5,9 @@
 If you are seeing this message, it means the embedded code on the board crashed fatally, which resulted in an automatic reboot. This is unwanted behavior, and should be investigated by a developer.
 
 ### How do I help?
-By providing debug logs and reporting a Github issue! This is explained in the steps below:
+By providing debug logs and reporting a Github issue! This is explained in the steps below.
+
+You can also try to isolate a specific component in the software, for instance try disabling MQTT, or switch some other functionality off. This can help narrow down the component causing the crash
 
 ### Step 1: Gather logs
 If you are seeing panic resets, connect the USB cable to a PC, and enable serial monitor in the Arduino IDE. Let the log capture all data that the board spits out, and when the Panic reset occurs, store all the text into a .txt file.
