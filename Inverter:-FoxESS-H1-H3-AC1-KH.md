@@ -4,7 +4,7 @@
 # Word of caution, isolated CAN
 
 > [!IMPORTANT]  
-> This inverter* does not handle a CAN connected EV battery on the same channel.
+> This inverter does not handle a CAN connected EV battery on the same channel.
 If the inverter which likes to see only extended CAN frames sees standard automotive CAN frames, the inverter will enter a fault state.
 
 This can be solved in a few ways:
@@ -42,6 +42,9 @@ Next step is then to select the battery that you intend to use, for instance if 
 `#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
 
 After setting this up, flash the board.
+
+## Troubleshooting
+* If you see CAN_INVERTER_MISSING, it might be a good idea to restart the inverter itself. It sometimes does not recover the startup routine if you have disconnected wires on the fly
 
 ## Installation examples
 Feel free to add your own images here!
