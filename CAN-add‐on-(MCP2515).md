@@ -65,7 +65,8 @@ When using the MCP2515, make sure that the can_config inside USER_SETTINGS.cpp i
 
 Also make sure the option #define CAN_ADDON is enabled in the USER_SETTINGS.h
 
-![image](https://github.com/user-attachments/assets/23849e84-004c-48b8-a1d5-5546b8050d0d)
+![image](https://github.com/user-attachments/assets/3728b865-f0cd-42b6-9ebe-608218a63511)
+
 
 ## Troubleshooting steps
 If you are having problems with the MCP2515 add-on chip not detecting/sending any CAN messages, check the following:
