@@ -166,6 +166,13 @@ Connections info: https://electrek.co/2017/08/24/tesla-model-3-exclusive-battery
 
 ![image](https://github.com/user-attachments/assets/aa2efff9-a052-460d-90ff-9c6fbfecc912)
 
+## Periodic forced balancing
+To help keep LFP batteries balanced outside of a Tesla vehicle, the emulator has a forced balancing mode. The forced balancing mode can be enabled via the Settings page. It is recommended to run this once per month on Tesla LFP batteries. **Before enabling, make sure battery is close to full, and you have enough sun or grid power to continue charging and forcing the balance!**
+
+When enabling the Manual LFP balancing , the balancing runs for the specified amount of time, set in Balancing max time. The balancing parameters, Balancing float power , Max battery voltage , Max cell voltage and Max cell voltage deviation can also be adjusted from here.
+
+![image](https://github.com/user-attachments/assets/ff8d1b9d-5c3a-4824-8d3f-83d531ee7076)
+
 
 ## Example integration
 Check out this excellent summary from user "k" on the Discord server 🙌 
