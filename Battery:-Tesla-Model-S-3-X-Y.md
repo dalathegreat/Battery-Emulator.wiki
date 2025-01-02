@@ -33,7 +33,9 @@ The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it 
 
 Also note that Tesla Model S/X needs to be newer than 2020+ to work with the current code!
 
-If you're looking at an existing pack and are wanting to try and decipher more information about it, you can try looking here for serial number information [Tesla Model 3 service manual](https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-70E58915-D9C5-42E4-BB41-3CA992532667.html)
+If you're looking at an existing pack and are wanting to try and decipher more information about it, you can try looking here for serial number information [Tesla Model 3 2024 service manual](https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-70E58915-D9C5-42E4-BB41-3CA992532667.html)
+Tesla Model 3 Electrical Reference can be found [Here](https://service.tesla.com/docs/Model3/ElectricalReference/).
+Tesla Model Y Electrical Reference can be found [Here](https://service.tesla.com/docs/ModelY/ElectricalReference/).
 
 ### Note on LFP chemistry
 All Model S/X packs are NCM/A chemistry
