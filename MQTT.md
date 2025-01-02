@@ -17,12 +17,14 @@ Main purpose for this implementation is better integration with popular home aut
 # Enabling MQTT in the software
 To start using MQTT, make sure that the line `#define MQTT` is set in the USER_SETTINGS.h file. Here you can also specify the IP address for the server on the `MQTT_SERVER` line, and the port used on the `MQTT_PORT` line.
 
-![image](https://github.com/user-attachments/assets/2bf8b37d-b9c6-413d-bde9-657c843e22ea)
+![image](https://github.com/user-attachments/assets/200c5107-abd9-46d6-8e43-464e17a5e3d3)
+
 
 ## MQTT settings
-The username and password for MQTT can be set in the USER_SETTINGS.cpp file. Incase you want to use no login info, set fields to NULL
+The username and password for MQTT can be set in the USER_SETTINGS.cpp file. Incase you want to use no login info, set fields to NULL. Here you can also specify the IP address for the server on the `MQTT_SERVER` line, and the port used on the `MQTT_PORT` line.
 
-![image](https://github.com/user-attachments/assets/0c91922f-7c1a-4dcb-adb0-9636ed05efcb)
+![image](https://github.com/user-attachments/assets/d043dcdf-c2a2-45fd-9748-f4804300c821)
+
 
 # Published data
 Out of the box, the MQTT implementation publishes to a ```BE/info``` topic that holds SOC, SOH, min/max temperature and min/max cell voltage. On select battery implementations that update cell voltage data, all cell voltages are published in a separate ```BE/spec_data``` topic. Battery emulator events are published to ```BE/events``` topic. By default, all data is published with the ```retain``` flag set, which simplifies having e.g. MQTT Sensors in Home Assistant.
