@@ -45,10 +45,12 @@ Needs to be uncommented for the software to interface correctly with the battery
 
 Next step is then to select the inverter protocol that you intend to use. After setting this up, press compile and upload to the board!
 
-This is early in the implement of this battery so contactor control must be performed with external relays/mosfets at the moment.
+### CAN controlled contactors
+This feature was introduced in 8.1.0
 
 ### PWM controlled contactors
-When using PWM control, the following parameters seem to work nicely with the Volvo contactors:
+Old implementation:
+When using PWM controlled contactors, the following parameters seem to work nicely with the Volvo contactors:
 
 - Frequency 40000, Hold Duty 690
 
