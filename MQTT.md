@@ -15,13 +15,13 @@ Main purpose for this implementation is better integration with popular home aut
 - [References](#references)
 
 # Enabling MQTT in the software
-To start using MQTT, make sure that the line `#define MQTT` is set in the USER_SETTINGS.h file. Here you can also specify the IP address for the server on the `MQTT_SERVER` line, and the port used on the `MQTT_PORT` line.
+To start using MQTT, make sure that the line `#define MQTT` is set in the USER_SETTINGS.h file. 
 
 ![image](https://github.com/user-attachments/assets/200c5107-abd9-46d6-8e43-464e17a5e3d3)
 
 
 ## MQTT settings
-The username and password for MQTT can be set in the USER_SETTINGS.cpp file. Incase you want to use no login info, set fields to NULL. Here you can also specify the IP address for the server on the `MQTT_SERVER` line, and the port used on the `MQTT_PORT` line.
+The username and password for MQTT can be set in the USER_SECRETS file. Incase you want to use no login info, set fields to NULL. Here you can also specify the IP address for the server on the `MQTT_SERVER` line, and the port used on the `MQTT_PORT` line.
 
 ![image](https://github.com/user-attachments/assets/d043dcdf-c2a2-45fd-9748-f4804300c821)
 
