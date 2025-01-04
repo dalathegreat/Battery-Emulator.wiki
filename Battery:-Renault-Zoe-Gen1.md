@@ -2,7 +2,11 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 # FAQ: Renault Zoe Battery Gen1
-Gen1 Zoe batteries are marked Stable in the software. However, not all values are available via CAN, there are still improvements that can be made. Some values are estimated based on others, help wanted on reverse engineering the last values. See the TODO in the Gen1.cpp file for more info
+Gen1 Zoe batteries are marked Stable in the software. However, a few improvements can be made.
+
+Still TODO:
+- Fix the missing cell96 issue (Only cells 1-95 is shown on cellmonitor page on the web server) Through MQTT, cell96 is visible.
+- Automatically detect if we are on 22 or 41kWh battery (Nice to have, requires log file from 22kWh battery)
 
 ## Variants of the Zoe
 There are 3x batteries available for the Zoe, this page focuses on the Gen1 22/41kWh batteries
