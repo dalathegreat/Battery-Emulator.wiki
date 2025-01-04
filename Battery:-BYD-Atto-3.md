@@ -73,3 +73,6 @@ This has now been improved, we added a configurable option to the BYD-ATTO-3-BAT
 The "More battery info" page also now shows what is used. It will either show Estimated from voltage OR Measured by BMS , based on the configuration
 
 ![image](https://github.com/user-attachments/assets/44e9f944-8d1e-4641-b4c2-707cc47250a1)
+
+### How do I unlock a crashed battery?
+We are aiming to add battery crash-unlocking to the software. For this, we will need to get a CAN log from when a "[BYD VDS2100 Diagnostic Tester Scan Tool](https://baochimingche.com/product/byd-diagnostic-tester/)" is used to unlock a locked battery. Once we have this info, we can implement it to the software. So if you have access to one of these tools, let us know!
