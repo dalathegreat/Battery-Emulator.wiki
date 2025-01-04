@@ -6,7 +6,7 @@
 ## Battery specifications / Serial numbers
 The following batteries are supported:
 * 78kWh Volvo XC40 - Recharge, 2021-
-* 78kWh Polestar 2 - Long range, 2020- 
+* 78kWh Polestar 2 - Long range, 2020- ,2021-, 2022-, 2023-
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/4ff233b6-1e9a-4492-a166-45a6d78af3f1)
 
@@ -22,7 +22,7 @@ Attached below are pictures of the BMS pinout. Connect the pins to the LilyGo an
 * Pin 42 to LilyGo CAN - H
 * Pin 43 to LilyGo CAN - L
 * Pin 24 & 33 to +12V
-* Pin 48 GND
+* Pin 48 GND -> «This wire needs to be connected to the battery casing»
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/117033960/e4ac7515-86fe-482c-b216-d205493f90d8)
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/117033960/56981584-4efd-4f97-8180-f7b1a2977b7c)
