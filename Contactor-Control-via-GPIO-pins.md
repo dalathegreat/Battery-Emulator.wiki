@@ -40,7 +40,7 @@ To keep things simple, it is recommended to use Solid State Relays (SSR). These 
 - (LilyGo) GND - All 3x SSR - input
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/06e007b4-bc97-4f21-a37f-34016b46ac4a)
 
-(Easier with the [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR), no SSR needed on this hardware since the outputs are rugged)
+(Easier with the [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR), no SSR needed on this hardware since the outputs are rugged)
 
 ### Troubleshooting 👓 
 Before the contactors turn on, both Inverter and Battery needs to give OK ✅ signal. This can be verified via the Webinterface. In this screenshot, battery is preventing startup:
