@@ -8,6 +8,13 @@ Preface, the entire Battery-Emulator project sets out to achieve safe re-use of 
 ## BMW S-BOX
 The BMW S-BOX is a safety box that includes precharge contactors as well as voltage and current probes and fuse. S-BOX can be used eg. on DIY HV Battery and with CHAdeMo vehicles 
 
+|  Part Number |  Supported | Precharge resistor | Negative/Positive Relays | Precharge relay |  Notes |
+| :--------: | :---------: | :---------: | :---------: | :---------: | :---------: |
+| 8686893 | ✅ | 15 Ω | ? | AEC51012 | HW 24.002, SW 10.050 |
+
+
+
+
 ## Wiring
 
 White connector:
