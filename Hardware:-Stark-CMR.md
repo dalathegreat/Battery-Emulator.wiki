@@ -50,7 +50,7 @@ Make sure that `HW_STARK` is set in the USER_SETTINGS.h file
 
 ### Where can I get one?
 Additional information on the Stark CMR and upcoming related products is available at [redispose.se](https://redispose.se) where you also have the option to buy the unit when available.<br/>
-On the project discord you'll find a thread called "Stark Hardware" where you can chat to Stark CMR users.<br/>
+On the [project discord](https://www.patreon.com/c/dala) you'll find a thread called "Stark Hardware" where you can chat to Stark CMR users.<br/>
 You're also welcome to contact [Johan](mailto:info@redispose.se) directly if you have any questions regarding the hardware.
 
 ### Documents
