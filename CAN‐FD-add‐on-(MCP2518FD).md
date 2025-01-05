@@ -7,6 +7,9 @@ Some batteries use CAN-FD insteaf of just CAN. Batteries like Kia EV6 are moving
 ### Hardware
 The hardware used is an inexpensive chip, "MCP2518FD Pro", which can be purchased [HERE](https://www.aliexpress.com/item/1005006433378885.html)
 
+> [!NOTE]
+> While the code techincally works with MCP2517FD chips, these chips have nasty hardware bugs and should be avoided. Please source MCP2518FD chips instead to ensure proper CAN-FD operation.
+
 ### Connecting it
 
 ![lilygo-and-canfd](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/26c54d4e-2558-4dbf-b2ab-3f1112f54264)
