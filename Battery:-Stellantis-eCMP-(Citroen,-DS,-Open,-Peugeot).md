@@ -2,13 +2,30 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ### Supported Stellantis e-CMP batteries
-The following eCMP ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are currently supported
+The following eCMP ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are currently being integrated
 
 - Citroen ë-C4 (2020-)
 - DS DS3 (2020-)
 - Opel/Vauxhall Corsa-e/Mokka-e (2019-)
 - Peugeot e-208/e-2008(2020-)
 - Partner/Vivaro/Proace (2020-)
+
+### Battery dimensions
+The battery weighs approximately 350kg
+
+The battery has an operating voltage between 392,2 and 453,6 VDC
+
+The eCMP platform comes in three different physical sizes, A, B and C type:
+
+| Designation |  Type | Models | Length (mm) | Width (mm) | Height (mm) |
+| :--------: | :---------: | :---------: | :---------: | :---------: | :---------: |
+| A | eCMP L1 | eP2JO (Corsa-e), eP21 (208), eD34 (DS3), eP2QO (Mokka) | 2090| 1280| 280
+| B | eCMP L2 V1 | eP24 (2008) | 2145| 1280| 280
+| C | eCMP L2 V2 | eC41 (C4) | 2145| 1280| 280
+
+![image](https://github.com/user-attachments/assets/5ca3b9fd-e8e7-4845-a48e-15f114df6585)
+
+
 
 ### Wiring pinout
 The following pinout has been reverse engineered on an ë-C4
