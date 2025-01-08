@@ -51,7 +51,7 @@ General connection scheme to Battery Emulator:
 
 <img width="2376" alt="scheme-min" src="https://github.com/user-attachments/assets/d48efa23-62de-4d8d-b485-b54265be01b3">
 
-Precharge capacitors are still required, as nothing changes compared to connecting M3/Y batteries [see the article on connecting M3/Y](https://github.com/dalathegreat/Battery-Emulator/wiki/Tesla-Model-S-3-X-Y-battery).
+Precharge capacitors are still required, as nothing changes compared to connecting M3/Y batteries [see the article on connecting M3/Y](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-3-X-Y).
 
 In cars, these batteries typically work together with 16V li-ion batteries in the vehicle's onboard network.
 However, the batteries I tested with the Battery Emulator used 12V batteries. The charging voltage does not exceed 14.25V, which is the same as in the M3/Y. 
