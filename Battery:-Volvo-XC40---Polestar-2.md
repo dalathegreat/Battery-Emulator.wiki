@@ -22,12 +22,14 @@ Attached below are pictures of the BMS pinout. Connect the pins to the LilyGo an
 * Pin 42 to LilyGo CAN - H
 * Pin 43 to LilyGo CAN - L
 * Pin 24 & 33 to +12V
-* Pin 48 GND -> «This wire needs to be connected to the battery casing»
+* Pin 47 This wire needs to be connected to the battery casing
+* Pin 48 GND 
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/117033960/e4ac7515-86fe-482c-b216-d205493f90d8)
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/117033960/56981584-4efd-4f97-8180-f7b1a2977b7c)
 
-To use the CAN contactors on Volvo XC40 and Polestar2, you need to connect the GND from the battery connector (PIN48) to the battery case. This GND is used for insulation monitoring. Without it, the battery will not be able to check the insulation integrity and will not engage contactors.
+To use the CAN contactors on Volvo XC40 and Polestar2, you need to connect the GND from the battery connector (PIN47) to the battery case. This GND is used for insulation monitoring. Without it, the battery will not be able to check the insulation integrity and will not engage contactors.
+**You must use a DC-DC converter (which you can purchase from the link below) and connect it to the high-voltage output from the front motor. If you skip this step and try to start the battery directly, an irreversible error will occur. After this error, you won't be able to engage the contactor via the CAN bus anymore.**
 
 ## Part numbers
 Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
@@ -35,6 +37,7 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 | :--------: | :---------: |
 | Service disconnect switch XXXXXX |  XXXXXX   |
 | Low voltage 48pin connector |  [Aliexpress](https://a.aliexpress.com/_ExZIFZS)   |
+| DC DC |  [Aliexpress](https://a.aliexpress.com/_EvAwmxw)   |
 
 ## How to compile the software for this battery type
 Make sure that the settings in the `USER_SETTINGS.h` file are correct. The line:
@@ -47,14 +50,4 @@ Next step is then to select the inverter protocol that you intend to use. After 
 
 ### CAN controlled contactors
 This feature was introduced in 8.1.0
-
-### PWM controlled contactors
-Old implementation:
-When using PWM controlled contactors, the following parameters seem to work nicely with the Volvo contactors:
-
-- Frequency 40000, Hold Duty 690
-
-![image](https://github.com/user-attachments/assets/4f4786f3-fa9c-4e5e-a181-975adac0b83d)
-
-![image](https://github.com/user-attachments/assets/ef495025-c891-4963-b7b2-4ad2eb99d954)
 
