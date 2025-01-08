@@ -29,6 +29,8 @@ Attached below are pictures of the BMS pinout. Connect the pins to the LilyGo an
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/117033960/56981584-4efd-4f97-8180-f7b1a2977b7c)
 
 To use the CAN contactors on Volvo XC40 and Polestar2, you need to connect the GND from the battery connector (PIN47) to the battery case. This GND is used for insulation monitoring. Without it, the battery will not be able to check the insulation integrity and will not engage contactors.
+
+
 **You must use a DC-DC converter (which you can purchase from the link below) and connect it to the high-voltage output from the front motor. If you skip this step and try to start the battery directly, an irreversible error will occur. After this error, you won't be able to engage the contactor via the CAN bus anymore.**
 
 ## Part numbers
