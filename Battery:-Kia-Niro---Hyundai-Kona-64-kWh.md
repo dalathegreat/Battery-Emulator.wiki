@@ -141,6 +141,15 @@ If you see Battery Voltage being reported as 6553.5V, it means that the battery 
    - Another user reported corrosion on one of the balance lead plugs
    - Whatever the case, opening the battery and investigating is required if cellvoltages are missing
 
+## Notes on waterdamage
+
+> [!WARNING]
+> These batteries are not waterproof. Water can easily enter thru the service disconnect switch. Store and operate in a dry area!
+
+Attached pictures from packs that did not detect all cells. Root cause was water damage, causing fuses and PCB traces to blow up. Placing batteries vertically can make water sloosh around and short out. You have been warned!
+
+![image](https://github.com/user-attachments/assets/1d0cb45a-1fb2-4ee5-b10d-220f4cc9f3ff)
+
 
 ## Credits
 Here are the sources used
