@@ -57,7 +57,7 @@ When turning the system on, follow this startup procedure. Work quick, to avoid 
 ## Compiling the software for GoodWe inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
-`#define BYD_BYD       //Enable this line to emulate a "BYD Battery-Box Premium HVS" over CAN Bus`
+`#define BYD_CAN       //Enable this line to emulate a "BYD Battery-Box Premium HVS" over CAN Bus`
 
 Needs to be uncommented for the software to emulate the BYD protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
