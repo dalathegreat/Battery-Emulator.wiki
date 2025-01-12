@@ -62,6 +62,7 @@ The following solar inverters have support. Remember to double check that the vo
 | :--------: | :---------: | :---------: | :---------: |:---------: | :---------: |
 | BMW | [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) | All | ✅ | 270-400V
 | BMW |  [iX & i4-7 Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-iX,-i4%E2%80%90i7-(Gen5-platform)) |68 / 80.7| ✅ | 270-464V | Manual contactor control
+| BMW |  [PHEV (330e/530e etc)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-PHEV-(Gen-3&4-platform)) |12 / 24| ⚠️ Testing ongoing | 270-400V | Manual contactor control
 | BYD | [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3) | All | ✅ | 380-440V
 | Chevrolet | [Bolt](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | 64 | ⚠️ Testing ongoing | 
 | Citroen | [C-Zero](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | ? | ✅ | 310-370V
