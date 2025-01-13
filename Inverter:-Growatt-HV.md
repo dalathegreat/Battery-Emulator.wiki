@@ -2,7 +2,10 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Compatible Growatt inverters
-* Growatt SPH 10 10000TL3 BH-UP :question: 
+The current implementation emulates a "HVC 60050-A1 BMS". This means the following inverters might work
+* Growatt SPH 10 10000TL3 BH-UP :question:
+* Growatt SPA 4000-10000TL3 BH-UP :question:
+
 
 ## Incompatible Growatt inverters
 * Growatt MIN TL-XH (This inverter does not have the DC-DC converter between internal DC-bus and battery connectors, also the RS485 protocol is not modbus and Growatt support does not release the internal protocol.)
