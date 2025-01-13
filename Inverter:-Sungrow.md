@@ -6,9 +6,9 @@
 ## Compatible Sungrow Inverters
 * Sungrow SH5.0/6.0/8.0/10RT: ✅ (BYD_CAN) 
 * Sungrow SH3.0/3.6/4.0/5.0/6.0RS: ✅ (BYD_CAN)
-* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: **Australia** No BYD support, use SUNGROW_CAN instead
+* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: **Australia** No BYD support, (SUNGROW_CAN is under development)
    * SH5.0RS AU on [old inverter software](https://github.com/dalathegreat/Battery-Emulator/issues/670#issuecomment-2546911926) works on BYD_CAN
-* Sungrow SH8.0RS/SH10RS, SH15T-25T: **Australia** No BYD support, use SUNGROW_CAN instead
+* Sungrow SH8.0RS/SH10RS, SH15T-25T: **Australia** No BYD support, (SUNGROW_CAN is under development)
 * Sungrow SH15/20/25T: question: Unclear which protocol to use
 
 Note: In some countried support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumored to even be dropped in the SHxRT models. If you have a model that cannot use BYD_CAN, try to use SUNGROW_CAN to emulate a Sungrow SBR064 battery instead. As of June 2024, Australia has officially dropped all support for batteries other than Sungrow:
