@@ -22,7 +22,7 @@ When using the 22/41kWh Gen1 battery, be sure to enable the line `#define RENAUL
 ## Safety fuse/switch
 Note the battery fuse. Do not confuse it with the version from the 52kWh battery. Use OEM fuse, part no: **993B1 5333R**
 ![image](https://github.com/user-attachments/assets/f416b569-c0d5-4b43-8d6c-c813ed43f15e)
-There are also two other fuses inside the pack. There is a fuse under the cover for the contactors and a fuse at the join of the two halves of the pack at the opposite end from the connectors.
+There are also two other fuses inside the pack. There is a fuse under the cover for the contactors and a fuse at the join of the two halves of the pack at the opposite end from the connectors. If the fuse in the middle of the pack blows, this shows as a cell imbalance with cell 48 being somewhere around 0v. Replacing the fuse restores operation.
 
 ## Part numbers for Renault Zoe 23/41kWh batteries
 |  Product |  Purchase Link |
