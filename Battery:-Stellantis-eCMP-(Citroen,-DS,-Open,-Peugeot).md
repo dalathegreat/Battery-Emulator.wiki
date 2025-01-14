@@ -1,6 +1,20 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
+## Integration ongoing :low_battery: 
+
+/* TODO:
+This integration is still ongoing. Here is what still needs to be done in order to use this battery type
+- Find SOC%
+- Find battery voltage
+- Find current value
+- Find/estimate charge/discharge limits
+- Find temperature
+- Figure out contactor closing
+   - Which CAN messages need to be sent towards the battery?
+*/
+
+
 ### Supported Stellantis e-CMP batteries
 The following eCMP ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are currently being integrated
 
