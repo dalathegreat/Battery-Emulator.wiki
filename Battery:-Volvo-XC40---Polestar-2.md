@@ -12,8 +12,8 @@ The following batteries are supported:
 
 ## Wiring diagram, low voltage
 Connect HVIL2_EXT_IN and HVIL2_EXT_OUT together with a cable. (this will close the HVIL loop in BECM)
-The BECM has no built in 120ohm resistor. (BECM = Battery Energy Control Module) 
 
+The BECM has no built in 120ohm resistor. (BECM = Battery Energy Control Module) 
 Make sure the terminating resistors are correct. CAN networks should have two 120 Ohm resistors in each end of the network. With everything OFF, you can measure resistance between CAN-H and CAN-L. The result should be 60 Ohm.
 
 Attached below are pictures of the BMS pinout. Connect the pins to the LilyGo and 12V supply like this:
