@@ -38,6 +38,13 @@ Tesla Model 3 Electrical Reference can be found [Here](https://service.tesla.com
 Tesla Model Y Electrical Reference can be found [Here](https://service.tesla.com/docs/ModelY/ElectricalReference/).
 Tesla Service Mode User Guild [Here](https://service.tesla.com/docs/Public/ServiceMode/service_mode_user_guide.pdf).
 
+### How do I test a battery before buying ?
+It is possible to test a battery quite easily before purchase. For this you need the X098 connector, some resistors, a LilyGo board, and a 12V battery. See [this video for a step by step on how to connect to a Tesla battery](https://youtu.be/Zikb94dxlTM?si=u05h9BuUjtZo3BW2&t=122)
+
+Example, LilyGo board with 12V battery used to test a Tesla Model Y battery, which had sat for 2 years and turned out to have a nasty 500mV defect. So the person really avoided a costly mistake by testing the battery beforehand!
+
+![image](https://github.com/user-attachments/assets/5472a78a-e78b-40f4-b212-8053c00a4940)
+
 ### Note on LFP chemistry
 All Model S/X packs are NCM/A chemistry
 
