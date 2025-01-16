@@ -10,11 +10,12 @@ This section will guide you towards making a safer installation of the battery
 ### Battery placement
 The most important decision to make is battery placement. Any used EV pack should always be operated in an area where a potential fire would not be of risk for human life. Almost all salvage batteries come from crashed vehicles, with an unknown history. While the Battery-Emulator and your solar inverter performs several safety checks, note that almost all checks rely on communication data, so a physical error (damaged cell casings, ruptured/leaking cells, corrosion etc.) wont be easily detectable via software.
 
-Due to all this, it is recommended to only install batteries:
+Due to all this, it is recommended to only install batteries in the following places:
 * Outside
 * Detached garage
 * Tool-shed
 * Underground
+* Shipping container
 
 Regardless of placement, great care must be taken to avoid water getting into the battery. While most EV batteries are splash proof, they cannot cope with large amounts of water/rain. If you are installing a battery outside, construct a roof to keep the battery dry.
 
@@ -22,7 +23,26 @@ Regardless of placement, great care must be taken to avoid water getting into th
 > Batteries can often be tilted, and installed on the side of a wall to save space
 
 #### Examples of battery placement
-TODO
+
+Example: Detached garage, vertical placement
+![image](https://github.com/user-attachments/assets/1a33cc93-6d1a-4be8-a17e-0fd430b702d5)
+
+Example: Wallmounted, with extra roofing
+
+![image](https://github.com/user-attachments/assets/88558fc8-8054-4b43-9dd8-837e9d8b8ebc)
+
+Example: Outside, vertical placement with waterproofing
+
+![image](https://github.com/user-attachments/assets/dc3577e8-7f30-4dab-9a36-e32d37791f15)
+
+Example: Underground concrete sarcophagus 
+
+![image](https://github.com/user-attachments/assets/3a5dfe66-1767-47cc-90ff-1a9bd4846f16)
+
+Example: Shipping container
+
+![image](https://github.com/user-attachments/assets/7d1b0eb7-437d-4223-8352-524c965b3dc4)
+
 
 ### Wires and fuses
 - Gauges, most inverters accept 6mm² or 10mm². Most EV packs are 50mm², so you will need to step down this wire thickness. 
