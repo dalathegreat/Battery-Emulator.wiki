@@ -53,11 +53,11 @@ DC wire sizing is a very important part of planning your battery build. Most inv
 
 * DC cabling should also be installed in a conduit, to avoid any external factors damaging the insulation around the wires. The conduit material can either be plastic or aluminium, depends on what's typical in your region.
 
+* Avoid installing communication wires next to high voltage wiring, in order to avoid signal interference
+
 Example, 50mm² cable stepped down to 10mm², and at the same time fused off with a 25A solar DC ceramic fuse
 
 ![image](https://github.com/user-attachments/assets/1ab9fe8b-884d-4f54-9925-b964d02eafa4)
-
-
 
 If you just want to step down the wire size, you can use a terminal block such as [this one](https://www.aliexpress.com/item/1005007537314525.html?)
 
