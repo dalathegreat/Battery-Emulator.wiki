@@ -2,7 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 # Installation guidelines
-This section will guide you towards making a safer installation of the battery
+This section will guide you towards making a safer installation of the battery. Please start by familiarizing yourself with your local regulations regarding solar inverters and stationary storage requirements. Make sure the inverter selection is approved by your grid operator before ordering parts. Finally, make sure the person installing the hardware has a valid electrical safety & installation training.
 
 > [!CAUTION]
 > ***At the end of the day, you alone are responsible for the system.***
@@ -47,13 +47,17 @@ Example: Shipping container
 ### Wires and fuses
 DC wire sizing is a very important part of planning your battery build. Most inverters accept 6mm² or 10mm²(check your inverter manual for more inf), but most EV packs are 50mm². This creates a small problem, you will need to step down this wire size. When stepping down, it's a good idea to install fuses directly near the battery, to protect your wiring. 
 
-When selecting the hardware (wires,fuses,switches), make sure they are rated for the voltages in your system. Hardware designed for solar will often work great with EV batteries. Do note that if you are using an 800V battery, you need to buy hardware that is capable of 1000VDC, it is not enough to go with 500VDC certification.
+* When selecting the hardware (wires,fuses,switches), make sure they are rated for the voltages in your system. Hardware designed for solar will often work great with EV batteries. Do note that if you are using an 800V battery, you need to buy hardware that is capable of 1000VDC, it is not enough to go with 500VDC certification.
 
-Also keep in mind that longer DC cabling will cause larger voltage drops. Try to keep the DC wiring run as short as possible. 20-30meter is doable, but if you start to go longer distances (100m?), you will need to have a larger diameter wire to avoid voltage drop. 
+* Also keep in mind that longer DC cabling will cause larger voltage drops. Try to keep the DC wiring run as short as possible. 20-30meter is doable, but if you start to go longer distances (100m?), you will need to have a larger diameter wire to avoid voltage drop. 
+
+* DC cabling should also be installed in a conduit, to avoid any external factors damaging the insulation around the wires. The conduit material can either be plastic or aluminium, depends on what's typical in your region.
 
 Example, 50mm² cable stepped down to 10mm², and at the same time fused off with a 25A solar DC ceramic fuse
 
 ![image](https://github.com/user-attachments/assets/1ab9fe8b-884d-4f54-9925-b964d02eafa4)
+
+
 
 If you just want to step down the wire size, you can use a terminal block such as [this one](https://www.aliexpress.com/item/1005007537314525.html?)
 
