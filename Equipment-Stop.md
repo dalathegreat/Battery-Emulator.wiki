@@ -12,6 +12,9 @@ The <b>Equipment Stop</b> feature is designed to enhance safety by immediately h
   </tr>
 </table>
 
+> [!CAUTION]
+> Equipment stop should not be confused with Emergency stop. Equipment performs a graceful stop (which can fail), while an emergency stop button cuts power to the system. If you need more safety than an equipment stop button can offer, consider wiring an emergency stop button instead
+
 ### How (hardware)
 Equipment stop can be added via a Normally Closed (NC) latching switch. This is how most equipment/emergency stop buttons work.
 
