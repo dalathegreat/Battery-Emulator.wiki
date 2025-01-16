@@ -55,6 +55,8 @@ Example, 50mm² cable stepped down to 10mm², and at the same time fused off wit
 
 ![image](https://github.com/user-attachments/assets/1ab9fe8b-884d-4f54-9925-b964d02eafa4)
 
+If you just want to step down the wire size, you can use a terminal block such as [this one](https://www.aliexpress.com/item/1005007537314525.html?)
+
 #### How large fuse do I need?
 Sizing your fuses depends on your target kW and battery voltage. You will generally want to have a 20% overhead to allow for the fuse to work at high temperatures (full load).
 ```
