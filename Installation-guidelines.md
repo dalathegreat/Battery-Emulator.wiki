@@ -47,22 +47,27 @@ Example: Shipping container
 ### Wires and fuses
 DC wire sizing is a very important part of planning your battery build. Most inverters accept 6mm² or 10mm²(check your inverter manual for more inf), but most EV packs are 50mm². This creates a small problem, you will need to step down this wire size. When stepping down, it's a good idea to install fuses directly near the battery, to protect your wiring. 
 
+When selecting the hardware (wires,fuses,switches), make sure they are rated for the voltages in your system. Hardware designed for solar will often work great with EV batteries. Do note that if you are using an 800V battery, you need to buy hardware that is capable of 1000VDC, it is not enough to go with 500VDC certification.
+
 Also keep in mind that longer DC cabling will cause larger voltage drops. Try to keep the DC wiring run as short as possible. 20-30meter is doable, but if you start to go longer distances (100m?), you will need to have a larger diameter wire to avoid voltage drop. 
 
 Example, 50mm² cable stepped down to 10mm², and at the same time fused off with a 25A solar DC ceramic fuse
 
 ![image](https://github.com/user-attachments/assets/1ab9fe8b-884d-4f54-9925-b964d02eafa4)
 
-
-
 #### How large fuse do I need?
 Sizing your fuses depends on your target kW and battery voltage. You will generally want to have a 20% overhead to allow for the fuse to work at high temperatures (full load).
-
+```
 Example calculation, 5kW inverter with a Nissan LEAF battery (400VDC).
 I=P/U - 5000W/400V=12.5A , *120% = **15A fuse required**
+```
+Fuses can either be DC Ceramic, or DC DIN-mounted fuses. Make sure the fuse you are purchasing is certified for DC and for the voltage range of your battery
 
 #### Disconnect switches
-Some countries have legislation that dictate a need for DC disconnect switches. The idea behind this is that these switches will be installed in a place where first responders and firefighters can easily turn off your solar/battery combination. Check your local legislation to see if this is required in your area
+Some countries have legislation that dictate a need for DC disconnect switches (also known as DC isolation switch). The idea behind this is that these switches will be installed in a place where first responders and firefighters can easily turn off your solar/battery combination. Check your local legislation to see if this is required in your area
+
+![image](https://github.com/user-attachments/assets/26e26adc-a226-4249-a277-8e4c19581b82)
+
 
 > [!TIP]  
 > You can also add an [equipment stop button](https://github.com/dalathegreat/Battery-Emulator/wiki/Equipment-Stop) to the Battery-Emulator, to make it easier to stop the system
