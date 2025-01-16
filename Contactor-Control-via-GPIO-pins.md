@@ -12,7 +12,7 @@ The Battery-Emulator simulates an entire car to get EV batteries to turn themsel
 ### Hardware requirements
 This is done via the 3.3V digital output header that is located on the board. To use these, you need to solder a 2x6 row connector onto the board (Easier with the [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR), no soldering needed there). After the row connector is fitted, you can connect cables between the pins, and the relays.
 
-For instance, 3x ASR-10DD can be used. ASR-M02DD is a din mounted version.
+For instance, 3x ASR-10DD can be used. ASR-M02DD is a din mounted version. If you don't need SSR, and just want a relay, you can use a 4-channel-relay such as [this](https://www.aliexpress.com/item/1005007431826795.html?)
 
 > [!CAUTION]
 > Be sure to get a **DC** SSR. Using an AC triggered SSR will not work, these will latch while waiting for zero crossing.
