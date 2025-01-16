@@ -59,6 +59,11 @@ Example, 50mm² cable stepped down to 10mm², and at the same time fused off wit
 
 ![image](https://github.com/user-attachments/assets/1ab9fe8b-884d-4f54-9925-b964d02eafa4)
 
+Example, two EV battery inputs stepped down to 10mm² using DC fuses
+
+![image](https://github.com/user-attachments/assets/313f14ac-d86c-4ab7-9486-c72a15d02814)
+
+
 If you just want to step down the wire size, you can use a terminal block such as [this one](https://www.aliexpress.com/item/1005007537314525.html?)
 
 #### How large fuse do I need?
@@ -74,6 +79,23 @@ Some countries have legislation that dictate a need for DC disconnect switches (
 
 ![image](https://github.com/user-attachments/assets/26e26adc-a226-4249-a277-8e4c19581b82)
 
+### Protective earth
+The battery case **needs** to be connected to protective earth (PE). This is required for a few technical and safety reasons;
+
+* Signal integrity. Having the battery case sit at earth potential avoids any ground loops thru communication shield wires.
+* CAN transceiver longevity. Failure to attach PE to battery case can damage CAN bus systems from ground loops thru shield wires
+* Isolation testing. Your inverter will periodically test how safe the high voltage system is by measuring insulation resistance between HV+/- to PE. If the battery case is left freefloating and not connected to PE, any HV leaks might go unnoticed. 
+* If you are in a country that requires a residual current device in your electrical panel (GFCI/RCD), these also need to be able to accurately measure any DC leakage to PE and trip
+
+> [!CAUTION]
+> **Failure to connect battery case to protective earth can lead to dangerous situations where high voltage leaks are not detected**
+
+Example, Nissan LEAF battery case connected to PE
+
+![image](https://github.com/user-attachments/assets/ac1918e2-6e1c-4f60-b4e6-3ba8e7c11392)
+
+
+#### Optional stuff!
 
 > [!TIP]  
 > You can also add an [equipment stop button](https://github.com/dalathegreat/Battery-Emulator/wiki/Equipment-Stop) to the Battery-Emulator, to make it easier to stop the system
