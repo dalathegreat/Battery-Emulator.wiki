@@ -1,0 +1,34 @@
+> [!CAUTION]
+> Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
+
+## Installation guidelines
+This section will guide you towards making a safer installation of the battery
+
+> [!CAUTION]
+> ***At the end of the day, you alone are responsible for the system.***
+
+### Battery placement
+The most important decision to make is battery placement. Any used EV pack should always be operated in an area where a potential fire would not be of risk for human life. Almost all salvage batteries come from crashed vehicles, with an unknown history. While the Battery-Emulator and your solar inverter performs several safety checks, note that almost all checks rely on communication data, so a physical error (damaged cell casings, ruptured/leaking cells, corrosion etc.) wont be easily detectable via software.
+
+Due to all this, it is recommended to only install batteries:
+* Outside
+* Detached garage
+* Tool-shed
+* Underground
+
+Regardless of placement, great care must be taken to avoid water getting into the battery. While most EV batteries are splash proof, they cannot cope with large amounts of water/rain. If you are installing a battery outside, construct a roof to keep the battery dry.
+
+> [!TIP]
+> Batteries can often be tilted, and installed on the side of a wall to save space
+
+#### Examples of battery placement
+TODO
+
+### Wires and fuses
+- Gauges, most inverters accept 6mm² or 10mm². Most EV packs are 50mm², so you will need to step down this wire thickness. 
+
+### Disconnect switches
+Some countries have legislation that dictate a need for DC disconnect switches. The idea behind this is that these switches will be installed in a place where first responders and firefighters can easily turn off your solar/battery combination. Check your local legislation to see if this is required in your area
+
+> [!TIP]  
+> You can also add an [equipment stop button](https://github.com/dalathegreat/Battery-Emulator/wiki/Equipment-Stop) to the Battery-Emulator, to make it easier to stop the system
