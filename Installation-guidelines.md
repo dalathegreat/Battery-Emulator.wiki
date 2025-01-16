@@ -1,13 +1,13 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-## Installation guidelines
+# Installation guidelines
 This section will guide you towards making a safer installation of the battery
 
 > [!CAUTION]
 > ***At the end of the day, you alone are responsible for the system.***
 
-### Battery placement
+## Battery placement
 The most important decision to make is battery placement. Any used EV pack should always be operated in an area where a potential fire would not be of risk for human life. Almost all salvage batteries come from crashed vehicles, with an unknown history. While the Battery-Emulator and your solar inverter performs several safety checks, note that almost all checks rely on communication data, so a physical error (damaged cell casings, ruptured/leaking cells, corrosion etc.) wont be easily detectable via software.
 
 Due to all this, it is recommended to only install batteries in the following places:
@@ -22,7 +22,7 @@ Regardless of placement, great care must be taken to avoid water getting into th
 > [!TIP]
 > Batteries can often be tilted, and installed on the side of a wall to save space
 
-#### Examples of battery placement
+## Examples of battery placement
 
 Example: Detached garage, vertical placement
 ![image](https://github.com/user-attachments/assets/1a33cc93-6d1a-4be8-a17e-0fd430b702d5)
