@@ -6,7 +6,7 @@
 BMW uses a shared modular platform across various vehicles with a common BMS (SME).
 
 > [!IMPORTANT]  
-> Currently integration needs manual contactor control - looking for can-logs from a BMW PHEV vehicle to build contactor control (Ideally K-CAN5, otherwise PT-CAN2)
+> Currently integration needs manual contactor control - looking for can-logs from a BMW PHEV vehicle to build contactor control (K-CAN5)
 
 # Pin Assignments at Plug Connector A332*1B
 
