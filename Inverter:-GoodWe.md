@@ -65,5 +65,9 @@ Needs to be uncommented for the software to emulate the BYD protocol over CAN. N
 
 After setting this up, flash the board!
 
-## Installation examples
-(ONGOING APRIL 2024)
+
+## Troubleshooting tips 
+
+|  Problem |  Possible fix |
+| :--------: | :---------: |
+| Inverter app showing "Battery Communication Failure" | Check that high voltage is present on inverter terminals, and that polarity is right way. Check that CAN communication is up via the CAN logging webserver page. |
