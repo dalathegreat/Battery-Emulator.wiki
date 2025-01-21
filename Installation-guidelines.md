@@ -55,6 +55,9 @@ DC wire sizing is a very important part of planning your battery build. Most inv
 
 * Avoid installing communication wires next to high voltage wiring, in order to avoid signal interference
 
+> [!CAUTION]
+> Verify polarity of HV system before wiring it to the inverter. Many EV batteries don't have markings which side is +/-, so doing a test run without the inverter connected is a good idea to ensure polarity. Incorrect polarity will destroy your system
+
 Example, 50mm² cable stepped down to 10mm², and at the same time fused off with a 25A solar DC ceramic fuse
 
 ![image](https://github.com/user-attachments/assets/1ab9fe8b-884d-4f54-9925-b964d02eafa4)
