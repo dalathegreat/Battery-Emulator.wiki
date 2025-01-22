@@ -71,3 +71,54 @@ After setting this up, flash the board!
 |  Problem |  Possible fix |
 | :--------: | :---------: |
 | Inverter app showing "Battery Communication Failure" | Check that high voltage is present on inverter terminals, and that polarity is right way. Check that CAN communication is up via the CAN logging webserver page. |
+
+
+# Controlling the inverter via Home Assistant
+
+There is a HACS integration for Home Assistant that lets you control the operation mode of the inverter. It's called [GoodWe solar inverter for Home Assistant (experimental)](https://github.com/mletenay/home-assistant-goodwe-inverter).
+
+The documentation for the integration is quite sparse and the terminology differs a bit from the [SolarGo app](https://en.goodwe.com/Ftp/EN/Downloads/User%20Manual/GW_SolarGo_User%20Manual-EN.pdf). 
+
+Some screenshots from the integration:
+
+<img width="541" alt="GoodWeConfigurationPane" src="https://github.com/user-attachments/assets/d28ddbb7-549c-4cbd-8b27-56ff8274277d" />
+<img width="541" alt="GoodWeControlsPane" src="https://github.com/user-attachments/assets/e136712c-1464-4656-ac32-448f14efcfcb" />
+
+## Controls
+
+This is an attempt to explain what the different exposed values mean, written by a member of Dala's Discord and slightly edited:
+
+### Controls
+- **Fast Charging Power** tells the system how much percentage of the configured max charging amps are being used (100% of 10A for example)
+- **Fast Charging SoC** tells the system till what percentage the battery should be charged (80% for example)
+- **Fast Charging Switch** tells the inverter to charge the battery, this overrides any other setting/mode (like eco discharge mode)
+
+### Configuration
+- **Depth of discharge (on-grid)**, this is the percentage of discharge when the mode is set to Eco discharge mode or General mode, 80% will discharge the battery till 20%, 95% will discharge it to 5% etc.
+- **Eco mode power** tells the system what percentage of power is used for charging/discharging. 50% will be 5A if 10A is the max charge/discharge etc.
+- **Eco mode SoC** tells the inverter till what percentage the battery should be charged in Eco (Eco charge mode). 80% to save battery life or 100% if you already use scaled SoC in Battery Emulator.
+- **Grid Export limit** This tells the system maximum watt output to grid.
+- **Grid export limit switch** enables this value.
+
+## Examples
+
+These examples assume the **Depth of discharge (on-grid)** is set to a high value.
+
+### Force charge
+
+- Set **Eco mode SoC** to 100%.
+- Set **Eco mode power** to 30%.
+- Switch operation mode to **eco_charge**
+- Wait 10 seconds and then switch the operation mode to **eco_charge** again, occasionally it doesn't stick the first time.
+
+<img width="540" alt="EcoModeSoC100" src="https://github.com/user-attachments/assets/7f07ba46-2fdd-413a-802d-cc4e400fdff9" />
+<img width="543" alt="EcoModePower30" src="https://github.com/user-attachments/assets/4958192c-3d8c-4533-9cb7-d7486ea9e659" />
+<img width="544" alt="EcoCharge" src="https://github.com/user-attachments/assets/4423debd-74ca-427a-87e2-39eb1b9d714f" />
+<img width="552" alt="Delay" src="https://github.com/user-attachments/assets/63123d76-5dda-43ff-ae6b-a83807c18222" />
+
+### Force discharge
+
+- Set **Eco mode SoC** to 20% indicating you don't wish to discharge below 20%.
+- Set **Eco mode power** to 50% of your maximum energy output from the battery and inverter.
+- Switch operation mode to **eco_discharge**
+- Wait 10 seconds and then switch the operation mode to **eco_discharge** again, occasionally it doesn't stick the first time.
