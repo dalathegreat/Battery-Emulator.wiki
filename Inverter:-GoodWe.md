@@ -79,6 +79,8 @@ There is a HACS integration for Home Assistant that lets you control the operati
 
 The documentation for the integration is quite sparse and the terminology differs a bit from the [SolarGo app](https://en.goodwe.com/Ftp/EN/Downloads/User%20Manual/GW_SolarGo_User%20Manual-EN.pdf). 
 
+There is a [Discord server for the integration](https://discord.gg/TaXyWXT).
+
 Some screenshots from the integration:
 
 <img width="541" alt="GoodWeConfigurationPane" src="https://github.com/user-attachments/assets/d28ddbb7-549c-4cbd-8b27-56ff8274277d" />
@@ -102,12 +104,12 @@ This is an attempt to explain what the different exposed values mean, written by
 
 ## Examples
 
-These examples assume the **Depth of discharge (on-grid)** is set to a high value.
+These examples assume the **Depth of discharge (on-grid)** is set to a high value. There are other ways to control the inverter, in the [Discord server](https://discord.gg/TaXyWXT) it seems to be more common to use the **Fast Charging Switch** to force charge. 
 
-### Force charge
+### Force charge example
 
-- Set **Eco mode SoC** to 100%.
-- Set **Eco mode power** to 30%.
+- Set **Eco mode SoC** to 100%, or a lower value if you don't wish to fill the battery.
+- Set **Eco mode power** to a value that suits your setup and fuses, in this case it's set to 30%. 
 - Switch operation mode to **eco_charge**
 - Wait 10 seconds and then switch the operation mode to **eco_charge** again, occasionally it doesn't stick the first time.
 
@@ -116,9 +118,9 @@ These examples assume the **Depth of discharge (on-grid)** is set to a high valu
 <img width="544" alt="EcoCharge" src="https://github.com/user-attachments/assets/4423debd-74ca-427a-87e2-39eb1b9d714f" />
 <img width="552" alt="Delay" src="https://github.com/user-attachments/assets/63123d76-5dda-43ff-ae6b-a83807c18222" />
 
-### Force discharge
+### Force discharge example
 
-- Set **Eco mode SoC** to 20% indicating you don't wish to discharge below 20%.
-- Set **Eco mode power** to 50% of your maximum energy output from the battery and inverter.
+- Set **Eco mode SoC** to 20% indicating you don't wish to discharge below 20%, change this to a value that suits your setup.
+- Set **Eco mode power** to 50% of your maximum energy output from the battery and inverter. Change this value depending on your main fuses or perhaps output 100% and set **Grid Export limit** to max allowed output to the grid if you have the smart meter installed.
 - Switch operation mode to **eco_discharge**
 - Wait 10 seconds and then switch the operation mode to **eco_discharge** again, occasionally it doesn't stick the first time.
