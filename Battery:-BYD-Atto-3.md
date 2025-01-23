@@ -55,8 +55,14 @@ When accessing the internals of the battery, wear the appropriate safety gloves 
 https://github.com/juancruz1953/Images/blob/main/Atto3ContactorBlockRewire.pdf
 
 ## Parts list
-LV connector https://a.aliexpress.com/_EugRLIo
-HV cable OEM numbers: 1364774600 & SC2EM215300A
+Here are some of the part numbers and purchase links, incase your battery came without them
+|  Part |  Product Link | Notes |
+| :--------: | :---------: | :---------: |
+| LV connector |  [AliExpress](https://a.aliexpress.com/_EugRLIo)   | 19pin 1192800MB 1192800FB BYD
+| HV cable |     | OEM numbers: 1364774600 & SC2EM215300A
+
+Example, high voltage cable # 1364774600
+
 ![](https://github.com/juancruz1953/Images/blob/main/HVcableAtto3.jpg)
 
 ## How do I know if I have a crashed&locked battery?
