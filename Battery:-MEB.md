@@ -136,7 +136,7 @@ Alternative option may be to remove 12V from T30C (ignition), which directly res
 
 ### Info for specific inverters
 #### Solax G4
-Set the following at the top of SOLAX-CAN.cpp
+Set the following at the top of SOLAX-CAN.cpp:
 
 \#define NUMBER_OF_MODULES 8
 
