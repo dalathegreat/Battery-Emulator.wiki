@@ -44,6 +44,8 @@ Example format, CAN-FD log:
 
 To enable logging of CAN messages to an SD card enable the `LOG_CAN_TO_SD` feature. To maximise performance you should not enable the `DEBUG_CAN_DATA` or `LOG_TO_SD` features at the same time as it could lead to CAN messages not being logged. The format of the log file is the same as the `USB CAN logging` feature and can be read by tools like Savvy CAN directly.
 
+If you have debug logging enabled and there are too many messages on the CAN bus to write to the SD card the error `Failed to send message to can ring buffer!` will be logged.
+
 Once enabled the `CAN logger` button will be enabled on the webserver, no data will be shown on the website, instead the CAN log file can be downloaded by clicking on the `Export to .txt` button which will download the file from the battery emulator. You can also delete the CAN log file by clicking on the `Delete log file` button. For very large captures it may be quicker to remove the SD card and plug it into a PC directly.
 
 The SD card must be formatted using the FAT file system, if you are using an SD card larger than 32GB you will need to partition the card otherwise exFAT will be used which the ESP32 does not support.
