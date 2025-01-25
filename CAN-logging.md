@@ -41,4 +41,29 @@ Example format, CAN-FD log:
 > When a large amount of CAN traffic is present on the bus, you may need to increase the serial monitor baud rate to 460800 in Software.ino (  by changing Serial.begin(115200); to Serial.begin(460800); ) of course the serial baud rate of the serial monitor then also needs to be increased to 460800.
 
 ## SD card CAN logging
-TODO
+
+To enable logging of CAN messages to an SD card enable the `LOG_CAN_TO_SD` feature. To maximise performance you should not enable the `DEBUG_CAN_DATA` or `LOG_TO_SD` features at the same time as it could lead to CAN messages not being logged. The format of the log file is the same as the `USB CAN logging` feature and can be read by tools like Savvy CAN directly.
+
+Once enabled the `CAN logger` button will be enabled on the webserver, no data will be shown on the website, instead the CAN log file can be downloaded by clicking on the `Export to .txt` button which will download the file from the battery emulator. You can also delete the CAN log file by clicking on the `Delete log file` button. For very large captures it may be quicker to remove the SD card and plug it into a PC directly.
+
+The SD card must be formatted using the FAT file system, if you are using an SD card larger than 32GB you will need to partition the card otherwise exFAT will be used which the ESP32 does not support.
+The best tool to use for formatting of the SD card is [SD Card Formatter](https://www.sdcard.org/downloads/formatter/)
+
+On startup the SD card is checked and if you have debug logging enabled a message will be output showing success or failure.
+
+Success Example
+```
+SD Card initialization successful.
+SD Card Type: SDHC
+SD Card Size: 61183 MB
+Total space: 7984 MB
+Used space: 2MB
+```
+
+Failure Example
+```
+sdmmc_init_ocr: send_op_cond (1) returned 0,107
+vfs_fat_sdmmc: sdmmc_card_init failed ()x107).
+Failed to initialize the card (0x107). Make sure SD_card lines have pull-up resistors in place.
+SD Card initialization failed!
+```
