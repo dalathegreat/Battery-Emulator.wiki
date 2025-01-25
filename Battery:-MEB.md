@@ -134,3 +134,10 @@ You can check if your battery fulfils the required preconditions, by opening the
 
 Alternative option may be to remove 12V from T30C (ignition), which directly results in contactors opening.
 
+### Info for specific inverters
+#### Solax G4
+Set the following at the top of SOLAX-CAN.cpp
+
+\#define NUMBER_OF_MODULES 8
+
+\#define BATTERY_TYPE 0x83
