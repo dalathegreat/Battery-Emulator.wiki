@@ -2,6 +2,10 @@
 The board can operate as a CAN logger, skipping the need for purchasing an expensive tool. There are two ways to log CAN messages, via USB (more reliable), and via [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide) (easier).
 
 ## CAN logging via Webserver
+
+> [!NOTE]  
+> CAN logging via Webserver does not store all messages due to limited RAM. If you need to log absolutely everything, do it via USB or to SD-CARD
+
 Start by accessing the [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide)
 
 On the main page, there is a button named "CAN logger" .When opened, the system starts logging CAN messages. This is disabled by default to not disturb the system.
