@@ -82,3 +82,12 @@ Then check the following
 - Make sure the Battery-Emulator has a good modbus connection to the Inverter
    - Use shielded wires for a stable connection
    - If you see "ModbusServerRTU.cpp  [ 252] serve: RTU receive: E5 - Packet length error" in the USB output on the LilyGo, it is an indication that wiring is not perfect
+
+## Advanced control of energy (Spot price, scheduled charge/discharge etc.)
+Once you have your battery connected to the Fronius, it is possible to add additional hardware into the mix for advanced control of how energy should flow in the system. This is useful for those with spot-price electricity, or a nightly tarriff. Below are some examples you can utilize to control the Fronius Gen24 directly via Modbus TCP
+
+- You can setup forced nightly charging via the webinterface of the Gen24 (Requires connecting to the inverter directly, not available via SolarWeb). This is very useful if you have a cheap night-tarriff, and want to charge the battery during the night and use the energy during the day
+- [Arska-node](https://github.com/Netgalleria/arska-node/)
+   - Reads Nordpool electricity prices (from EntsoE/Elering) and renewal energy forecast (currently solar/wind only from Finnish FMI) as well as local real-time net power consumption/sales (smart meter HAN P1-port -tested in FI, Shelly 3EM). Based on this and time based data (+ optional ds18b20) the system updates variables (https://github.com/Netgalleria/arska-node/wiki/Channels#variables ) which are used in channel rules deciding whether the channel should be up/down/charging/discharging. Arska has also basic load management functionality (limits loads if consumption exceeds given limits). So far users have used the system mainly to optimise self-consumption of PV production and for scheduling flexible consumption at the cheapest time and selling any surplus when the price is high. Arska has controlled (through GPIO, Shelly and Tasmota relays) water boilers and (underfloor) heating. Developer has have made a prototype version (branch dev-1.1-battery), which should be able to control the Fronius GEN24 charging/discharging parameters (nWRte, OutWRte, StorCtl_Mod) based on given channel rules. 
+- Info on how to control Fronius Modbus via Homeassistant (German) https://www.libe.net/byd-modbus
+- [SBAM](https://github.com/atbore-phx/sbam/tree/main) Charge Fronius battery using SolCast weather forecast.
