@@ -73,3 +73,6 @@ vfs_fat_sdmmc: sdmmc_card_init failed ()x107).
 Failed to initialize the card (0x107). Make sure SD_card lines have pull-up resistors in place.
 SD Card initialization failed!
 ```
+
+## Interpreting the CAN logs
+The log files stored by the Battery-Emulator is in a format that [SavvyCAN](https://github.com/collin80/SavvyCAN) can interpret. This program can also be connected to a translation .DBC file for an even easier interpretation of the log.
