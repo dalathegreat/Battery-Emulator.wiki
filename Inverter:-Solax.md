@@ -52,6 +52,8 @@ Change the #define rows at the top of the document to suit your setup
 
 Feel free to experiment, and post what settings worked for your voltage range. The default values are OK for a 300-400V 96S battery.
 
+## Notes on CAN controlled contactors
+
 > [!IMPORTANT]  
 > Solax is one of the few protocols that writes inverter_allows_contactor_closing to False from time to time. This works great with GPIO controlled contactors, but on battery packs that are only controllable via CAN (Like Tesla), this does not play nice. Tesla batteries like to treat contactor opening requests as a really bad thing, and require 12V removal to get going again.
 
