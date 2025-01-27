@@ -44,7 +44,13 @@ Next step is then to select the battery that you intend to use, for instance if 
 After setting this up, flash the board.
 
 ## Troubleshooting
-* If you see CAN_INVERTER_MISSING, it might be a good idea to restart the inverter itself. It sometimes does not recover the startup routine if you have disconnected wires on the fly
+
+
+|  Problem |  Possible fix |
+| :--------: | :---------: |
+| Inverter stuck in "Waiting..." | Check that high voltage is present on inverter terminals, and that polarity is right way |
+| Event CAN_INVERTER_MISSING active | Check that can_config is set properly for .inverter . It also might be a good idea to restart the inverter itself. It sometimes does not recover the startup routine if you have disconnected wires on the fly |
+| Inverter switched off | ‘long press to activate’ on the inverter screen |
 
 ## Installation examples
 Feel free to add your own images here!
