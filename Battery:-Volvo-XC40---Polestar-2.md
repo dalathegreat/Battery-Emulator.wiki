@@ -11,11 +11,11 @@ The following SPA platform batteries are supported, checkbox on those confirmed 
 
 * Volvo XC40 2021-present
    * 64 kWh (usable), 69 kWh (gross)
-   * 75 kWh (usable), 78 kWh (gross)
+   * 75 kWh (usable), 78 kWh (gross) ✅
    * 79 kWh (usable), 82 kWh (gross) Extended range
 * Polestar 2 2020-present
    * 64 kWh (usable), 69 kWh (gross) Standard range
-   * 75 kWh (usable), 78 kWh (gross) Long range
+   * 75 kWh (usable), 78 kWh (gross) Long range ✅
    * 79 kWh (usable), 82 kWh (gross) Long range
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/4ff233b6-1e9a-4492-a166-45a6d78af3f1)
