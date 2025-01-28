@@ -1,15 +1,22 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-# Volvo XC40 / Polestar 2 battery wiki
+# Volvo XC40 / Polestar 2 (SPA platform) battery wiki
 
 > [!NOTE]
 > It is OK to buy a battery from an airbag crashed vehicle. It is possible to clear that fault code via the "More Battery Info" page
 
 ## Battery specifications / Serial numbers
-The following batteries are supported:
-* 78kWh Volvo XC40 - Recharge, 2021-
-* 78kWh Polestar 2 - Long range, 2020- ,2021-, 2022-, 2023-
+The following SPA platform batteries are supported, checkbox on those confirmed by users to work
+
+* Volvo XC40 2021-present
+   * 64 kWh (usable), 69 kWh (gross)
+   * 75 kWh (usable), 78 kWh (gross)
+   * 79 kWh (usable), 82 kWh (gross) Extended range
+* Polestar 2 2020-present
+   * 64 kWh (usable), 69 kWh (gross) Standard range
+   * 75 kWh (usable), 78 kWh (gross) Long range
+   * 79 kWh (usable), 82 kWh (gross) Long range
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/4ff233b6-1e9a-4492-a166-45a6d78af3f1)
 
