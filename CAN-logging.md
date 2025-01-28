@@ -1,6 +1,12 @@
 ## CAN logging basics
 The board can operate as a CAN logger, skipping the need for purchasing an expensive tool. There are two ways to log CAN messages, via USB (more reliable), and via [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide) (easier).
 
+### Logging a live vehicle
+If you intend to log CAN messages from a functional vehicle, remember to:
+
+* Use TEST_FAKE_BATTERY to avoid any CAN messages being sent from the Battery-Emulator and messing up the log
+* Remove any termination resistors from the board (Either remove jumper on Stark, or desolder on LilyGo)
+
 ## CAN logging via Webserver
 
 > [!NOTE]  
