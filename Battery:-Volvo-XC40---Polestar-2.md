@@ -3,6 +3,9 @@
 
 # Volvo XC40 / Polestar 2 battery wiki
 
+> [!NOTE]
+> It is OK to buy a battery from an airbag crashed vehicle. It is possible to clear that fault code via the "More Battery Info" page
+
 ## Battery specifications / Serial numbers
 The following batteries are supported:
 * 78kWh Volvo XC40 - Recharge, 2021-
