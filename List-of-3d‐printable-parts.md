@@ -6,3 +6,6 @@ Here's a collection of 3d-printable parts that you can utilize in your build
 - AUX HV cover [AUX HV COVER KIA HYUNDAI.zip](https://github.com/user-attachments/files/18517606/AUX.HV.COVER.KIA.HYUNDAI.zip)
 - low voltage plug to collect all cables to 20mm pipe [LV COVER KIA HYUNDAI.zip](https://github.com/user-attachments/files/18517605/LV.COVER.KIA.HYUNDAI.zip)
 
+## Tesla Model 3/Y
+Charger cover and HVAC covers
+https://www.thingiverse.com/thing:6929352
