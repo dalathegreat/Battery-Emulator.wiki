@@ -21,7 +21,7 @@ Double battery support is only available for highly stable battery types. The on
 - [BMW i3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) ✅
 - [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3) ✅
 - [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) ✅
-- [Tesla S/3/X/Y](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-3-X-Y) Not recommended at the moment due to CAN controllable contactors not working well on double setups
+- [Tesla S/3/X/Y](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-3-X-Y) Not recommended at the moment due to CAN controllable contactors not reliable on Tesla
 - [Kia-Hyundai 64/40 kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh)
 
 If your batteries are not on this list, get in touch with a developer.
