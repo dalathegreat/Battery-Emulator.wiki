@@ -57,3 +57,8 @@ You're also welcome to contact [Johan](mailto:info@redispose.se) directly if you
 [Latest instruction manual SCMR01](https://redispose.se/documents/latest.php?type=SCMR01)
 
 [Latest instruction manual SCMR02](https://redispose.se/documents/latest.php?type=SCMR02)
+
+### Example connection diagram
+This is an example wiring diagram for connecting the Stark CRM, a Nissan Leaf battery pack, a Fronius inverter and an E-stop button (NC). 
+
+_Notes: All connections marked GND on the SCMR are joined via the GND plane of the PCB. 5V is the suggested voltage level for the E-stop in this case but it will also work using 12V or 3.3V._
