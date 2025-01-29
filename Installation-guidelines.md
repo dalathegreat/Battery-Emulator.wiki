@@ -70,12 +70,12 @@ Example, two EV battery inputs stepped down to 10mm² using DC fuses
 If you just want to step down the wire size, you can use a terminal block such as [this one](https://www.aliexpress.com/item/1005007537314525.html?)
 
 #### How large fuse do I need?
-Sizing your fuses depends on your target kW and battery voltage. You will generally want to have a 20% overhead to allow for the fuse to work at high temperatures (full load).
+Sizing your fuses depends on your target kW and battery voltage. You will generally want to have a 20% overhead to allow for the fuse to work at high temperatures (full load). Use the lowest voltage your battery will see for the calculation.
 ```
 Example calculation, 5kW inverter with a Nissan LEAF battery (400VDC).
-I=P/U - 5000W/400V=12.5A , *120% = **15A fuse required**
+I=P/U - 5000W/400V=16.6A , *120% = **20A fuse required**
 ```
-Fuses can either be DC Ceramic, or DC DIN-mounted fuses. Make sure the fuse you are purchasing is certified for DC and for the voltage range of your battery
+Fuses can either be DC Ceramic, or DC DIN-mounted fuses. Make sure the fuse you are purchasing is certified for DC and for the voltage range of your battery. A tip would be to look at what Solar DC fuses are usually used in your country. These are rated for high voltages, and work great with DC battery setups.
 
 #### Disconnect switches
 Some countries have legislation that dictate a need for DC disconnect switches (also known as DC isolation switch). The idea behind this is that these switches will be installed in a place where first responders and firefighters can easily turn off your solar/battery combination. Check your local legislation to see if this is required in your area
