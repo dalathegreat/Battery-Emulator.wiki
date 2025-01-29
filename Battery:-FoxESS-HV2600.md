@@ -1,1 +1,9 @@
-WIP, support being developed
+## FoxESS HV2600
+
+The FoxESS battery is an OEM high quality LFP battery intended for stationary storage. The Battery-Emulator has support for interfacing with this OEM battery, so that you can connect it to other Inverters not originally intended for it. For example a Fronius Gen24.
+
+## Specifications
+
+[Datasheet available here](https://www.fox-ess.com/wp-content/uploads/2024/12/EN-HV2600-Datasheet-V3.5-20241119.pdf)
+
+![image](https://github.com/user-attachments/assets/741cc1b0-d5de-401b-a133-a0f6eae841f7)
