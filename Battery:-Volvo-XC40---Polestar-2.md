@@ -57,6 +57,8 @@ In order to start the battery you need to have capacitance and current draw read
 
 Always have some capacitance and current draw ready. In theory you could also use a simple capacitor instead of DC/DC converter, but if you restart a running pack with the capacitor fully charged, it can then error out and set the contactor welded fault code. So the DC/DC converter is more reliable than a capacitor!
 
+Connect the DC/DC converter to the high voltage output lines shown above. Pay attention to the polarity to avoid damaging the DC/DC converter
+
 ## Part numbers
 Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
 |  Product |  Purchase Link |
