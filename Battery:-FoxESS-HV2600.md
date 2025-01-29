@@ -4,6 +4,8 @@ The FoxESS battery is an OEM high quality LFP battery intended for stationary st
 
 ## Specifications
 
+The battery is modular, and can be arranged in 1-8 stacks to raise/lower the output voltage according to inverter needs. Capacity grows each time you add a module.
+
 [Datasheet available here](https://www.fox-ess.com/wp-content/uploads/2024/12/EN-HV2600-Datasheet-V3.5-20241119.pdf)
 
 ![image](https://github.com/user-attachments/assets/741cc1b0-d5de-401b-a133-a0f6eae841f7)
