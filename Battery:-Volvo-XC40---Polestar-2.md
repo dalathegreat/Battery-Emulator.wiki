@@ -59,6 +59,10 @@ Connect the DC/DC converter to the high voltage output lines shown above. Pay at
 
 The DC/DC converter can also be used to charge a 12V lead acid battery, or left totally unused. The purpose of it is to mainly just enable contactors safely without triggering any fault codes.
 
+DC/DC connected: 
+
+![image](https://github.com/user-attachments/assets/23dd7068-3e9d-4c9f-b137-176fc414b0a3)
+
 ## Part numbers
 Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
 |  Product |  Purchase Link |
