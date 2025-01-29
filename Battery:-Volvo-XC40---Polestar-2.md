@@ -55,8 +55,6 @@ Test wires attached:
 
 In order to start the battery you need to have capacitance and current draw ready on HV lines. This can be achieved by connecting a DC-DC converter (which you can purchase from the link below) to the high-voltage output from the front motor. If you skip this step and try to start the battery directly, an irreversible fault code will trigger (Contactor welded). After this fault code is set, you won't be able to engage the contactors via the CAN bus anymore.
 
-Always have some capacitance and current draw ready. In theory you could also use a simple capacitor instead of DC/DC converter, but if you restart a running pack with the capacitor fully charged, it can then error out and set the contactor welded fault code. So the DC/DC converter is more reliable than a capacitor!
-
 Connect the DC/DC converter to the high voltage output lines shown above. Pay attention to the polarity to avoid damaging the DC/DC converter
 
 ## Part numbers
