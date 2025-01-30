@@ -74,5 +74,8 @@ Fronius Gen24 with 2x BMW i3 batteries in [double battery mode](https://github.c
 
 ![image](https://github.com/user-attachments/assets/605dd84c-bf70-4ab2-a039-ff2856c0cfbd)
 
+i3 94Ah with Sofar inverter
+
+![image](https://github.com/user-attachments/assets/e53c5d88-26cf-4075-a647-d3b5e78fda7a)
 
 
