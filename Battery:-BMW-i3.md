@@ -69,3 +69,10 @@ Capacitors are high voltage, so they need to be inside an IP enclosure to preven
 > [!NOTE]  
 > If you intend on using BYD-CAN with the BMW i3, the battery needs to be on a separate CAN bus. The BMW i3 is using the same CAN IDs as BYD do, so if you try to run them both on the same bus the IDs will collide and values get interpreted wrong
 
+## Example completed setup
+Fronius Gen24 with 2x BMW i3 batteries in [double battery mode](https://github.com/dalathegreat/Battery-Emulator/wiki/Double-Battery)
+
+![image](https://github.com/user-attachments/assets/605dd84c-bf70-4ab2-a039-ff2856c0cfbd)
+
+
+
