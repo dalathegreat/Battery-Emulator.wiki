@@ -5,7 +5,7 @@
 
 ## Buying tips
 
-Make sure the contactor assembly is included with the battery. Some places remove it and sell it separately.
+Make sure the contactor assembly (Left picture, silver box) is included with the battery. Some places remove it and sell it separately. Without this you wont get contactors,current sensor, precharge, fuses etc., rendering the battery unusable.
 
 ![image](https://github.com/user-attachments/assets/a6b27aa5-f730-418a-8da5-4bb88d64fffe)
 
