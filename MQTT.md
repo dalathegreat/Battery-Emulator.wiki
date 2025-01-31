@@ -63,19 +63,6 @@ Out of the box, the MQTT implementation publishes to a ```BE/info``` topic that 
 }
 ```
 
-
-## Custom publishing
-The SW supports publishing of whatever data you have to whatever topic you want, whenever and where ever you want (with some caveats). To avoid clashes in publications you should only publish from the main/loop() thread, i.e. only from functions that have their origin in the loop() function of Software.ino. This is because the current MQTT implementation uses a common global message buffer, so if you access it from another thread for some reason, it might clash with the recurring publication of general data.
-
-To implement your own publishing code, use the ```mqtt_publish_retain()``` and ```snprintf()``` functions along with the ```mqtt_msg``` global buffer:
-```
-float my_float = 1.234f;
-snprintf(mqtt_msg, sizeof(mqtt_msg), "{\"some_float_data\": %.3f}", my_float);
-mqtt_publish_retain("category/subcategory/topic");
-```
-
-See online documentation for snprintf to understand the details. For one-shot messages there's nothing to consider, but when you need to build your message cumulatively/iteratively (for example with a loop or just line by line for some reason), basically with several calls to ```snprintf()``` you need to be careful with the two first parameters. See ```mqtt.cpp:publish_cell_data()```, in the ```else``` clause for more info and a tricky example with cell voltages.
-
 ## Discovery
 If you want to implement discovery topics for your data, an example can be found in ```mqtt.cpp:publish_cell_data()```, in the block below ```if (mqtt_first_transmission == true)```. The example is a bit complex since it publishes discovery topics for a dynamic amount of cell voltages, but it should sink in after staring at it for a few minutes. The current discovery topic is hardcoded to ```homeassistant/...``` which should probably be configurable in the future.
 
@@ -136,27 +123,30 @@ homeassistant/sensor/BE/SOC/config example payload:
 }
 ```
 
-⚠️ NOTE: Entity availability (or rather unavailability) with discovery has not been tested
-
 ## MQTT Sensor
 All data plublished has a discovery topic so you dont have to configure anything on Home assistant. It's recommended your MQTT broker has persistence enabled to ensure the availability is retained when restarting HA.
 
 You can use this for inspiration on how to implement your own MQTT data publishing and integrate it into Home Assistant without using discovery. Also, see the [References](#references) section.
 
 # Subscriptions
-Subscriptions are not supported at this time.
+The battery emulator subscribes to [topic_name]/command/+ which defaults to BE/command/+
+
+The currently supported commands are
+- BMSRESET - Triggers the BMS reset feature
+- PAUSE - Triggers the pause feature
+- RESUME - Resumes from the paused state
+- RESTART - Triggers a restart of the battery emulator
+- STOP - Triggers the stop feature of the battery emulator
+
+e.g. BE/command/BMSRESET
 
 ## Usage
 Ideas for usage would be charge/discharge automation (if your inverter supports charge/discharge limits from the battery), manipulating other functionality that the battery emulator has control over, or simply overriding data. Be creative but careful 😺 
 
-# Limitations
-- Publishing is limited to QoS 0
-- Subscription is limited to QoS 0 or 1
-- Last Will and Testament (LWT) is not supported (Birth could be, but doesn't help much)
-
-# Future improvments
-- Changing to a more complete MQTT library
-- Investigating availability when using discovery without LWT, which might be solved in your MQTT Broker instead
+# QoS and LWT
+- Publishing defaults to QoS 0, you can override this by updating MQTT_QOS in USER_SETTINGS.h. If you set a QoS of 1 or higher the battery emulator could crash if the message queue overflows.
+- Subscription is limited to QoS 1
+- Last Will and Testament (LWT) is supported for Home Assistant.
 
 # Inspiration
 A fairly complex Home Assistant example that uses MQTT for cell voltages, SOC and temperature. Other graphs are based on a mix of MQTT, Fronius Modbus TCP and an internal Fronius API:
