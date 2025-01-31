@@ -3,6 +3,12 @@
 
 # Volvo XC40 / Polestar 2 (SPA platform) battery wiki
 
+## Buying tips
+
+Make sure the contactor assembly is included with the battery. Some places remove it and sell it separately.
+
+![image](https://github.com/user-attachments/assets/a6b27aa5-f730-418a-8da5-4bb88d64fffe)
+
 > [!NOTE]
 > It is OK to buy a battery from an airbag crashed vehicle. It is possible to clear that fault code via the "More Battery Info" page
 
