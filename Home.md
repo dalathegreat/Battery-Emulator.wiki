@@ -58,11 +58,15 @@ The following solar inverters have support. Remember to double check that the vo
 
 ## Supported batteries list
 
-Be sure to checkout the [installation guidelines](https://github.com/dalathegreat/Battery-Emulator/wiki/Installation-guidelines) section for how to install your battery
+Be sure to checkout the [installation guidelines](https://github.com/dalathegreat/Battery-Emulator/wiki/Installation-guidelines) section for how to install your battery. Amount of stars :star: signal how mature and stable the integration is.
+
+- :star: Works, but many values estimated or functionality missing. Expect manual tweaking to keep battery operational
+- :star::star: Integration has minor known issues or missing features. Manual interventions sometimes required.
+- :star::star::star: Very well supported battery. Longterm stability confirmed without user interaction. Many success stories from users.
 
 |  (Car) Manufacturer |  Product Name | # kWh | Supported | Voltage range | Notes |
 | :--------: | :---------: | :---------: | :---------: |:---------: | :---------: |
-| BMW | [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) | All | ✅ | 270-400V
+| BMW | [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) | All | ✅ ( :star::star::star: )  | 270-400V
 | BMW |  [iX & i4-7 Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-iX,-i4%E2%80%90i7-(Gen5-platform)) |68 / 80.7| ✅ | 270-464V | Manual contactor control
 | BMW |  [PHEV (330e/530e etc)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-PHEV-(Gen-3&4-platform)) |12 / 24| ⚠️ Testing ongoing (CAN logs wanted!) | 270-400V | Manual contactor control
 | BYD | [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3) | All | ✅ | 380-440V
