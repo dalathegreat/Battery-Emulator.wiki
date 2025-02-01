@@ -1,6 +1,9 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
+# ⚠️ Word of caution, CAN overvoltage ⚠️
+FOXess inverters can burn up CAN chips if there are differences in protective earth. Make sure the inverter and battery have a solid connection to protective earth (PE) on their casings. Also recommended to ground the communication shield wire in one end. Failure to do this will lead to the VP231 CAN transceiver chip burning up! 🔥 See [this diagram for more info how to connect PE](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting)
+
 # Word of caution, isolated CAN
 
 > [!IMPORTANT]  
