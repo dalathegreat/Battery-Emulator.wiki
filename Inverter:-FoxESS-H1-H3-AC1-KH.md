@@ -4,6 +4,8 @@
 # ⚠️ Word of caution, CAN overvoltage ⚠️
 FoxESS inverters can have high voltage potential on the CAN chip. They can be 110V when measuring between CAN and PE. It can burn up your Battery-Emulator CAN chips if there is a path to protective earth. This becomes a problem if the board you are using has GND on the same plane as PE. Then the 110V diff might leak over and damage the chips. A way to avoid this is to use a PSU to power the Battery-Emulator board that is not connected to PE. For instance a 2-prong phone charger would effectively be isolated from PE. Failure to do this will lead to the VP231 CAN transceiver chip burning up! 🔥
 
+![image](https://github.com/user-attachments/assets/6e4efc3d-6839-4834-a703-8adca89a8403)
+
 # Word of caution, isolated CAN
 
 > [!IMPORTANT]  
