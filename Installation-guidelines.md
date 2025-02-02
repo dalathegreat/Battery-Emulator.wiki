@@ -22,6 +22,13 @@ Regardless of placement, great care must be taken to avoid water getting into th
 > [!TIP]
 > Batteries can often be tilted, and installed on the side of a wall to save space
 
+### Keeping the temperature in check
+Lithium batteries are like humans, they perform best at 20°C. Many installs will have the batteries outside or in basic sheds/shelters. This means the battery might be subject to extreme temperatures, which will affect the battery performance. Depending on your climate, this might mean -40°C, or +40°C, both being bad for battery performance/longevity.
+
+**Hot tips** :hot_face: Many batteries stop taking charge/discharge at >50°C. Having the battery in direct sunlight in a hot climate like Australia can cause high temperature shutdown. This can be avoided by placing the battery in a shaded area, and/or utilizing the coolant loops found on some battery packs like Tesla batteries. For [temperate climates](https://en.wikipedia.org/wiki/Temperate_climate) this is usually not required at all. In the event that temperature cannot be maintained below 50°C, the Battery Emulator will automatically stop power transfer and raise an overheated fault event.
+
+**Cold tips** :snowflake:
+
 ## Examples of battery placement
 
 Example: Detached garage, vertical placement
