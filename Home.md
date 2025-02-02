@@ -28,7 +28,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [Ferroamp](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Ferroamp) | [EnergyHub](https://ferroamp.com/en/products/energyhub/) | 3 |✅||174-432V
 | [FoxESS H1](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-FoxESS-H1-H3) | [FoxESS H1](https://www.fox-ess.com/1-phase/) | 1 | ✅ | Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
 | [FoxESS H3](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-FoxESS-H1-H3) | [FoxESS H3](https://www.fox-ess.com/3-phase/) | 3 | ✅ | Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
-| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | [Primo Gen24 Plus](https://www.fronius.com/en-gb/uk/solar-energy/installers-partners/products-solutions/residential-energy-solutions/gen24plus-inverter-with-flexible-backup-power) | 1 ||✅||150-455V
+| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | [Primo Gen24 Plus](https://www.fronius.com/en-gb/uk/solar-energy/installers-partners/products-solutions/residential-energy-solutions/gen24plus-inverter-with-flexible-backup-power) | 1 |✅||150-455V
 | [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | [Symo Gen24 Plus](https://www.fronius.com/en-gb/uk/solar-energy/installers-partners/products-solutions/residential-energy-solutions/gen24plus-inverter-with-flexible-backup-power) | 3 |✅||150-455V
 | [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Symo Hybrid 3.0/4.0/5.0-3-S |  |✅||150-455V
 | GE | GEH5.0/8.6/10-1U-10 | | | ⚠️ | Untested, works with HVS / HVM
