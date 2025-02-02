@@ -49,3 +49,7 @@ I am a mess at keeping documentation but I believe these are the relevant option
 
 Select Pylon_HV as the battery type inside the inverter (it will let you connect locally over bluetooth within the phone app for making this setting change or through the web interface/app)
 
+Failure to set the 30K offset in the Pylon file will result in all values being corrupted:
+
+![image](https://github.com/user-attachments/assets/f21e3404-141e-4d5f-b27f-59ea62395686)
+
