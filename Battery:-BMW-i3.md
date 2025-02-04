@@ -69,6 +69,11 @@ Below an example wiring diagram
 ### Note on capacitor
 Capacitors are high voltage, so they need to be inside an IP enclosure to prevent anyone from touching or water getting onto it and shorting it out. Most either mount the capacitor next to the battery, or next to the inverter, at either end of the HV bus. The most popular solution is to install fuses and the capacitor right at the start where HV comes out of the battery, sort of an add-on box that gets mounted on the original HV cable coming out of the battery. This is also a good place to step down the batteries thick DC cabling (Often 25-50mm²), down to a more manageable 10mm²
 
+Example of capacitor integrated at point where wire gauge is reduced, inside exclosure:
+
+![image](https://github.com/user-attachments/assets/c1b0c422-e0db-43bb-825e-ee71174ca28f)
+
+
 ## Software setup
 
 > [!NOTE]  
