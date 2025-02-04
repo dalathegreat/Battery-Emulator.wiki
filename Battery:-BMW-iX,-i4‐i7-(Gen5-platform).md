@@ -39,10 +39,10 @@ A332*1B is the external low voltage connection. Connector is a Hirschmann 805-58
 | 8   | E/A  | High-voltage interlock loop signal (loop these two via 33ohm resistor)    | High-voltage safety connector                    |
 | 9   | E    | Crash signal                           | Crash safety module         |
 | 10  | --   | not used                               |                                                 |
-| 11  | E/A  | not all-wheel drive CAN-FD bus signal  | Combined charging unit                           |
-| 12  | E/A  | 4WD CAN-FD bus signal                  | Electrical machine electronics 2                 |
-| 13  | E/A  | not all-wheel drive CAN-FD bus signal  | Combined charging unit                           |
-| 14  | E/A  | 4WD CAN-FD bus signal                  | Electrical machine electronics 2                 |
+| 11  | E/A  | CAN-FD Low  |                            |
+| 12  | E/A  | CAN-FD High                 |                |
+| 13  | E/A  | not used  |                            |
+| 14  | E/A  | not used                  |                |
 | 15  | A    | Activation                             | Coolant shutoff valve 2                          |
 | 16  | M    | Ground                                 | Coolant shutoff valve 2                          |
 
