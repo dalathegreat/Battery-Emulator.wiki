@@ -31,7 +31,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | [Primo Gen24 Plus](https://www.fronius.com/en-gb/uk/solar-energy/installers-partners/products-solutions/residential-energy-solutions/gen24plus-inverter-with-flexible-backup-power) | 1 |✅||150-455V
 | [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | [Symo Gen24 Plus](https://www.fronius.com/en-gb/uk/solar-energy/installers-partners/products-solutions/residential-energy-solutions/gen24plus-inverter-with-flexible-backup-power) | 3 |✅||150-455V
 | [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Symo Hybrid 3.0/4.0/5.0-3-S |  |✅||150-455V
-| [GE](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | GEH5.0/8.6/10-1U-10 | |✅| GEH10 Tested. Made by GoodWe |
+| [GE](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | GEH5.0/8.6/10-1U-10 | 1 |✅| GEH10 Tested. Made by GoodWe |
 | [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [ET hybrid solar](https://en.goodwe.com/et-plus-series-three-phase-hybrid-solar-inverter) | 3 |✅||
 | [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [BT AC battery inverter](https://en.goodwe.com/bt-series-three-phase-ac-coupled-retrofit-solar-inverter) | 3 |✅||
 | [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [EH hybrid solar](https://en.goodwe.com/eh-series-single-phase-hybrid-solar-inverter) | 1 |✅||
