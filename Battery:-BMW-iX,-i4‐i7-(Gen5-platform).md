@@ -41,8 +41,8 @@ A332*1B is the external low voltage connection. Connector is a Hirschmann 805-58
 | 10  | --   | not used                               |                                                 |
 | 11  | E/A  | CAN-FD Low  |                            |
 | 12  | E/A  | CAN-FD High                 |                |
-| 13  | E/A  | not used  |                            |
-| 14  | E/A  | not used                  |                |
+| 13  | E/A  | not used   |(possibly alternate pins for CAN-FD on some variants)                            |
+| 14  | E/A  | not used                  |(possibly alternate pins for CAN-FD on some variants)               |
 | 15  | A    | Activation                             | Coolant shutoff valve 2                          |
 | 16  | M    | Ground                                 | Coolant shutoff valve 2                          |
 
