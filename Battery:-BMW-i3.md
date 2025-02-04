@@ -17,6 +17,8 @@ Another alternative when dealing with a locked battery, is to open up the batter
 The HV connector needs to be plugged in for the battery to be able to turn on (Interlock detection)
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c2928a1c-2760-4727-9bf5-b3f24eda46cb)
 
+![image](https://github.com/user-attachments/assets/e0071119-c533-4d3e-9a8e-3c2de461a67f)
+
 ### High voltage connector (E196*1B)
 * Pin 1 = HV+
 * Pin 2 = HV-
