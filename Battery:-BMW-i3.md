@@ -32,6 +32,7 @@ The LV connector is located on the back of the battery pack, next to the A/C coo
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/90265223-54e6-487e-94c3-c848789b5771)
 
 It has the following pinout:
+
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/41648295-7018-4fe5-9174-8906b3aee616)
 
 Connect the wiring as follow:
