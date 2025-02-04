@@ -51,6 +51,11 @@ Since the LilyGo board has 3.3V logic on the GPIO pins, we need to use a solid s
 
 ![WUP](https://github.com/user-attachments/assets/454434ec-770f-4733-af2b-d6012c8ecfb5)
 
+#### Example wiring diagram
+Below an example wiring diagram
+
+![image](https://github.com/user-attachments/assets/ff994eb1-e15a-4bbb-9c80-261a2de44d4a)
+
 ## Parts list
 
 * BMW i3 battery (60Ah, 94Ah or 120Ah)
