@@ -12,18 +12,19 @@ Preface, the entire Battery-Emulator project sets out to achieve safe re-use of 
 The Daly SmartBMS is a 48V 16S system, that connects via RS485 to the Battery-Emulator
 
 ### Where do I get the hardware?
-- [x Aliexpress](x)
+- [Aliexpress](https://de.aliexpress.com/item/1005002897035148.html)
 
 ### Where do I get technical support?
-- [Daly webpage](x)
+- [Daly Webpage](https://www.dalybms.com/technical-support-2/)
 
 ## Setting up the BMS
-x
+tbd
 
 ## Setting up the Battery-Emulator integration
 
 > [!IMPORTANT]
-> The Daly SmartBMS operated on the RS485 port. Due to this it cannot be connected used at the same time as a Modbus inverter, only CAN inverters are supported
+> The Daly SmartBMS operated on the RS485 port. Due to this it cannot be connected used at the same time as a Modbus inverter, only CAN inverters are supported.
+> If you want to use a Modbus based inverter consider implementing the Daly CAN protocol, which is nearly identical to the RS485 protocol.
 
 ## Example integrations
 Feel free to add your own pictures here!
