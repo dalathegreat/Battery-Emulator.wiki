@@ -89,7 +89,7 @@ Be sure to checkout the [installation guidelines](https://github.com/dalathegrea
 | Opel | [Ampera-e](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | 64 | ⚠️ Testing ongoing |
 | Peugeot | [Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | ? | ✅ ( :star: )  | 310-370V
 | Polestar | [2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40---Polestar-2) | 78 | ✅ ( :star: )  | 290-450V |
-| Renault | [Kangoo](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Kangoo) | 22 | ⚠️ Testing ongoing | 
+| Renault | [Kangoo](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Kangoo) | 22/33 | ✅ ( :star::star: )  | 300-400V
 | Renault | [Twizy](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Twizy) | 6.1 | ⚠️ Testing ongoing | 48V
 | Renault | [Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1) | 22/41 | ✅ ( :star::star::star: )  |  300-400V
 | Renault | [Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen2) | 50 | ✅ ( :star::star: )  |  300-400V
