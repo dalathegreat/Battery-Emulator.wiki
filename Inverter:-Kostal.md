@@ -9,14 +9,14 @@ A checkmark (✅) indicates that an user has reported back successfully using th
 
 * PLENTICORE plus 3.0 / 4.2 / 5.5 / 7.0 / 8.5 / 10 ✅
 * PLENTICORE plus G2 4.2 / 5.5 / 7.0 / 8.5 / 10
-* Plenticore G3 S / M / L ✅
-* Plenticore BI 5.5-13/ 5.5-26 ✅
-* Plenticore BI 10.0-26
-* Piko MP Plus 1.5-1/2.0-1/ 2.5-1
-* Piko MP Plus 3.0-1, 3.0-2, 3.5-1, 3.5-2, 4.6-2, 5.0-2
+* PLENTICORE G3 S / M / L ✅
+* PLENTICORE BI 5.5-13/ 5.5-26 ✅
+* PLENTICORE BI 10.0-26
+* PIKO MP Plus 1.5-1/2.0-1/ 2.5-1
+* PIKO MP Plus 3.0-1, 3.0-2, 3.5-1, 3.5-2, 4.6-2, 5.0-2
 * PIKO 6.0 BA / 8.0 BA / 10 BA
 
-Note that for some models the battery feature is optional, and needs to be activated via an activation code that needs to be purchased first.  This code must be entered either via the onscreen menu or the web interface. On older firmware versions this was possible with the regular user login, on newer firmware versions this requires a service code. The same applies for the battery configuration screen. More details: https://www.kostal-solar-electric.com/Guideline_PLENTICORE-BYD/
+Note that for some models the battery feature is optional, and needs to be activated via an activation code (or "PLENTICOIN") that needs to be purchased first.  This code must be entered either via the onscreen menu or the web interface. On older firmware versions this was possible with the regular user login, on newer firmware versions this requires a service code. The same applies for the battery configuration screen. More details: https://www.kostal-solar-electric.com/Guideline_PLENTICORE-BYD/
 
 ## Communication wiring
 
