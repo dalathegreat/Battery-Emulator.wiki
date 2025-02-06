@@ -56,7 +56,7 @@ DC wire sizing is a very important part of planning your battery build. Most inv
 
 * When selecting the hardware (wires,fuses,switches), make sure they are rated for the voltages in your system. Hardware designed for solar will often work great with EV batteries. Do note that if you are using an 800V battery, you need to buy hardware that is capable of 1000VDC, it is not enough to go with 500VDC certification.
 
-* Also keep in mind that longer DC cabling will cause larger voltage drops. Try to keep the DC wiring run as short as possible. 20-30meter is doable, but if you start to go longer distances (80m?), you will need to have a much larger diameter wire to avoid voltage drop. For instance 10-16mm² might be required when going longer distances. Use a voltage drop cabling calculator suited for your country to see how large diameter you need for a specific distance. 
+* Also keep in mind that longer DC cabling will cause larger voltage drops. Try to keep the DC wiring run as short as possible. 20-30meter is doable, but if you start to go longer distances (80m?), you will need to have a much larger diameter wire to avoid voltage drop. For instance 10-25mm² might be required when going longer distances. Use a voltage drop cabling calculator suited for your country to see how large diameter you need for a specific distance. 
    * 12V control/signal wire has the same limitations, increase cable area to be able to go longer distances. Use a calculator.
    * CAN communication at 500kbps is good for 100meter max!
 
