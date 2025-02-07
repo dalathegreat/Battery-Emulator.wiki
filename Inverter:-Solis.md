@@ -28,9 +28,10 @@ Needs to be uncommented for the software to emulate the correct protocol.
 
 The following options need to be set:
 - SEND_0
+- INVERT_LOW_HIGH_BYTES
 - SET_30K_OFFSET
 
-![image](https://github.com/user-attachments/assets/2b13b22b-b6d1-432c-8e6d-046b5e2f9294)
+![image](https://github.com/user-attachments/assets/99b57b27-8ea5-4fd0-90bb-8fdb46d184eb)
 
 Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
