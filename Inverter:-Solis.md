@@ -27,7 +27,10 @@ Needs to be uncommented for the software to emulate the correct protocol.
 > The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. Pylon options are located in the file `/Battery-Emulator/Software/src/inverter/PYLON-CAN.cpp`
 
 The following options need to be set:
+- SEND_0
 - SET_30K_OFFSET
+
+![image](https://github.com/user-attachments/assets/2b13b22b-b6d1-432c-8e6d-046b5e2f9294)
 
 Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
@@ -46,6 +49,8 @@ I am a mess at keeping documentation but I believe these are the relevant option
 #define CAN_PYLON // Use PYLON as the battery type
 
 #define SET_30K_OFFSET // Inside of PYLON-CAN.cpp file
+
+
 
 Select Pylon_HV as the battery type inside the inverter (it will let you connect locally over bluetooth within the phone app for making this setting change or through the web interface/app)
 
