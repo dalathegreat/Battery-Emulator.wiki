@@ -124,7 +124,6 @@ You can check if your battery fulfils the required preconditions, by opening the
 - Enable #define MEB_BATTERY in USER_SETTINGS.h
 - Enable #define CAN_FD in USER_SETTINGS.h
 - Set .battery = CAN_ADDON_FD_MCP2518 in USER_SETTINGS.cpp
-- It takes some time (~20 seconds) for the battery to get ready. Be patient.
 
 ### Strange behaviors
 #### Pilotline does not function as expected:
