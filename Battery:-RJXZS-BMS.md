@@ -21,6 +21,8 @@ The Battery-Emulator has support for the 4-192S RJXZS BMS. With this BMS you can
 You need to see the voltage range of the inverter, and calculate based on the chemistry you intend to use. For instance, a Fronius Gen24 takes 160-531V on the battery input. Using the limits for NCM chemistry (3.0V empty, 4.2V full), this means the minimum viable battery configuration would be 160V empty (160V/3.0V=53S), and the largest battery configuration would be (531V/4.2V=126S). So a 53S at minimum, and a 126S config max.
 
 ## Setting up the BMS
+You can download the latest official version from RJXZS at https://www.rjxzstech.com/download/The-android-APP-of-Ghost-BMS-9V7.html Note the manufacturer has a quite odd website, delete the .html extension and just have .apk at the end!
+
 Settings are configured on the RJXZS BMS via the TOPBMS smartphone app. The most important settings are capacity (AH), cells in series, low voltage cutoff, and charge end voltage.
 
 ![image](https://github.com/user-attachments/assets/ceef8e37-ab23-4fbe-97ba-eeb79211d7a6)
