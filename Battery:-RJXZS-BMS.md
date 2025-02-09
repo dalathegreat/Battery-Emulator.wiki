@@ -15,7 +15,7 @@ The Battery-Emulator has support for the 4-192S RJXZS BMS. With this BMS you can
 - [RJXZS 192S - Aliexpress](https://www.aliexpress.com/item/1005005974343736.html?)
 
 ### Where do I get technical support?
-- [RJXZS 192S - Supplier Manuals & Downloads](https://www.cleverbms.com/list_14/111.html)
+- [RJXZS 192S - Supplier Manuals & Downloads](https://www.cleverbms.com/list_14/111.html)\
 The link isn't available any longer. It seems that they are reachable now via the website of TOPBMS. Try this one:
 - [RJXZS 192S - Supplier Manuals & Downloads](https://www.topbms.com/list_14/111.html)
 
