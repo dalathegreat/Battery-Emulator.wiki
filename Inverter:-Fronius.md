@@ -72,16 +72,26 @@ img
 ![SolarApp](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/3d310bf9-1da5-40b1-aa08-de30d7fc8af0)
 
 ## Troubleshooting
-If you see Battery not detected in the Fronius apps;
+If you see "Battery not detected" in the Fronius apps;
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/ac6efc54-96fc-4345-948b-7cf0565bae5d)
 
-Then check the following
+Then verify the following
 - Make sure High Voltage is present on inverter battery input
+
+![image](https://github.com/user-attachments/assets/1b670acc-237d-4edc-b206-bbc0dd0294da)
+
+- Next step is checking that Modbus connection is active. Check the Events page, if you see this MODBUS_INVERTER_MISSING event;
+
+![image](https://github.com/user-attachments/assets/ca1404c1-fd57-4d1d-b435-1e9ad640b8bf)
+
+It means that the Modbus connection is down. Verify that:
+- Polarity of M0+ and MO- is correct
+- Check that wires are seated correctly in the Fronius connector. It is very easy to miss that the wires are not pushed in all the way.
 - Try a different powersupply for the LilyGo. Powering it via USB from a computer can cause noise on the signal output. Powerbank or phone charger might have cleaner voltage output. If you see strange modbus errors, your powersupply might be noisy
 - Make sure the Battery-Emulator has a good modbus connection to the Inverter
    - Use shielded wires for a stable connection
-   - If you see "ModbusServerRTU.cpp  [ 252] serve: RTU receive: E5 - Packet length error" in the USB output on the LilyGo, it is an indication that wiring is not perfect
+   - If you see "ModbusServerRTU.cpp  [ 252] serve: RTU receive: E5 - Packet length error" in the USB output on the LilyGo, it is an indication that wiring is not perfect and occasionally get corrupted
 
 ## Advanced control of energy (Spot price, scheduled charge/discharge etc.)
 Once you have your battery connected to the Fronius, it is possible to add additional hardware into the mix for advanced control of how energy should flow in the system. This is useful for those with spot-price electricity, or a nightly tarriff. Below are some examples you can utilize to control the Fronius Gen24 directly via Modbus TCP
