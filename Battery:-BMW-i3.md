@@ -82,6 +82,13 @@ Example of capacitor integrated at point where wire gauge is reduced, inside exc
 > [!NOTE]  
 > If you intend on using BYD-CAN with the BMW i3, the battery needs to be on a separate CAN bus. The BMW i3 is using the same CAN IDs as BYD do, so if you try to run them both on the same bus the IDs will collide and values get interpreted wrong
 
+## Troubleshooting tips
+
+| Problem | Suggested fix |
+| :-----: | :---: |
+| Contactors not closing | Check that capacitor is seated between HV+ and HV-. Check that negative and positive are not accidentally shorted together |
+| Event "Error: Battery interlock loop broken. Check that high voltage / low voltage connectors are seated"  | Check that both interlocks are OK. 1. The High Voltage needs to have the two small HVIL wires joined together near the orange connector. 2. The Low Voltage connector also needs to have pin 6 and 12 connected via a 33 Ohm resistor. If you are doing the pins yourself, make sure they are seated all the way. |
+
 ## Example completed setup
 Fronius Gen24 with 2x BMW i3 batteries in [double battery mode](https://github.com/dalathegreat/Battery-Emulator/wiki/Double-Battery)
 
