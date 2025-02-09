@@ -16,6 +16,8 @@ The Battery-Emulator has support for the 4-192S RJXZS BMS. With this BMS you can
 
 ### Where do I get technical support?
 - [RJXZS 192S - Supplier Manuals & Downloads](https://www.cleverbms.com/list_14/111.html)
+The link isn't available any longer. It seems the are reachable via the website of TOPBMS. Try this one:
+- [RJXZS 192S - Supplier Manuals & Downloads](https://www.topbms.com/list_14/111.html)
 
 ### How do I calculate how many cells I need?
 You need to see the voltage range of the inverter, and calculate based on the chemistry you intend to use. For instance, a Fronius Gen24 takes 160-531V on the battery input. Using the limits for NCM chemistry (3.0V empty, 4.2V full), this means the minimum viable battery configuration would be 160V empty (160V/3.0V=53S), and the largest battery configuration would be (531V/4.2V=126S). So a 53S at minimum, and a 126S config max.
