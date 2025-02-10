@@ -11,9 +11,11 @@ The code works with the following Fronius inverters
 
 ## Software limitation
 ℹ️ There is a NON-Plus variant of Gen24 available, for this you have to purchase a battery license before you can add a battery to the configuration. Contact your installer incase "Battery Operation" feature is missing!
+
 ![Bildschirmfoto_vom_2024-04-07_10-01-43](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/b4513dd5-bacf-434a-bf83-fd66420bc0bd)
 
 This can also be seen from the label on the inverter, incase "Plus" is missing:
+
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/df592149-0e24-46a9-af1c-760578fe7a6a)
 
 
@@ -25,6 +27,13 @@ You will need a technician login to the inverter to make changes to the setup. C
 To use a Fronius inverter with a used EV battery, it needs to be setup for battery operation. This is done via the "Solar.start" app, under components, add battery, and select "BYD Premium HVS/M".
 
 ![FroniusSetup](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a706896f-c3ec-43aa-b5c3-be199bdcea9f)
+
+#### Notes on Scaled SOC + Fronius min/max SOC
+In the Fronius settings it is possible to define "SOC minimum" and "SOC maximum". If you are using the [Rescale SOC](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide#rescale-soc) functionality in the Battery-Emulator, you will be applying double-rescaling of the usable capacity. It is recommended to only have one of the systems restrict the SOC window, which simplifies any troubleshooting.
+
+Example of double-rescaling:
+
+![image](https://github.com/user-attachments/assets/43983611-d022-42c3-b1b5-daa35792a763)
 
 After adding the battery, connect the LilyGo Modbus terminals to the inverter according to this diagram (LEAF battery example)
 
