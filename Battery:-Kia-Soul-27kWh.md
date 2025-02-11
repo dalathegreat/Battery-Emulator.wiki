@@ -20,33 +20,24 @@ Connect the following pins to 12V, GND and CAN;
 | ------------- | ------------- |
 | 1 B+  | To 12V feed  |
 | 2 CAN-H  | To CAN-H port of Battery-Emulator  |
-| x | x |
-| x | x |
-| x | x |
-| x | x |
-| x | x |
-| x | x |
-| x | x |
-| x | x |
-| x | x |
-- 3 Crash ???
-- 4 Ainrsa1 ???
-- 5 F Speed1 ???
-- 6 CAN-L - To CAN-L port of Battery-Emulator
-- 7 GND - To GND of 12V system
-- 8 B2+ - To 12V
-- 9 CAN2-L - To CAN-L port of Battery-Emulator
-- 10 RCTL ???
-- 11 Wake up ???
-- 12 VF1 ???
-- 13 CAN2-H to CAN-H port of Battery-Emulator
-- 14 GND - To GND of 12V system
-- 15 IGN+ - To 12V
-- 16 Main + RLY2 - To GPIO for automatic contactor control, via SSR relay
-- 17 Main - RLY2 - To 12V GND
-- 18 Empty
-- 19 GND - To GND of 12V system
-- 20 GND - To GND of 12V system
+| 3 Crash | Not used |
+| 4 Ainrsa1 | Not used |
+| 5 F Speed1 | Not used |
+| 6 CAN-L | To CAN-L port of Battery-Emulator |
+| 7 GND | To GND of 12V system |
+| 8 B2+ | To 12V |
+| 9 CAN2-L | To CAN-L port of Battery-Emulator |
+| 10 RCTL | Not used |
+| 11 Wake up | Not used |
+| 12 VF1 | Not used |
+| 13 CAN2-H | to CAN-H port of Battery-Emulator |
+| 14 GND | To GND of 12V system |
+| 15 IGN+ | To 12V |
+| 16 Main + RLY2 | To GPIO for automatic contactor control, via SSR relay |
+| 17 Main - RLY2 | To GPIO for automatic contactor control, via SSR relay |
+| 18 Empty | Not used |
+| 19 GND | To GND of 12V system |
+| 20 GND | To GND of 12V system |
 
 ![image](https://github.com/user-attachments/assets/50a02788-ef0a-421b-b57f-8cd63248680f)
 
