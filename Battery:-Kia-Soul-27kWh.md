@@ -16,8 +16,19 @@ There is an Android App available which may be used to further experiments: [Sou
 
 Connect the following pins to 12V, GND and CAN;
 
-- 1 B+ - To 12V
-- 2 CAN-H - To CAN-H port of Battery-Emulator
+| Battery Pin  | Connected to |
+| ------------- | ------------- |
+| 1 B+  | To 12V feed  |
+| 2 CAN-H  | To CAN-H port of Battery-Emulator  |
+| x | x |
+| x | x |
+| x | x |
+| x | x |
+| x | x |
+| x | x |
+| x | x |
+| x | x |
+| x | x |
 - 3 Crash ???
 - 4 Ainrsa1 ???
 - 5 F Speed1 ???
