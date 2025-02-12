@@ -9,3 +9,10 @@ Preface, the entire Battery-Emulator project sets out to achieve safe re-use of 
 > If you are unsure of your technical knowhow, avoid building a high voltage battery from scratch
 
 ## Custom DIY battery with Orion BMS
+
+
+## Setting up the BMS
+
+You need to set the Orion BMS to transmit using the Victron protocol
+
+![image](https://github.com/user-attachments/assets/df0c0502-85ae-470b-8f0c-6d8f657d32d5)
