@@ -9,6 +9,15 @@ Pack consists of 4x10S and 4x14S modules = 96S in total (96S2P configuration)
 
 There is an Android App available which may be used to further experiments: [Soul EV Spy](https://play.google.com/store/apps/details?id=com.evranger.soulspy&hl=pl&pli=1)
 
+### Parts List
+
+Main communication connector pin: [KET Female Terminal ST731438-3 C060](https://www.alibaba.com/product-detail/KET-ST731438-3-C060-WP-Female_1600912337153.html)
+
+HV Cable part no. 91876E 4000
+
+![image](https://github.com/user-attachments/assets/d3453bd9-bd14-4245-a243-619f29e9f87e)
+
+
 
 
 
