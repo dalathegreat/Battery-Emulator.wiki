@@ -28,6 +28,12 @@ By default, there is an access point broadcasted by the board, called "Battery E
 
 After connecting your laptop/phone to this network, you can open a webbrowser and access the interface. To login , browse to the page [192.168.4.1](192.168.4.1) , this will open the Webserver user interface 
 
+> [!TIP]  
+> You can improve signal quality on the LilyGo board by adding an external Wifi antenna. You can easily salvage one from an old router. There is a SMD resistor that needs to be moved in order for the board to use the external antenna
+
+![image](https://github.com/user-attachments/assets/31867de0-66a2-4674-a80c-a9193d389e9b)
+
+
 ## Using the Webserver
 The front page will contain some quick information about the system. What software version the system has, Inverter protocol, Battery type, Livedata from the battery transmitted to the Inverter, along with some buttons to go to other pages. The page will be green incase all is well, go yellow incase there is an active warning, and go red incase an error is active and blocking operation. Incase there is a warning/error active, you can click the `Events` button to go to this view.
 
