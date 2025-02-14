@@ -18,14 +18,28 @@ It comes with CAN and RS485 communication. For battery emulator integration the 
 ### Where do I get technical support?
 - [Daly Webpage](https://www.dalybms.com/technical-support-2/)
 
-## Setting up the BMS
-tbd
+## Setup
+Wire the BMS according to the [official wiring guide](https://www.dalybms.com/16s-bms-wiring-tutorial/):
+![image](https://github.com/user-attachments/assets/96b988e8-1b78-499c-b603-c0ad4bd045d1)
 
-## Setting up the Battery-Emulator integration
+Do not forget to check the balance cable voltages before connecting them to the BMS!
 
-> [!IMPORTANT]
-> The Daly SmartBMS operated on the RS485 port. Due to this it cannot be connected used at the same time as a Modbus inverter, only CAN inverters are supported.
-> If you want to use a Modbus based inverter consider implementing the Daly CAN protocol, which is nearly identical to the RS485 protocol.
+
+You can configure the integrated BMS safety levels (min, max volts, temperatures etc.) using the "Smart BMS" App or the Desktop program:
+
+Connect Battery Emulator to the RS485 connector of the BMS. If your DALY BMS does not have the CAN/RS485 port you probably have a cheaper non-smart BMS. The battery emulator integration currently only works with the "SmartBMS" variant.
+![photo_2025-02-14_18-21-28](https://github.com/user-attachments/assets/8dc3d68d-1c81-4e42-9916-37ad2a978014)
+
+Make sure the RS485 connection works by inspecting the values displayed on the battery emulator webinterface
+![photo_2025-02-14_18-21-15](https://github.com/user-attachments/assets/4a6f1fd8-f54d-4973-b89b-ee6a67e7fa29)
+
+Next connect your inverter to the CAN side of the LilyGo board. Best not to connect power cables just yet, but first ensure communication works fine.
+![signal-2025-02-12-201651_002](https://github.com/user-attachments/assets/17661b2f-026b-47b4-9799-c9d3317667b7)
+
+Lastly you may connect power and test actual charging and discharging.
+Some inverters (e.g. Deye) precharge the battery port when communication works, even if the battery is still disconnected. This can be used as a precharge to prevent high currents closing the contactors between battery and inverter
+![photo_2025-02-12_22-53-35](https://github.com/user-attachments/assets/1c46a3c5-5757-4d15-be56-42747d4b4be1)
+
 
 ## Example integrations
 Feel free to add your own pictures here!
