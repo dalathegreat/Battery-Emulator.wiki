@@ -103,7 +103,7 @@ Be sure to checkout the [installation guidelines](https://github.com/dalathegrea
 * [FoxESS HV2600 batteries](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-FoxESS-HV2600) ✅
 * [Pylon HV batteries](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Pylon-HV) ✅
 * [DIY HV battery with RJXZS BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-RJXZS-BMS) ✅
-* [DIY LV battery with DALY BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Daly-SmartBMS) ⚠️ (Tests ongoing)
+* [DIY LV battery with DALY BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Daly-SmartBMS) ✅
 * [CHAdeMO vehicles](https://github.com/dalathegreat/Battery-Emulator/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
 
 ## Supported chargers list (optional)
