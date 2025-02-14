@@ -18,12 +18,16 @@ It comes with CAN and RS485 communication. For battery emulator integration the 
 ### Where do I get technical support?
 - [Daly Webpage](https://www.dalybms.com/technical-support-2/)
 
+## Battery Emulator Configuration
+- Configure the 
+- Set the daly bms [custom configuration variables](https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/src/battery/DALY-BMS.h#L5-L9)
+- The Daly BMS does not communicate maximum charging voltages or currents. We calculate our own based on SoC and preconfigured maximums. Make sure to [configure the min/max voltage/currents in the user settings](https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/USER_SETTINGS.h#L147-L155)
+
 ## Setup
 Wire the BMS according to the [official wiring guide](https://www.dalybms.com/16s-bms-wiring-tutorial/):
 ![image](https://github.com/user-attachments/assets/96b988e8-1b78-499c-b603-c0ad4bd045d1)
 
 Do not forget to check the balance cable voltages before connecting them to the BMS!
-
 
 You can configure the integrated BMS safety levels (min, max volts, temperatures etc.) using the "Smart BMS" App or the Desktop program:
 
