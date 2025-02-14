@@ -25,24 +25,20 @@ The Ferroamp inverter works via CAN. The LilyGo board can have both a CAN batter
 ## Compiling the software for Ferroamp inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
-`//#define PYLON_CAN        //Enable this line to emulate a "Pylontech battery" over CAN bus`
+`//#define FERROAMP_CAN     //Enable this line to emulate a "Pylon 4x96V Force H2" over CAN Bus`
 
 Needs to be uncommented for the software to emulate the correct protocol. 
 
 > [!IMPORTANT]  
-> The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. Pylon options are located in the file `/Battery-Emulator/Software/src/inverter/PYLON-CAN.cpp`
+> The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. Pylon options are located in the file `/Battery-Emulator/Software/src/inverter/FERROAMP-CAN.cpp`
 
-The following options need to be set:
-- SEND_1
-- INVERT_LOW_HIGH_BYTES
-- SET_30K_OFFSET
 - TOTAL_CELL_AMOUNT 420 // Edit steps of 30, as how much your battery Wh is. 30 = 3552Wh, so 420 = 49728Wh*
 - MODULES_IN_SERIES 4
 - CELLS_PER_MODULE 30
 - VOLTAGE_LEVEL 384
 - AH_CAPACITY 37
 
-*If you want Ferroamp support to see our battery in correct way you can't change in 30 steps since the battery that matches EV-packs voltage comes in 4 modules 30x4=120. so to look good to Ferroamp support you can only change in steps of 120.
+*If you want Ferroamp support to see our battery in correct way you can't change in 30 steps since the battery that matches EV-packs voltage comes in 4 modules 30x4=120. So to look good to Ferroamp support you can only change in steps of 120.
 ![image](https://github.com/user-attachments/assets/99e784bc-0283-4135-b2b0-1742b4872be3)
 
 Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
