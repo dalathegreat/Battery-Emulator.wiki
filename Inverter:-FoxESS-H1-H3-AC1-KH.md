@@ -64,3 +64,10 @@ After setting this up, flash the board.
 ## Installation examples
 Feel free to add your own images here!
 
+# Video Guide
+To aid installation Battery Man has produced a video series using the H3 Pro inverter which documents an install with Tesla LFP batteries and both the LilyGo and Stark CMR. There is a full playlist touching on different aspects
+![thumb for YT opt 7 FINAL](https://github.com/user-attachments/assets/2fdf5561-852d-453f-b5a5-23e1211fd5f1)
+Installing inverter - https://youtu.be/9YnuPMdJaoI?si=odCptB7YAE56yFHq
+![THUMB HACK V3](https://github.com/user-attachments/assets/c9c16522-520f-46db-8cfb-8c3b4558bacd)
+Work to add inverter integration - https://youtu.be/BYqYpsv5svQ?si=oxXq-E-KLXL0grea
+https://youtu.be/PYyTD87KQpo?si=jaSvQWiqEct-WYPS
