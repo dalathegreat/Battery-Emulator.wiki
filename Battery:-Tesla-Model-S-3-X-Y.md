@@ -41,6 +41,10 @@ Tesla Service Mode User Guild [Here](https://service.tesla.com/docs/Public/Servi
 ### How do I test a battery before buying ?
 It is possible to test a battery quite easily before purchase. For this you need the X098 connector, some 60/120Ohm resistors, a LilyGo board, and a 12V battery. See [this video for a step by step on how to connect to a Tesla battery](https://youtu.be/Zikb94dxlTM?si=u05h9BuUjtZo3BW2&t=122) , and also check out the wiring instructions below.
 
+Here is a video that goes over the connections needed to read cell data and close contactors in a Tesla pack.
+https://youtu.be/Zikb94dxlTM?si=me5KyrIFti4x5JCG
+
+
 > [!TIP]
 > When you want to test only battery, do not use any inverter protocol at the same time. Only compile software for Tesla battery to make life easier
 
