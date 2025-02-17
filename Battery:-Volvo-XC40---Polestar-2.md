@@ -92,3 +92,10 @@ Next step is then to select the inverter protocol that you intend to use. After 
 ### CAN controlled contactors
 This feature was introduced in 8.1.0
 
+## Handy tips
+
+### opening the contactor assembly
+
+Use a heat gun to warm up the glued seal between the cover and the bay. Use a lever to open the cover then.
+ 
+![image](https://github.com/user-attachments/assets/2ed5f90c-d2ee-4281-a6fa-640a322971ed)
