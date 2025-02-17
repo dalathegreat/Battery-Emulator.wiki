@@ -17,7 +17,7 @@ There are many hardware kits that can run the Battery-Emulator software. The che
 > There is no way to purchase a pre-programmed device. This is a hobbyist open source project. You will be responsible for loading the software and setting it up correctly for your components. There is however a [support Discord group](https://www.patreon.com/dala) available.
 
 ## Supported inverters list
-The following solar inverters have support. Remember to double check that the voltage range of your inverter matches the battery you intend to use.
+The following solar inverters have support. Remember to double check that the voltage range of your inverter matches the battery you intend to use. Click the link in the "Vendor" tab to get a more detailed page about how to set up a specific inverter with the Battery-Emulator
 
 |  Vendor |  Product Name | phases | Supported | Notes | Battery voltage |
 | :--------: | :---------: | :---------: | :---------: | :---------: | :---------: |
