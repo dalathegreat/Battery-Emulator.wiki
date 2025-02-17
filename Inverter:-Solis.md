@@ -27,6 +27,11 @@ Needs to be uncommented for the software to emulate the BYD protocol over CAN. N
 
 After setting this up, flash the board!
 
+In the Solis inverter settings, select the "BYD-HVS/HVM/HVL" option:
+
+![image](https://github.com/user-attachments/assets/eabba9d2-6982-45d2-a939-f2d5b3f3aaad)
+
+
 ## Startup example
 The sequence that seems to work most reliably is to get the battery up and running but still disconnected from the power supply to the inverter (I have a pair of inline DC 32A breakers for this). Once the battery is awake, go into the inverter menu and select BYD from the battery menu. Then select 'Battery Wakeup'. The alarm light on the inverter should now go out, and the lilygo will be pulsing green on its led. You can now flip the DC breakers to connect the battery power to the inverter. 
 
