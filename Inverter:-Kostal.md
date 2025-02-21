@@ -26,3 +26,14 @@ The Kostal inverter works via RS485. Connect pins A, B and GND from the kostal c
 
 ℹ️ Grounding is extremely important. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
 
+## Traces for reverse engineering
+
+
+|  Inverter |  Battery | Source | Traces | 
+| :--------: | :---------: | :---------: | :---------: |
+| Kostal Plenticore Plus 5.5 |  BYD B-Box HV 6.4 | huntworker from secondlifestorage | XXX |
+| Kostal Plenticore Plus 10 (?) | Dyness Tower T17 | SauliusS from Discord | [start_inverter](https://gist.github.com/lewurm/ab9de61bbcbd6f585b2894d0404a03f2/raw/38feb21eba7086fd83f8dc4b32a4f1bcebd081eb/SauliusS_dyness_tower_t17_01-start-inverter.txt), [start_battery](https://gist.github.com/lewurm/ab9de61bbcbd6f585b2894d0404a03f2/raw/38feb21eba7086fd83f8dc4b32a4f1bcebd081eb/SauliusS_dyness_tower_t17_02-start-battery.txt), [discharging](https://gist.github.com/lewurm/ab9de61bbcbd6f585b2894d0404a03f2/raw/38feb21eba7086fd83f8dc4b32a4f1bcebd081eb/SauliusS_dyness_tower_t17_03-discharging_first-slow-than-fast.txt), [charging](https://gist.github.com/lewurm/ab9de61bbcbd6f585b2894d0404a03f2/raw/38feb21eba7086fd83f8dc4b32a4f1bcebd081eb/SauliusS_dyness_tower_t17_04-charging_first-slow-than-fast.txt) |
+
+### Setup to capture a trace
+
+XXX
