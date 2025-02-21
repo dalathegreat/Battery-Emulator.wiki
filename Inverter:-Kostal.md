@@ -34,9 +34,14 @@ The Kostal inverter works via RS485. Connect pins A, B and GND from the kostal c
 | Kostal Plenticore Plus 5.5 |  BYD B-Box HV 6.4 | huntworker from secondlifestorage | XXX |
 | Kostal Plenticore Plus G2 10 | Dyness Tower T17, Firmware version 119 | SauliusS from Discord | [start_inverter](https://gist.github.com/lewurm/ab9de61bbcbd6f585b2894d0404a03f2/raw/38feb21eba7086fd83f8dc4b32a4f1bcebd081eb/SauliusS_dyness_tower_t17_01-start-inverter.txt), [start_battery](https://gist.github.com/lewurm/ab9de61bbcbd6f585b2894d0404a03f2/raw/38feb21eba7086fd83f8dc4b32a4f1bcebd081eb/SauliusS_dyness_tower_t17_02-start-battery.txt), [discharging](https://gist.github.com/lewurm/ab9de61bbcbd6f585b2894d0404a03f2/raw/38feb21eba7086fd83f8dc4b32a4f1bcebd081eb/SauliusS_dyness_tower_t17_03-discharging_first-slow-than-fast.txt), [charging](https://gist.github.com/lewurm/ab9de61bbcbd6f585b2894d0404a03f2/raw/38feb21eba7086fd83f8dc4b32a4f1bcebd081eb/SauliusS_dyness_tower_t17_04-charging_first-slow-than-fast.txt), [discharged to minimum allowed SoC 20%, with audible click](https://gist.github.com/lewurm/ab9de61bbcbd6f585b2894d0404a03f2/raw/4a94411feb20515eae8c7dee91ccb9cf83cb5ece/SauliusS_dyness_tower_t17_05-discharged-to-minimum-allowed-SoC-20percent-with-audible-relay-click.txt) |
 
-### Setup to capture a trace
+## Setup to capture a trace
 
-**WANTED: ** Setups involving BYD HVM or HVS. Even better if there are multiple units in parallel via the HV Combiner Box.
+***
+
+**WANTED**: Setups involving BYD HVM or HVS. Even better if there are multiple units in parallel via the HV Combiner Box.
+
+
+***
 
 
 Use this tree of the battery emulator on a LilyGo: https://github.com/lewurm/Battery-Emulator/tree/rs485-sniffing
