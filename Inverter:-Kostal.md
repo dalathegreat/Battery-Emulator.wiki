@@ -36,4 +36,15 @@ The Kostal inverter works via RS485. Connect pins A, B and GND from the kostal c
 
 ### Setup to capture a trace
 
-XXX
+**WANTED: ** Setups involving BYD HVM or HVS. Even better if there are multiple units in parallel via the HV Combiner Box.
+
+
+Use this tree of the battery emulator on a LilyGo: https://github.com/lewurm/Battery-Emulator/tree/rs485-sniffing
+It will just print whatever bytes are seen on the RS485 line to the USB serial.
+
+In terms of wiring, connect A/B/GND accordingly between inverter and LilyGo.  Power the LilyGo via USB-C (connect to a Laptop) and observe the serial monitor.
+
+<img width="1220" alt="Screenshot 2025-02-21 at 23 33 04" src="https://github.com/user-attachments/assets/e52eb47b-f136-469d-80e9-ba7d44091b44" />
+<img width="1223" alt="Screenshot 2025-02-21 at 23 33 23" src="https://github.com/user-attachments/assets/22efea20-3cdb-4603-924e-2c23ed21d4a3" />
+<img width="1216" alt="Screenshot 2025-02-21 at 23 33 16" src="https://github.com/user-attachments/assets/b8d1d0be-17ff-4b8b-8404-076c43a5590e" />
+
