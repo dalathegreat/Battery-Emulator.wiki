@@ -11,6 +11,11 @@
 The EoS tester can be rented from some places, a great i3 expert is available in CZ, https://www.i3upgrade.cz/
 Another alternative when dealing with a locked battery, is to open up the battery and bypass the contactors. Nobody has reported if this works yet (feel free to edit this wiki!), worst case you could also replace the i3 BMS with an [RJXZS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-RJXZS-BMS)
 
+Crashed BMW i3 battery being reset with an EoS tester:
+
+![image](https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e)
+
+
 ## Connection diagram
 
 ### High voltage connector
