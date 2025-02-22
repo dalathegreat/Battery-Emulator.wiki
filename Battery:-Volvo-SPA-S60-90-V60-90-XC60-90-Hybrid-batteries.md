@@ -25,6 +25,8 @@ The following SPA platform batteries are supported, checkbox on those confirmed 
        * Volvo P/N 32290825
        * Volvo P/N 32336936
 
+![Battery_location](https://github.com/user-attachments/assets/014efae9-7bfe-4eb4-ae58-58f64493dc1c)
+
 ## Wiring diagram, low voltage
 Connect HVIL_2_IN and HVIL_2_OUT together with a cable. (this will close the HVIL loop in BECM)
 Connect HVIL_3_IN and HVIL_3_OUT together with a cable. (this will close the HVIL loop in BECM)
@@ -37,6 +39,8 @@ Attached below are pictures of the BECM pinout. Connect the highlighted red pins
 
 ![Connector](https://github.com/user-attachments/assets/d1024dbb-32c2-4046-a887-14a3518509c9)
 
+![LV_receptacle](https://github.com/user-attachments/assets/8db50fdc-7e8b-46a0-be23-91624b61dd4a)
+
 ## Wiring diagram, High voltage :zap: 
 
 > [!CAUTION]
@@ -47,6 +51,8 @@ In order to start the battery you need to have capacitance and current draw read
 Connect the DC/DC converter to the high voltage output lines. Pay attention to the polarity to avoid damaging the DC/DC converter
 
 The DC/DC converter can also be used to charge a 12V lead acid battery, or left totally unused. The purpose of it is to mainly just enable contactors safely without triggering any fault codes.
+
+![Battery_on_wheels](https://github.com/user-attachments/assets/5899f502-4a4f-408f-9f87-0404b3e02df3)
 
 ## Part numbers
 Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
