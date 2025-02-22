@@ -16,10 +16,11 @@ If the system is CAN based, you will first have to get some hardware capable of 
 - Peak PCAN 💲💲💲
 - Softing 💲💲💲
 
-### Modbus based systems
+### Modbus/RS485 based systems
 If the system is modbus based, the difficulty grows a bit more. Here is a list of hardware that can be used,
 - USB RS485 reader from Ebay 💲
 - TODO: Add more options
+- LilyGo board, see example here https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Kostal#traces-for-reverse-engineering
 
 ## I have the logger, and a working system, what's next?
 Once the hardware is ready, take logs of each of these events.
