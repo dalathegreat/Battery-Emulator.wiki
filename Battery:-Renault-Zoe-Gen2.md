@@ -2,9 +2,9 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## FAQ: Renault Zoe Battery Gen2
-The Renault Zoe Gen2 support was added on Nov/2024. Please update this Wiki with more info on how to use the 50kWh battery!
+The Renault Zoe Gen2 support was added on Nov/2024. Help wanted with updating this Wiki with more info on how to use the 50kWh battery!
 
-:warning: There is still one open issue on the Zoe, see https://github.com/dalathegreat/Battery-Emulator/issues/587
+:warning: There is still one open issue on the Zoe Gen2 integration, see https://github.com/dalathegreat/Battery-Emulator/issues/587
 
 ## Variants of the Zoe
 There are 3x batteries available for the Zoe, This page focuses on the Gen2 52kWh battery
@@ -17,5 +17,15 @@ Credit goes to ljames28 for the excellent repo: https://github.com/ljames28/Rena
 ![image](https://github.com/user-attachments/assets/4465c968-0313-43d3-891f-a9bffd249863)
 ![connections](https://github.com/user-attachments/assets/1d5aa171-3da0-4ca1-b13e-3038e2d1f7e9)
 ![image](https://github.com/user-attachments/assets/ad6e4e05-2c7d-46c1-ace9-fc0b728329da)
+
+## Low voltage wiring diagram
+Connect the pins from the battery to the Battery-Emulator, according to this diagram:
+
+TODO
+
+## Part list
+Incase your battery is missing parts, here is a list of the spare part numbers along with purchase links
+
+TODO
 
 
