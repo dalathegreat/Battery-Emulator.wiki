@@ -78,6 +78,7 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 | :--------: | :---------: |
 | Service disconnect switch 32324494 |  [Volvoshop](https://www.volvopartswebstore.com/products/volvo/Drive-Motor-Battery-Pack-Disconnect-Switch/17175319/32324494.html?srsltid=AfmBOorBmq44EIa0XG8wFXfUVbIYV8hX9a3dqO7GA3DVw_9dIVlpyGXg)   |
 | Low voltage 48pin connector |  [Aliexpress](https://a.aliexpress.com/_ExZIFZS)   |
+| Low voltage 48pin connector with cable (take black one) |  [Aliexpress](https://www.aliexpress.com/item/1005004818455812.html?srcSns=sns_Copy&spreadType=socialShare&bizType=ProductDetail&social_params=61005201509&aff_fcid=852b913266dc4024815ddb438eb8b7d6-1740411633747-06052-_EzfBvMG&tt=MG&aff_fsk=_EzfBvMG&aff_platform=default&sk=_EzfBvMG&aff_trace_key=852b913266dc4024815ddb438eb8b7d6-1740411633747-06052-_EzfBvMG&shareId=61005201509&businessType=ProductDetail&platform=AE&terminal_id=84fbcc707632424bb0d05791812b9bdb&afSmartRedirect=y)   |
 | DC-DC converter |  [Aliexpress](https://a.aliexpress.com/_EvAwmxw)   |
 
 ## How to compile the software for this battery type
