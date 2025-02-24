@@ -8,7 +8,7 @@ There are many hardware kits that can run the Battery-Emulator software. The che
 
 |  Product |  Product Link | Notes |
 | :--------: | :---------: | :---------: |
-| LilyGo T-CAN485 |  [AliExpress](https://www.aliexpress.com/item/1005003624034092.html)   | Cheap!
+| LilyGo T-CAN485 |  [AliExpress](https://s.click.aliexpress.com/e/_okMD3cw)   | Cheap!
 | Stark CMR Module | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR) | Professional HW, CE certified, Massive I/O
 | ESP32 Devkit V1 | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-ESP32-DevKit-V1) | For expert tinkerers
 | 3LB | Coming soon | Open source triple-CAN
