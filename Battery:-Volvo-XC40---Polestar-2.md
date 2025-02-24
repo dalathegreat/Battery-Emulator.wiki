@@ -76,7 +76,7 @@ DC/DC connected:
 Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
 |  Product |  Purchase Link |
 | :--------: | :---------: |
-| Service disconnect switch XXXXXX |  XXXXXX   |
+| Service disconnect switch XXXXXX |  [Volvoshop](https://www.volvopartswebstore.com/products/volvo/Drive-Motor-Battery-Pack-Disconnect-Switch/17175319/32324494.html?srsltid=AfmBOorBmq44EIa0XG8wFXfUVbIYV8hX9a3dqO7GA3DVw_9dIVlpyGXg)   |
 | Low voltage 48pin connector |  [Aliexpress](https://a.aliexpress.com/_ExZIFZS)   |
 | DC-DC converter |  [Aliexpress](https://a.aliexpress.com/_EvAwmxw)   |
 
