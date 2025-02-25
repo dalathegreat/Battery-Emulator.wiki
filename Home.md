@@ -39,7 +39,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [EHB hybrid inverter, South Africa only)](https://en.goodwe.com/ehb-series-single-phase-hybrid-solar-inverter) | 1 |✅||
 | [Growatt HV](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt-HV) | N/A | | ⚠️ :zap: | Testing ongoing!
 | [Growatt LV](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt-LV) | N/A | | ⚠️ :zap: | Testing ongoing!
-| [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Huawei-SUN2000-inverters) | SUN2000 | | ❌ Requires DC/DC converter, NOT supported
+| [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Huawei-SUN2000) | SUN2000 | | ❌ Requires DC/DC converter, NOT supported
 | [Ingeteam](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Ingeteam) | [STORAGE 1Play TL M (3-6 kW)](https://www.ingeteam.com/us/en-us/sectors/energy-storage/p15_57_42/storage-1play-tlm.aspx) | 1 |✅||
 | KACO | [Blueplanet hybrid 6.0- 10.0 TL3](https://kaco-newenergy.com/products/blueplanet-hybrid-100-tl3) | 3 | ⚠️ | Untested, works with HVS / HVM
 | [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Kostal) | N/A | | ✅ | RS485 | 120-650V
