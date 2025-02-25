@@ -20,3 +20,9 @@ The following batteries are available for the EX30
 69kWh NCM battery:
 
 ![image](https://github.com/user-attachments/assets/135dcfc3-44e6-458f-a4c2-f5ec116ee77f)
+
+|  Product |  Purchase Link |
+| :--------: | :---------: |
+| 32pin battery connector |  [AliExpress](https://www.aliexpress.com/item/1005006903919964.html?pdp_npi=3%40dis%21CNY%21%21US%20%245.44%21%21%21%21%21%4021015b7d17404500969762434ed9da%21%21im%21%21)   |
+| High voltage connector |  ???   |
+
