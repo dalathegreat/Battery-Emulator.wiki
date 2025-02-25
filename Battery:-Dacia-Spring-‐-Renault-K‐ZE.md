@@ -10,7 +10,7 @@ The following Chinese EVs share the same battery platform
 
 ## Wiring diagram, Low Voltage
 
-The LV connector on the battery has the following pinout:
+The battery contains a terminating resistor. The LV connector on the battery has the following pinout:
 
 ![image](https://github.com/user-attachments/assets/9d803be3-c63c-4ffd-b9b2-0353376abeb1)
 
