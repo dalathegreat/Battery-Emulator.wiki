@@ -1,5 +1,5 @@
 ## CAN logging basics
-The board can operate as a CAN logger, skipping the need for purchasing an expensive tool. There are two ways to log CAN messages, via USB (more reliable), and via [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide) (easier).
+The board can operate as a CAN logger, skipping the need for purchasing an expensive tool. There are three ways to log CAN messages, via USB (more reliable), via [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide) (easiest), and via SD-CARD (requires LilyGo)
 
 ### Logging a live vehicle
 If you intend to log CAN messages from a functional vehicle, remember to:
