@@ -46,6 +46,9 @@ Using the webserver you can see what part is limiting the charge/discharge. It w
 
 ![image](https://github.com/user-attachments/assets/5084d135-9c62-4fc7-b735-a5d3be8241a2)
 
+Above this text you can also see the Amperages allowed by the Emulator. You can see when the charge/discharge amperage values are limited by the battery itself (BMS), or by the user configurable settings (Manual)
+
+![image](https://github.com/user-attachments/assets/fe0206df-7c84-480c-b711-976f7c463b43)
 
 ## Events
 This page contains information about events that have occured while the system has been running. All events are timestamped, and have an occurance counter so you know if many events of the same type has triggered. 
