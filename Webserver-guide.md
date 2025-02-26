@@ -39,6 +39,14 @@ The front page will contain some quick information about the system. What softwa
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/ce1a8bef-bb20-4506-83f8-f2572bcbc45c)
 
+#### Limiting factor
+Using the webserver you can see what part is limiting the charge/discharge. It will show you if the battery is the bottleneck, or if the inverter is the limiting factor.
+
+![image](https://github.com/user-attachments/assets/72dc64c0-4a2c-443a-87e3-9cfff4313033)
+
+![image](https://github.com/user-attachments/assets/5084d135-9c62-4fc7-b735-a5d3be8241a2)
+
+
 ## Events
 This page contains information about events that have occured while the system has been running. All events are timestamped, and have an occurance counter so you know if many events of the same type has triggered. 
 
