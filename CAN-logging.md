@@ -22,6 +22,8 @@ Refresh the page to get an updated list of incoming (RX) and sent (TX) CAN messa
 
 ![image](https://github.com/user-attachments/assets/f4d268b0-a18d-420e-9a65-8d60a3b9dec3)
 
+Press the "Export to .txt" button to save the CAN log into a SavvyCAN compatible CANdump format, for further analysis
+
 ## USB CAN logging
 To access the CAN-logging, enable the `DEBUG_CAN_DATA` feature. When this is enabled, all the incoming/outgoing CAN&CAN-FD messages will get timestamp, direction, ID, DLC, and data fields printed out via the Arduino IDE serial monitor. This can then be exported to a .txt file for later analysis.
 
