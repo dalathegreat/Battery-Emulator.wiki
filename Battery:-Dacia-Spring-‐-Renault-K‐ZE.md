@@ -1,6 +1,6 @@
 # Dacia Spring / Renault K-ZE
 
-The Dacia Spring Electrinc (27.4kWh) / Renault K-ZE (26.8kWh) 
+The Dacia Spring Electric (27.4kWh) / Renault K-ZE (26.8kWh) 
 
 The following Chinese EVs share the same battery platform
 * Venucia e30
