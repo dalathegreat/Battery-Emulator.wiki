@@ -9,3 +9,5 @@ Here's a collection of 3d-printable parts that you can utilize in your build
 ## Tesla Model 3/Y
 Charger cover and HVAC covers
 https://www.thingiverse.com/thing:6929352
+X098/logic connector cap
+https://www.thingiverse.com/thing:6945472
