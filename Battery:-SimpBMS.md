@@ -20,3 +20,5 @@ There's some instructions here https://github.com/Tom-evnut/SimpBMS and there's 
 https://evshop.eu/en/bms/280-simp-bms-battery-management-system.html still seem to have stock, but the original hardware isn't readily available any more. It has been ported to newer Teensy boards and also ESP32, some of which are open source.
 
 ## Setting up the BMS
+
+****Attention!**** Different SimpBMS clones have different pin layouts in the RJ45 connector. In the original schematic, CAN is on pins 7 and 8, while pins 3, 4, and 1, 2 are 12V. However, I have a clone where CAN is on pins 1 and 2. As a result, you can easily burn the CAN chip if you connect it incorrectly!
