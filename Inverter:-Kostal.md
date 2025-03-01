@@ -18,6 +18,9 @@ A checkmark (✅) indicates that an user has reported back successfully using th
 
 Note that for some models the battery feature is optional, and needs to be activated via an activation code (or "PLENTICOIN") that needs to be purchased first.  This code must be entered either via the onscreen menu or the web interface. On older firmware versions this was possible with the regular user login, on newer firmware versions this requires a service code. The same applies for the battery configuration screen. More details: https://www.kostal-solar-electric.com/Guideline_PLENTICORE-BYD/
 
+![image](https://github.com/user-attachments/assets/ac0a8dfe-8b48-4c6c-aded-c154839fe218)
+
+
 ## Communication wiring
 
 The Kostal inverter works via RS485. Connect pins A, B and GND from the Kostal connector X601 to the corresponding points of the lilygo RS485 connector. Setup the Kostal inverter to use the BYD battery option.
