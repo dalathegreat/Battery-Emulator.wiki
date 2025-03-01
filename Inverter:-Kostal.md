@@ -20,7 +20,7 @@ Note that for some models the battery feature is optional, and needs to be activ
 
 ## Communication wiring
 
-The Kostal inverter works via RS485. Connect pins A, B and GND from the kostal connector X601 to the corresponding points of the lilygo RS485 connector
+The Kostal inverter works via RS485. Connect pins A, B and GND from the Kostal connector X601 to the corresponding points of the lilygo RS485 connector. Setup the Kostal inverter to use the BYD battery option.
 
 ℹ️ Always check the termination resistance of the system! That way you know if resistor needs to be removed or not.
 
