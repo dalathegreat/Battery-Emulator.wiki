@@ -11,7 +11,7 @@ Solax inverters can have high voltage potential on the CAN chip. They can be 110
 
 ![image](https://github.com/user-attachments/assets/6e4efc3d-6839-4834-a703-8adca89a8403)
 
-Another way to tackle this is with the use of a CAN isolator between the inverter and the rest of the system. Examples found in the [lightning strike wiki](https://github.com/dalathegreat/Battery-Emulator/wiki/Lightning-strike#suggested-hardware)
+An even better way to tackle this is with the use of a CAN isolator between the inverter and the rest of the system. Examples found in the [lightning strike wiki](https://github.com/dalathegreat/Battery-Emulator/wiki/Lightning-strike#suggested-hardware)
 
 ![image](https://github.com/user-attachments/assets/2ba857f6-d2aa-48e4-94c4-3314b7b7ff4e)
 
