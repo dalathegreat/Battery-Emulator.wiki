@@ -123,7 +123,7 @@ https://secondlifestorage.com/index.php?threads/help-with-older-solax-x1-g4-firm
 
 
 ## Connection diagram
-BMS port pin 4 is CAN-H pin 5 CAN-L (for Solax X3 G4). 
+BMS port pin 4 is CAN-H pin 5 CAN-L (for Solax X3 G4). Connect only these two wires to the Battery-Emulator
 
 ![image](https://github.com/user-attachments/assets/03ea1820-8988-4d1d-a401-8b3b79f59b6c)
 
