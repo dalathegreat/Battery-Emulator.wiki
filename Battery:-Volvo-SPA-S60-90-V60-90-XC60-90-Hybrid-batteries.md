@@ -39,6 +39,10 @@ Attached below are pictures of the BECM pinout. Connect the highlighted red pins
 
 ![Connector](https://github.com/user-attachments/assets/d1024dbb-32c2-4046-a887-14a3518509c9)
 
+Additionnally you need to mimic the presence of the cooling valve and level sensor. Therefore the experimental approach was to:
+* Bridge PIN3 and PIN9 across a safe value resistor (to be determined, DTC removed with 10k resistor)
+* Insert a safe value resistor (to be determined, DTC removed with 10k resistor) between PIN8 and your BAT+ 
+
 ![LV_receptacle](https://github.com/user-attachments/assets/8db50fdc-7e8b-46a0-be23-91624b61dd4a)
 
 ## Wiring diagram, High voltage :zap: 
