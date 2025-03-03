@@ -41,10 +41,16 @@ Next connect your inverter to the CAN side of the LilyGo board. Best not to conn
 ![signal-2025-02-12-201651_002](https://github.com/user-attachments/assets/17661b2f-026b-47b4-9799-c9d3317667b7)
 
 Lastly you may connect power and test actual charging and discharging.
-Some inverters (e.g. Deye) precharge the battery port when communication works, even if the battery is still disconnected. This can be used as a precharge to prevent high currents closing the contactors between battery and inverter
 ![photo_2025-02-12_22-53-35](https://github.com/user-attachments/assets/1c46a3c5-5757-4d15-be56-42747d4b4be1)
 
 
 ## Example integrations
-Feel free to add your own pictures here!
+
+#### Used Renault Twizy cells + 60A Daly BMS by @M4GNV5
+![photo_2025-03-03_09-42-26](https://github.com/user-attachments/assets/7918c76f-c953-4b05-b20b-021848db2b9c)
+![photo_2025-03-03_09-42-25](https://github.com/user-attachments/assets/b60a753e-54a3-4f4b-b36a-a8add1ab1165)
+
+
+
+
 
