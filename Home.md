@@ -119,6 +119,8 @@ All the changes to the software are done in the `USER_SETTINGS.h` file, located 
 
 
 ## How do I make changes to CAN configuration?
+Start by watching this [quickstart guide](https://www.youtube.com/watch?v=hcl2GdHc0Y0) , it touches on how to change the can_config
+
 For advanced setups where you add CAN channels, you will need to change which channel a component is connected to. This is done in the `USER_SETTINGS.cpp` file.
 
 Example, you want to change which CAN channel the inverter is connected to, since you added an MCP2515 chip. We then change the line `.inverter = CAN_NATIVE,` into the correct interface, `.inverter = CAN_ADDON_MCP2515,`
