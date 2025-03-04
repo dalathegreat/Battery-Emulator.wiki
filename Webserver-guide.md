@@ -14,6 +14,10 @@ To have the Battery-Emulator accessible in your home network, you need to enter 
 
 When the board boots, it will attempt to connect to the wifi network you specified. Your router will give it a unique IP, so next up is figuring out what the actual address is. There are a few options you can do
 
+- Connect temporarily to the Battery-Emulator wifi network, navigate to 192.168.4.1 via a webbrowser, and read out the IP address it got
+
+![image](https://github.com/user-attachments/assets/b84b4c7a-2b54-4343-a2fc-57ba555b9ab0)
+
 - Connect via USB and read out the serial print via Arduino serial montitor. When the board boots, it will post which IP address it got assigned to. If you only see ????? in the serial monitor, change the baud rate from 9600 to 115200
 - Check your router info. Incase your home router has a login page (typically 192.168.1.1), you can via this see what devices are connected to your home network. The board will show up as esp32-xxxxx here in your router table.
 - Bruteforce guessing. If your PC has the IP 192.168.1.10 , you can typically just replace the last number with a few numbers up/down and this way get a connection. For instance if your PC is 192.168.1.10 and the only other device on the network, the emulator might get the next available address, 192.168.1.11
