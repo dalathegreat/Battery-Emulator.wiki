@@ -12,3 +12,12 @@ This opens the Replay page. Via this page you can:
 - Start/Stop/Loop the log
 
 ![image](https://github.com/user-attachments/assets/2246a6bb-31d1-4b2a-8ab4-f53a31bd0a55)
+
+> [!IMPORTANT]  
+> The log file needs to be a .txt CANdump format (same format the CAN logging feature uses)
+
+The CANdump format looks like this:
+
+`(28291.286) TX1 1F2 [8] 10 64 00 B0 00 1E 00 8F`
+
+
