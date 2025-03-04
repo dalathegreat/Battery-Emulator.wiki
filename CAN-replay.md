@@ -1,3 +1,5 @@
+### What is the CAN replay useful for?
+
 The Battery-Emulator can replay CAN and CAN-FD log files, making it a powerful reverse engineering tool. This feature is useful when working with a new unsupported battery, and makes it easy to replay a vehicle log to for example try to get contactor closing to function. This makes it more accessible especially on the CAN-FD side, where previously you would have to spend lots of money on CAN tools. Now just use the Battery-Emulator hardware!
 
 ### How to use the CAN replay feature
