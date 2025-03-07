@@ -97,9 +97,9 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 
 ![image](https://github.com/user-attachments/assets/af589952-4466-4759-9177-cefb77387869)
 
-The imprinted numbering on the 36pin Yazaki from Ali is wrong! 1 is 5, and 5 is 1. Same principal goes for all rows.
+Be careful with the pin numbering when populating the pins in the connector. Specifically the imprinted numbering on the 36pin Yazaki from Ali is wrong. Seen from the back, pin 1 is top right (printed as 5) and increases to the left. 1 is 5, and 5 is 1. Same principal goes for all rows. Refer to the pin pattern in the diagrams above.
 
-![image](https://photos.app.goo.gl/6DgLLki9ujJNM55U8)
+![image](https://github.com/user-attachments/assets/09593e6a-e122-435f-92e2-eb3af32c54a3)
 
 **Incompatible cables**
 
