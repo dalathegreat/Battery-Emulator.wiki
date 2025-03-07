@@ -100,6 +100,9 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 
 
 
+> [!CAUTION]
+> The physical logic connector might show a different pin order compared to the wiring diagrams above. To ensure correct pin mapping, make sure to place the pins according to the wiring diagram pin table and the associated asymmetrical pin layout. The image below shows a connector with mirrored pin mapping. If you mix this pin order with the pin numbers from the wiring diagram table, the pin placement will be incorrect.
+
 
 ![image](https://github.com/user-attachments/assets/09593e6a-e122-435f-92e2-eb3af32c54a3)
 
