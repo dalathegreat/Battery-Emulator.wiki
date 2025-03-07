@@ -97,6 +97,10 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 
 ![image](https://github.com/user-attachments/assets/af589952-4466-4759-9177-cefb77387869)
 
+The imprinted numbering on the 36pin Yazaki from Ali is wrong! 1 is 5, and 5 is 1. Same principal goes for all rows.
+
+![image](https://photos.app.goo.gl/6DgLLki9ujJNM55U8)
+
 **Incompatible cables**
 
 When searching on eBay you may come across other cables in the Zoe which use a connector that is similar in appearance but is much smaller:
