@@ -19,7 +19,7 @@ Make sure the contactor assembly (Left picture, silver box) is included with the
 The following SPA platform batteries are supported, checkbox on those confirmed by users to work
 
 * Volvo XC40 2021-present
-   * 64 kWh (usable), 69 kWh (gross)
+   * 64 kWh (usable), 69 kWh (gross) ✅
    * 75 kWh (usable), 78 kWh (gross) ✅
    * 79 kWh (usable), 82 kWh (gross) Extended range
 * Polestar 2 2020-present
