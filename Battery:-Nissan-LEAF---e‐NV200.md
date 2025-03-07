@@ -32,15 +32,18 @@ The following pictures show an example of hooking up a LEAF battery to a Fronius
 > The LEAF BMS and contactors require a 1.5A 12V power supply to operate
 
 Here's how to wire up the communication between the components.
+**THE GIVEN PIN NUMBERS DON'T MATCH THE NUMBERING ON THE CONNECTOR!**
+
 ![Wiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a540bfaa-f251-4961-85c9-1a2a611f3489)
 
 Here's how to connect the high voltage lines
 ![HighVoltageWiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/8ddeceeb-efa5-4f05-94d5-2c4f0360511b)
 
-Here's how to wire up battery low voltage wiring
+Here's how to wire up battery low voltage wiring. **THE GIVEN PIN NUMBERS DON'T MATCH THE NUMBERING ON THE CONNECTOR!**
 ![BatteryControlWiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/f6764cd1-7630-4ab4-af3b-98b4d5401087)
 
-An even more detailed connection diagram, with automatic contactor control via solid state relays for maximum safety:
+An even more detailed connection diagram, with automatic contactor control via solid state relays for maximum safety: **THE GIVEN PIN NUMBERS DON'T MATCH THE NUMBERING ON THE CONNECTOR!**
+
 ![Fronius_GEN24_Leaf_2013-2023_Connections](https://github.com/dalathegreat/Battery-Emulator/assets/81711263/d68caf7d-a0c3-4602-89bd-a701bb759d9a)
 
 ## Precharge/Contactor closing
