@@ -36,8 +36,9 @@ Example of contactor control via SSR relays:
 
 ![image](https://github.com/user-attachments/assets/f664841e-c1fa-44af-af8a-f65001a8f356)
 
-## Troubleshooting
+![image](https://github.com/user-attachments/assets/02b71582-b97c-4eca-826c-c5f70c9832a9)
 
+## Troubleshooting
 - If the cell number 48 is low, your internal battery fuse most likely has blown. Then you need to open up the battery and replace the fuse.
 
 ![image](https://github.com/user-attachments/assets/2490ccd0-aa74-48a3-90f8-d3dd60f7a95f)
