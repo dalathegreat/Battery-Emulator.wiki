@@ -28,6 +28,7 @@ Here is a list of Kia / Hyundai stickers. The Number K is used for Kona, and Num
 - 37501 AO050 is Hyundai Kona / Kia e-niro 64kWh ❌ This battery uses CAN-FD, not compatible.
 - 37501 CV050 is Kia EV6 78kWh (For this battery see [EGMP](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)))
 - 37501 DD150 is Hyundai Kona 64kWh ✅ 
+- 37501 DD151 is Hyundai Kona 64kWh 
 - 37510 E4050 is [Kia Soul 27kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Soul-27kWh) ❌ (pinout unclear)
 - 37501 K4003 is Hyundai Kona 64kWh 
 - 37501 K4050 is Hyundai Kona 64kWh? (reports itself as 40kWh) ✅ 
