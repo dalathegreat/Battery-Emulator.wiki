@@ -66,4 +66,6 @@ You're also welcome to contact [Johan](mailto:info@redispose.se) directly if you
 This is an example wiring diagram for connecting the Stark CRM, a Nissan Leaf battery pack, a Fronius inverter and an E-stop button (NC). This diagram shows _high side_ switching contactors which is found in most battery packs. I.e. +12V is "fed into" the battery on the dedicated pins to close the contactors.
 ![SCMR Leaf Fronius wiring diagram](https://redispose.se/image/catalog/scmr_wiring_leaf_fro.png)
 _Notes: All connections marked GND on the SCMR are joined via the GND plane of the PCB. 5V is the suggested voltage level for the E-stop in this case but it will also work using 12V or 3.3V._
+
 The next wiring diagram shows an example for wiring a Renault Zoe battery. This differs from the previous example as the contactors use _low side_ switching, i.e. the contactors will be closed when the dedicated pins from the contactors on the battery are "shorted to ground". 
+![image](https://github.com/user-attachments/assets/51b37e32-053a-4db3-bb11-d250ebb60649)
