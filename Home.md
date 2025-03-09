@@ -97,7 +97,7 @@ Be sure to checkout the [installation guidelines](https://github.com/dalathegrea
 | Tesla |  [Model S & X (2021+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-X) | All | ✅ ( :star: )  | 310-460V
 | Volkswagen | [MEB Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-MEB) | 48/55/61/82 | ✅ ( :star: )  | 252-450V* | Requires extra precharge circuit
 | Volvo | [EX30](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-EX30) | 55/69 | ⚠️ (CAN logs wanted!) | 300-460V | 
-| Volvo | [XC40](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40---Polestar-2) | 69/78 | ✅ ( :star::star: )  | 290-450V | 
+| Volvo | [XC40/C40](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40---Polestar-2) | 69/78/82 | ✅ ( :star::star: )  | 290-450V | 
 
 ### Other batteries
 * DIY HV battery:
