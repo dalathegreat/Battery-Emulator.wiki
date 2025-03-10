@@ -83,6 +83,8 @@ From VW you can't order only the pyrofuse -> only the complete module, above pyr
 
 Genuine Volkswagen Sealant part nr: D454300H2 (blue sealant between the top cover of the battery)
 Oval hexagon socket head bolt part nr: WHT009218 
+CAN-FD OBD clown Dongle VNCI6154A compatible with ODIS Service Online, make sure VNCI6154A is on the Dongle and it supports CAN-FD
+![image](https://github.com/user-attachments/assets/b76a90f0-27d4-4f18-99a2-ae6b1d87557a)
 
 ## Wiring details
 
