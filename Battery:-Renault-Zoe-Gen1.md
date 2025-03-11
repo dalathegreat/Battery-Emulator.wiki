@@ -2,7 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 # FAQ: Renault Zoe Battery Gen1
-Gen1 Zoe batteries are marked Stable in the software. However, a few improvements can be made.
+Zoe Generation 1 batteries have perfect support in the Battery-Emulator
 
 ## Variants of the Zoe
 There are 3x batteries available for the Zoe, this page focuses on the Gen1 22/41kWh batteries
@@ -15,6 +15,12 @@ There are 3x batteries available for the Zoe, this page focuses on the Gen1 22/4
 ![ZOE_Gen1_battery_dimensions](https://github.com/user-attachments/assets/68e03e70-fed7-4200-a07a-d61d5a927db1)
 ![image](https://github.com/user-attachments/assets/8fe39b7f-f687-426c-96f4-cd82c6e0dfaa)
 
+## Testing a battery before purchasing
+It is possible to connect the Battery-Emulator up to the battery, with a 12V lead acid battery, and read out the battery cellvoltages and statistics before purchasing a battery. To do this, you will need Pin 1 3 4 5 6 7 12 (see the wiring diagram further down)
+
+Example, Zoe battery being tested with a Stark CMR and Lead acid battery before purchase
+
+![image](https://github.com/user-attachments/assets/3a6bce99-7fe3-4a51-bc78-aa33992c478a)
 
 ## Compiling the software for Gen1 Zoe
 When using the 22/41kWh Gen1 battery, be sure to enable the line `#define RENAULT_ZOE_GEN1_BATTERY` in the `USER_SETTINGS.h` file. You can also enable [Automated Contactor Control via GPIO pins](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins) to automatically turn on the conactors when the emulator turns on, skipping the need for manually supplying power to the pins.
