@@ -29,7 +29,7 @@ Accu capaciteit : 1.56 kWh
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/aae915ca-7ed8-4174-9c26-f0c17183311e)
 
-## Wiring diagram ( confirmed for 2 Kwh version )
+## Wiring diagram ( confirmed for 1.56 Kwh version )
 
 On the 32-pin BMS connector we have the following pin out.
 
