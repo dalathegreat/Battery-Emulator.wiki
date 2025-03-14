@@ -40,6 +40,8 @@ Part 2, other half of the battery
 On the 32-pin BMS connector we have the following pin out.
 
 ![afbeelding](https://github.com/user-attachments/assets/bea2934c-9cc2-4e9b-a94b-bf9e6804aec8)
+![afbeelding](https://github.com/user-attachments/assets/c3e841b2-7517-47ec-abe8-f2042e59fbfe)
+
 
 
 
