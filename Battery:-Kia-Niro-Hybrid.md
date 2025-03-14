@@ -51,7 +51,14 @@ Wires connected to a HEV battery:
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/f0c9874a-5381-4f3b-8884-9c3e80e6e835)
 
 
+Battery emulator software ( 13-3-2025 ) is able to read voltage, current etc. but we did not yet found normal way to close relais.
 
+i removed relais module from battery and use it directly connected to inverter battery "input".
+also BMS will run into a stall after current for maybe 30 seconds and current is flowing. ( voltage reading will still work )
+we build a simple rule into the battery code to stop charging when voltage is above 245v for now.
+
+need for CANlogs to complete the full potential...
+  
 
 
 
