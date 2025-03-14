@@ -25,16 +25,6 @@ Here is a list of Kia / Hyundai stickers. The Number G is used for Kia Niro HEV.
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/aae915ca-7ed8-4174-9c26-f0c17183311e)
 
-2016 PHEV 9kWh battery:
-Part 1, half of the battery
-
-![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/feeb7e80-f806-431d-8abe-dad279a0915f)
-
-Part 2, other half of the battery
-
-![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/ef506b6d-ebbf-4489-aa92-cfe145fb8062)
-
-
 ## Wiring diagram ( confirmed for 2 Kwh version )
 
 On the 32-pin BMS connector we have the following pin out.
@@ -56,3 +46,19 @@ The battery can be interfaced to the 32-pin BMS connector, via the external whit
 Wires connected to a HEV battery:
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/f0c9874a-5381-4f3b-8884-9c3e80e6e835)
+
+
+
+
+
+
+2016 PHEV 9kWh battery:
+Part 1, half of the battery
+
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/feeb7e80-f806-431d-8abe-dad279a0915f)
+
+Part 2, other half of the battery
+
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/ef506b6d-ebbf-4489-aa92-cfe145fb8062)
+
+
