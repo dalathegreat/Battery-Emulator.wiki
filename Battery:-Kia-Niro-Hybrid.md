@@ -5,7 +5,7 @@
 This page contains info on how to re-use the Kia Niro Hybrid batteries (Also applies to Hyundai Kona Hybrid)
 
 ## Specifications
-There are two variants of the hybrid battery, HEV and PHEV. Currently only HEV batteries have been tested, but PHEV should also work great!
+There are two variants of the hybrid battery, HEV and PHEV. Currently only HEV batteries have been tested, but PHEV might also work.
 * 1.56kWh, HEV, 64 Cellss, 168-235VDC ( Nominal 240V ) , weight 33kg
 
 * 8.9kWh, PHEV, 96 Cells, 360v nominal, (Approx size Xcm w x Ycm l x Zcm) 117kg
@@ -16,7 +16,7 @@ Here is a list of Kia / Hyundai stickers. The Number G is used for Kia Niro HEV.
 
 - 37501 G5000, 37501 G2000 is Kia Niro HEV 1.56kWh ✅
 
-- 37504 G5620 is Kia Niro PHEV ½ x 9kWh (Half of the 9kWh battery!)
+- 37504 G5620 is Kia Niro PHEV ?
 - 37503 A8BS0 is Kia Optima ?kWh
 - X X is Hyundai Kona HEV 2kWh
 - Feel free to add to this list!
