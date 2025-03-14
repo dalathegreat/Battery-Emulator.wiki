@@ -35,8 +35,13 @@ Part 2, other half of the battery
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/ef506b6d-ebbf-4489-aa92-cfe145fb8062)
 
 
-## Wiring diagram
+## Wiring diagram ( confirmed for 2 Kwh version )
+
 The battery can be interfaced via the 32-pin BMS connector, mentioned in the wiring diagram as BF11
+
+![afbeelding](https://github.com/user-attachments/assets/02d07c81-f919-4731-9f3a-dfcf5aac3442)
+
+
 
 Wires connected to a HEV battery:
 
