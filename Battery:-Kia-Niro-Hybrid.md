@@ -37,7 +37,15 @@ Part 2, other half of the battery
 
 ## Wiring diagram ( confirmed for 2 Kwh version )
 
-The battery can be interfaced via the 32-pin BMS connector, mentioned in the wiring diagram as BF11
+On the 32-pin BMS connector we have the following pin out.
+
+![afbeelding](https://github.com/user-attachments/assets/bea2934c-9cc2-4e9b-a94b-bf9e6804aec8)
+
+
+
+
+The battery can be interfaced to the 32-pin BMS connector, via the external white BF11 connector.
+
 
 ![afbeelding](https://github.com/user-attachments/assets/02d07c81-f919-4731-9f3a-dfcf5aac3442)
 
