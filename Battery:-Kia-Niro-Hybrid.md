@@ -21,7 +21,11 @@ Here is a list of Kia / Hyundai stickers. The Number G is used for Kia Niro HEV.
 - Feel free to add to this list!
 
 ## Pictures
-2016 HEV 2kWh battery:
+
+Kia Niro 1.6 GDi Hybrid Accu Data (2016)
+Accutype : Lithium-ion
+Accu voltage : 240 V
+Accu capaciteit : 1.56 kWh
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/aae915ca-7ed8-4174-9c26-f0c17183311e)
 
