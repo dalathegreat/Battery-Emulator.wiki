@@ -56,12 +56,10 @@ Wires connected to a HEV battery:
 
 
 (2016) PHEV 8.9kWh battery:
-Part 1, half of the battery
+
+
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/feeb7e80-f806-431d-8abe-dad279a0915f)
 
-Part 2, other half of the battery
-
-![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/ef506b6d-ebbf-4489-aa92-cfe145fb8062)
 
 
