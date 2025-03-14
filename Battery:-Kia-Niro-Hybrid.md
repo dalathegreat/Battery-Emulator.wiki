@@ -16,10 +16,8 @@ Here is a list of Kia / Hyundai stickers. The Number G is used for Kia Niro HEV.
 
 - 37501 G5000, 37501 G2000 is Kia Niro HEV 1.56kWh ✅
 
-- 37504 G5620 is Kia Niro PHEV ?
-- 37503 A8BS0 is Kia Optima ?kWh
-- X X is Hyundai Kona HEV 2kWh
-- Feel free to add to this list!
+- 37504 G5620 is Kia Niro PHEV 8.9Kwh
+
 
 ## Pictures
 
@@ -57,7 +55,7 @@ Wires connected to a HEV battery:
 
 
 
-2016 PHEV 9kWh battery:
+(2016) PHEV 8.9kWh battery:
 Part 1, half of the battery
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/feeb7e80-f806-431d-8abe-dad279a0915f)
