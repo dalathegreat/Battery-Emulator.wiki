@@ -1,8 +1,8 @@
 # Dacia Spring / Renault K-ZE
 
-The Dacia Spring Electric (27.4kWh) / Renault K-ZE (26.8kWh) 
+The Dacia Spring Electric (27.4kWh) / Renault K-ZE (26.8kWh), are both vehicles in the CMFA-EV platform. 
 
-The following Chinese EVs share the same battery platform
+The following Chinese EVs also share the same CMFA-EV battery platform, and are also compatible with this integration
 * Venucia e30
 * Aeolus EX1
 * Dongfeng EV EX1 
