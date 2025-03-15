@@ -21,12 +21,16 @@ Credit goes to ljames28 for the excellent repo: https://github.com/ljames28/Rena
 ## Low voltage wiring diagram
 Connect the pins from the battery to the Battery-Emulator, according to this diagram:
 
-TODO
+TODO, PLEASE SOMEONE ADD A DIAGRAM
+
+> [!NOTE]
+> This Zoe battery contains GND switched precharge relay and positive contactor. There is no negative contactor to control
+
 
 ## Part list
 Incase your battery is missing parts, here is a list of the spare part numbers along with purchase links
 
-TODO
+TODO PLEASE SOMEONE ADD PART LIST
 
 ## Example integration
 Wallmounted Zoe 41kWh battery:
