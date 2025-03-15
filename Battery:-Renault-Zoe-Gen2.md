@@ -28,4 +28,14 @@ Incase your battery is missing parts, here is a list of the spare part numbers a
 
 TODO
 
+## Example integration
+Wallmounted Zoe 41kWh battery:
+
+![image](https://github.com/user-attachments/assets/b0ae3208-20d0-49ce-bdd9-02c55e61906b)
+
+![image](https://github.com/user-attachments/assets/e76f45c0-2298-4718-acf3-5234c18a0eb4)
+
+
+
+
 
