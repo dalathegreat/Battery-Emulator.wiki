@@ -17,3 +17,6 @@ The battery contains a terminating resistor. The LV connector on the battery has
 The pin numbering is engraved on the LV connector
 
 ![image](https://github.com/user-attachments/assets/e4a1b27a-2bc4-4510-8042-c181663d7c10)
+
+## Compiling the software
+Enable the `CMFA_EV_BATTERY` option in USER_SETTINGS.h
