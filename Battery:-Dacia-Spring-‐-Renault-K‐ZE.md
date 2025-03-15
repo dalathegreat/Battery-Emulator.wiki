@@ -2,13 +2,17 @@
 
 The Dacia Spring Electric (27.4kWh) / Renault K-ZE (26.8kWh), are both vehicles in the CMFA-EV platform. 
 
-The following Chinese EVs also share the same CMFA-EV battery platform, and are also compatible with this integration
-* Venucia e30
-* Aeolus EX1
-* Dongfeng EV EX1 
-* Dongfeng Nano Box
+There are also a fewChinese EVs that also share the same CMFA-EV battery platform, all the following models are compatible with the Battery-Emulator integration:
 
-These batteries are 72S, with an operating voltage range of approximately 216 to 302 VDC
+* Dacia Spring Electric (2021–present)
+* Renault City K-ZE (2019–present)
+* Dongfeng Aeolus EX1 (2019–2021)
+* Dongfeng Fengxing T1 (2019–2021)
+* Dongfeng Fengguang E1 (2019–2024)
+* Dongfeng Nano Box (2022–2024)
+* Venucia e30 (2019–2023)
+
+These batteries have 72 cells in series, which creates an operating voltage of approximately 216 to 302VDC. Make sure the inverter you are planning to use is compatible with this voltage range!
 
 ![image](https://github.com/user-attachments/assets/78f6bc04-5deb-4018-a675-4b6f7e8a1144)
 
