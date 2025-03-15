@@ -8,6 +8,10 @@ The following Chinese EVs also share the same CMFA-EV battery platform, and are 
 * Dongfeng EV EX1 
 * Dongfeng Nano Box
 
+These batteries are 72S, with an operating voltage range of approximately 216 to 302 VDC
+
+![image](https://github.com/user-attachments/assets/78f6bc04-5deb-4018-a675-4b6f7e8a1144)
+
 ## Wiring diagram, Low Voltage
 
 The battery contains a terminating resistor. The LV connector on the battery has the following pinout:
