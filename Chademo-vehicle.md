@@ -45,3 +45,6 @@ Generally: CHAdeMO vehicles v1.0 and forward are OK for V2X.
 * Connect pin 7 (Connector proximity detection) to Ground (for 12V supply)
 * Connect Start/Stop switch to LilyGo GPIO - CHADEMO_PIN_7 (not connect to CHAdeMO connector)
 * Pin 2/10/4 should follow activation sequence for CHAdeMO (TODO add this info here)
+
+## Sources used
+- [Lars Rengersen, Chademo fast charging](https://www.evcreate.com/chademo-fast-charging-in-diy/)
