@@ -26,6 +26,14 @@ Generally: CHAdeMO vehicles v1.0 and forward are OK for V2X.
 | Nissan LEAF 2018-2024 | Yes | Testing | These use CHAdeMO v1.2+ |
 | Mitsubishi i-MiEV | Maybe | No | |
 
+## Notes on software implementation
+Dala 2025: I have updated the Wiki. There are some things we need to change with the Chademo integration:
+- Remove Contactor_control. The vehicle will do precharge when starting.
+- This will free up some GPIO on the board
+- Add the GPIO logic for d1, d2, and charging sequence signal
+- This previous integrations handled these externally. We should automate this by adding it to Battery-Emulator
+- Implement a start/stop button. This is required for easy use.
+
 ## Required major components
  - CHAdeMO plug,
  - Isabellenhütte IVT shunt (IVT-Modular or IVT-S),
