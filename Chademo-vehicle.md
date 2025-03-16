@@ -37,6 +37,8 @@ Generally: CHAdeMO vehicles v1.0 and forward are OK for V2X.
 > [!CAUTION]  
 > Use only OEM CHAdeMO cables. Do not compromise your safety by using a 3d-printed connector. Your life depends on it.
 
+The 12V supply used needs to be able to handle 2A continuous load to engage the Chademo contactors in the vehicle.
+
 * Connect pin 8 (CAN-H) to LilyGo CAN_H
 * Connect pin 9 (CAN-L) to LilyGo CAN_L
 * Connect pin 5 (HV-) to inverter -
@@ -45,6 +47,19 @@ Generally: CHAdeMO vehicles v1.0 and forward are OK for V2X.
 * Connect pin 7 (Connector proximity detection) to Ground (for 12V supply)
 * Connect Start/Stop switch to LilyGo GPIO - CHADEMO_PIN_7 (not connect to CHAdeMO connector)
 * Pin 2/10/4 should follow activation sequence for CHAdeMO (TODO add this info here)
+
+## Current sensor
+Even though the vehicle will contain a measuring circuit that checks how much current is going in/out of the battery, this information is unfortunately not available on the Chademo-CAN bus. Most solar inverters require the actual current/power to be sent on the communication bus towards the inverter, so to solve this issue we need to add a current sensor.
+
+This sensor gets attached to the Chademo high voltage wiring (either + or -), and connected via CAN to the Battery-Emulator. You can use the same CAN channel as the Chademo CAN, or use an isolated CAN bus for this sensor.
+
+Supported sensors:
+- Isabellenhütte IVT shunt (IVT-Modular or IVT-S)
+
+While the current sensor is not mandatory for all inverter protocols, it increases safety to have one connected.
+
+## Software setup
+Enable the option `CHADEMO_BATTERY` in the USER_SETTINGS.h
 
 ## Sources used
 - [Lars Rengersen, Chademo fast charging](https://www.evcreate.com/chademo-fast-charging-in-diy/)
