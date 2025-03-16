@@ -31,13 +31,11 @@ The following pictures show an example of hooking up a LEAF battery to a Fronius
 > [!NOTE]  
 > The LEAF BMS and contactors require a 1.5A 12V power supply to operate
 
-Here's how to wire up the communication between the components.
-**THE GIVEN PIN NUMBERS DON'T MATCH THE NUMBERING ON THE CONNECTOR!**
-
-![Wiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a540bfaa-f251-4961-85c9-1a2a611f3489)
-
 Here's how to connect the high voltage lines
 ![HighVoltageWiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/8ddeceeb-efa5-4f05-94d5-2c4f0360511b)
+
+![20250315_101242](https://github.com/user-attachments/assets/0e4498c8-f8b8-41d3-bd6f-fa9e5d0640d2)
+
 
 An even more detailed connection diagram, with automatic contactor control via solid state relays for maximum safety:
 
@@ -97,14 +95,6 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 297A6 3NA0A does not fit, you have to cut a part of it to use the pins!
 
 ![image](https://github.com/user-attachments/assets/af589952-4466-4759-9177-cefb77387869)
-
-
-
-> [!CAUTION]
-> The physical logic connector might show a different pin order compared to the wiring diagrams above. To ensure correct pin mapping, make sure to place the pins according to the wiring diagram pin table and the associated asymmetrical pin layout. The image below shows a connector with mirrored pin mapping. If you mix this pin order with the pin numbers from the wiring diagram table, the pin placement will be incorrect.
-
-
-![image](https://github.com/user-attachments/assets/09593e6a-e122-435f-92e2-eb3af32c54a3)
 
 **Incompatible cables**
 
