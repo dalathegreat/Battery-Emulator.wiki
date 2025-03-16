@@ -21,8 +21,9 @@ Generally: CHAdeMO vehicles v1.0 and forward are OK for V2X.
 
 | Make and Model   | Supported | Tested | Note |
 | -------- | ------- | -------  | ------- |
-| Nissan LEAF 2011-2012 | No | No | These implement CHAdeMO v0.9 and do not support V2X. |
-| Nissan LEAF 2013-2019 | Yes | Testing | These implement CHAdeMO v1.0-1.1 V2X, albeit with some unique idiosyncrasies |
+| Nissan LEAF 2011-2012 | No | No | These use CHAdeMO v0.9 and **do not** support V2X. |
+| Nissan LEAF 2013-2017 | Yes | Testing | These use CHAdeMO v1.0-1.1 V2X, albeit with some unique idiosyncrasies |
+| Nissan LEAF 2018-2024 | Yes | Testing | These use CHAdeMO v1.2+ |
 | Mitsubishi i-MiEV | Maybe | No | |
 
 ## Required major components
