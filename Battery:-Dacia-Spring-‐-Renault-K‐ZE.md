@@ -30,6 +30,15 @@ Connect the battery to the Battery-Emulator according to this diagram:
 
 ![image](https://github.com/user-attachments/assets/8cb0e7ba-5d7b-4bbb-ac90-7b4e4aedf079)
 
+## Wiring, High voltage
+The battery has a service disconnect switch:
+
+![image](https://github.com/user-attachments/assets/e0398e96-aebc-4601-a69f-fb7b70e43dbc)
+
+The polarity of the High Voltage outputs can be seen here, Left is positive, Right is negative
+
+![image](https://github.com/user-attachments/assets/f36c31a2-b476-4668-ba5e-5c57924bff90)
+
 
 ## Compiling the software
 Enable the `CMFA_EV_BATTERY` option in USER_SETTINGS.h
