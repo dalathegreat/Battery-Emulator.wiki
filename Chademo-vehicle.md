@@ -48,6 +48,9 @@ The 12V supply used needs to be able to handle 2A continuous load to engage the 
 * Connect Start/Stop switch to LilyGo GPIO - CHADEMO_PIN_7 (not connect to CHAdeMO connector)
 * Pin 2/10/4 should follow activation sequence for CHAdeMO (TODO add this info here)
 
+![image](https://github.com/user-attachments/assets/bdb729a0-ed2d-47ea-972a-d6f5037c9d2d)
+
+
 ## Current sensor
 Even though the vehicle will contain a measuring circuit that checks how much current is going in/out of the battery, this information is unfortunately not available on the Chademo-CAN bus. Most solar inverters require the actual current/power to be sent on the communication bus towards the inverter, so to solve this issue we need to add a current sensor.
 
