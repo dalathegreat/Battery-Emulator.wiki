@@ -29,7 +29,7 @@ The e-NV200 battery pack is 1578 (L) x 1102 (W) x 266 (H) mm and is packaged dif
 The following pictures show an example of hooking up a LEAF battery to a Fronius Gen24 inverter. The same diagram can be useful for planning other inverter combinations.
 
 > [!NOTE]  
-> The LEAF BMS and contactors require a 1.5A 12V power supply to operate
+> xxx
 
 Here's how to connect the high voltage lines
 ![HighVoltageWiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/8ddeceeb-efa5-4f05-94d5-2c4f0360511b)
@@ -46,12 +46,10 @@ Almost all EV batteries contain contactors and precharge relays. Contactors act 
 
 The Nissan LEAF battery can be used in two ways. Manual and automatic startup/shutdown of the contactors/precharge circuit.
 ### Manual control 🖐️
-Using switches and manual timing, it is possible to turn on the precharge(A), negative contactor(B), and positive contactor(C). This is the simplest method, but it increases the risk of failures. Accidentally flipping the wrong switch at the wrong time may damage the battery and/or inverter. Also if you leave your battery un-attended, the battery has no way of disconnecting from the inverter incase it senses a fault. **Due to all this, the manual control method is NOT recommended.** Here is a link to a picture describing the wiring, and startup timing requirements: https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/blob/main/Images/BatteryControlWiring.png
+Using switches and manual timing, it is possible to turn on the precharge(A), negative contactor(B), and positive contactor(C). This is the simplest method, but it increases the risk of failures. Accidentally flipping the wrong switch at the wrong time may damage the battery and/or inverter. Also if you leave your battery un-attended, the battery has no way of disconnecting from the inverter incase it senses a fault. **Due to all this, the manual control method is NOT recommended.**
 
 ### Automatic control 🤖
 The LilyGo hardware can act on its own, and turn on/off the contactors/precharge resistor when the battery says it is OK and turn off when not OK to proceed. This is done via the 3.3V digital output header that is located on the board. To use these, you need to solder a 2x6 row connector onto the board. After the row connector is fitted, you can connect a flat ribbon cable between the pins, and the relays.
-
-For instance, 3x ASR-10DD can be used.
 
 To enable the feature in the software, uncomment the following line in the `USER_SETTINGS.h` file
 
@@ -74,9 +72,9 @@ NOTE: with some Leaf BMS (so far only noticed on the 30kWh 2016) the line batter
 ## Periodic restart of BMS to prevent SOC drift
 The Nissan LEAF BMS is not able to operate 24/7 under all conditions. Over time the SOC% will become less and less accurate, and in some conditions even the GIDS (Wh remaining) becomes confused (see [Issue 86](https://github.com/dalathegreat/Battery-Emulator/issues/86)).
 
-The solution is to periodically reset the 12V power going into the LEAF BMS (pin IGN or IGN+BAT). This can be automated by using the PERIODIC_BMS_RESET feature available in USER_SETTINGS. When this is enabled, a GPIO pin (See the HAL file for your hardware to see which pin), will be toggled ON upon start, and after 24 hours it will turn off for 30s. When the power is cut to this pin, the emulator is put into Paused state, meaning no CAN messages will be sent towards the battery, and the charge/discharge limits will go to 0W. After the 30 seconds have passed, power is turned back on to the pin, and the emulator is unpaused. This 3.3V pin can be used to control the 12V power going into the BMS via an SSR or other type of relay.
+The solution is to periodically reset the 12V power going into the LEAF BMS (pin IGN and BAT). This can be automated by using the PERIODIC_BMS_RESET feature available in USER_SETTINGS. When this is enabled, a GPIO pin (See the HAL file for your hardware to see which pin), will be toggled ON upon start, and after 24 hours it will turn off for 30s. When the power is cut to this pin, the emulator is put into Paused state, meaning no CAN messages will be sent towards the battery, and the charge/discharge limits will go to 0W. After the 30 seconds have passed, power is turned back on to the pin, and the emulator is unpaused. This 3.3V pin can be used to control the 12V power going into the BMS via an SSR or other type of relay.
 
-This makes it possible to use the Nissan LEAF battery continously, without any worry of SOC% drifting overtime.
+This makes it possible to use the Nissan LEAF battery continuously, without any worry of SOC% drifting overtime.
 
 ## Part numbers for Nissan LEAF batteries
 Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
