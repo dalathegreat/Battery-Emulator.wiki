@@ -12,3 +12,6 @@ https://www.thingiverse.com/thing:6929352
 
 X098/logic connector cap
 https://www.thingiverse.com/thing:6945472
+
+## Nissan Leaf 2013 +
+The 2013+ batteries have an external high voltage heater port. The port can be plugged with silicone, and a 3d-printed blockoff: https://www.thingiverse.com/thing:6534111 (Credit to machining program at William M. Davies vocational school. Lincoln, RI USA)
