@@ -23,7 +23,7 @@ The Deye inverter works via CAN. The LilyGo board can have both a CAN battery an
 ## Compiling the software for Deye inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
-`#define BYD_CAN       //Enable this line to emulate a "BYD Battery-Box Premium HVS" over CAN Bus`
+`#define BYD_CAN_DEYE       //Enable this line to emulate a "BYD Battery-Box Premium HVS" over CAN Bus, with Deye specific fixes`
 
 Needs to be uncommented for the software to emulate the BYD protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
