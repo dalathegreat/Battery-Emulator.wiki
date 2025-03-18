@@ -32,6 +32,19 @@ ledcWrite(PRECHARGE_PIN, 0); to turn the output off.
 
 Note that these values depend on the current the HIA4V1 has to provide. I also biased my board with 4x 140k resistors in series across the HV output (4x to increase voltage handling capability), to prevent very high output voltage in no-load situations (which may damage connected equipment).
 
-## Modified HIA4V1 (for Lilygo)
+## Modified HIA4V1 (for Stark CMR)
+The Stark CMR HW has FET outputs directly powered from the main supply, which must be 12V for this to work.
+
+HIA4V1 modification:
+* Remove all (marked) components on the primary side of the transformer
+* Bridge the primary side of the coil to the power pin
+
+Wiring diagram:
+
+
+
+Note this method can also be used with the Lilygo, but then a seperate FET board is required.
+
+add wiring diagram
 
 ## Decoupling inverter from battery during precharge
