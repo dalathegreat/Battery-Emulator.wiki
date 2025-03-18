@@ -41,6 +41,10 @@ HIA4V1 modification:
 * Remove all (marked) components on the primary side of the transformer
 * Bridge the primary side of the coil to the power pin
 
+Components to be removed:
+![image](https://github.com/user-attachments/assets/035b2338-d4c6-44a8-969d-f7ac7ee62a49)
+
+
 This method can also be used with the Lilygo HW if a seperate FET board is used.
 
 Wiring diagram:
