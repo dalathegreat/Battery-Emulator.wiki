@@ -60,3 +60,5 @@ Wiring diagram:
 
 
 ## Decoupling inverter from battery during precharge
+
+Type used: SEV100ADXL (1NC contact and controlled via 12V)
