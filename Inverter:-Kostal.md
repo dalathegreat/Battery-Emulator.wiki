@@ -20,6 +20,15 @@ Note that for some models the battery feature is optional, and needs to be activ
 
 ![image](https://github.com/user-attachments/assets/ac0a8dfe-8b48-4c6c-aded-c154839fe218)
 
+## Notes on CAN controlled contactors
+
+Important
+
+Kostal is one of the few protocols that writes inverter_allows_contactor_closing to False from time to time. This works great with GPIO controlled contactors, but on battery packs that are only controllable via CAN (Like Tesla/BMW), this does not play nice. Tesla batteries like to treat contactor opening requests as a really bad thing, and require 12V removal to get going again.
+
+To get around this issue, you can modify the Kostal file, KOSTAL-RS485.cpp , to change all lines that say inverter_allows_contactor_closing = false; to instead be inverter_allows_contactor_closing = true;
+
+Alternatively, you can modify the specific battery implementation to skip looking at the inverter_allows_contactor_closing requirement.
 
 ## Communication wiring
 
