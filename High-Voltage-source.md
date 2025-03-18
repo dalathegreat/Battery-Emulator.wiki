@@ -83,3 +83,8 @@ Note: If you use Stark CMR you have to manually update this. For Stark CMR the P
 The mapping of the pins towards the physical hardware can be found in the corresponding file linked to the hardware you use, located in the directory Software/src/devboard/hal.
 
 https://github.com/dalathegreat/Battery-Emulator/tree/main/Software/src/devboard/hal
+
+This is also the easiest location to when you are using Stark CMR to swap these pins around (32 and 25) 
+Using Pin 25 as Decoupling contactor and Pin 32 as Precharge PWM pin.
+
+![image](https://github.com/user-attachments/assets/5e5684ba-2e22-4883-a170-5ee2a776e3f8)
