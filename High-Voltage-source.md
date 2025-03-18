@@ -51,14 +51,14 @@ Backside modifications - Bridge from coil to power pin (A) and HV bias resistors
 
 
 
-This method can also be used with the Lilygo HW if a seperate FET board is used.
+This method can also be used with the Lilygo HW if a seperate FET board is used, any MOS FET that works with 3V3 siganl will work.
+ToDO add link, for now google for: 15A 400W MOS FET Trigger Switch Drive Module PWM Regulator
 
 Wiring diagram:
 
-![HIA4V1 wiring](https://github.com/user-attachments/assets/a8fcf226-ffdb-4bf5-9acf-516355d328d5)
-
-
+![image](https://github.com/user-attachments/assets/9fa3cc22-4023-4ca2-af71-38717724c40a)
 
 ## Decoupling inverter from battery during precharge
 
 Type used: SEV100ADXL (1NC contact and controlled via 12V)
+ToDO add link, for now google for: Sayoon SEV100AD SEV100BD Hv Dc-relais 100A
