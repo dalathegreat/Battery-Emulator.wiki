@@ -6,9 +6,6 @@
 > [!IMPORTANT]  
 > The MEB batteries do not have any precharge resistors built in. They need to see actual battery voltage on the high voltage terminals before the battery can turn on contactors. Due to this requirement the MEB batteries are harder to re-use compared to most EV batterypacks. To achieve this, a standalone lab PSU or high voltage isolated boost converter can be used to generate the high voltage needed to start the battery.
 
-> [!CAUTION]
-> When the BMS is swapped even with external power removed (12V) pyro fuses can trigger. Make sure to follow the correct procedures when performing internal repairs to the battery.
-
 ***
 This platform is used across the brands of the Volkswagen Group (VW/ŠKODA/CUPRA/AUDI).
 It is composed of cell modules, cell management controllers, battery management system and some auxiliary components (pyrofuse, fuse, current measuring, contactors, etc.).
@@ -73,6 +70,9 @@ If reusing cables from a donor car:
 - Cable to onboard AC charger/airco/ptc etc.: 6mm<sup>2</sup>
 
 Pyrofuse: If more then 3 airbags are deployed, the Pyrofuse will be activated. The pyrofuse is located inside the battery:
+
+> [!CAUTION]
+> When the BMS is swapped even with external power removed (12V) pyro fuses can trigger. Make sure to follow the correct procedures when performing internal repairs to the battery.
 
 ![Pyrofuse](https://github.com/user-attachments/assets/b5b18ffb-5c67-42a6-841a-34c4626a02bd)
 
