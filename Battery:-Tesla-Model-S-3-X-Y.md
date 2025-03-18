@@ -15,21 +15,24 @@ It is a good idea to store the battery away from your house but still protected 
 
 ## Which packs work?
 The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it can be hard to know if a certain battery is compatible (or requires extra work with pre-charge / HVIL). Here is a list of packs we have used successfully:
-* Model 3Y: 2019 RWD
-* Model 3/Y: 2020-2021 AWD
-* Model 3/Y: 1666968-00-C
-* Model 3/Y: 1522312-00-D
-* Model 3/Y: 2022 RWD - China manufactured pack - LFP cells - Part number 1666969-00-C
-* Model 3/Y: 2022 RWD - China manufactured pack - LFP cells (60 kWh) - Part number 1666969-00-D
-* Model 3/Y: 2021 RWD - China manufactured pack - LFP cells - Part number 1567439-00-D
-* Model 3/Y: 2021 RWD - China manufactured pack - LFP cells - Part number 1567439-00-C
-* Model 3/Y: 2022 AWD - Part number 1700012-00-C
-* Model 3/Y: 2022 AWD - 1700012-00-B
-* Model 3/Y: 2023 AWD - 1700012-99-B
-* Model 3/Y: 2023 1733002-D2-B Berlin "Bladerunner"
-* Model 3/Y: 2019 AWD - USA manufactured pack - Part number 1104423-00-M
-* Model 3/Y: 2022 AWD - China manufactured pack - Part number 1700012-00-B
-* ? (feel free to add specs of your known working packs)
+* Model 3Y: 2019 RWD ✅ 
+* Model 3/Y: 2020-2021 AWD ✅ 
+* Model 3/Y: 1666968-00-C ✅ 
+* Model 3/Y: 1522312-00-D ✅ 
+* Model 3/Y: 2022 RWD - China manufactured pack - LFP cells - Part number 1666969-00-C ✅ 
+* Model 3/Y: 2022 RWD - China manufactured pack - LFP cells (60 kWh) - Part number 1666969-00-D ✅ 
+* Model 3/Y: 2021 RWD - China manufactured pack - LFP cells - Part number 1567439-00-D ✅ 
+* Model 3/Y: 2021 RWD - China manufactured pack - LFP cells - Part number 1567439-00-C ✅ 
+* Model 3/Y: 2022 AWD - Part number 1700012-00-C ✅ 
+* Model 3/Y: 2022 AWD - 1700012-00-B ✅ 
+* Model 3/Y: 2023 AWD - 1700012-99-B ✅ 
+* Model 3/Y: 2023 1733002-D2-B Berlin "Bladerunner" ✅ 
+* Model 3/Y: 2019 AWD - USA manufactured pack - Part number 1104423-00-M ✅ 
+* Model 3/Y: 2022 AWD - China manufactured pack - Part number 1700012-00-B ✅ 
+* Model : 2024 RWD - China manufactured pack - Part number 1666969-55-F ✅ (NOTE: Requires DIGITAL_HVIL)
+* ? (feel free to add specs of your known working packs) 
+
+Note that 2024 and onwards might require setting the DIGITAL_HVIL option in the .header file ( EXP_TESLA_BMS_DIGITAL_HVIL , found in TESLA-BATTERY.h)
 
 Also note that Tesla Model S/X needs to be newer than 2020+ to work with the current code!
 
