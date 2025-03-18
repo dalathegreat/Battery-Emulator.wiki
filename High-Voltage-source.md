@@ -57,7 +57,29 @@ Wiring diagram:
 ![image](https://github.com/user-attachments/assets/4db74f47-14b7-4729-9f44-a7decb872dc4)
 
 ## Decoupling inverter from battery during precharge
+During precharge the inverter will see a high voltage on its inputs pins. The inverter we have tested on will use this a trigger to startup. This will put a load on this high voltage while the contactors of the battery are not yet closed. This load will disrupt the precharging sequence and will cause the precharge to fail.
+In order to prevent this we decouple the positive input from the inverter while precharging. This is done via a normaly closed (NC) high voltage contact. When the precharge sequence is active, this contact will be opened, decoupling the battery and precharge circuit from the inverter.
+We use a normally closed contact, because this does not require any power during normal operation.
 
 Type used: SEV100ADXL (1NC contact and controlled via 12V)
 
 ToDO add link, for now google for: Sayoon SEV100AD SEV100BD Hv Dc-relais 100A
+
+The connection is added to the schematic above
+
+## Connection to the HW (Lilygo or Stark CMR)
+
+The precharge code is located in the folder Software/src/communication/precharge_control/precharge_control.cpp
+
+https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/src/communication/precharge_control/precharge_control.cpp
+
+At the time of writing (release 8.8.1) the following pins are used for all HW configurations
+
+Precharge PWM pin: PRECHARGE_PIN
+Decoupling contactor pin: POSITIVE_CONTACTOR_PIN
+
+Note: this will have to change int he near future, because for Stark CMR the PRECHARGE_PIN cannot be used for a PWM signal. I (intent to) swap the pins around POSITIVE_CONTACTOR_PIN for PWM and PRECHARGE_PIN for decoupling, but this requires a manual code update. (still to be tested)
+
+The mapping of the pins towards the physical hardware can be found in the corresponding file linked to the hardware you use, located in the directory Software/src/devboard/hal.
+
+https://github.com/dalathegreat/Battery-Emulator/tree/main/Software/src/devboard/hal
