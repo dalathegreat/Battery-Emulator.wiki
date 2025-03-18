@@ -37,12 +37,18 @@ Note that these values depend on the current the HIA4V1 has to provide. I also b
 ## Modified HIA4V1 (for Stark CMR)
 The Stark CMR HW has FET outputs directly powered from the main supply, which must be 12V for this to work.
 
-HIA4V1 modification:
-* Remove all (marked) components on the primary side of the transformer
+HIA4V1 modifications:
+* Remove 6 (marked) components on the primary side of the transformer
 * Bridge the primary side of the coil to the power pin
+* Add the output bias resistors 4x 140k (or equivalent) on the HV output pins, protected with shringsleve
+* Clearly mark the polarity of the HV output to avoid confusion
 
-Components to be removed:
-![image](https://github.com/user-attachments/assets/035b2338-d4c6-44a8-969d-f7ac7ee62a49)
+Frontside modifications - Components to be removed and output polarity marking:
+![image](https://github.com/user-attachments/assets/a3219612-31ce-462b-873c-d2bed5a781ab)
+
+Backside modifications - Bridge from coil to power pin (A) and HV bias resistors (B)
+![image](https://github.com/user-attachments/assets/5b746ff4-c54d-413a-b2bc-4834146d8de7)
+
 
 
 This method can also be used with the Lilygo HW if a seperate FET board is used.
