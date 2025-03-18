@@ -9,7 +9,7 @@ The HIA4V1 has been used successfully to precharge the MEB battery's inverter po
 
 ![image](https://github.com/user-attachments/assets/b6f05eae-92d4-44cd-a668-91911b32e44e)
 
-## Modified HIA4V1
+## Modified HIA4V1 (for Lilygo)
 
 The HIA4V1 contains a 555 based oscillator, with the output connected to a MOSFET. This MOSFET is 3v3 compatible, which means we can directly control it from an ESP32 based board like the lilygo.
 
