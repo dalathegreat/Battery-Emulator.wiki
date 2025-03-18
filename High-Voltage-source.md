@@ -67,9 +67,11 @@ ToDO add link, for now google for: Sayoon SEV100AD SEV100BD Hv Dc-relais 100A
 
 The connection is added to the schematic above
 
-## Connection to the HW (Lilygo or Stark CMR)
+## Software configuration (Lilygo or Stark CMR)
+Make sure to enable the #define PRECHARGE_CONTROL option in the USER_SETTINGS.h file
+https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/USER_SETTINGS.h
 
-The precharge code is located in the folder Software/src/communication/precharge_control/precharge_control.cpp
+The precharge code itself is located in the folder Software/src/communication/precharge_control/precharge_control.cpp
 
 https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/src/communication/precharge_control/precharge_control.cpp
 
