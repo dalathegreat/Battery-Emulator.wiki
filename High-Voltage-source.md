@@ -31,3 +31,7 @@ Results while powering the board with 12V:
 ledcWrite(PRECHARGE_PIN, 0); to turn the output off.
 
 Note that these values depend on the current the HIA4V1 has to provide. I also biased my board with 4x 140k resistors in series across the HV output (4x to increase voltage handling capability), to prevent very high output voltage in no-load situations (which may damage connected equipment).
+
+## Modified HIA4V1 (for Lilygo)
+
+## Decoupling inverter from battery during precharge
