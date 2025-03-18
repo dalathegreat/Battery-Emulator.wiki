@@ -78,7 +78,7 @@ At the time of writing (release 8.8.1) the following pins are used for all HW co
 * Precharge PWM pin: PRECHARGE_PIN
 * Decoupling contactor pin: POSITIVE_CONTACTOR_PIN
 
-Note: this will have to change int he near future, because for Stark CMR the PRECHARGE_PIN cannot be used for a PWM signal. I (intent to) swap the pins around POSITIVE_CONTACTOR_PIN for PWM and PRECHARGE_PIN for decoupling, but this requires a manual code update. (still to be tested)
+Note: If you use Stark CMR you have to manually update this. For Stark CMR the PRECHARGE_PIN cannot be used for a PWM signal, it has a relais. I (intent to) swap the pins around POSITIVE_CONTACTOR_PIN for PWM and PRECHARGE_PIN for decoupling, but this requires a manual code update. (still to be tested)
 
 The mapping of the pins towards the physical hardware can be found in the corresponding file linked to the hardware you use, located in the directory Software/src/devboard/hal.
 
