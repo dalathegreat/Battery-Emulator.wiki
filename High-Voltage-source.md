@@ -75,8 +75,8 @@ https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/src/communic
 
 At the time of writing (release 8.8.1) the following pins are used for all HW configurations
 
-Precharge PWM pin: PRECHARGE_PIN
-Decoupling contactor pin: POSITIVE_CONTACTOR_PIN
+* Precharge PWM pin: PRECHARGE_PIN
+* Decoupling contactor pin: POSITIVE_CONTACTOR_PIN
 
 Note: this will have to change int he near future, because for Stark CMR the PRECHARGE_PIN cannot be used for a PWM signal. I (intent to) swap the pins around POSITIVE_CONTACTOR_PIN for PWM and PRECHARGE_PIN for decoupling, but this requires a manual code update. (still to be tested)
 
