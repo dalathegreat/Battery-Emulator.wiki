@@ -39,12 +39,12 @@ HIA4V1 modification:
 * Remove all (marked) components on the primary side of the transformer
 * Bridge the primary side of the coil to the power pin
 
+This method can also be used with the Lilygo HW if a seperate FET board is used.
+
 Wiring diagram:
 
+![HIA4V1 wiring](https://github.com/user-attachments/assets/a8fcf226-ffdb-4bf5-9acf-516355d328d5)
 
 
-Note this method can also be used with the Lilygo, but then a seperate FET board is required.
-
-add wiring diagram
 
 ## Decoupling inverter from battery during precharge
