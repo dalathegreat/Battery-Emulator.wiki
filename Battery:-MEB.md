@@ -1,6 +1,9 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
+> [!CAUTION]
+> When the BMS is swapped even with external power removed (12V) pyro fuses can trigger.
+
 ### Volkswagen MEB battery platform
 
 > [!IMPORTANT]  
