@@ -1,13 +1,13 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-> [!CAUTION]
-> When the BMS is swapped even with external power removed (12V) pyro fuses can trigger.
-
 ### Volkswagen MEB battery platform
 
 > [!IMPORTANT]  
 > The MEB batteries do not have any precharge resistors built in. They need to see actual battery voltage on the high voltage terminals before the battery can turn on contactors. Due to this requirement the MEB batteries are harder to re-use compared to most EV batterypacks. To achieve this, a standalone lab PSU or high voltage isolated boost converter can be used to generate the high voltage needed to start the battery.
+
+> [!CAUTION]
+> When the BMS is swapped even with external power removed (12V) pyro fuses can trigger. Make sure to follow the correct procedures when performing internal repairs to the battery.
 
 ***
 This platform is used across the brands of the Volkswagen Group (VW/ŠKODA/CUPRA/AUDI).
