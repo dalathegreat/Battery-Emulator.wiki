@@ -49,14 +49,11 @@ Frontside modifications - Components to be removed and output polarity marking:
 Backside modifications - Bridge from coil to power pin (A) and HV bias resistors (B)
 ![image](https://github.com/user-attachments/assets/5b746ff4-c54d-413a-b2bc-4834146d8de7)
 
-
-
 This method can also be used with the Lilygo HW if a seperate FET board is used, any MOS FET that works with 3V3 siganl will work.
 ToDO add link, for now google for: 15A 400W MOS FET Trigger Switch Drive Module PWM Regulator
 
 Wiring diagram:
-
-![image](https://github.com/user-attachments/assets/9fa3cc22-4023-4ca2-af71-38717724c40a)
+![image](https://github.com/user-attachments/assets/4db74f47-14b7-4729-9f44-a7decb872dc4)
 
 ## Decoupling inverter from battery during precharge
 
