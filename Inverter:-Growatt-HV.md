@@ -3,7 +3,7 @@
 
 ## Compatible Growatt inverters
 The current implementation emulates a "HVC 60050-A1 BMS". This means the following inverters might work
-* Growatt SPH 10 10000TL3 BH-UP :heavy_check_mark: (
+* Growatt SPH 10 10000TL3 BH-UP ✅
 * Growatt SPA 4000-10000TL3 BH-UP :question:
 
 ### Word of caution, isolated CAN requirement
