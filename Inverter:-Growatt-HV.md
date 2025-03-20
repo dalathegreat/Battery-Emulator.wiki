@@ -3,9 +3,18 @@
 
 ## Compatible Growatt inverters
 The current implementation emulates a "HVC 60050-A1 BMS". This means the following inverters might work
-* Growatt SPH 10 10000TL3 BH-UP :warning: Works 80% of the time :)
+* Growatt SPH 10 10000TL3 BH-UP :heavy_check_mark: (
 * Growatt SPA 4000-10000TL3 BH-UP :question:
 
+### Word of caution, isolated CAN requirement
+These inverters does not handle a CAN connected EV battery on the same channel. If the inverter sees standard automotive CAN frames, the inverter will enter a fault state.
+
+This can be solved in 4 different ways:
+
+* You can [add an isolated MCP2515 CAN channel](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515))
+* You can [add an isolated MCP2518 CANFD channel, and run it in classic CAN mode](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD))
+* You can use the [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR) hardware
+* You can use a [CAN filter](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-filter-hardware) between inverter and the rest of the system 
 
 ## Incompatible Growatt inverters
 * Growatt MIN TL-XH (This inverter does not have the DC-DC converter between internal DC-bus and battery connectors, also the RS485 protocol is not modbus and Growatt support does not release the internal protocol.)
