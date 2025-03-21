@@ -29,7 +29,7 @@ The e-NV200 battery pack is 1578 (L) x 1102 (W) x 266 (H) mm and is packaged dif
 The following pictures show an example of hooking up a LEAF battery to a Fronius Gen24 inverter. The same diagram can be useful for planning other inverter combinations.
 
 > [!NOTE]  
-> xxx
+> The LEAF battery requires a 12V supply capable of delivering 1.5A
 
 Here's how to connect the high voltage lines
 ![HighVoltageWiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/8ddeceeb-efa5-4f05-94d5-2c4f0360511b)
@@ -40,6 +40,9 @@ Here's how to connect the high voltage lines
 An even more detailed connection diagram, with automatic contactor control via solid state relays for maximum safety:
 
 ![lilygo draw](https://github.com/user-attachments/assets/6e064d1d-f731-466c-a7af-8340f717bb3b)
+
+Legacy wiring diagram, manual contactor operation with 3x switches
+![image](https://github.com/user-attachments/assets/0ef112cf-0327-4568-acf8-b9cf6c4f3e7a)
 
 ## Precharge/Contactor closing
 Almost all EV batteries contain contactors and precharge relays. Contactors act like big relays, and are used to control electrical circuits where currents are high. They are designed to be able to break the flow of current in a safe manner without electrical arcing. There are two contactors, one for positive and one for negative. To avoid electrical arcing when turning on the battery, the initial inrush of current is led thru a precharge resistor, to allow for slow charging of the capacitors inside the inverter. If the inverter has been turned off for a long time, the capacitors inside will act almost as a dead-short, 0 ohm resistance. If you skip using the precharge, then your contactors will spark every time you close them, wearing them out prematurely. Now that we know what the contactors/precharge does, we can look at ways to control it.
