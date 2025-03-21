@@ -37,9 +37,12 @@ Here's how to connect the high voltage lines
 ![20250315_101242](https://github.com/user-attachments/assets/0e4498c8-f8b8-41d3-bd6f-fa9e5d0640d2)
 
 
-An even more detailed connection diagram, with automatic contactor control via solid state relays for maximum safety:
+An even more detailed connection diagram, with automatic contactor control via solid state relays for maximum safety. This diagram features the optional BMS reset relay (if you are not using this, just supply BAT+IGN with constant 12V), and an optional equipment stop circuit.
 
 ![lilygo draw](https://github.com/user-attachments/assets/6e064d1d-f731-466c-a7af-8340f717bb3b)
+
+Legacy wiring diagram, automatic contactor control
+![image](https://github.com/user-attachments/assets/f4485e89-32a4-4b17-a4d7-e6b3661cc6bf)
 
 Legacy wiring diagram, manual contactor operation with 3x switches
 ![image](https://github.com/user-attachments/assets/0ef112cf-0327-4568-acf8-b9cf6c4f3e7a)
