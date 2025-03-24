@@ -4,8 +4,8 @@ The MEB battery, but also CCS charge ports require an external high (precharge) 
 
 One of the options is the HIA4V1 board original or modified for Lilygo or Stark CMR.
 
-*Warning
-The default precharge code will use the PRECHARGE contact to generate the PWM signal, Stark CMR has relay connected to the output, which will fail early when exposed to this PWM for a longer time.
+> [!CAUTION]
+> The default precharge code will use the PRECHARGE contact to generate the PWM signal, Stark CMR has relay connected to the output, which will fail early when exposed to this PWM for a longer time.
 
 ## HIA4V1
 The HIA4V1 has been used successfully to precharge the MEB battery's inverter port. It can be found on aliexpress. Without modification it requires manually tuning the resistor (marked 104 in the picture below) to match the external voltage to the internal battery voltage. Given the thin traces on the board, it is probably a good idea to put a circuit breaker between the battery and this board.
