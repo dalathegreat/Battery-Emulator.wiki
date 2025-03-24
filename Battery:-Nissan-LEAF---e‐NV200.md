@@ -39,12 +39,13 @@ Here's how to connect the high voltage lines
 
 An even more detailed connection diagram, with automatic contactor control via solid state relays for maximum safety. This diagram features the optional BMS reset relay (if you are not using this, just supply BAT+IGN with constant 12V), and an optional equipment stop circuit.
 
+Nissan's own documentation uses pin numbering on the low voltage connector which does not match the moulded connector. The connections on this diagram have been renumbered so that they do.
 ![lilygo draw](https://github.com/user-attachments/assets/6e064d1d-f731-466c-a7af-8340f717bb3b)
 
-Legacy wiring diagram, automatic contactor control
+Legacy wiring diagram, automatic contactor control (note numbering inverted on each row of pins)
 ![image](https://github.com/user-attachments/assets/f4485e89-32a4-4b17-a4d7-e6b3661cc6bf)
 
-Legacy wiring diagram, manual contactor operation with 3x switches
+Legacy wiring diagram, manual contactor operation with 3x switches (note numbering inverted on each row of pins)
 ![image](https://github.com/user-attachments/assets/0ef112cf-0327-4568-acf8-b9cf6c4f3e7a)
 
 ## Precharge/Contactor closing
