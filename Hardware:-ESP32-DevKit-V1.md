@@ -19,7 +19,7 @@ The ESP32 DevKit V1 hardware can be used with Battery-Emulator, and has the foll
 * 1 x CAN channel using Texas Instruments SN65HVD230 breakout board
 * 1 x CAN channel using Microchip Technology MCP2515 breakout board
 * 1 x CAN-FD channel using Microchip Technology MCP2518FD breakout board
-* 1 x RS485 using Analog Devices MAX485 breakout board
+* 1 x RS485 using Analog Devices MAX1347E breakout board
 ### Status LEDs
 * 1 x logic power indicator (Red)
 * 1 x output status indicator (Blue: GPIO 2), used to indicate if the inverter allows contactor closing.
