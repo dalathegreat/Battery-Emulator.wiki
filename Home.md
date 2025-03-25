@@ -50,6 +50,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [Sofar](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sofar) | [5K...20KTL-3PH](https://sofarsolar.eu/products/hyd-5k20ktl-3ph/) | 3 | ✅
 | [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax) |[X1 Hybrid](https://uk.solaxpower.com/x1-hybrid-g4/) | 1 |✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel! | 80-480V |
 | [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax) |[X3 Hybrid](https://uk.solaxpower.com/products/x3-hybrid-g4/) | 3 |✅| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
+| [Solxpow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solxpow) | Solxpow X3 | 3 | ✅ |  |135-750V
 | [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solis) | [RHI-3P(5-10)K-HVES-5G](https://www.solisinverters.com/uk/rhi_3pinverter1/29118.html) | 3 | ✅ / S6-EH1P10K-H-US-APST 
 | [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solis) | [RHI-3P(5-10)K-HVES-5G](https://www.solisinverters.com/uk/rhi_3pinverter1/29118.html) | 3 | ✅ / S6-EH3P-(5-10.0K)-H-EU 
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH5.0/6.0/8.0/10RT](https://en.sungrowpower.com/productDetail/905/mv-power-converter-hybrid-inverter-sh5-0-6-0-8-0-10rt) | 3 |✅| Some AU models not supported|150-600V
