@@ -12,7 +12,8 @@
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/6a2414b1-f2ca-4746-8e8d-9afd78bd9252)
 
 5. The Arduino board should be set to `ESP32 Dev Module` (under `Tools` -> `Board` -> `ESP32 Arduino`) with the following settings:
-![alt text](https://github.com/Xinyuan-LilyGO/T-CAN485/blob/main/img/arduino_setting.png)
+![IDE_settings](https://github.com/user-attachments/assets/397a4b32-4ff7-4f6d-8bba-bb0eef4912e7)
+
 6. Select which battery type you will use, along with other optional settings. This is done in the `USER_SETTINGS.h` file.
 7. Press `Verify` and `Upload` to send the sketch to the board.
 NOTE: In some cases, the LilyGo must be powered through the main power connector instead of USB-C
