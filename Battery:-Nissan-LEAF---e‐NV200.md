@@ -40,7 +40,7 @@ Here's how to connect the high voltage lines
 An even more detailed connection diagram, with automatic contactor control via solid state relays for maximum safety. This diagram features the optional BMS reset relay (if you are not using this, just supply BAT+IGN with constant 12V), and an optional equipment stop circuit.
 
 Nissan's own documentation uses pin numbering on the low voltage connector which does not match the moulded connector. The connections on this diagram have been renumbered so that they do.
-![lilygo draw](https://github.com/user-attachments/assets/fe99453c-604d-4b14-a369-34aa8d5ddcdf)
+![lilygo draw](https://github.com/user-attachments/assets/17ccae69-fc79-4727-b5b0-33d31f39e83f)
 
 ## Precharge/Contactor closing
 Almost all EV batteries contain contactors and precharge relays. Contactors act like big relays, and are used to control electrical circuits where currents are high. They are designed to be able to break the flow of current in a safe manner without electrical arcing. There are two contactors, one for positive and one for negative. To avoid electrical arcing when turning on the battery, the initial inrush of current is led thru a precharge resistor, to allow for slow charging of the capacitors inside the inverter. If the inverter has been turned off for a long time, the capacitors inside will act almost as a dead-short, 0 ohm resistance. If you skip using the precharge, then your contactors will spark every time you close them, wearing them out prematurely. Now that we know what the contactors/precharge does, we can look at ways to control it.
