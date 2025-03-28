@@ -59,7 +59,7 @@ Here are some of the part numbers and purchase links, incase your battery came w
 |  Part |  Product Link | Notes |
 | :--------: | :---------: | :---------: |
 | LV connector |  [AliExpress](https://a.aliexpress.com/_EugRLIo)   | 19pin 1192800MB 1192800FB BYD
-| HV cable | [Teslgo](https://www.teslgo.com/product-detail/BYD-Atto-3-High-Voltage-Wiring_408938.html) "to be confirmed if legit"     | OEM numbers: 1364774600 & SC2EM215300A or SC2EM-2105300
+| HV cable | ---- | OEM numbers: 1364774600 & SC2EM215300A or SC2EM-2105300
 
 Example, high voltage cable # 1364774600
 
