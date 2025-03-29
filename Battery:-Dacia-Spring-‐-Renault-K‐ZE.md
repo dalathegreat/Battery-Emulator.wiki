@@ -16,6 +16,9 @@ These batteries have 72 cells in series, which creates an operating voltage of a
 
 ![image](https://github.com/user-attachments/assets/78f6bc04-5deb-4018-a675-4b6f7e8a1144)
 
+![image](https://github.com/user-attachments/assets/cf68784d-266a-4ab8-acb1-72950a5e64ea)
+
+
 ## Wiring diagram, Low Voltage
 
 The battery contains a terminating resistor. The LV connector on the battery has the following pinout:
