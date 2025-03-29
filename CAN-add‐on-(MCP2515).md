@@ -8,6 +8,9 @@ Some Inverters do not like to see automotive CAN frames on the CAN channel meant
 
 The solution is to add a separate CAN channel, via an additional MCP2515. The additional MCP2515 can be connected to the Lilygo in multiple ways.
 
+### Option 0: MCP2515 powered via 3V
+You can use this MCP2515 board from Seeed Studio - it operates directly on the lilygo 3.3V supply. https://www.seeedstudio.com/Seeed-Studio-CAN-Bus-Breakout-Board-for-XIAO-and-QT-Py-p-5702.html
+
 ### Option 1: MCP2515 powered via 5V (easiest no-solder method)
 If you want to avoid soldering and just use the MCP2515 module, supply the VCC pin on the MCP2515 module with 5V.
 
