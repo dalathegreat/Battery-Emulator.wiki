@@ -33,6 +33,8 @@ Connect the battery to the Battery-Emulator according to this diagram:
 
 ![image](https://github.com/user-attachments/assets/8cb0e7ba-5d7b-4bbb-ac90-7b4e4aedf079)
 
+12V power info: The contactors consume 0,55A, and the precharge uses 0,25A. The BMS itself uses 0,1A
+
 ## Wiring, High voltage
 The battery has a service disconnect switch:
 
