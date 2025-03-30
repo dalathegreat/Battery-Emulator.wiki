@@ -154,7 +154,7 @@ Reusing old often crashed EV packs always comes with risks. The system performs 
 > [!CAUTION]
 > ***At the end of the day, you alone are responsible for the system.***
 
-Safety features run on inverter side:
+Safety features run on (most) inverter(s):
 - Battery sends max total voltage allowed for charging. Incase this value is reached, inverter stops charging. (For instance 404V)
 - Battery sends min total voltage allowed for discharging. Incase this value is reached, inverter stops discharge (For instance 300V)
 - Battery sends max cell temperature. Incase this value goes too high, inverter stops charge/discharge (For instance 40*C)
@@ -167,6 +167,8 @@ Safety features run on inverter side:
 Safety features run on Battery-Emulator side:
 - If the code enters FAULT state, inverter gets notified, all charging/discharging stops, and contactors are opened ([if they are controlled via GPIO pins](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins)).
 - If CAN communication is lost between emulator and battery for more than 60s, the code enters FAULT state.
+- Total pack voltage is sampled, if it goes too high it sets allowed charge power to 0. If it continues to rise, we enter FAULT mode
+- Total pack voltage is sampled, if it goes too low it sets allowed discharge power to 0. If it continues to fall, we enter FAULT mode
 - Minimum cell voltage is sampled, and if one cell goes too low the code enters FAULT state. (For instance <2900mV)
 - Maximum cell voltage is sampled, and if one cell goes too high the code enters FAULT state. (For instance >4250mV) 
 - Battery state of health % is sampled, if it is below 25% the code stops and informs the user that it is time to recycle the battery.
