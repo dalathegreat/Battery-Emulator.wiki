@@ -31,7 +31,7 @@ The pin numbering is engraved on the LV connector
 
 Connect the battery to the Battery-Emulator according to this diagram:
 
-![image](https://github.com/user-attachments/assets/8cb0e7ba-5d7b-4bbb-ac90-7b4e4aedf079)
+![image](https://github.com/user-attachments/assets/aac860e3-4583-4f1b-b907-661e7918715c)
 
 12V power info: The preacharge+contactors consume 1,5A. The BMS itself uses 0,1A
 
