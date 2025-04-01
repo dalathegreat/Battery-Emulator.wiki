@@ -83,12 +83,12 @@ Expected Vehicle Messages:
 
 | ID | Rate | Sender | Description / Signal Type               | Comments               |
 |-----|------|------|----------------------------------------|-------------------------------------------------|
-| 0x125   | ?    | CCU  |                     | CAD450           |
-| 0x16E   | ?    | CCU  |                     | CAD454           |
-| 0x340   | ?    | CCU  |                     | CAD448           |
+| 0x125   | 10ms    | CCU  |   CombinedChargerUnit10msNo2                  | CAD450           |
+| 0x16E   | 10ms    | CCU  |   TractionEMachineElectronic1Time10msNo1                  | CAD454           |
+| 0x340   | 100ms    | CCU  |  CombinedChargerUnit100msNo1                   | CAD448           |
 | 0x4F8   | ?    | CCU  |                     | CAD454           |
-| 0x91   | ?    | EME  |                     | CAD6D8           |
-| 0xAA   | ?    | EME2  |                     | CAD6E4           |
+| 0x91   | 10ms   | EME  |    TractionEMachineElectronic1Time10msNo1                 | CAD6D8           |
+| 0xAA   | 10ms    | EME2  |  TractionEMachineElectronic2Time10msNo1                   | CAD6E4           |
 | 0x188   | ?    | CCU  |                     | CAD4B8           |
 | 0x1EA   | ?    | KOMBI  | Kilometers                    | CAD7A5           |
 | 0x2ED   | ?    | ?  |    Ambient Temp                 | CAD434           |
@@ -97,4 +97,4 @@ Expected Vehicle Messages:
 | 0x21D   | ?    | ?|    Request - HVAC                 | CAD856           |
 | 0x4EB   | ?    | ?  |    Status of RSU Condition                 | CAD808           |
 | 0x276   | ?    | BDC  | Vehicle Condition                    | CAD498           |
-| 0x1A1   | ?    | DSC  | Vehicle speed                    | CAD4B0           |
+| 0x1A1   | 200ms    | DSC  | Vehicle speed HighVoltagePowerManagement200msNo1                   | CAD4B0           |
