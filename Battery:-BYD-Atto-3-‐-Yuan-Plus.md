@@ -2,6 +2,24 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 # BYD Atto 3 battery pack information
+There are two versions of the battery, with varying voltage range depending on cell count. Make sure the pack you are intending to use, matches the voltage range required by your inverter.
+
+> [!NOTE]  
+> If you intend to run two Atto3 batteries in [parallel](https://github.com/dalathegreat/Battery-Emulator/wiki/Double-Battery), make sure they are both the same model!
+
+### 50kWh Standard range
+* Weight approx. xxx kg
+* 1.2m wide x 2,1m long, 120mm high
+* 104S LFP
+* Max pack voltage 104*3.5 = 364 V
+* Min pack voltage 104*3.0 = 312 V
+
+### 60kWh Extended range
+* Weight approx. 402kg
+* 1.2m wide x 2,1m long, 120mm high
+* 125S LFP
+* Max pack voltage 125*3.5 = 445 V
+* Min pack voltage 125*3.0 = 375 V
 
 > [!IMPORTANT]  
 > If the Atto 3 pack is sourced from a crashed vehicle, the battery could be locked. This means it will refuse to activate the contactors AND no updating of SOC%. We estimate SOC% from battery voltage to workaround this issue. In this state, the battery BMS is still alive, balancing cells and receiving and sending CAN messages. Modifying the contactors switching is possible, as per info below. If the battery is not crashed, the contactors will turn on via CAN when the Battery-Emulator is started. 
