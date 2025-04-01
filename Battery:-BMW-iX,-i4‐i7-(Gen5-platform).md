@@ -90,10 +90,10 @@ Expected Vehicle Messages:
 | 0x91   | 10ms   | EME  |    TractionEMachineElectronic1Time10msNo1                 | CAD6D8           |
 | 0xAA   | 10ms    | EME2  |  TractionEMachineElectronic2Time10msNo1                   | CAD6E4           |
 | 0x188   | ?    | CCU  |                     | CAD4B8           |
-| 0x1EA   | ?    | KOMBI  | Kilometers                    | CAD7A5           |
+| 0x1EA   | ?    | KOMBI  | Kilometers - Odometer                    | CAD7A5  - byte0-4LSB multiplier 0.001         |
 | 0x2ED   | ?    | ?  |    Ambient Temp                 | CAD434           |
 | 0x1FC   | ?    | ? |   Heat management control               | CAD720           |
-| 0x442   | ?    | ?  |       Relative Time              | CAD5F8           |
+| 0x442   | ?    | ?  |       Relative Time              | CAD5F8  - byte 0-1 lsb time since starting car - seconds          |
 | 0x21D   | ?    | ?|    Request - HVAC                 | CAD856           |
 | 0x4EB   | ?    | ?  |    Status of RSU Condition                 | CAD808           |
 | 0x276   | ?    | BDC  | Vehicle Condition                    | CAD498           |
