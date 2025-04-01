@@ -77,4 +77,24 @@ This diagram assumes using manual contactor control (you will have to make up a 
 ![example wiring](https://github.com/user-attachments/assets/341cbda5-2fc5-46bf-a674-2aa203236b29)
 
 
+# CANbus Map
 
+Expected Vehicle Messages:
+
+| ID | Rate | Sender | Description / Signal Type               | Comments               |
+|-----|------|------|----------------------------------------|-------------------------------------------------|
+| 0x125   | ?    | CCU  |                     | CAD450           |
+| 0x16E   | ?    | CCU  |                     | CAD454           |
+| 0x340   | ?    | CCU  |                     | CAD448           |
+| 0x4F8   | ?    | CCU  |                     | CAD454           |
+| 0x91   | ?    | EME  |                     | CAD6D8           |
+| 0xAA   | ?    | EME2  |                     | CAD6E4           |
+| 0x188   | ?    | CCU  |                     | CAD4B8           |
+| 0x1EA   | ?    | KOMBI  | Kilometers                    | CAD7A5           |
+| 0x2ED   | ?    | ?  |    Ambient Temp                 | CAD434           |
+| 0x1FC   | ?    | ? |   Heat management control               | CAD720           |
+| 0x442   | ?    | ?  |       Relative Time              | CAD5F8           |
+| 0x21D   | ?    | ?|    Request - HVAC                 | CAD856           |
+| 0x4EB   | ?    | ?  |    Status of RSU Condition                 | CAD808           |
+| 0x276   | ?    | BDC  | Vehicle Condition                    | CAD498           |
+| 0x1A1   | ?    | DSC  | Vehicle speed                    | CAD4B0           |
