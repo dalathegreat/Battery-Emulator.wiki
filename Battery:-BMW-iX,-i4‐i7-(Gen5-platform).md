@@ -98,3 +98,4 @@ Expected Vehicle Messages:
 | 0x4EB   | ?    | ?  |8  |    Status of RSU Condition                 | CAD808           |  3F A1 E5 FF FF FF FF FF    |
 | 0x276   | ?    | BDC  | 8 | Vehicle Condition                    | CAD498           |  FF FF F0 FF FF FF FF FC    |
 | 0x1A1   | 200ms    | DSC  | ? | Vehicle speed HighVoltagePowerManagement200msNo1                   | CAD4B0           |     |
+| 0x380   | ?    | KOMBI?  | 7 | VIN Last 7 Chars                  |          |     |
