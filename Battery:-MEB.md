@@ -4,6 +4,9 @@
 ### Volkswagen MEB battery platform
 
 > [!IMPORTANT]  
+> The BMS inside the MEB battery will store crash data. If the battery comes from a really hard crash that triggered enough airbags, there is a possibility that the battery has entered a locked state, and will never engage the contactors. The only way to unlock the battery is with an expensive tool called "ODIS via VAS 5581A" that costs 2k€
+
+> [!IMPORTANT]  
 > The MEB batteries do not have any precharge resistors built in. They need to see actual battery voltage on the high voltage terminals before the battery can turn on contactors. Due to this requirement the MEB batteries are harder to re-use compared to most EV batterypacks. To achieve this, a standalone lab PSU or high voltage isolated boost converter can be used to generate the high voltage needed to start the battery.
 
 ***
