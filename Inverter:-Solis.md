@@ -35,6 +35,10 @@ In the Solis inverter settings, select the "BYD-HVS/HVM/HVL" option:
 ## Startup example
 The sequence that seems to work most reliably is to get the battery up and running but still disconnected from the power supply to the inverter (I have a pair of inline DC 32A breakers for this). Once the battery is awake, go into the inverter menu and select BYD from the battery menu. Then select 'Battery Wakeup'. The alarm light on the inverter should now go out, and the lilygo will be pulsing green on its led. You can now flip the DC breakers to connect the battery power to the inverter. 
 
+## Troubleshooting
+
+- If you see BatName-FAIL, please contact Solis local service center by email to obtain the latest firmware version. This will fix the issue
+
 ## Installation examples
 
 ![image](https://github.com/user-attachments/assets/029f6080-d311-4aa2-aca3-e36c3b86dfa4)
