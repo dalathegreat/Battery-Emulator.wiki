@@ -6,12 +6,12 @@
 ## Where do I get the hardware needed?
 There are many hardware kits that can run the Battery-Emulator software. The cheapest and most common board is the LilyGo T-CAN485. For those that need more reliable hardware, here are some alternatives:
 
-|  Product |  Product Link | Notes |
-| :--------: | :---------: | :---------: |
-| LilyGo T-CAN485 |  [AliExpress](https://www.aliexpress.com/item/1005003624034092.html)   | Cheap!
-| Stark CMR Module | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR) | Professional HW, CE certified, Massive I/O
+|  Product |  Product Link | Notes | CAN interfaces |
+| :--------: | :---------: | :---------: | :---------: |
+| LilyGo T-CAN485 |  [AliExpress](https://www.aliexpress.com/item/1005003624034092.html)   | Cheap! | 1 (can be connected to a 2nd one via the GPIO pins)
+| Stark CMR Module | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR) | Professional HW, CE certified, Massive I/O | 2
 | ESP32 Devkit V1 | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-ESP32-DevKit-V1) | For expert tinkerers
-| 3LB | Coming soon | Open source triple-CAN
+| 3LB | Coming soon | Open source triple-CAN | 3
 
 > [!NOTE]  
 > There is no way to purchase a pre-programmed device. This is a hobbyist open source project. You will be responsible for loading the software and setting it up correctly for your components. There is however a [support Discord group](https://www.patreon.com/dala) available.
