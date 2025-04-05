@@ -39,8 +39,12 @@ The sequence that seems to work most reliably is to get the battery up and runni
 
 - If you see BatName-FAIL, please contact Solis local service center by email to obtain the latest firmware version. This will fix the issue
 
+![image](https://github.com/user-attachments/assets/604ac5e0-96ad-4690-b3cc-c97a3d9e46ff)
+
+
 ## Installation examples
 
-![image](https://github.com/user-attachments/assets/029f6080-d311-4aa2-aca3-e36c3b86dfa4)
+![image](https://github.com/user-attachments/assets/5d48cb09-8140-4c02-8439-ed77ef6b1800)
+
 
 
