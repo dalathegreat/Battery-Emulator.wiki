@@ -74,6 +74,7 @@ Be sure to checkout the [installation guidelines](https://github.com/dalathegrea
 | Chevrolet | [Bolt](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | 64 | ⚠️ Testing ongoing | 
 | Citroen | [C-Zero](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | 16 | ✅ ( :star: ) | 310-370V
 | Citroen | [ë-C4 2020+ (Stellantis eCMP)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-eCMP-(Citroen,-DS,-Open,-Peugeot)) | ? | ⚠️ integration started | 320-450V
+| Dacia | [Spring](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Dacia-Spring-%E2%80%90-Renault-K%E2%80%90ZE) | 27 | ⚠️ Testing ongoing | 216-302V
 | Hyundai |  [E‐GMP platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) |58.2/72.6/77.4| ⚠️ (Integration ongoing!) | 430-806V | SoC not updating, contactors not closing 
 | Hyundai | [Kona 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh) | 39/64 | ✅ ( :star::star::star: )  | 230-410V*
 | Hyundai | [Kona Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro-Hybrid) | 2 | ⚠️ Testing ongoing | 
@@ -91,6 +92,7 @@ Be sure to checkout the [installation guidelines](https://github.com/dalathegrea
 | Peugeot | [Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | 16 | ✅ ( :star: )  | 310-370V
 | Polestar | [2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40---Polestar-2) | 78 | ✅ ( :star::star: )  | 290-450V |
 | Renault | [Kangoo](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Kangoo) | 22/33 | ✅ ( :star::star: )  | 300-400V
+| Renault | [K‐ZE](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Dacia-Spring-%E2%80%90-Renault-K%E2%80%90ZE) | 27 | ⚠️ Testing ongoing | 216-302V
 | Renault | [Twizy](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Twizy) | 6.1 | ⚠️ Testing ongoing | 48V
 | Renault | [Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1) | 22/41 | ✅ ( :star::star::star: )  |  300-400V
 | Renault | [Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen2) | 50 | ✅ ( :star: )  |  300-400V
