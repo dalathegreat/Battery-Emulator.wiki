@@ -72,7 +72,7 @@ When turning the system on, follow this startup procedure. Work quick, to avoid 
 4. Turn off the Battery DC switch
 2. Turn off the Solar DC switch
 
-NOTE: LEAF BMS is controlled via terminal #4 IGN in all Leaf batteries
+NOTE: LEAF BMS is controlled via terminal #2 IGN in all Leaf batteries
 
 ## Day to day monitoring
 The performance of the system can be tracked with the app "Solar.web". This app gives direct info on current output/input, SOC% level of battery, graphs, and more. No settings can be changed via this app, but it is a great tool for visualizations and quick status checks.
