@@ -31,6 +31,7 @@ The MEB platform includes the following vehicles:
 - Ford Capri EV (2024–present)
 - Škoda Enyaq iV (2020–present)
    - Škoda Enyaq Coupé iV (2022–present)
+- Škoda Elroq iV (2025-present)
 - Volkswagen ID.3 (2019–present)
 - Volkswagen ID.4 (2020–present)
    - Volkswagen ID.5 (2021–present)
