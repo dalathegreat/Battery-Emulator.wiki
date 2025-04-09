@@ -8,6 +8,9 @@
 > [!IMPORTANT]  
 > The BMS (SME) inside the i3 battery will store crash data. If the battery comes from a really hard crash that triggered enough airbags, there is a possibility that the SME has entered a locked state, and will never engage the contactors. The only way to unlock the battery is with an expensive BMW tool called "EoS Tester" that costs 10k€. You have been warned!
 
+> [!CAUTION]  
+> When shutting down a working i3 battery system, no load can be present on the HV system. First shut down inverter before shutting off the battery, OR use the PAUSE button in the Webserver to ensure that 0A of current before shutting down the battery. The i3 has extremely sensitive welding detection. If there is over a few A of current during opening of contactors, it will set the "Contactors Welded" state and lock the battery permanently
+
 The EoS tester can be rented from some places, a great i3 expert is available in CZ, https://www.i3upgrade.cz/
 Another alternative when dealing with a locked battery, is to open up the battery and bypass the contactors. Nobody has reported if this works yet (feel free to edit this wiki!), worst case you could also replace the i3 BMS with an [RJXZS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-RJXZS-BMS)
 
@@ -33,6 +36,7 @@ The HV connector needs to be plugged in for the battery to be able to turn on (I
 * Pin 2 HVIL (loop to 1)
 
 ### Low voltage connector (A191*1B)
+
 The LV connector is located on the back of the battery pack, next to the A/C cooling port. A/C connector is not required for operation.
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/90265223-54e6-487e-94c3-c848789b5771)
 
