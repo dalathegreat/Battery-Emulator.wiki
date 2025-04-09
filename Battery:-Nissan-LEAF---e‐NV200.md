@@ -40,7 +40,7 @@ Here's how to connect the high voltage lines
 An even more detailed connection diagram, with automatic contactor control via solid state relays for maximum safety. This diagram features the optional BMS reset relay (if you are not using this, just supply BAT+IGN with constant 12V), and an optional equipment stop circuit.
 
 Nissan's own documentation uses pin numbering on the low voltage connector which does not match the moulded connector. The connections on this diagram have been renumbered so that they do.
-![lilygo draw](https://github.com/user-attachments/assets/7c715554-625b-477e-ba62-4fe7d78a7223)
+![lilygo draw](https://github.com/user-attachments/assets/a0b259dd-5a28-4023-b314-dfb78d0897e9)
 
 Legacy wiring diagram, automatic contactor control (note numbering inverted on each row of pins)
 ![image](https://github.com/user-attachments/assets/f4485e89-32a4-4b17-a4d7-e6b3661cc6bf)
@@ -126,7 +126,7 @@ NOTE: If you pin your connector yourself - ensure the pins go all the way to the
 
 Here is a nice example of a completed 22-pin 2011-2012 cable:
 ![image](https://github.com/user-attachments/assets/6ae35e01-8bac-4076-9a62-c18456d088f8)
-![Yazaki_22_24pin](https://github.com/user-attachments/assets/620bf956-08f9-4e46-84e5-c6750fa2edaa)
+![Yazaki_22pin](https://github.com/user-attachments/assets/77f78d23-da23-421b-9d1c-8dab7aabe80b)
 
 
 ### NOTE about cable code
