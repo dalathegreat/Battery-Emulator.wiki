@@ -15,3 +15,9 @@ There are two variants of the Geometry C battery
 
 ![image](https://github.com/user-attachments/assets/ac889dd1-5b83-406c-b186-5d560dd473ae)
 
+### LV and HV connectors
+The battery has 2x HV outputs, and 2x LV connectors. The top LV connector (A) is the main to use, which has the HB CAN-H/L. The bottom one has the fastcharging CAN.
+
+![image](https://github.com/user-attachments/assets/d4fcbeea-5121-489d-926d-5f187d29b6ff)
+
+
