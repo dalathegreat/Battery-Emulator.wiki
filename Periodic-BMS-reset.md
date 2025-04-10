@@ -1,7 +1,7 @@
 ## Why is Period Reset needed?
 Some EV batteries are not able to operate 24/7 nonstop under all conditions. Over time the SOC% will become less and less accurate, and in some integrations like the Nissan LEAF, even the GIDS (Wh remaining) becomes confused (see [Issue 86](https://github.com/dalathegreat/Battery-Emulator/issues/86)).
 
-### Batteries that require Periodic Reset
+### Batteries that benefit from Periodic Reset
 
 - Nissan LEAF
 
