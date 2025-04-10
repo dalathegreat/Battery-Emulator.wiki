@@ -12,6 +12,7 @@ By default the PERIODIC_BMS_RESET feature will reset 24h after the Battery-Emula
 To use this functionality, the Battery-Emulator needs to be connected to a Wifi network to get a NTP timeserver. Failure to read time at startup will trigger an event, letting you know that establishing accurate time via NTP failed.
 
 Successful startup:
+
 ![image](https://github.com/user-attachments/assets/f45feb9c-6a33-4bc5-99e0-3a83d2aa022f)
 
 For instance, setting the following configuration:
