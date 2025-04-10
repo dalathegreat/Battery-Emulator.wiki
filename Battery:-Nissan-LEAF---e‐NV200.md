@@ -83,6 +83,8 @@ The solution is to periodically reset the 12V power going into the LEAF BMS (pin
 
 This makes it possible to use the Nissan LEAF battery continuously, without any worry of SOC% drifting overtime.
 
+See the [Periodic Reset page](https://github.com/dalathegreat/Battery-Emulator/wiki/Periodic-BMS-reset) for more info
+
 ## Part numbers for Nissan LEAF batteries
 Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
 |  Product |  Purchase Link |
