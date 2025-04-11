@@ -22,6 +22,8 @@ The battery contains a terminating resistor for HB-CAN
 
 ![image](https://github.com/user-attachments/assets/d4fcbeea-5121-489d-926d-5f187d29b6ff)
 
+?The interlock signals on both HV connectors need to be shorted together?
+
 |  BMS pin |  Signal Type |  Note |
 | :--------: | :---------: | :---------: |
 | 1 |  12V + | Connect to permanent 12V supply |
