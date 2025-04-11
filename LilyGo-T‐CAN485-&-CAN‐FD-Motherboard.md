@@ -26,5 +26,6 @@ This is BETA PCB design for a motherboard to hold both a lillygo T-CAN485, a CAN
 -v1.1 CAN H and CAN L labels may be reversed (pending check)
 
 ![image](https://github.com/user-attachments/assets/774bdaee-0981-4255-8790-a99413251d07)
-![image](https://github.com/user-attachments/assets/f4c9c055-66b2-4f41-b3a9-1de913d57d88)
+![image](https://github.com/user-attachments/assets/37a8e87e-83e2-48bd-833a-7b8a559c7724)
+
 
