@@ -29,7 +29,7 @@ The battery contains a terminating resistor for HB-CAN
 | 3 |  HB CAN-H  | Connect to Battery-Emulator CAN-H |
 | 4 |  HB CAN-L  | Connect to Battery-Emulator CAN-L |
 | 5 |  Ground  | Connect to ground for 12V supply |
-| 6 |  Collision Signal  | ??? Not connected ??? |
+| 6 |  Collision Signal  | Not connected! |
 | 7 |  ACC  | Connect to permanent 12V supply |
 | 9 |  Fast charging socket PT1000+  | ??? Not connected ??? |
 | 10 |  Fast charging socket PT1000-  | ??? Not connected ??? |
