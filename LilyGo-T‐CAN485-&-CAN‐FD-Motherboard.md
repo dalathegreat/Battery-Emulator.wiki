@@ -11,7 +11,7 @@ This is BETA PCB design for a motherboard to hold both a lillygo T-CAN485, a CAN
 ## BOM
 * 1x PCB [Link](https://oshwlab.com/cloudy62/batemudaughterboard)
 * 1x DIN Rail case with terminals AK-DR-105A [Link](https://www.aliexpress.com/item/1005006067012648.html)
-* 1x SPI To CANFD MCP2518FD Module (must be this style) https://www.aliexpress.com/item/1005007349452566.html
+* 1x SPI To CANFD MCP2518FD Module (must be this style) [Link](https://www.aliexpress.com/item/1005007349452566.html)
 * 1x 6A round PCB fuse
 * 2x 2x6 2.54mm pin header sockets
 * 1x 1x2 2.54mm pin header socket
