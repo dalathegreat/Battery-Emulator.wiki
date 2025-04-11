@@ -32,5 +32,6 @@ This is work in progress **BETA** PCB design for a motherboard to hold both a li
 
 ![image](https://github.com/user-attachments/assets/774bdaee-0981-4255-8790-a99413251d07)
 ![image](https://github.com/user-attachments/assets/37a8e87e-83e2-48bd-833a-7b8a559c7724)
+![image](https://github.com/user-attachments/assets/1314498e-bea8-4d96-a4f3-2c991d22b25b)
 
 
