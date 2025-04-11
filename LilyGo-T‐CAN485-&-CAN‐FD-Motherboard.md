@@ -19,7 +19,7 @@ This is work in progress **BETA** PCB design for a motherboard to hold both a li
 * 1x 1x2 2.54mm pin header socket
 * 9x 1 way 2.54mm pin header sockets (doesn't quite match the spacing, might be better options)
 * 4x 1205 4k7 SMD resistors
-* 1x Infineon BTS716G [Link](https://www.mouser.com/ProductDetail/Infineon-Technologies/BTS716G)
+* 1x Infineon BTS716G [Link](https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/BTS716G?qs=MGskQgfwDzus89Wlyk6rrg%3D%3D&srsltid=AfmBOorB3UWUL11UHGQ6T4TqtPE6G-uxXzaoZuVttZVdFuyMxHTPvx4-)
 
 ## Notes
 
