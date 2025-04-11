@@ -1,0 +1,30 @@
+## LilyGo T-CAN485 & CAN-FD Motherboard
+
+This is BETA PCB design for a motherboard to hold both a lillygo T-CAN485, a CAN FD board and a smart highside power switch for contactors. Requires a small amount of SMD soldering. You will need to desolder the output connectors on the lillygo + can FD board.
+
+## Overview of features
+
+- Four channel smart high side power switch (short circuit, overload & thermal protection) 4th channel input&output is on terminal other 3 inputs are sourcedfrom lillygo)
+- CAN_FD module
+
+
+## BOM
+1x PCB  https://oshwlab.com/cloudy62/batemudaughterboard
+1x DIN Rail case with terminals AK-DR-105A https://www.aliexpress.com/item/1005006067012648.html
+1x SPI To CANFD MCP2518FD Module (must be this style) https://www.aliexpress.com/item/1005007349452566.html
+1x 6A round PCB fuse
+2x 2x6 2.54mm pin header sockets
+1x 1x2 2.54mm pin header socket
+9x 1 way 2.54mm pin header sockets (doesn't quite match the spacing, might be better options)
+4x 1205 4k7 SMD resistors
+1x Infineon BTS716G (https://www.mouser.com/ProductDetail/Infineon-Technologies/BTS716G?qs=MGskQgfwDzus89Wlyk6rrg%3D%3D&countryCode=GB&currencyCode=GBP)
+
+## Notes
+
+-Requires 20Mhz setting for CANFD (#define CANFD_ADDON_CRYSTAL_FREQUENCY_MHZ  ACAN2517FDSettings::OSC_20MHz)
+-LillyGo is a tight fit in the case!
+-v1.1 CAN H and CAN L labels may be reversed (pending check)
+
+![image](https://github.com/user-attachments/assets/774bdaee-0981-4255-8790-a99413251d07)
+![image](https://github.com/user-attachments/assets/f4c9c055-66b2-4f41-b3a9-1de913d57d88)
+
