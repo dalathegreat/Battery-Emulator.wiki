@@ -10,6 +10,7 @@ This is work in progress **BETA** PCB design for a motherboard to hold both a li
 * MCP2518FD CAN_FD module
 * Pluggable/swappable Lilygo and CAN-FD modules
 * Entire cost should be around 55USD
+* Requires both 12V (contactors) and 5V input
 
 
 
