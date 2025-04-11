@@ -12,7 +12,7 @@ There are many hardware kits that can run the Battery-Emulator software. The che
 | Stark CMR Module | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR) | Professional HW, CE certified, Massive I/O | 2
 | ESP32 Devkit V1 | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-ESP32-DevKit-V1) | For expert tinkerers
 | 3LB | Coming soon | Open source triple-CAN | 3
-| LilyGo Motherboard | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/LilyGo-T%E2%80%90CAN485-&-CAN%E2%80%90FD-Motherboard) | A DIN mounting solution with CANFD and contactor drivers | 3
+| LilyGo Motherboard | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/LilyGo-T%E2%80%90CAN485-&-CAN%E2%80%90FD-Motherboard) | A DIN mounting solution with CANFD and contactor drivers | 2
 
 > [!NOTE]  
 > There is no way to purchase a pre-programmed device. This is a hobbyist open source project. You will be responsible for loading the software and setting it up correctly for your components. There is however a [support Discord group](https://www.patreon.com/dala) available.
