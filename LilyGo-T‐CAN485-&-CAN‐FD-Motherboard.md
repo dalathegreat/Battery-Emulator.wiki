@@ -1,6 +1,6 @@
 ## LilyGo T-CAN485 & CAN-FD Motherboard
 
-This is BETA PCB design for a motherboard to hold both a lillygo T-CAN485, a CAN FD board and a smart highside power switch for contactors. Requires a small amount of SMD soldering. You will need to desolder the output connectors on the lillygo + can FD board.
+This is **BETA **PCB design for a motherboard to hold both a lillygo T-CAN485, a CAN FD board and a smart highside power switch for contactors. Requires a small amount of SMD soldering. You will need to desolder the output connectors on the lillygo + can FD board.
 
 * Current version 1.1
 
