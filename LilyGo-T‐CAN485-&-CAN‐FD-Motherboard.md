@@ -26,7 +26,6 @@ This is work in progress **BETA** PCB design for a motherboard to hold both a li
 
 * Requires 20Mhz setting for CANFD (#define CANFD_ADDON_CRYSTAL_FREQUENCY_MHZ  ACAN2517FDSettings::OSC_20MHz)
 * LillyGo is a tight fit in the case!
-* v1.1 CAN H and CAN L labels may be reversed (pending check)
 
 ![image](https://github.com/user-attachments/assets/774bdaee-0981-4255-8790-a99413251d07)
 ![image](https://github.com/user-attachments/assets/37a8e87e-83e2-48bd-833a-7b8a559c7724)
