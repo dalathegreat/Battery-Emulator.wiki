@@ -8,6 +8,7 @@ This is work in progress **BETA** PCB design for a motherboard to hold both a li
 
 * Four channel smart high side power switch (short circuit, overload & thermal protection) 4th channel input&output is on terminal other 3 inputs are sourced from lillygo) 2.6A nominal per channel (6.5A current limit)
 * MCP2518FD CAN_FD module
+* Pluggable/swappable Lilygo and CAN-FD modules
 
 
 
