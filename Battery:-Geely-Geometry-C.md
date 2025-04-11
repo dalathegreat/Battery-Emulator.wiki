@@ -16,10 +16,20 @@ There are two variants of the Geometry C battery
 ![image](https://github.com/user-attachments/assets/ac889dd1-5b83-406c-b186-5d560dd473ae)
 
 ### LV and HV connectors
-The battery has 2x HV outputs, and 2x LV connectors. The top LV connector (A) is the main to use, which has the HB CAN-H/L. The bottom one has the fastcharging CAN.
+The battery has 2x HV outputs, and 2x LV connectors. The top LV connector (A) is the main to use, which has the HB CAN-H/L. The bottom one has the fastcharging CAN (not required for stationary usage)
 
 The battery contains a terminating resistor for HB-CAN
 
 ![image](https://github.com/user-attachments/assets/d4fcbeea-5121-489d-926d-5f187d29b6ff)
 
-
+|  BMS pin |  Signal Type |  Note |
+| :--------: | :---------: | :---------: |
+| 1 |  12V + | Connect to permanent 12V supply |
+| 2 |  Ground  | Connect to ground for 12V supply |
+| 3 |  HB CAN-H  | Connect to Battery-Emulator CAN-H |
+| 4 |  HB CAN-L  | Connect to Battery-Emulator CAN-L |
+| 5 |  Ground  | Connect to ground for 12V supply |
+| 6 |  Collision Signal  | ??? Not connected ??? |
+| 7 |  ACC  | Connect to permanent 12V supply |
+| 9 |  Fast charging socket PT1000+  | ??? Not connected ??? |
+| 10 |  Fast charging socket PT1000-  | ??? Not connected ??? |
