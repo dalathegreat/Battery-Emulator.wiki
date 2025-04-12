@@ -27,14 +27,27 @@ This is what the BridgeFlasher.exe should look like. Press Start to flash.
 
 Connect the ST Link V2 to the J1 ports on the PCB. It can be hard to connect dupont wires here, so I recommend getting needle pins. Pay close attention to the pin labels on the ST Link flasher, they can vary location depending on type.
 
-7 3.3V  	- J1
-
-Nothing 	- J2
-
-3 GND   	- J3
-
-2 SWDIO   - J4
-
-6 SWCLK   - J5
+| ST Link V2 Pin | CAN Filter Pin |
+| :--------: | :---------: |
+| 7 3.3V | J1 |
+| Nothing | J2 |
+| 3 GND | J3 |
+| 2 SWDIO | J4 |
+| 6 SWCLK | J5 |
 
 ![alt text](https://github.com/dalathegreat/Nissan-LEAF-Battery-Upgrade/blob/main/Software/CANBRIDGE-2port/FlashingInstr.jpg)
+
+## Connecting the CAN Filter
+
+The can filter is placed between the LilyGo and the inverter
+
+| CAN Filter Pin | Connection |
+| :--------: | :---------: |
+| CAN-1L | LilyGo CAN_L |
+| CAN-1H | LilyGo CAN_H |
+| CAN-2L | Inverter CAN L |
+| CAN-2H | Inverter CAN H |
+| +12V | 12V positive |
+| GND | 12V negative |
+
+![CanFilter](https://github.com/user-attachments/assets/47570867-6aea-4acc-91cd-89bea6ce244f)
