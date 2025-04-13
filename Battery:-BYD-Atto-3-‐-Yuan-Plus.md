@@ -8,6 +8,8 @@ There are two versions of the battery, with varying voltage range depending on c
 > If you intend to run two Atto3 batteries in [parallel](https://github.com/dalathegreat/Battery-Emulator/wiki/Double-Battery), make sure they are both the same model!
 
 ### 50kWh Standard range
+Note: Contactor closing not yet stable on 50kWh batteries, they close and open again shortly. CAN log file wanted from 50kWh vehicle, so we can solve this!
+
 * Weight approx. xxx kg
 * 1.2m wide x 2,1m long, 120mm high
 * 104S LFP
