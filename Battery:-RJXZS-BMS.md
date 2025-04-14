@@ -30,6 +30,7 @@ Settings are configured on the RJXZS BMS via the TOPBMS smartphone app. The most
 ![image](https://github.com/user-attachments/assets/ceef8e37-ab23-4fbe-97ba-eeb79211d7a6)
 
 - Remember to calibrate Ah. Without this, the SOC% will be 0 all the time. The best way is to charge battery to its maximum and set Battery used capacity in Top BMS APP to 0 Ah. 
+- It is recommended to activate function "Automatically Clear Capacity" - this will set SOC to 100% every time charge voltage limit is reached
 
 > [!CAUTION]
 > Failure to set correct voltage cutoff according to your battery chemistry can lead to catastrophic damage. For instance an Lifepo4 cell should charge max to 3.5V. Overcharging LFP cells to >4V will cause permanent damage and/or battery fire
@@ -57,9 +58,19 @@ Compile the software with the `#define RJXZS_BMS` option enabled in `USER_SETTIN
 
 After uploading the code to the Battery-Emulator, you can check cellvoltages, SOC etc. via the [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide)
 
-![image](https://github.com/user-attachments/assets/69f44221-e610-4cc5-8ba5-832129f95183)
+> [!IMPORTANT]
+> During first startup, RJXZS will report faults, thats why first thing you need to do is clear all events in bluetooth app by holding CLR button for a few seconds:
+>![image](https://github.com/user-attachments/assets/15fdf801-aa48-4a5a-978c-81be7e82733b)
+>
+>All events which are stored inside RJXZS BMS are marked very well in battery emulator Event List:
+>
+>![image](https://github.com/user-attachments/assets/466d0a01-0b92-4b4b-ba28-e9d3a8a7660e)
+
 
 Example of value monitoring, and cellvoltage monitoring of a 70S battery
+
+![image](https://github.com/user-attachments/assets/69f44221-e610-4cc5-8ba5-832129f95183)
+
 
 ## Example integrations
 Feel free to add your own pictures here!
