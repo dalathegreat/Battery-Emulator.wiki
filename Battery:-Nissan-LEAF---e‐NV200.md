@@ -39,13 +39,13 @@ Here's how to connect the high voltage lines
 
 An even more detailed connection diagram, with automatic contactor control via solid state relays for maximum safety. This diagram features the optional BMS reset relay (if you are not using this, just supply BAT+IGN with constant 12V), and an optional equipment stop circuit.
 
-Nissan's own documentation uses pin numbering on the low voltage connector which does not match the moulded connector. The connections on this diagram have been renumbered so that they do.
+Nissan's own documentation uses pin numbering on the 36 pin low voltage connector which does not match the moulded connector. The connections on this diagram have been renumbered so that they do.
 ![lilygo draw](https://github.com/user-attachments/assets/a0b259dd-5a28-4023-b314-dfb78d0897e9)
 
-Legacy wiring diagram, automatic contactor control (note numbering inverted on each row of pins)
+Legacy wiring diagram, automatic contactor control (note numbering inverted on each row of pins on the 36 pin connector)
 ![image](https://github.com/user-attachments/assets/f4485e89-32a4-4b17-a4d7-e6b3661cc6bf)
 
-Legacy wiring diagram, manual contactor operation with 3x switches (note numbering inverted on each row of pins)
+Legacy wiring diagram, manual contactor operation with 3x switches (note numbering inverted on each row of pins on the 36 pin connector)
 ![image](https://github.com/user-attachments/assets/0ef112cf-0327-4568-acf8-b9cf6c4f3e7a)
 
 ## Precharge/Contactor closing
@@ -86,7 +86,7 @@ This makes it possible to use the Nissan LEAF battery continuously, without any 
 See the [Periodic Reset page](https://github.com/dalathegreat/Battery-Emulator/wiki/Periodic-BMS-reset) for more info
 
 ## Part numbers for Nissan LEAF batteries
-Incase your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
+In case your battery is missing some wires/disconnect switches, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
 |  Product |  Purchase Link |
 | :--------: | :---------: |
 | Service disconnect switch (2011-2012) 2971C13NA0B |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=2971C13NA0B&_sacat=0)   |
