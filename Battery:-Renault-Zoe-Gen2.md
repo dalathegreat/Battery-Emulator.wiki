@@ -30,6 +30,14 @@ TODO, PLEASE SOMEONE ADD A DIAGRAM
 ## Part list
 Incase your battery is missing parts, here is a list of the spare part numbers along with purchase links
 
+## Part numbers for Renault Zoe 52kWh batteries
+
+|  Product |  Purchase Link |
+| :--------: | :---------: |
+| Battery communication connector, Yazaki 7282-8854-30 |  [AliExpress](https://de.aliexpress.com/item/4000174903780.html)   |
+| High voltage connector 297A26138R (However these 'may' also work 297A6-5SH1A OR 297A22581R) |  [Ebay](https://www.ebay.com/p/17067914686)   |
+| Safety switch/fuse OEM Part no. 993B1 5333R | [Ebay](https://www.ebay.com/itm/286468202223)   |
+
 TODO PLEASE SOMEONE ADD PART LIST
 
 ## Example integration
