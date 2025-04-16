@@ -179,18 +179,19 @@ Remove the 2 x 60 ohm resistors in series.
 ![image](https://github.com/user-attachments/assets/f89b8867-0ea4-469e-a510-28a08a5453f6)
 
 ### List unlock procedure
-Go to ODB
-Start diagnostics
-Manually insert VIN and car type
-Read modules
-Open Hybrid battery module
-Check errors
-Enable acccess via code 20103
-Basic settings, clear DTC that is needed (create list here)
-Enable acccess via code 20103
-Clear ODB memory
+* Go to ODB
+* Start diagnostics
+* Manually insert VIN and car type
+* Read modules
+* Open Hybrid battery module
+* Check errors
+* Enable acccess via code 20103
+* Basic settings, clear DTC that is needed (create list here)
+* Enable acccess via code 20103
+* Clear ODB memory
 
 Check if error is gone via Lilygo
+
 party time!
 
 
