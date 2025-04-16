@@ -123,15 +123,17 @@ Alternative option may be to remove 12V from T30C (ignition), which directly res
 Set the following at the top of SOLAX-CAN.cpp:
 
 \#define NUMBER_OF_MODULES 8
-
 \#define BATTERY_TYPE 0x83
 
 # Unlocking a MEB battery
 
-##Steps: 
-1) Communicate to battery and identify issues, 2) Physical repair battery, 3) Battery unlock procedure
+## Steps: 
+1. Communicate to battery and identify issues
+2. Physical repair battery 
+3. Built and connect ODIS via bridge
+3. Battery unlock procedure
 
-##Tools:
+## Tools:
   * T25 Torx to open metal cover
   * 24mm (?? check size) socket wrench
   * T27 isolated Torx
@@ -139,7 +141,7 @@ Set the following at the top of SOLAX-CAN.cpp:
   * Additional Lilygo flashed with SW: [ODIS relay](https://github.com/dalathegreat/Battery-Emulator/archive/refs/heads/feature/ODIS-relay.zip )
   * CANFD interface
 
-##Procedure:
+## Procedure:
 ### Battery issues that can be unlocked
 > **Crash locked:**
 > 
