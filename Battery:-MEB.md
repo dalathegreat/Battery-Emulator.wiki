@@ -138,55 +138,63 @@ Set the following at the top of SOLAX-CAN.cpp:
   * 24mm (?? check size) socket wrench
   * T27 isolated Torx
   * Personal protection
-  * Additional Lilygo flashed with SW: [ODIS relay](https://github.com/dalathegreat/Battery-Emulator/archive/refs/heads/feature/ODIS-relay.zip )
-  * CANFD interface
+  * Additional Lilygo flashed with SW: [ODIS relay](https://github.com/dalathegreat/Battery-Emulator/archive/refs/heads/feature/ODIS-relay.zip ) (Adjust AP name if you already have the same name)
+  * CANFD interface (remove 120Ohm resistor R2 and R3)
+  * Windows 10 laptop with ODIS installed
+  * VAS 6154 dongle or clone
 
 ## Procedure:
 ### Battery issues that can be unlocked
 > **Crash locked:**
-> 
+> On the "More Battery Info" page the error "BMS fault emergency shutdown" has the state "Active!"
 
 > **Welded contactor locked:**
-> 
+> On the "More Battery Info" page the error "Welded contactors" has the state "At least 1 contactor welded"
 
 ### Battery repair procedures
-List the repairs
+
+> [!CAUTION]
+> When the BMS needs to be disconnected, the repair manual states to first remove the battery external connections and then disconnect the battery from the connector/contactor blocks. Failing to do this can trigger the pyro fuse!!! Make sure to follow the correct procedures when performing internal repairs to the battery, service manual is avaiable.
+
+Welded contactor: Test contactor and check if welded. If needed replace contactor.
+
+Todo: add contactor part numbers
+
+Pyro fuse: Replace pyro fuse options
+   * New pyro fuse (todo add typenumber)
+   * Normal fuse, like (todo add typenumber) and 2.5ohm resistor to BMS connection (can replace external fuse)
+   * Jumper bridge (diy) and 2.5ohm resistor to BMS connection (external fuse still required)
+
+![Pyrofuse](https://github.com/user-attachments/assets/b5b18ffb-5c67-42a6-841a-34c4626a02bd)
+
+There are 2 different length of pyrofuses used 63mm and 70mm! (screw holes center to center) (note: my pack only had 1 pyrofuse...)
+
+63mm center to center -> 9j1915463a
+70mm center to center -> 11k915463b (black one)
+Genuine Volkswagen Sealant part nr: D454300H2 (blue sealant between the top cover of the battery)
+Oval hexagon socket head bolt part nr: WHT009218 
 
 ### Lilygo ODIS setup
-List Lilygo setup
+Below the connection diagram for the setup. When wifi AP's are used make sure both lilygo's have a different name.
+Remove the 2 x 60 ohm resistors in series.
+
+![image](https://github.com/user-attachments/assets/f89b8867-0ea4-469e-a510-28a08a5453f6)
 
 ### List unlock procedure
-ODB
-Read module
+Go to ODB
+Start diagnostics
+Manually insert VIN and car type
+Read modules
+Open Hybrid battery module
 Check errors
-Basic settings, clear DTC
-Enable acccess via code
+Enable acccess via code 20103
+Basic settings, clear DTC that is needed (create list here)
+Enable acccess via code 20103
 Clear ODB memory
 
+Check if error is gone via Lilygo
 party time!
 
 
 
 
-
-Pyrofuse: If more then 3 airbags are deployed, the Pyrofuse will be activated. The pyrofuse is located inside the battery:
-
-> [!CAUTION]
-> When the BMS is swapped even with external power removed (12V) pyro fuses can trigger. Make sure to follow the correct procedures when performing internal repairs to the battery.
-
-![Pyrofuse](https://github.com/user-attachments/assets/b5b18ffb-5c67-42a6-841a-34c4626a02bd)
-
-There are 2 different length of pyrofuses used 63mm and 70mm! (screw holes center to center)
-
-63mm center to center -> 9j1915463a
-70mm center to center -> 11k915463b (black one)
-
-Note: before installing also measure with multimeter SRS sensor to confirm it's around 2 ohm resistance 
-From VW you can't order only the pyrofuse -> only the complete module, above pyrofuse are available on the "aftermarket"
-
-Genuine Volkswagen Sealant part nr: D454300H2 (blue sealant between the top cover of the battery)
-Oval hexagon socket head bolt part nr: WHT009218 
-
-CAN-FD OBD clown Dongle VNCI6154A compatible with ODIS Service Online, make sure VNCI6154A is on the Dongle and it supports CAN-FD
-
-![image](https://github.com/user-attachments/assets/b76a90f0-27d4-4f18-99a2-ae6b1d87557a)
