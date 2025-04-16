@@ -150,8 +150,8 @@ Set the following at the top of SOLAX-CAN.cpp:
 
 ### Battery repair procedures
 
-> [!CAUTION] When disconnection the BMS (battery internal)
-> The repair manual specifies a specific order of disconnection: First remove any external connection to the battery (Motor/inverter, AC-charging, DC-charging and data conneciton). Then remove the orange busbars connection to the positive and negative connector/contactor blocks. After this split the pack in 2 by removing the small orange busbar at the end of the pack. Afther this the BMS can be disconnected. Failing to do this can trigger the pyro fuse!!! Make sure to follow the correct procedures when performing internal repairs to the battery, service manual is avaiable.
+> [!CAUTION] 
+> When disconnection the BMS (battery internal), the repair manual specifies a specific order of disconnection: First remove any external connection to the battery (Motor/inverter, AC-charging, DC-charging and data conneciton). Then remove the orange busbars connection to the positive and negative connector/contactor blocks. After this split the pack in 2 by removing the small orange busbar at the end of the pack. Afther this the BMS can be disconnected. Failing to do this can trigger the pyro fuse!!! Make sure to follow the correct procedures when performing internal repairs to the battery, service manual is avaiable.
 
 
 Welded contactor: Test contactor and check if welded. If needed replace contactor.
