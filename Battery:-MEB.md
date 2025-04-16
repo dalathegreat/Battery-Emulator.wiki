@@ -41,7 +41,7 @@ The MEB platform includes the following vehicles:
 Lots of useful info at batterydesign.net: [MEB](https://www.batterydesign.net/volkswagen-meb-battery-pack-id-family/) and [ID4 82kWh](https://www.batterydesign.net/vw-id-4-82kwh-battery/).
 
 ## LV connector
-![MEB_connector](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/9c84a1bc-9cde-47c7-a47b-0a484e8a7624)
+![MEB_connector](https://github.com/user-attachments/assets/d55c3da2-6c3f-489a-b78c-4484641bd173))
 
 For communication with the battery, slot C must be used. 
 For this purpose, either an existing connector can be used or the new one must be purchased.
