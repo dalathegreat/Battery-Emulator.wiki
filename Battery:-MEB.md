@@ -51,8 +51,6 @@ For this purpose, either an existing connector can be used or the new one must b
 
 ![Slot_C_female](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/49a4ab06-c9c7-477e-99b5-e3e0d976b126)
 
-![Slot_C_female_type](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/ac10c88d-614e-4dcf-b79f-6df03d2ab48b)
-
 The original TE connector is restricted, no information will be given by TE, but it can be found via Aliexpress or Alibaba (some will arrive without terminals/receptacles, ask the seller up front). Just look for:
 - Connector housing: ZSB 0-2315190-1
 - Small pins 0.5x0.4mm: 1-2177909-1 (or 2177909-1)
@@ -72,28 +70,6 @@ If reusing cables from a donor car:
 - Cable to the DC charge port: 70 or 95mm<sup>2</sup>
 - Cable to motor invertor: 35 or 50mm<sup>2</sup>
 - Cable to onboard AC charger/airco/ptc etc.: 6mm<sup>2</sup>
-
-Pyrofuse: If more then 3 airbags are deployed, the Pyrofuse will be activated. The pyrofuse is located inside the battery:
-
-> [!CAUTION]
-> When the BMS is swapped even with external power removed (12V) pyro fuses can trigger. Make sure to follow the correct procedures when performing internal repairs to the battery.
-
-![Pyrofuse](https://github.com/user-attachments/assets/b5b18ffb-5c67-42a6-841a-34c4626a02bd)
-
-There are 2 different length of pyrofuses used 63mm and 70mm! (screw holes center to center)
-
-63mm center to center -> 9j1915463a
-70mm center to center -> 11k915463b (black one)
-
-Note: before installing also measure with multimeter SRS sensor to confirm it's around 2 ohm resistance 
-From VW you can't order only the pyrofuse -> only the complete module, above pyrofuse are available on the "aftermarket"
-
-Genuine Volkswagen Sealant part nr: D454300H2 (blue sealant between the top cover of the battery)
-Oval hexagon socket head bolt part nr: WHT009218 
-
-CAN-FD OBD clown Dongle VNCI6154A compatible with ODIS Service Online, make sure VNCI6154A is on the Dongle and it supports CAN-FD
-
-![image](https://github.com/user-attachments/assets/b76a90f0-27d4-4f18-99a2-ae6b1d87557a)
 
 ## Wiring details
 
@@ -149,3 +125,66 @@ Set the following at the top of SOLAX-CAN.cpp:
 \#define NUMBER_OF_MODULES 8
 
 \#define BATTERY_TYPE 0x83
+
+# Unlocking a MEB battery
+
+##Steps: 
+1) Communicate to battery and identify issues, 2) Physical repair battery, 3) Battery unlock procedure
+
+##Tools:
+  * T25 Torx to open metal cover
+  * 24mm (?? check size) socket wrench
+  * T27 isolated Torx
+  * Personal protection
+  * Additional Lilygo flashed with SW: [ODIS relay](https://github.com/dalathegreat/Battery-Emulator/archive/refs/heads/feature/ODIS-relay.zip )
+  * CANFD interface
+
+##Procedure:
+### Battery issues that can be unlocked
+> **Crash locked:**
+> 
+
+> **Welded contactor locked:**
+> 
+
+### Battery repair procedures
+List the repairs
+
+### Lilygo ODIS setup
+List Lilygo setup
+
+### List unlock procedure
+ODB
+Read module
+Check errors
+Basic settings, clear DTC
+Enable acccess via code
+Clear ODB memory
+
+party time!
+
+
+
+
+
+Pyrofuse: If more then 3 airbags are deployed, the Pyrofuse will be activated. The pyrofuse is located inside the battery:
+
+> [!CAUTION]
+> When the BMS is swapped even with external power removed (12V) pyro fuses can trigger. Make sure to follow the correct procedures when performing internal repairs to the battery.
+
+![Pyrofuse](https://github.com/user-attachments/assets/b5b18ffb-5c67-42a6-841a-34c4626a02bd)
+
+There are 2 different length of pyrofuses used 63mm and 70mm! (screw holes center to center)
+
+63mm center to center -> 9j1915463a
+70mm center to center -> 11k915463b (black one)
+
+Note: before installing also measure with multimeter SRS sensor to confirm it's around 2 ohm resistance 
+From VW you can't order only the pyrofuse -> only the complete module, above pyrofuse are available on the "aftermarket"
+
+Genuine Volkswagen Sealant part nr: D454300H2 (blue sealant between the top cover of the battery)
+Oval hexagon socket head bolt part nr: WHT009218 
+
+CAN-FD OBD clown Dongle VNCI6154A compatible with ODIS Service Online, make sure VNCI6154A is on the Dongle and it supports CAN-FD
+
+![image](https://github.com/user-attachments/assets/b76a90f0-27d4-4f18-99a2-ae6b1d87557a)
