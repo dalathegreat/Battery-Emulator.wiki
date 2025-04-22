@@ -48,6 +48,9 @@ Legacy wiring diagram, automatic contactor control (note numbering inverted on e
 Legacy wiring diagram, manual contactor operation with 3x switches (note numbering inverted on each row of pins on the 36 pin connector)
 ![image](https://github.com/user-attachments/assets/0ef112cf-0327-4568-acf8-b9cf6c4f3e7a)
 
+Crimping B24 (36pin) connector in progress, good reference picture for avoiding the mirrored diagram issue mentioned earlier!
+![image](https://github.com/user-attachments/assets/80004a04-3e6d-4088-86ed-be791178658d)
+
 ## Precharge/Contactor closing
 Almost all EV batteries contain contactors and precharge relays. Contactors act like big relays, and are used to control electrical circuits where currents are high. They are designed to be able to break the flow of current in a safe manner without electrical arcing. There are two contactors, one for positive and one for negative. To avoid electrical arcing when turning on the battery, the initial inrush of current is led thru a precharge resistor, to allow for slow charging of the capacitors inside the inverter. If the inverter has been turned off for a long time, the capacitors inside will act almost as a dead-short, 0 ohm resistance. If you skip using the precharge, then your contactors will spark every time you close them, wearing them out prematurely. Now that we know what the contactors/precharge does, we can look at ways to control it.
 
