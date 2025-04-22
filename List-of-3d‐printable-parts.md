@@ -15,3 +15,7 @@ https://www.thingiverse.com/thing:6945472
 
 ## Nissan Leaf 2013 +
 The 2013+ batteries have an external high voltage heater port. The port can be plugged with silicone, and a 3d-printed blockoff: https://www.thingiverse.com/thing:6534111 (Credit to machining program at William M. Davies vocational school. Lincoln, RI USA)
+
+## MEB battery
+The can connector cover for MEB batteries
+[meb_CAN_cover_v1.zip](https://github.com/user-attachments/files/19849815/meb_CAN_cover_v1.zip)
