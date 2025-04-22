@@ -52,7 +52,8 @@ For this purpose, either an existing connector can be used or the new one must b
 The original TE connector is restricted, no information will be given by TE, but it can be found via Aliexpress or Alibaba (some will arrive without terminals/receptacles, ask the seller up front). Just look for:
 - Connector housing: ZSB 0-2315190-1
 - Small pins 0.5x0.4mm: 1-2177909-1 (or 2177909-1)
-- Large pins 1.2x0.6mm: 7-1452671-1 
+- Large pins 1.2x0.6mm: 7-1452671-1
+- 3D printed cover for the connector [meb_CAN_cover_v1.zip](https://github.com/user-attachments/files/19849815/meb_CAN_cover_v1.zip)
 
 The pins can also be requested directly from TE.com as (free) sample.
 
