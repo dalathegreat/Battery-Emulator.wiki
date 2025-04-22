@@ -124,7 +124,7 @@ Here is a nice example of a completed 22-pin 2011-2012 cable:
 ![image](https://github.com/user-attachments/assets/6ae35e01-8bac-4076-9a62-c18456d088f8)
 ![Yazaki_22pin](https://github.com/user-attachments/assets/77f78d23-da23-421b-9d1c-8dab7aabe80b)
 
-Crimping B24 (36pin) connector in progress, good reference picture for avoiding the mirrored diagram issue mentioned earlier!
+Crimping B24 (36pin) connector in progress.
 
 ![image](https://github.com/user-attachments/assets/80004a04-3e6d-4088-86ed-be791178658d)
 
