@@ -9,6 +9,15 @@ The code works with the following Fronius inverters
 * Fronius Symo Gen24 Plus (all sizes)
 * Fronius Symo Hybrid 3.0/4.0/5.0-3-S (ℹ️ no longer available for purchase)
 
+Fronius has today (23.04.2025) deployed a new software version today that breaks compatibility with the Battery-Emulator
+
+Installed: ROW 1.35.8-1 (Working ✅ )
+New: ROW 1.36.5-1 (Breaks ❌ )
+
+This version changes how Modbus behaves, this is listed in the changelog: Inverter does not accept invalid Modbus values anymore (resolved for multiple registers).
+
+At the moment it is recommended to NOT update your Fronius Inverter, and roll back to the older version
+
 ## Software limitation
 ℹ️ There is a NON-Plus variant of Gen24 available, for this you have to purchase a battery license before you can add a battery to the configuration. Contact your installer incase "Battery Operation" feature is missing!
 
