@@ -16,7 +16,10 @@ New: ROW 1.36.5-1 (Breaks ❌ )
 
 This version changes how Modbus behaves, this is listed in the changelog: Inverter does not accept invalid Modbus values anymore (resolved for multiple registers).
 
-At the moment it is recommended to NOT update your Fronius Inverter, and roll back to the older version
+At the moment it is recommended to NOT update your Fronius Inverter, and roll back to the older version. Rollback can be performed from the local web interface under System/Update:
+
+![image](https://github.com/user-attachments/assets/ca5e60fe-14ab-4f32-8de0-0f1a82a07409)
+
 
 ## Software limitation
 ℹ️ There is a NON-Plus variant of Gen24 available, for this you have to purchase a battery license before you can add a battery to the configuration. Contact your installer incase "Battery Operation" feature is missing!
