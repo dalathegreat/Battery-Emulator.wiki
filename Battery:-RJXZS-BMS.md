@@ -31,6 +31,7 @@ You can download the latest official version from RJXZS at: https://www.rjxzstec
 
 On some phones to run app you need to turn on GPS positioning and allow app to use that feature:
 
+
 ![image](https://github.com/user-attachments/assets/f7a0390a-a263-4eae-a371-ba800ee1ffcd)
 
 
