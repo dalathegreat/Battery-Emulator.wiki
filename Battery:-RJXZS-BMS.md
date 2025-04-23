@@ -29,6 +29,11 @@ You need to see the voltage range of the inverter, and calculate based on the ch
 ## Setting up the BMS
 You can download the latest official version from RJXZS at: https://www.rjxzstech.com/download/the-APP-of-192S-Ghost-BMS-for-android.html
 
+On some phones to run app you need to turn on GPS positioning and allow app to use that feature:
+
+![image](https://github.com/user-attachments/assets/f7a0390a-a263-4eae-a371-ba800ee1ffcd)
+
+
 Settings are configured on the RJXZS BMS via the TOPBMS smartphone app. The most important settings are capacity (AH), cells in series, low voltage cutoff, and charge end voltage.
 
 ![image](https://github.com/user-attachments/assets/ceef8e37-ab23-4fbe-97ba-eeb79211d7a6)
