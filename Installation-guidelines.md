@@ -80,6 +80,8 @@ Example, two EV battery inputs stepped down to 10mm² using DC fuses
 
 If you just want to step down the wire size (from 50mm2 cable to 10mm2 cable), you can use a terminal block such as [UKK 160](https://www.aliexpress.com/item/1005007537314525.html)
 
+![ukk160](https://github.com/user-attachments/assets/61558493-dac8-46f7-b503-062359238c90)
+
 #### How large fuse do I need?
 Sizing your fuses depends on your target kW and battery voltage. You will generally want to have a 20% overhead to allow for the fuse to work at high temperatures (full load). Use the lowest voltage your battery will see for the calculation.
 ```
