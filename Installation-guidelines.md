@@ -78,7 +78,7 @@ Example, two EV battery inputs stepped down to 10mm² using DC fuses
 ![image](https://github.com/user-attachments/assets/313f14ac-d86c-4ab7-9486-c72a15d02814)
 
 
-If you just want to step down the wire size (from 50mm2 cable to 10mm2 cable), you can use a terminal block such as [UKK 160](https://www.aliexpress.com/item/1005007537314525.html)
+If you just want to step down the wire size (from 50mm² cable to 10mm² cable), you can use a terminal block such as [UKK 160](https://www.aliexpress.com/item/1005007537314525.html)
 
 ![ukk160](https://github.com/user-attachments/assets/61558493-dac8-46f7-b503-062359238c90)
 
@@ -89,6 +89,9 @@ Example calculation, 5kW inverter with a Nissan LEAF battery (300-400VDC).
 I=P/U - 5000W/300V=16.6A , *120% = **20A fuse required**
 ```
 Fuses can either be DC Ceramic, or DC DIN-mounted fuses. Make sure the fuse you are purchasing is certified for DC and for the voltage range of your battery. A tip would be to look at what Solar DC fuses are usually used in your country. These are rated for high voltages, and work great with DC battery setups.
+
+[32A DC Photovoltaic 1000V fuse holder](https://vi.aliexpress.com/item/4001257661391.html)
+[DC Photovoltaic 1000V fuses](https://vi.aliexpress.com/item/4000885582182.html)
 
 #### Disconnect switches
 Some countries have legislation that dictate a need for DC disconnect switches (also known as DC isolation switch). The idea behind this is that these switches will be installed in a place where first responders and firefighters can easily turn off your solar/battery combination. Check your local legislation to see if this is required in your area
