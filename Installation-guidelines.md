@@ -99,6 +99,8 @@ Some countries have legislation that dictate a need for DC disconnect switches (
 
 ![image](https://github.com/user-attachments/assets/26e26adc-a226-4249-a277-8e4c19581b82)
 
+[IP66 Waterproof 32A 1000V Disconect Switch](https://vi.aliexpress.com/item/1005008129967562.html)
+
 ### Protective earth
 The battery case **needs** to be connected to protective earth (PE). This is required for a few technical and safety reasons;
 
