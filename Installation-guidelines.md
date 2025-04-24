@@ -91,6 +91,7 @@ I=P/U - 5000W/300V=16.6A , *120% = **20A fuse required**
 Fuses can either be DC Ceramic, or DC DIN-mounted fuses. Make sure the fuse you are purchasing is certified for DC and for the voltage range of your battery. A tip would be to look at what Solar DC fuses are usually used in your country. These are rated for high voltages, and work great with DC battery setups.
 
 [32A DC Photovoltaic 1000V fuse holder](https://vi.aliexpress.com/item/4001257661391.html)
+
 [DC Photovoltaic 1000V fuses](https://vi.aliexpress.com/item/4000885582182.html)
 
 #### Disconnect switches
@@ -118,3 +119,7 @@ Example, Nissan LEAF battery case connected to PE
 
 > [!TIP]  
 > You can also add an [equipment stop button](https://github.com/dalathegreat/Battery-Emulator/wiki/Equipment-Stop) to the Battery-Emulator, to make it easier to stop the system
+
+[IP67 1NO1NC Stop Switch](https://vi.aliexpress.com/item/1005008119829541.html)
+
+[Resistor kit](https://vi.aliexpress.com/item/1005006699173023.html)
