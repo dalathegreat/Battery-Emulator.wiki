@@ -14,9 +14,9 @@ Fronius has today (23.04.2025) deployed a new software version today that breaks
 Installed: ROW 1.35.8-1 (Working ✅ )
 New: ROW 1.36.5-1 (Breaks ❌ )
 
-This version changes how Modbus behaves, this is listed in the changelog: Inverter does not accept invalid Modbus values anymore (resolved for multiple registers).
+This version changes how Modbus behaves, this is listed in the changelog: Inverter does not accept invalid Modbus values anymore (resolved for multiple registers). We deployed a software fix for this in version [8.11.0](https://github.com/dalathegreat/Battery-Emulator/releases/tag/v8.11.0)
 
-At the moment it is recommended to NOT update your Fronius Inverter, and roll back to the older version. Rollback can be performed from the local web interface under System/Update:
+If you are still having issues, you can roll back to the older version. Rollback can be performed from the local web interface under System/Update:
 
 ![image](https://github.com/user-attachments/assets/ca5e60fe-14ab-4f32-8de0-0f1a82a07409)
 
