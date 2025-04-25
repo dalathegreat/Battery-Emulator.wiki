@@ -127,3 +127,19 @@ See the page about [CAN logging](https://github.com/dalathegreat/Battery-Emulato
 ## Web Server Authentication
 This protection level is not particularly robust (Digest access authentication), however, it is sufficient to prevent non-malicious usage within the internal network on which it operates and the username and password are not sent in clear text. 
 To force web server authentication, you need to configure WEBSERVER_AUTH_REQUIRED to true in USER_SETTINGS.h and specify http_username and http_password in USER_SETTINGS.cpp
+
+## Troubleshooting WiFi Connection / Back to factory settings on Lilygo
+The following can help with instability with WiFi or slow performance found on newer boards of lilygo V1.1 boards from 2024-04-25, you might try to follow next steps to flash V1.0.0 version of original firmware, it is also bringing back to factory settings of lilygo so if you checked by mistake "Erase All Flash Before Sketch Upload" to enabled and your lilygo will be half bricked (wifi no connection at all, some strange errors in BE) you can back to factory and then again flash fresh BE. To do that follow next steps.
+
+1. Download ESP32 Flash download tool https://dl.espressif.com/public/flash_download_tool.zip
+2. Download V1.0.0 firmware https://github.com/Xinyuan-LilyGO/T-CAN485/tree/arduino-esp32-libs_v3.0.1/firmware
+3. Run ESP32 Flash download Tool and set it like on picture (ESP32, Develop) and click OK
+
+![image](https://github.com/user-attachments/assets/2e3ce09d-57f2-4c74-b518-d6e8064ccb0e)
+
+4. Load V1.0.0 firmware like on picture and write 0x00 next to it, then select COM of your lilygo (arduino IDE need to be closed) and then click START
+
+![image](https://github.com/user-attachments/assets/978091b5-4b57-40d5-a914-f7f910c93774)
+
+5. Wait few seconds until Finish appear and Volia - your lilygo is like fresh new delivery and 100% working firmware!
+
