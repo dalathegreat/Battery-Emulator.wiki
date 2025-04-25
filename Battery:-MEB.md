@@ -204,5 +204,6 @@ Check if error is gone via Lilygo
 party time!
 
 
-
+### Extra info
+From safety testing, we have concluded that the MEB batteries will automatically open contactors if the temperature sensors inside the battery goes over 70*C. (We automatically write 0W allowed if temperature goes too high, but nice to know there is an extra layer of safety built into the MEB BMS)
 
