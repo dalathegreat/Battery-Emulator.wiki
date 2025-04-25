@@ -60,7 +60,7 @@ Test wires attached:
 ![image](https://github.com/user-attachments/assets/94943262-6ece-4a84-8934-391d483305fc)
 
 > [!CAUTION]
-> Battery can lock itself if started without load on HV side!
+> Battery can lock itself if started without DC-DC converter on HV side!
 
 In order to start the battery you need to have capacitance and current draw ready on HV lines. This can be achieved by connecting a DC-DC converter (which you can purchase from the link below) to the high-voltage output from the front motor. If you skip this step and try to start the battery directly, an irreversible fault code will trigger (Contactor welded). After this fault code is set, you won't be able to engage the contactors via the CAN bus anymore.
 
