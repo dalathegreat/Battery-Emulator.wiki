@@ -31,10 +31,14 @@ The following pictures show an example of hooking up a LEAF battery to a Fronius
 > [!NOTE]  
 > The LEAF battery requires a 12V supply capable of delivering 1.5A
 
-Here's how to connect the high voltage lines
+**Here's how to connect the high voltage lines**
+
+The Positive (+) wire is close to the data port and the Negative (-) wire is close to the PTC High Voltage port.
+
 ![HighVoltageWiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/8ddeceeb-efa5-4f05-94d5-2c4f0360511b)
 
 ![20250315_101242](https://github.com/user-attachments/assets/0e4498c8-f8b8-41d3-bd6f-fa9e5d0640d2)
+![Zoe_harness](https://github.com/user-attachments/assets/e6d800e2-0fc6-4d7a-ab19-7a00199740ca)
 
 
 An even more detailed connection diagram, with automatic contactor control via solid state relays for maximum safety. This diagram features the optional BMS reset relay (if you are not using this, just supply BAT+IGN with constant 12V), and an optional equipment stop circuit.
