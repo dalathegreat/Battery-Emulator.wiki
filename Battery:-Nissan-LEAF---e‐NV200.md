@@ -33,7 +33,7 @@ The following pictures show an example of hooking up a LEAF battery to a Fronius
 
 **Here's how to connect the high voltage lines**
 
-The Positive (+) wire is close to the data port and the Negative (-) wire is close to the PTC High Voltage port.
+The Positive (+) wire is close to the data port and the Negative (-) wire is close to the PTC High Voltage port (Aux Max 6kW).
 
 ![HighVoltageWiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/8ddeceeb-efa5-4f05-94d5-2c4f0360511b)
 
