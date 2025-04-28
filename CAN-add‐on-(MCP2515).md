@@ -28,12 +28,14 @@ These pins need to be connected between the LilyGo header and the MCP2515 board:
 
 
 ### Option 1: MCP2515 powered via 5V (easiest no-solder method)
+(Available here: https://aliexpress.com/item/1005006646252397.html)
 If you want to avoid soldering and just use the MCP2515 module, supply the VCC pin on the MCP2515 module with 5V.
 
 ![image](https://github.com/user-attachments/assets/00c6fdc3-497f-48d8-9e4a-68dd26843d15)
 
 
 ### Option 2: MCP2515 powered via Lilygo VDD pin converted to 5V
+(Available here: https://aliexpress.com/item/1005006646252397.html)
 As a 5V pin is not directly available on the Lilygo, it would be ideal if the VDD pin can be used to power the MCP2515 board. This can be achieved in the following manner.
 
 The MCP2515 modules widely available have a 5V only CAN transceiver (TJA1050).
