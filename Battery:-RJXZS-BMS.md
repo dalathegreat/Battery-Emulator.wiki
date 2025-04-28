@@ -20,6 +20,7 @@ Alternative purchase links, goes under the name TOPBMS / CLEVERBMS
 * https://www.aliexpress.com/item/1005006624811993.html
 * https://www.aliexpress.com/item/1005008412534717.html
 * https://www.aliexpress.com/item/1005007491715620.html
+* https://de.aliexpress.com/item/1005005871859200.html
 
 ### Where do I get technical support?
 - [RJXZS 192S - Supplier Manuals & Downloads](https://www.cleverbms.com/list_14/111.html)\
