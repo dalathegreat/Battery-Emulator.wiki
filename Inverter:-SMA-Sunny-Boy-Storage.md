@@ -43,7 +43,6 @@ This is how the SBS should be connected to the lily/stark hardware
 > [!TIP]  
 > If you have the Stark CMR, you can wire the 11V enable line directly to SIGNAL IN (GPIO 2). The Stark CMR hardware does not require any resistors, it can take the full input voltage of the enable line
 
-
 ## Compiling the software for SMA Sunny Boy Storage inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
