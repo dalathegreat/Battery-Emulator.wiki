@@ -11,6 +11,18 @@ The solution is to add a separate CAN channel, via an additional MCP2515. The ad
 ### Option 0: MCP2515 powered via 3.3V (no extra power connections needed)
 You can use this MCP2515 board from Seeed Studio - it operates directly on the lilygo 3.3V supply. https://www.seeedstudio.com/Seeed-Studio-CAN-Bus-Breakout-Board-for-XIAO-and-QT-Py-p-5702.html
 
+These pins need to be connected between the LilyGo header and the MCP2515 board:
+
+| Pin on 3.3V MCP2515 board | MCP2515 board comment | Pin on Lilygo |
+| - | - | - |
+| SCK |SCK input of MCP2515 | IO12 |
+| SI | SDI input of MCP2515| IO05 |
+| SO | SDO output of MCP2515 | IO34 | 
+| CS | CS input of MCP2515 | IO18 | 
+| D6 | INT output of MCP2515 | IO35 |
+| GND | GND input of MCP2515 | GND |
+| 3V | GND input of MCP2515 | VDD | 
+
 
 ### Option 1: MCP2515 powered via 5V (easiest no-solder method)
 If you want to avoid soldering and just use the MCP2515 module, supply the VCC pin on the MCP2515 module with 5V.
