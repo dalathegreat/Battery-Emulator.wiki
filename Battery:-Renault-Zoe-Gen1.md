@@ -26,7 +26,7 @@ Example, Zoe battery being tested with a Stark CMR and Lead acid battery before 
 When using the 22/41kWh Gen1 battery, be sure to enable the line `#define RENAULT_ZOE_GEN1_BATTERY` in the `USER_SETTINGS.h` file. You can also enable [Automated Contactor Control via GPIO pins](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins) to automatically turn on the conactors when the emulator turns on, skipping the need for manually supplying power to the pins.
 
 ## Safety fuse/switch
-Note the battery fuse. Do not confuse it with the version from the 52kWh battery. Use OEM fuse, part no: **993B1 5333R**
+Note the battery fuse. Do not confuse it with the version from the 52kWh battery. Use OEM fuse, part no: **993B1 5333R** (Needs additional confirmation as it has been found that gen1 may be 993B1 0952R and the 5333R may only be for the 52kwh, using the incorrect one could result in blown fuses or worse)
 ![image](https://github.com/user-attachments/assets/f416b569-c0d5-4b43-8d6c-c813ed43f15e)
 There are also two other fuses inside the pack. There is a fuse under the cover for the contactors and a fuse at the join of the two halves of the pack at the opposite end from the connectors. If the fuse in the middle of the pack blows, this shows as a cell imbalance with cell 48 being somewhere around 0v. Replacing the fuse restores operation.
 
