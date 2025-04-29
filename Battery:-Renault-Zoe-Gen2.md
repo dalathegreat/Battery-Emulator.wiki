@@ -36,7 +36,14 @@ Incase your battery is missing parts, here is a list of the spare part numbers a
 | :--------: | :---------: |
 | Battery communication connector, Yazaki 7282-8854-30 |  [AliExpress](https://de.aliexpress.com/item/4000174903780.html)   |
 | High voltage connector 297A26138R (However these 'may' also work 297A6-5SH1A OR 297A22581R) |  [Ebay](https://www.ebay.com/p/17067914686)   |
-| Safety switch/fuse OEM Part no. 993B1 5333R | [Ebay](https://www.ebay.com/itm/286468202223)   |
+| *Safety switch/fuse OEM Part no. 993B1 5333R | [Ebay](https://www.ebay.com/itm/286468202223)   |
+
+*Please note not all safety switches are the same there is at least 2 versions, using the incorrect one could result in blown fuses or worse. 
+I am yet to test but my 52kwh battery came with following part:
+![image](https://github.com/user-attachments/assets/897b4d6f-9a31-4f8d-974c-80fea25cc137)
+![image](https://github.com/user-attachments/assets/c0f23065-b24b-4fef-b437-2f1cfd4b1bb7)
+
+
 
 TODO PLEASE SOMEONE ADD PART LIST
 
