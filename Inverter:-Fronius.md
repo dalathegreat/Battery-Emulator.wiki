@@ -97,7 +97,7 @@ If you see "Battery not detected" in the Fronius apps;
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/ac6efc54-96fc-4345-948b-7cf0565bae5d)
 
 Then verify the following
-- Make sure High Voltage is present on inverter battery input
+- Make sure High Voltage is present on inverter battery input. Also make sure the DC isolator switch on the front of the Fronius is turned ON
 
 ![image](https://github.com/user-attachments/assets/1b670acc-237d-4edc-b206-bbc0dd0294da)
 
