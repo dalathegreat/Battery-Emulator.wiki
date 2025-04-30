@@ -45,9 +45,7 @@ Incase your battery is missing parts, here is a list of the spare part numbers a
 ![image](https://github.com/user-attachments/assets/4103cdc2-95fb-45fe-b297-93526f919a5f)
 
 
-I am yet to test but my 52kwh battery came with following part:
-![image](https://github.com/user-attachments/assets/897b4d6f-9a31-4f8d-974c-80fea25cc137)
-![image](https://github.com/user-attachments/assets/c0f23065-b24b-4fef-b437-2f1cfd4b1bb7)
+My 52kwh battery came with following part:
 ![image](https://github.com/user-attachments/assets/9c11de1b-dcbd-4f60-93d7-3c9ff1a3eebe)
 
 Renault Zoe Gen 2 safety switch has continuity between terminals 1-2 and 3-4, as shown above. (Renault Zoe Gen 1 has continuity between terminal 1-4 and 2-3, there is also a fuse inside which Gen2 switch does not have).
