@@ -43,6 +43,8 @@ I am yet to test but my 52kwh battery came with following part:
 ![image](https://github.com/user-attachments/assets/897b4d6f-9a31-4f8d-974c-80fea25cc137)
 ![image](https://github.com/user-attachments/assets/c0f23065-b24b-4fef-b437-2f1cfd4b1bb7)
 
+Renault Zoe Gen 2 safety switch has continiuity between terminals 1-2 and 3-4 (Renault Zoe Gen 1 has continiuity between terminal 1-4 and 2-3, there is also pyro inside which Gen2 switch does not have).
+
 
 
 TODO PLEASE SOMEONE ADD PART LIST
