@@ -83,6 +83,9 @@ Increases battery life. If enabled, the system will rescale SOC% between the con
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/7fbe14b7-6e74-4aed-9db4-1b3e362618ca)
 
+![image](https://github.com/user-attachments/assets/74e9607e-be35-4da8-8d15-162895f0692c)
+
+
 > [!NOTE]
 > For some battery types, it is good to periodically let the battery charge to 100%, to allow for the BMS to re-calibrate. This can be performed once per month/half year. Check your batteries wiki for more info if this procedure is required.
 
