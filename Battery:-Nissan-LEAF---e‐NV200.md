@@ -37,7 +37,7 @@ The Positive (+) wire is close to the data port and the Negative (-) wire is clo
 
 ![HighVoltageWiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/8ddeceeb-efa5-4f05-94d5-2c4f0360511b)
 
-![20250315_101242](https://github.com/user-attachments/assets/0e4498c8-f8b8-41d3-bd6f-fa9e5d0640d2)
+![cut_cable](https://github.com/user-attachments/assets/a4a894a4-38fd-4482-8dbb-bce7dd8013ae)
 ![Zoe_harness](https://github.com/user-attachments/assets/e6d800e2-0fc6-4d7a-ab19-7a00199740ca)
 
 
