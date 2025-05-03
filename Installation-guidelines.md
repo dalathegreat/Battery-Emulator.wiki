@@ -36,7 +36,7 @@ While on the topic of temperatures, it is also important to keep the hardware ru
 
 1. Open the lid / drill some ventilation holes if possible. Only do this if the enclosure is not exposed to water!
 2. You can also mount a small heatsink to the CPU. RAM heatsinks make for great makeshift ESP32 heatsinks!
-3. For extreme ambient temperatures (>40°C), you can further combat the overheating, you can mount a fan to provide some air circulation
+3. For extreme ambient temperatures (>40°C), you can further combat the overheating by mounting a fan to provide some air circulation
 
 
 ![image](https://github.com/user-attachments/assets/8c828ea3-f3f3-4a54-a73e-b279aa7613f3)
