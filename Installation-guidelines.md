@@ -32,7 +32,7 @@ Lithium batteries are like humans, they perform best at 20°C. Many installs wil
 #### Keeping the Battery-Emulator cooled
 While on the topic of temperatures, it is also important to keep the hardware running the Battery-Emulator cool. The ESP32 CPU used in all hardware solutions will start to have Wifi issues if the chip gets too hot (at around 85-95°C), and if the CPU continues to heat up towards its maximum rating it will lock up and crash (at around 125°C). To combat this, we raise a warning event if the CPU goes over 80°C, giving the user info that the CPU needs better cooling/ventilation. We also raise a fault event to gracefully stop operation of the emulator if the temperature approaches the maximum rating and risks crashing.
 
-**ESP32 tips** :snowflake: Mounting the Battery-Emulator hardware inside a small plastic case can lead to overheating if the ambient temperature is high enough. The following steps can be taken to reduce temperatures;
+**ESP32 tips** :snowflake: Mounting the Battery-Emulator hardware inside a small plastic case can lead to overheating if the ambient temperature is high enough. If you see warning events raised regarding high CPU temperatures, the following steps can be taken to reduce temperatures;
 
 1. Open the lid / drill some ventilation holes if possible. Only do this if the enclosure is not exposed to water!
 2. You can also mount a small heatsink to the CPU. RAM heatsinks make for great makeshift ESP32 heatsinks!
