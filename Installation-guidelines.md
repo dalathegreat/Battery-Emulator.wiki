@@ -29,6 +29,20 @@ Lithium batteries are like humans, they perform best at 20°C. Many installs wil
 
 **Cold tips** :snowflake: The same is true for the other side of the thermometer, at low temperatures it is not possible to charge/discharge lithium batteries. This lower temperature limit depends on what chemistry is used. LFP batteries start to struggle already at <0°C, while other cells such LMO and NMC can still perform at -20°C. Simply using the battery by charging and discharging it will generate heat, and by putting the battery in an isolated space, this self-generated heat can be enough to keep the battery performing thru winter. Simply keeping the contactors engaged in a battery will consume between 10-20Watts, which is excellent for keeping some heat in it. Some batteries also contain heating elements, which will automatically turn on when it gets too cold. An example of this is the Nissan LEAF battery, which has internal heating elements that turn on at < -17°C. Other batteries like Tesla S/3/X/Y has coolant loops, which you can run a heated loop thru in order to keep the battery warm during the winter. A simple space heater can also be used to keep a battery shed heated during the winter. If the battery gets too cold, <-25°C ,the Battery Emulator will automatically stop power transfer and raise a battery frozen fault event.
 
+#### Keeping the Battery-Emulator cooled
+While on the topic of temperatures, it is also important to keep the hardware running the Battery-Emulator cool. The ESP32 CPU used in all hardware solutions will start to have Wifi issues if the chip gets too hot (at around 85-95°C), and if the CPU continues to heat up towards its maximum rating it will lock up and crash (at around 125°C). To combat this, we raise a warning event if the CPU goes over 80°C, giving the user info that the CPU needs better cooling/ventilation. We also raise a fault event to gracefully stop operation of the emulator if the temperature approaches the maximum rating and risks crashing.
+
+**ESP32 tips** :snowflake: Mounting the Battery-Emulator hardware inside a small plastic case can lead to overheating if the ambient temperature is high enough. The following steps can be taken to reduce temperatures;
+
+1. Open the lid / drill some ventilation holes if possible. Only do this if the enclosure is not exposed to water!
+2. You can also mount a small heatsink to the CPU. RAM heatsinks make for great makeshift ESP32 heatsinks!
+3. For extreme ambient temperatures (>40°C), you can further combat the overheating, you can mount a fan to provide some air circulation
+
+
+![image](https://github.com/user-attachments/assets/8c828ea3-f3f3-4a54-a73e-b279aa7613f3)
+
+_Example, heatsink mounted on top of ESP32 CPU, for use in extreme ambient conditions_
+
 ## Examples of battery placement
 
 Example: Detached garage, vertical placement
