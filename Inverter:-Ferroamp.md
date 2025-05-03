@@ -47,5 +47,5 @@ Next step is then to select the battery that you intend to use, for instance if 
 
 ## Troubleshooting
 Experiences with various troubles and solutions.
-1) ESO communications failure (Fault 2): Ask FerroAmp to update ESO to latest firmware.
-2) ESO gets stuck in "precharge" mode from time to time: Ask FerroAmp to update eHub to latest version. (5.8.6 seems to be stable!)
+1) Ensure ESO(s) and EnergyHub are updated to latest firmware. (Call FerroAmp support and confirm!)
+2) If you are getting "precharge" or "ESO fault 2 - communication" issues - try separating battery and inverter communication channels using MCP add on chip.
