@@ -43,6 +43,8 @@ Lots of useful info at batterydesign.net: [MEB](https://www.batterydesign.net/vo
 ## Testing battery before purchase
 You can test a battery before buying it, with a simple LilyGo+CANFD add-on board. With this setup, you can see if the battery is in crashed mode (blown pyrofuse). Explained in this Swedish video (use english subtitles) https://www.youtube.com/watch?v=PsB-5heAPhg
 
+For even more info on the MEB battery, you can get ODIS to read out full error registers
+
 ## LV connector
 
 ![MEB_connector](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/9c84a1bc-9cde-47c7-a47b-0a484e8a7624)
