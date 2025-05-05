@@ -102,4 +102,31 @@ The "More battery info" page also now shows what is used. It will either show Es
 ![image](https://github.com/user-attachments/assets/44e9f944-8d1e-4641-b4c2-707cc47250a1)
 
 ### How do I unlock a crashed battery?
-We are aiming to add battery crash-unlocking to the software. For this, we will need to get a CAN log from when a "[BYD VDS2100 Diagnostic Tester Scan Tool](https://baochimingche.com/product/byd-diagnostic-tester/)" is used to unlock a locked battery. Once we have this info, we can implement it to the software. So if you have access to one of these tools, let us know!
+There are two methods to try and unlock the battery. Note, not everyone is able to unlock the battery for some reason still unknown. The methods are via More Battery Info page, and alternatively via CAN Replay
+
+#### More Battery Info Unlock
+There is a button in the "More Battery Info" page in the webserver, that when pressed will unlock the crashed battery.
+
+![image](https://github.com/user-attachments/assets/61a5621a-5aa4-4a1c-88a3-92e9414e9226)
+
+#### CAN replay
+One user reported success by manually sending the CAN log file while the battery 
+
+[resetLockedBYD_v1.txt](https://github.com/user-attachments/files/20038227/resetLockedBYD_v1.txt)
+
+About the power cycle and how I did it..
+- Battery-Emulator compiled with only TEST_FAKE_BATTERY and no inverter selected
+- Started with no power to either 12V constant or 12V ignition. I have separate switches for them though.
+- So first Battery-Emulator hardware is powered on.
+- Then 12V constant switch on, wait a few seconds and ignition on.
+- At this point no communication is present on CAN, complete radio silence.
+- Run unlock commands, upload resetLockedBYD_v1.txt in the CAN replay page in Battery-Emulator, and transmit it towards the battery
+- Once again radio silence.
+- Switch off 12V ignition.
+- Wait a few seconds and then switch off 12V constant.
+
+After battery is unlocked, you can remove the "USE_ESTIMATED_SOC" from the BYD-ATTO-3-BATTERY.h file. Enjoy the easy contactor closing that this brings 🙌
+
+
+
+
