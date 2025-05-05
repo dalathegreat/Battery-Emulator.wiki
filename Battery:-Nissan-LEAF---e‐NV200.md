@@ -81,7 +81,7 @@ The 40/62kWh batteries also have issues keeping the battery balanced long term, 
 
 The solution is to periodically reset the 12V power going into the LEAF BMS (pin IGN and BAT). This can be automated by using the PERIODIC_BMS_RESET feature available in USER_SETTINGS. When this is enabled, a GPIO pin (See the HAL file for your hardware to see which pin), will be toggled ON upon start, and after 24 hours it will turn off for 30s. When the power is cut to this pin, the emulator is put into Paused state, meaning no CAN messages will be sent towards the battery, and the charge/discharge limits will go to 0W. After the 30 seconds have passed, power is turned back on to the pin, and the emulator is unpaused. This 3.3V pin can be used to control the 12V power going into the BMS via an SSR or other type of relay.
 
-This makes it possible to use the Nissan LEAF battery continuously, without any worry of SOC% drifting overtime.
+This makes it possible to use the Nissan LEAF battery continuously, without any worry of balancing issues or SOC% drifting overtime.
 
 See the [Periodic Reset page](https://github.com/dalathegreat/Battery-Emulator/wiki/Periodic-BMS-reset) for more info
 
