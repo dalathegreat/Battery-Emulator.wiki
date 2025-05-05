@@ -9,6 +9,11 @@
 > [!WARNING]
 > An important point is to be prepared for potential issues if you have an RCD (residual current device) on the inverter's AC side while also using solar panels. In this case, you may need to replace the RCD with the 300mA version recommended in the manual, as a 30mA version might trip during the inverter's self-check process
 
+## Note on double battery ports
+Some Goodwe inverters have dual battery ports. You can connect two independant Battery-Emulator systems to the same inverter this way. Check the operating manual of your Goodwe inverter for more info.
+
+![image](https://github.com/user-attachments/assets/504df9b9-b9fa-4a0e-a03e-7244965a9e8c)
+
 ## Communication wiring
 The GoodWe inverter works via CAN. The Battery-Emulator board can have both a CAN battery and a CAN inverter connected on the same pins.
 
