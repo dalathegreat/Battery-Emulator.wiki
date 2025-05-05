@@ -10,10 +10,10 @@
 > An important point is to be prepared for potential issues if you have an RCD (residual current device) on the inverter's AC side while also using solar panels. In this case, you may need to replace the RCD with the 300mA version recommended in the manual, as a 30mA version might trip during the inverter's self-check process
 
 ## Communication wiring
-The GoodWe inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins.
+The GoodWe inverter works via CAN. The Battery-Emulator board can have both a CAN battery and a CAN inverter connected on the same pins.
 
 ℹ️ If communication is not working, you might have to temporarily uncomment "//InitialDataSent = 1" in function send_can_byd().
-Start the LilyGo communication with the Inverter first, then battery BMS.
+Start the Battery-Emulator communication with the Inverter first, then battery BMS.
 
 ℹ️ Always check the termination resistance of the system! That way you know if resistor needs to be removed or not.
 
@@ -32,7 +32,7 @@ Start the LilyGo communication with the Inverter first, then battery BMS.
 10. Use app Solar Go to connect to inverter via Bluetooth
 11. Go to quick settings (password: goodwe2010)
 12. Select battery. Hopefully it recognizes battery without any user intervention. (HVM*2 works if using both battery inputs form same battery).
-13. Suggest setting power limit (ampere limit) in LilyGo web UI at this point, if not already done. Take something low (5A?) until you feel confident the system works as intended.
+13. Suggest setting power limit (ampere limit) in Battery-Emulator Webserver at this point, if not already done. Take something low (5A?) until you feel confident the system works as intended.
 13. Set charging schedule. (app is very buggy here!)
 
 ![afbeelding_2023-11-25_153042647](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/556314b2-6b31-4b6b-b32f-239547f1fc48)
@@ -43,18 +43,18 @@ When turning the system on, follow this startup procedure. Work quick, to avoid 
 1. First start the GoodWe inverter via AC switch
 2. Turn ON the Solar DC safety disconnect switch
 3. Turn ON the Battery DC safety disconnect switch
-5. Start the LilyGo hardware
+5. Start the Battery-Emulator hardware
 4. Start the Battery BMS
-6. Then either handle precharge/contactor closing manually or let the LilyGo hardware handle it automatically
+6. Then either handle precharge/contactor closing manually or let the Battery-Emulator hardware handle it automatically
 
 ### Shutdown
-1. If relevant; set power limit (ampere) for charge and discharge to 0 in LilyGo web UI.
+1. If relevant; set power limit (ampere) for charge and discharge to 0 in Battery-Emulator Webserver.
 2. Turn off the Battery BMS, cut the 12V supply to it.
 3. Wait 60 seconds
-4. LilyGo status LED will turn red when no battery detected. The inverter will stop using the battery.
+4. Battery-Emulator status LED will turn red when no battery detected. The inverter will stop using the battery.
 5. Wait 30 seconds.
-5. Turn off the power to battery contactors incase the LilyGo isn't setup to automatically open them
-6. Turn off the LilyGo board
+5. Turn off the power to battery contactors incase the Battery-Emulator isn't setup to automatically open them
+6. Turn off the Battery-Emulator board
 7. Turn off the Battery DC safety disconnect switch
 
 ## Compiling the software for GoodWe inverters
