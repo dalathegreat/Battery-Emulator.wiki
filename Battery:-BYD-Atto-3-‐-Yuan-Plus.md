@@ -105,7 +105,7 @@ The "More battery info" page also now shows what is used. It will either show Es
 There are two methods to try and unlock the battery. Note, not everyone is able to unlock the battery for some reason still unknown. The methods are via More Battery Info page, and alternatively via CAN Replay
 
 #### More Battery Info Unlock
-There is a button in the "More Battery Info" page in the webserver, that when pressed will unlock the crashed battery.
+There is a button in the "More Battery Info" page in the webserver, that when pressed will attempt to unlock the crashed battery.
 
 ![image](https://github.com/user-attachments/assets/61a5621a-5aa4-4a1c-88a3-92e9414e9226)
 
