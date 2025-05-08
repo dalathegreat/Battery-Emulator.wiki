@@ -45,6 +45,7 @@ https://vi.aliexpress.com/w/wholesale-Raspberry-Pi--aluminium-heatsink.html
 _Example, heatsink mounted on top of ESP32 CPU, for use in extreme ambient conditions_
 
 ## Examples of battery placement
+Below are a few examples of safe battery placements. These can be used for inspiration and ideas for your build.
 
 Example: Detached garage, vertical placement
 ![image](https://github.com/user-attachments/assets/1a33cc93-6d1a-4be8-a17e-0fd430b702d5)
