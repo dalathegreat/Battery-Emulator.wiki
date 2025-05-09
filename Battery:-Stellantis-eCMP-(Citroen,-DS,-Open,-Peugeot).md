@@ -5,9 +5,7 @@
 
 /* TODO:
 This integration is still ongoing. Here is what still needs to be done in order to use this battery type
-- Find SOC%
 - Find battery voltage
-- Find current value
 - Find/estimate charge/discharge limits
 - Find temperature
 - Figure out contactor closing
