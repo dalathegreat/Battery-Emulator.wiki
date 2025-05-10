@@ -62,5 +62,5 @@ If you connected everything correctly, you will see data on the display:
 
 ## Troubleshooting
 
-If you see F58 BMS_COMMUNICATION_FAULT, make sure the Max Discharge Speed is not set too high, this will make the Deye fault
+If you see F58 BMS_COMMUNICATION_FAULT, make sure the Max Discharge Speed is not set too high, this will make the Deye fault (For instance having it set to 150.0A will crash it)
 
