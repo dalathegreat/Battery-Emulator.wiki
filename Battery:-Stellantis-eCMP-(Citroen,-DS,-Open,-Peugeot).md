@@ -5,13 +5,9 @@
 
 /* TODO:
 This integration is still ongoing. Here is what still needs to be done in order to use this battery type
-- Find battery voltage
-- Find/estimate charge/discharge limits
-- Find temperature
 - Figure out contactor closing
    - Which CAN messages need to be sent towards the battery?
 */
-
 
 ### Supported Stellantis e-CMP batteries
 The following eCMP ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are currently being integrated
@@ -36,8 +32,6 @@ The eCMP platform comes in three different physical sizes, A, B and C type:
 | C | eCMP L2 V2 | eC41 (C4) | 2145| 1280| 280
 
 ![image](https://github.com/user-attachments/assets/5ca3b9fd-e8e7-4845-a48e-15f114df6585)
-
-
 
 ### Wiring pinout
 The following pinout has been reverse engineered on an ë-C4
