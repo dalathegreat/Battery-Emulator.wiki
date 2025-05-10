@@ -11,6 +11,8 @@ There is an Android App available which may be used to further experiments: [Sou
 
 ### Parts List
 
+Connectors: MG656922-5 KET can be ordered here https://xhxqsm.en.alibaba.com/
+
 Connector pin: [KET Female Terminal ST731438-3 C060](https://www.alibaba.com/product-detail/KET-ST731438-3-C060-WP-Female_1600912337153.html)
 
 Main connector (out of stock?): [KET Connector MG645649-5](https://www.amazon.com/Connecting-MG645649-5-HR212-10R-8SC-MG642357-5-SDK-9BNS-K13-GS-T/dp/B0DM58ZJMD?th=1)
