@@ -48,11 +48,11 @@ Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
 `#define SMA_BYD_HVS_CAN  //Enable this line to emulate a "BYD Battery-Box HVS 10.2KW battery" (SMA compatible) over CAN bus`
 
-Needs to be uncommented for the software to emulate the SMA specific BYD H protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
+needs to be uncommented for the software to emulate the SMA specific BYD H protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
 `#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
 
-Also, Contactor control is required to let the Battery-Emulator decide when to turn on/off the battery
+Also, Contactor control is required to let the Battery-Emulator decide when to turn on/off the battery using automated contactor control via GPIO
 
 `#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
 
@@ -61,16 +61,30 @@ The inverter needs to allow when to turn on the contactors for the pairing to wo
 After setting this up, flash the board!
 
 ## Inverter setup
-You'll need the installer password (or buy PUK from SMA) for the web interface of the inverter.
+For the SMA battery configuration process (pairing) to succeed, the following conditions must be fulfilled:
+- The battery emulator state (as seen on the webserver) is OK. This means that the battery must be sending CAN messages.
+- The enable line is connected, and able to close the contactors
+- The HV DC lines of the battery are connected to the SMA, such that the SMA measures voltage when the enable line goes high
+- The SMA is connected via CAN to the battery emulator, such that the SMA can send a pairing request, and the battery emulator can respond to this
 
-Set battery type to "BYD Battery Box HVS"
+To perform the battery configuration process you'll need the installer password (or buy PUK from SMA) for the web interface of the inverter.
 
-Connect the Enable line and CAN communication to the Battery-Emulator. When starting the system and pairing, make sure the Inverter checkbox goes :heavy_check_mark: 
+Power on the SMA, and wait for the blue light to stay on continuously. Connect to the SMA web interface. The IP address of webserver is 192.168.12.3, when connecting directly to the SMA WiFi network (access point). This web interface will list the IP address of the SMA on your local network on the bottom of the page.
+
+Log in to the web interface as installer.
+
+Start the configuration wizard. Proceed to the battery tab.
+
+Set battery type to "BYD Battery Box HVS" (if setting the battery type is an option). Wait for the pairing to start.
+
+When starting the system and during pairing, make sure the `Inverter allows contactor closing` checkbox on the batter emulator webserver goes :heavy_check_mark: 
 ![image](https://github.com/user-attachments/assets/ee3bb60e-e72f-400e-92d6-490c0502314c)
 
-Let the pairing run until it completes. In worst case, it can take up to 20minutes for the pairing to complete. Once done, it will look like this:
+Let the pairing run until it completes. It can take up to 30 minutes for the pairing to complete. Once done,  `BYD Battery-Box (4-8)` and a serial number are seen in the configuration wizard, like in the image below. The capacity is always 10200 Wh, as that is the capacity of the battery type being emulated.
 
 ![image](https://github.com/user-attachments/assets/8210128f-dc30-4bf3-a40d-603064c0a16b)
+
+Proceed with the next pages of the installation wizard to finalize the SMA configuration process.
 
 ## Installation examples
 Please feel free to add!
