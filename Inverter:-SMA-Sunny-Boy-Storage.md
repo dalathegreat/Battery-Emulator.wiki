@@ -63,9 +63,9 @@ After setting this up, flash the board!
 ## Inverter setup
 For the SMA battery configuration process (pairing) to succeed, the following conditions must be fulfilled:
 - The battery emulator state (as seen on the webserver) is OK. This means that the battery must be sending CAN messages.
-- The enable line is connected, and able to close the contactors
-- The HV DC lines of the battery are connected to the SMA, such that the SMA measures voltage when the enable line goes high
-- The SMA is connected via CAN to the battery emulator, such that the SMA can send a pairing request, and the battery emulator can respond to this
+- The enable line is connected, and able to close the contactors.
+- The HV DC lines of the battery are connected to the SMA, such that the SMA measures voltage when the enable line goes high.
+- The SMA is connected via CAN to the battery emulator, such that the SMA can send a pairing request, and the battery emulator can respond to this.
 
 To perform the battery configuration process you'll need the installer password (or buy PUK from SMA) for the web interface of the inverter.
 
@@ -77,7 +77,7 @@ Start the configuration wizard. Proceed to the battery tab.
 
 Set battery type to "BYD Battery Box HVS" (if setting the battery type is an option). Wait for the pairing to start.
 
-When starting the system and during pairing, make sure the `Inverter allows contactor closing` checkbox on the batter emulator webserver goes :heavy_check_mark: 
+When starting the system and during pairing, make sure the `Inverter allows contactor closing` checkbox on the battery emulator webserver goes :heavy_check_mark: 
 ![image](https://github.com/user-attachments/assets/ee3bb60e-e72f-400e-92d6-490c0502314c)
 
 Let the pairing run until it completes. It can take up to 30 minutes for the pairing to complete. Once done,  `BYD Battery-Box (4-8)` and a serial number are seen in the configuration wizard, like in the image below. The capacity is always 10200 Wh, as that is the capacity of the battery type being emulated.
