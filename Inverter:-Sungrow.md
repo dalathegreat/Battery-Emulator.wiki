@@ -100,3 +100,6 @@ When turning the system on, follow this startup procedure. Work quick, to avoid 
 5. Turn off the Sungrow inverter via AC switch
 4. Turn off the Battery DC switch
 2. Turn off the Solar DC switch
+
+## Notes on startup
+Also, the sungrow is a bit finnicky with startup timing, For me the following works everytime 100% : From everything down, startup the complete system, inverter, then battery emulator and then battery (in short order). As soon as the emulator complains about missing inverter, reboot the emulator. Do this 2 or 3 times,  and eventually the inverter checks and emulator checks will run in sync and they will happily talk to eachother and continue to do so
