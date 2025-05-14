@@ -40,7 +40,8 @@ The battery has a service disconnect switch:
 
 ![image](https://github.com/user-attachments/assets/e0398e96-aebc-4601-a69f-fb7b70e43dbc)
 
-The polarity of the High Voltage outputs can be seen here, Left is positive, Right is negative
+The polarity of the High Voltage outputs can be seen here, Left is positive, Right is negative.
+Part number for HV connector is: 297A21306R.
 
 ![image](https://github.com/user-attachments/assets/f36c31a2-b476-4668-ba5e-5c57924bff90)
 
