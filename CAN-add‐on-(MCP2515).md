@@ -11,7 +11,7 @@ The solution is to add a separate CAN channel, via an additional MCP2515. The ad
 ### Option 0: MCP2515 powered via 3.3V (no extra power connections needed)
 You can use this MCP2515 board from Seeed Studio - it operates directly on the lilygo 3.3V supply. https://www.seeedstudio.com/Seeed-Studio-CAN-Bus-Breakout-Board-for-XIAO-and-QT-Py-p-5702.html
 
-![3v mcp2515](https://github.com/user-attachments/assets/10919199-f3ef-4b30-b7b9-a8d693ee5a22)
+![image](https://github.com/user-attachments/assets/94dd9cdc-60de-4ba8-9acf-9485d0b48443)
 
 
 These pins need to be connected between the LilyGo header and the MCP2515 board:
