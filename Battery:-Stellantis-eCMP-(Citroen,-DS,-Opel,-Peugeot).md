@@ -48,6 +48,8 @@ The following pinout has been reverse engineered on an ë-C4
 
 ![image](https://github.com/user-attachments/assets/ef0daa40-60b6-499a-aadb-470a494c0de9)
 
+![image](https://github.com/user-attachments/assets/327d73ef-f62c-424a-9868-961916717b99)
+
 This platform shares its low voltage connector with the [Stellantis SMP platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-SMP-platform)
 
 
