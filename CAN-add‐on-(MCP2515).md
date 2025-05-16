@@ -22,7 +22,7 @@ These pins need to be connected between the LilyGo header and the MCP2515 board:
 | SI | SDI input of MCP2515| IO05 |
 | SO | SDO output of MCP2515 | IO34 | 
 | CS | CS input of MCP2515 | IO18 | 
-| D6 | INT output of MCP2515 | IO35 |
+| INT | INT output of MCP2515 | IO35 |
 | GND | GND input of MCP2515 | GND |
 | 3V | GND input of MCP2515 | VDD | 
 
