@@ -25,7 +25,7 @@ The battery contains a terminating resistor. The LV connector on the battery has
 
 ![image](https://github.com/user-attachments/assets/9d803be3-c63c-4ffd-b9b2-0353376abeb1)
 
-The pin numbering is engraved on the LV connector
+The pin numbering is engraved on the LV connector (PT06A-12-10S)
 
 ![image](https://github.com/user-attachments/assets/e4a1b27a-2bc4-4510-8042-c181663d7c10)
 
