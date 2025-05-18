@@ -20,8 +20,11 @@ Credit goes to ljames28 for the excellent repo: https://github.com/ljames28/Rena
 
 ## Low voltage wiring diagram
 Connect the pins from the battery to the Battery-Emulator, according to this diagram:
+**(Please note this circuit diagram is currently work in progress, check validity yourself before powering on)**
 
-TODO, PLEASE SOMEONE ADD A DIAGRAM
+![image](https://github.com/user-attachments/assets/34551cf0-cff1-4717-a582-017a989a3121)
+
+
 
 > [!NOTE]
 > This Zoe battery contains GND switched precharge relay and positive contactor. There is no negative contactor to control
