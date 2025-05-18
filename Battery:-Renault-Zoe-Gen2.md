@@ -21,7 +21,9 @@ Credit goes to ljames28 for the excellent repo: https://github.com/ljames28/Rena
 ## Low voltage wiring diagram
 Connect the pins from the battery to the Battery-Emulator, according to this diagram:
 
-**(Please note this circuit diagram is currently work in progress, check validity yourself before powering on)**
+**Please note this circuit diagram is currently work in progress, check validity yourself before powering on**
+Also the below circuit diagram included a CAN Filter (as required for some invertors) and the optional equipment stop button.
+
 
 ![image](https://github.com/user-attachments/assets/fc38027d-60bd-47e2-9927-68114766d899)
 
