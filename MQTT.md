@@ -23,6 +23,8 @@ To start using MQTT, make sure that the line `#define MQTT` is set in the USER_S
 ## MQTT settings
 Configure the IP address of the MQTT server (e.g. 192.168.100.1)
 
+**NOTE: Make sure that your LAN is not on 192.168.4.x since this causes issues with the builtin ESP accesspoint! **
+
 The username and password for MQTT can be set in the USER_SECRETS file. Incase you want to use no login info, set fields to NULL. Here you can also specify the IP address for the server on the `MQTT_SERVER` line, and the port used on the `MQTT_PORT` line.
 
 ![image](https://github.com/user-attachments/assets/d043dcdf-c2a2-45fd-9748-f4804300c821)
