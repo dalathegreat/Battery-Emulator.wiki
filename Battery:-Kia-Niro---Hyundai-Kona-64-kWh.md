@@ -75,7 +75,7 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 
 Attached below are pictures of the BMS pinouts. Connect the pins to the LilyGo and 12V supply like this:
 
-* Pin 10 to LilyGo CAN - H
+* Pin 10 to LilyGo CAN - H (connect resistor 120 Ohm across 10 CAN - H and 11 CAN - L)
 * Pin 11 to LilyGo CAN - L
 * Pin 1/2 to 12V
 * Pin 3 and 14 connect together
