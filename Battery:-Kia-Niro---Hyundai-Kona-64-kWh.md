@@ -90,6 +90,7 @@ Attached below are pictures of the BMS pinouts. Connect the pins to the LilyGo a
 Pinout as viewed from the outside of the pack (note; photo with wires is taken upside down in regards to the battery pack! )
 
 ![Kona LV Connector](https://github.com/dalathegreat/Battery-Emulator/assets/122843690/7ae0dab1-7a2a-4441-b9c5-fdef65d17c75)
+Note: PIN side (pack). Not connector side.
 
 ![pinout 2023-11-30 222912](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/91983073/bd8929a8-448d-4cb5-a705-e6927002e58b)
 
