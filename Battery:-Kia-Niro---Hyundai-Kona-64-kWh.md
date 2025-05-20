@@ -78,7 +78,7 @@ Attached below are pictures of the BMS pinouts. Connect the pins to the LilyGo a
 * Pin 10 to LilyGo CAN - H (connect resistor 120 Ohm across 10 CAN - H and 11 CAN - L)
 * Pin 11 to LilyGo CAN - L
 * Pin 1/2 to 12V
-* Pin 3 and 14 connect together
+* Pin 3 and 14 connect together (interlock loop)
 * Pin 33 to 12V GND
 * Place 12k resistor between Pin9  and Pin31
 * Place 12k resistor between Pin8  and Pin30
