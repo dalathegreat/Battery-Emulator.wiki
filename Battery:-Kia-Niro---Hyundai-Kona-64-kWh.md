@@ -79,12 +79,13 @@ Attached below are pictures of the BMS pinouts. Connect the pins to the LilyGo a
 * Pin 11 to LilyGo CAN - L
 * Pin 1/2 to 12V
 * Pin 33 to 12V GND
-* Place 12k resistor between Pin9 and Pin31
-* Place 12k resistor between Pin8 and Pin30
+* Place 12k resistor between Pin9  and Pin31
+* Place 12k resistor between Pin8  and Pin30
+* Place 12k resistor between Pin27 and Pin28
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/93bcaec2-ae2d-4070-94a3-f604ddbdc88d)
 
-Pinout as viewed from the outside of the pack
+Pinout as viewed from the outside of the pack (note; photo with wires is taken upside down! )
 
 ![Kona LV Connector](https://github.com/dalathegreat/Battery-Emulator/assets/122843690/7ae0dab1-7a2a-4441-b9c5-fdef65d17c75)
 
