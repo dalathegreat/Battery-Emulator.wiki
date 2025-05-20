@@ -52,7 +52,12 @@ The following pinout has been reverse engineered on an ë-C4
 
 This platform shares its low voltage connector with the [Stellantis SMP platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-SMP-platform)
 
+### Part numbers and purchase links
+Did your battery not come with all the required cables/plugs? No worries, here are the part numbers and purchase links!
 
+High voltage connectors: https://a.aliexpress.com/_EImj7ZG
+
+### Reverse engineering info
 Can Logs can be found here:
 
 https://drive.google.com/drive/folders/1S-Nf0dN5nZi71HhXIoM3GTydEk_VHHuM?usp=drive_link
