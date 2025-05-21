@@ -84,5 +84,7 @@ SD Card initialization failed!
 
 If you get the SD Card initialization error you may need to remove power to the board for a couple of seconds to reset it. Simply rebooting the emulator or even using OTA or reflashing will not fix it.
 
+Also try another SD card, and make sure it is not locked. Also make sure it is seated OK, and formatted as FAT32
+
 ## Interpreting the CAN logs
 The log files stored by the Battery-Emulator is in a format that [SavvyCAN](https://github.com/collin80/SavvyCAN) can interpret. This program can also be connected to a translation .DBC file for an even easier interpretation of the log.
