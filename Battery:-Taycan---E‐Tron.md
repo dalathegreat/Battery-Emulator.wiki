@@ -14,3 +14,15 @@
 
 
 [Wakeup(door_open).txt](https://github.com/user-attachments/files/20373163/Wakeup.door_open.txt)
+
+[charging_ended.txt](https://github.com/user-attachments/files/20373199/charging_ended.txt)
+[chargine2.txt](https://github.com/user-attachments/files/20373200/chargine2.txt)
+[charging.txt](https://github.com/user-attachments/files/20373201/charging.txt)
+[idle_ign_off.txt](https://github.com/user-attachments/files/20373202/idle_ign_off.txt)
+[drive.txt](https://github.com/user-attachments/files/20373203/drive.txt)
+[driveandreverse.txt](https://github.com/user-attachments/files/20373204/driveandreverse.txt)
+[ingition_on(batt_on)(soc 69%).txt](https://github.com/user-attachments/files/20373205/ingition_on.batt_on.soc.69.txt)
+[Wakeup(door_open).txt](https://github.com/user-attachments/files/20373206/Wakeup.door_open.txt)
+[Wakeup.door_open.txt](https://github.com/user-attachments/files/20373207/Wakeup.door_open.txt)
+[car_locked.txt](https://github.com/user-attachments/files/20373208/car_locked.txt)
+[maybecontactorsoff.txt](https://github.com/user-attachments/files/20373209/maybecontactorsoff.txt)
