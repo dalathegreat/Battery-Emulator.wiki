@@ -8,6 +8,14 @@
 - 79.2 kWh (71.0 kWh usable) liquid-cooled lithium-ion
 - 93.4 kWh (83.7 kWh usable) liquid-cooled lithium-ion "Performance Battery Plus"
 
+![IMG_5352](https://github.com/user-attachments/assets/221fc61e-efb3-4afb-b32f-6071d1055dec)
+![IMG_5353](https://github.com/user-attachments/assets/c5405300-6f17-408c-9d5e-fb3c8136164b)
+![IMG_5351](https://github.com/user-attachments/assets/ee67649f-970d-4c78-82c9-8dacd7b4835f)
+![IMG_5360](https://github.com/user-attachments/assets/51352279-1d79-4396-af42-e9d6791cd21d)
+![IMG_5357](https://github.com/user-attachments/assets/15df7a90-447f-4265-8f94-d28b75b02668)
+![IMG_5358](https://github.com/user-attachments/assets/716433e2-ae7c-4bd3-84c1-67e40268abb2)
+
+
 ### Wiring
 
 Only Pins 16 and 19 are populated in both Audi Etron GT and Porsche Taycan Batteries so thats where I have taken the CAN data from
