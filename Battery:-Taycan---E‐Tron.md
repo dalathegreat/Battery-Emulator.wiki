@@ -2,10 +2,10 @@
 
 
 ### Volkswagen Group MSB platform
-[Porsche Taycan](https://en.wikipedia.org/wiki/Porsche_Taycan) (J1 Performance; 2019–present)
-[Audi e-tron GT](https://en.wikipedia.org/wiki/Audi_e-tron_GT) (J1 Performance; 2020–present)
+- [Porsche Taycan](https://en.wikipedia.org/wiki/Porsche_Taycan) (J1 Performance; 2019–present)
+- [Audi e-tron GT](https://en.wikipedia.org/wiki/Audi_e-tron_GT) (J1 Performance; 2020–present)
 
-### Variants
+### Battery variants
 
 - 79.2 kWh (71.0 kWh usable) liquid-cooled lithium-ion
 - 93.4 kWh (83.7 kWh usable) liquid-cooled lithium-ion "Performance Battery Plus"
