@@ -19,7 +19,7 @@ New logs 22/05/2025 (2021 Porsche Taycan Turbo S) below taken VIA serial using P
 Individual logs for each listed item and one complete log start to finish at 67% SOC on vehicle display
 
 
-![image](https://github.com/user-attachments/assets/
+![image](https://github.com/user-attachments/assets/0030c09a-2c00-4ed6-8d5d-68ec32fdb4e6)
 
 [ign_on67percentSOC.log](https://github.com/user-attachments/files/20383563/ign_on67percentSOC.log)
 
@@ -32,7 +32,7 @@ Individual logs for each listed item and one complete log start to finish at 67%
 [drive_park_reverse_drive.log](https://github.com/user-attachments/files/20383568/drive_park_reverse_drive.log)
 
 [idle_door_openPINS16+19.log](https://github.com/user-attachments/files/20383569/idle_door_openPINS16%2B19.log)
-0030c09a-2c00-4ed6-8d5d-68ec32fdb4e6)
+
 
 
 
