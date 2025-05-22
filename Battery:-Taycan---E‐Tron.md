@@ -12,14 +12,14 @@
 
 Only Pins 16 and 19 are populated in both Audi Etron GT and Porsche Taycan Batteries so thats where I have taken the CAN data from
 
+![image](https://github.com/user-attachments/assets/0030c09a-2c00-4ed6-8d5d-68ec32fdb4e6)
+
 ### Logs 
 
 New logs 22/05/2025 (2021 Porsche Taycan Turbo S) below taken VIA serial using Putty assigned to the relevant COM port assigned to the Lilygo
 
 Individual logs for each listed item and one complete log start to finish at 67% SOC on vehicle display
 
-
-![image](https://github.com/user-attachments/assets/0030c09a-2c00-4ed6-8d5d-68ec32fdb4e6)
 
 [ign_on67percentSOC.log](https://github.com/user-attachments/files/20383563/ign_on67percentSOC.log)
 
