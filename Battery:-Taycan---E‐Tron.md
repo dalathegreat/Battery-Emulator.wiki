@@ -32,7 +32,9 @@ Individual logs for each listed item and one complete log start to finish at 67%
 
 [off_idle_drive_off_charge_end_charge_contactors_off.log](https://github.com/user-attachments/files/20383564/off_idle_drive_off_charge_end_charge_contactors_off.log)
 
+[TaycanbatStandAlone.log](https://github.com/user-attachments/files/20391487/TaycanbatStandAlone.log)
 
+[TaycanBatStandAlone2.log](https://github.com/user-attachments/files/20391488/TaycanBatStandAlone2.log)
 
 
 
