@@ -10,29 +10,26 @@
 
 ### Wiring
 
-![image](https://github.com/user-attachments/assets/0030c09a-2c00-4ed6-8d5d-68ec32fdb4e6)
+Only Pins 16 and 19 are populated in both Audi Etron GT and Porsche Taycan Batteries so thats where I have taken the CAN data from
+
+### Logs 
+
+New logs 22/05/2025 (2021 Porsche Taycan Turbo S) below taken VIA serial using Putty assigned to the relevant COM port assigned to the Lilygo
+
+Individual logs for each listed item and one complete log start to finish at 67% SOC on vehicle display
 
 
-[Wakeup(door_open).txt](https://github.com/user-attachments/files/20373163/Wakeup.door_open.txt)
+![image](https://github.com/user-attachments/assets/
+[ign_on67percentSOC.log](https://github.com/user-attachments/files/20383563/ign_on67percentSOC.log)
+[off_idle_drive_off_charge_end_charge_contactors_off.log](https://github.com/user-attachments/files/20383564/off_idle_drive_off_charge_end_charge_contactors_off.log)
+[charge_end.log](https://github.com/user-attachments/files/20383566/charge_end.log)
+[charge_start.log](https://github.com/user-attachments/files/20383567/charge_start.log)
+[drive_park_reverse_drive.log](https://github.com/user-attachments/files/20383568/drive_park_reverse_drive.log)
+[idle_door_openPINS16+19.log](https://github.com/user-attachments/files/20383569/idle_door_openPINS16%2B19.log)
+0030c09a-2c00-4ed6-8d5d-68ec32fdb4e6)
 
-[charging_ended.txt](https://github.com/user-attachments/files/20373199/charging_ended.txt)
 
-[chargine2.txt](https://github.com/user-attachments/files/20373200/chargine2.txt)
 
-[charging.txt](https://github.com/user-attachments/files/20373201/charging.txt)
 
-[idle_ign_off.txt](https://github.com/user-attachments/files/20373202/idle_ign_off.txt)
 
-[drive.txt](https://github.com/user-attachments/files/20373203/drive.txt)
-
-[driveandreverse.txt](https://github.com/user-attachments/files/20373204/driveandreverse.txt)
-
-[ingition_on(batt_on)(soc 69%).txt](https://github.com/user-attachments/files/20373205/ingition_on.batt_on.soc.69.txt)
-
-[Wakeup(door_open).txt](https://github.com/user-attachments/files/20373206/Wakeup.door_open.txt)
-
-[Wakeup.door_open.txt](https://github.com/user-attachments/files/20373207/Wakeup.door_open.txt)
-
-[car_locked.txt](https://github.com/user-attachments/files/20373208/car_locked.txt)
-
-[maybecontactorsoff.txt](https://github.com/user-attachments/files/20373209/maybecontactorsoff.txt)
+ 
