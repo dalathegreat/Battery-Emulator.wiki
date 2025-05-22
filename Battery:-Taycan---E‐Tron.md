@@ -36,6 +36,8 @@ Individual logs for each listed item and one complete log start to finish at 67%
 
 [TaycanBatStandAlone2.log](https://github.com/user-attachments/files/20391488/TaycanBatStandAlone2.log)
 
+OBD data via Diagnostics Looking at Cell voltages 63% SOC total 751.2v 12-13mv Delta
+[taycanOBDBatteryData.log](https://github.com/user-attachments/files/20393706/taycanOBDBatteryData.log)
 
 
  
