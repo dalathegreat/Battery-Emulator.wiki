@@ -20,19 +20,17 @@ New logs 22/05/2025 (2021 Porsche Taycan Turbo S) below taken VIA serial using P
 
 Individual logs for each listed item and one complete log start to finish at 67% SOC on vehicle display
 
+[idle_door_openPINS16+19.log](https://github.com/user-attachments/files/20383569/idle_door_openPINS16%2B19.log)
 
 [ign_on67percentSOC.log](https://github.com/user-attachments/files/20383563/ign_on67percentSOC.log)
 
-[off_idle_drive_off_charge_end_charge_contactors_off.log](https://github.com/user-attachments/files/20383564/off_idle_drive_off_charge_end_charge_contactors_off.log)
-
-[charge_end.log](https://github.com/user-attachments/files/20383566/charge_end.log)
+[drive_park_reverse_drive.log](https://github.com/user-attachments/files/20383568/drive_park_reverse_drive.log)
 
 [charge_start.log](https://github.com/user-attachments/files/20383567/charge_start.log)
 
-[drive_park_reverse_drive.log](https://github.com/user-attachments/files/20383568/drive_park_reverse_drive.log)
+[charge_end.log](https://github.com/user-attachments/files/20383566/charge_end.log)
 
-[idle_door_openPINS16+19.log](https://github.com/user-attachments/files/20383569/idle_door_openPINS16%2B19.log)
-
+[off_idle_drive_off_charge_end_charge_contactors_off.log](https://github.com/user-attachments/files/20383564/off_idle_drive_off_charge_end_charge_contactors_off.log)
 
 
 
