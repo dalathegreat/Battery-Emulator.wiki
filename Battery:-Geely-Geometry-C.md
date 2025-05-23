@@ -35,3 +35,5 @@ The battery contains a terminating resistor for HB-CAN
 | 7 |  ACC  | Connect to permanent 12V supply |
 | 9 |  Fast charging socket PT1000+  | ??? Not connected ??? |
 | 10 |  Fast charging socket PT1000-  | ??? Not connected ??? |
+
+![image](https://github.com/user-attachments/assets/1b91b26f-84c9-4abb-af4c-fdd2aa40f190)
