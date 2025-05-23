@@ -67,7 +67,11 @@ Hence, the resulting 9 internal wires plug into a 10-pin connector, one (#4) of 
 ``
 ## Connection diagram
 The connection diagram is derived from the wiring in the discussion above. Most of these designations require confirmation, although the CAN-H and CAN-L have been properly assigned.
-![](https://github.com/juancruz1953/Images/blob/main/ConnectionDiagramUpdate2.jpg)
+
+![image](https://github.com/user-attachments/assets/62d84efa-7aa0-403d-9c66-ac2c3b4d6861)
+
+![image](https://github.com/user-attachments/assets/5a4bea45-2146-45b8-8427-889871b2bffc)
+
 
 ## Contactor Block Modification
 In the event of the battery being locked, the pre-charge and two contactors can be wired to manually switch on, or preferably to automatically activate via 3 SSRs with the GPIO pins on the Lilygo board (see https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins).
