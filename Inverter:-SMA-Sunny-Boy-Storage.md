@@ -69,7 +69,7 @@ For the SMA battery configuration process (pairing) to succeed, the following co
 
 To perform the battery configuration process you'll need the installer password (or buy PUK from SMA) for the web interface of the inverter.
 
-Power on the SMA, and wait for the blue light to stay on continuously. Connect to the SMA web interface. The IP address of webserver is 192.168.12.3, when connecting directly to the SMA WiFi network (access point). This web interface will list the IP address of the SMA on your local network on the bottom of the page.
+Power on the SMA, and wait for the blue light to stay on continuously. Connect to the SMA web interface. The IP address of webserver is `192.168.12.3`, when connecting directly to the SMA WiFi network (access point). This web interface will list the IP address of the SMA on your local network on the bottom of the page. On your local network, you can also reach the webpage via its hostname `smaxxxxxxxxxx.home` (where `xxxxxxxxxx` shall be replaced with the serial number of your device).
 
 Log in to the web interface as installer.
 
@@ -77,7 +77,8 @@ Start the configuration wizard. Proceed to the battery tab.
 
 Set battery type to "BYD Battery Box HVS" (if setting the battery type is an option). Wait for the pairing to start.
 
-When starting the system and during pairing, make sure the `Inverter allows contactor closing` checkbox on the battery emulator webserver goes :heavy_check_mark: 
+When starting the system and during pairing, make sure the `Inverter allows contactor closing` checkbox on the battery emulator webserver goes :heavy_check_mark:
+
 ![image](https://github.com/user-attachments/assets/ee3bb60e-e72f-400e-92d6-490c0502314c)
 
 Let the pairing run until it completes. It can take up to 30 minutes for the pairing to complete. Once done,  `BYD Battery-Box (4-8)` and a serial number are seen in the configuration wizard, like in the image below. The capacity is always 10200 Wh, as that is the capacity of the battery type being emulated.
