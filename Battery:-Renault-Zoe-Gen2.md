@@ -18,6 +18,8 @@ Credit goes to ljames28 for the excellent repo: https://github.com/ljames28/Rena
 ![connections](https://github.com/user-attachments/assets/1d5aa171-3da0-4ca1-b13e-3038e2d1f7e9)
 ![image](https://github.com/user-attachments/assets/ad6e4e05-2c7d-46c1-ace9-fc0b728329da)
 
+Beware that the plug for previous generations battery fits the 52kw version but the pinout is different so it will not work.
+
 ## Low voltage wiring diagram
 Connect the pins from the battery to the Battery-Emulator, according to this diagram:
 
