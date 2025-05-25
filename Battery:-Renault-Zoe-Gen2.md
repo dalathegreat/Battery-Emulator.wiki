@@ -12,13 +12,16 @@ There are 3x batteries available for the Zoe, This page focuses on the Gen2 52kW
 * [41kWh 2016-2019, Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1)
 * 52kWh 2019-, Gen2
 
-## Zoe 50kWh pictures and pinout
+## Zoe 52kWh pictures and pinout
 Credit goes to ljames28 for the excellent repo: https://github.com/ljames28/Renault-Zoe-PH2-ZE50-Canbus-LBC-Information
+
+Beware that the plug for previous generations battery fits the 52kw version but the pinout is different so it will not work.
+Allso note plug pinout is seen from the rear of the plug where the wires come out. If you cannot source a plug and are comfortable opening the battery, theres a handy industry std connector just on the inside, but the colors of wires change. (white visible below)
 ![image](https://github.com/user-attachments/assets/4465c968-0313-43d3-891f-a9bffd249863)
 ![connections](https://github.com/user-attachments/assets/1d5aa171-3da0-4ca1-b13e-3038e2d1f7e9)
 ![image](https://github.com/user-attachments/assets/ad6e4e05-2c7d-46c1-ace9-fc0b728329da)
 
-Beware that the plug for previous generations battery fits the 52kw version but the pinout is different so it will not work.
+
 
 ## Low voltage wiring diagram
 Connect the pins from the battery to the Battery-Emulator, according to this diagram:
