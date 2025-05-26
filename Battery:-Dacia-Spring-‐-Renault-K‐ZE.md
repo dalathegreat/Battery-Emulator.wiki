@@ -40,7 +40,7 @@ The battery has a service disconnect switch:
 
 ![image](https://github.com/user-attachments/assets/e0398e96-aebc-4601-a69f-fb7b70e43dbc)
 
-Note that there are two versions of the service disconnect switch. The 2022 model is different to 2023+. So if you purchase a service disconnect switch, make sure you get the correct model year!
+Note that there are two versions of the service disconnect switch. The 2021 model is different to 2022+. So if you purchase a service disconnect switch, make sure you get the correct model year!
 
 ![image](https://github.com/user-attachments/assets/c82d67e5-d2c1-4b1d-a5e8-56345b29a886)
 
