@@ -40,6 +40,11 @@ The battery has a service disconnect switch:
 
 ![image](https://github.com/user-attachments/assets/e0398e96-aebc-4601-a69f-fb7b70e43dbc)
 
+Note that there are two versions of the service disconnect switch. The 2022 model is different to 2023+. So if you purchase a service disconnect switch, make sure you get the correct model year!
+
+![image](https://github.com/user-attachments/assets/c82d67e5-d2c1-4b1d-a5e8-56345b29a886)
+
+
 The polarity of the High Voltage outputs can be seen here, Left is positive, Right is negative.
 Part number for HV connector is: 297A21306R.
 
