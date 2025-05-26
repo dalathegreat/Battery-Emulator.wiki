@@ -118,7 +118,7 @@ One user reported success by manually sending the CAN log file while the battery
 
 [resetLockedBYD_v1.txt](https://github.com/user-attachments/files/20038227/resetLockedBYD_v1.txt)
 
-About the power cycle and how I did it..
+User 1: About the power cycle and how I did it..
 - Battery-Emulator compiled with only TEST_FAKE_BATTERY and no inverter selected
 - Started with no power to either 12V constant or 12V ignition. I have separate switches for them though.
 - So first Battery-Emulator hardware is powered on.
@@ -128,6 +128,14 @@ About the power cycle and how I did it..
 - Once again radio silence.
 - Switch off 12V ignition.
 - Wait a few seconds and then switch off 12V constant.
+
+User 2 success story:
+- I have B+ and the 2 ignition wires on seperate switches.
+- I turn on B+ first then ignition.
+- Software was setup for BYD ATTO 3, v8.13.0
+- Then I ran unlock procedure via "More Battery Info" page
+- After the unlock I turned off ignition then B+ and the Liligo together then reverse process turning back on.
+- Contactors closed after.
 
 After battery is unlocked, you can remove the "USE_ESTIMATED_SOC" from the BYD-ATTO-3-BATTERY.h file. Enjoy the easy contactor closing that this brings 🙌
 
