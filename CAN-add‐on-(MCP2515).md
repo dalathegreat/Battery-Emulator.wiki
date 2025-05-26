@@ -26,6 +26,9 @@ These pins need to be connected between the LilyGo header and the MCP2515 board:
 | GND | GND input of MCP2515 | GND |
 | 3V | GND input of MCP2515 | VDD | 
 
+Note on CAN termination: The board doesn't have a 120 ohm terminating resistor enabled by default. If you want to enable this resistor (which is in most cases when running battery emulator extended can through this board), solder over the p1 pads on the back of the board.
+![image](https://github.com/user-attachments/assets/73581a81-d1fe-4913-a905-bc30cb0d4e6c)
+
 
 ### Option 1: MCP2515 powered via 5V (easiest no-solder method)
 (Available here: https://aliexpress.com/item/1005006646252397.html)
