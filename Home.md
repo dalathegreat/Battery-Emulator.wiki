@@ -4,13 +4,13 @@
 # Welcome to the Battery-Emulator wiki!
 
 ## How do I get started?
-- Pick a [supported solar inverter](https://github.com/dalathegreat/Battery-Emulator/wiki#supported-inverters-list) (solar panels optional)
-- Pick a [supported battery](https://github.com/dalathegreat/Battery-Emulator/wiki#supported-batteries-list)
-- Order the Battery-Emulator compatible hardware
-- Follow the [installation guidelines](https://github.com/dalathegreat/Battery-Emulator/wiki/Installation-guidelines) section for how to install and commission your battery
+- Pick a [supported solar inverter](https://github.com/dalathegreat/Battery-Emulator/wiki#supported-inverters-list) (solar panels optional) :sun_with_face: 
+- Pick a [supported battery](https://github.com/dalathegreat/Battery-Emulator/wiki#supported-batteries-list) :battery: 
+- Order the Battery-Emulator [compatible hardware](https://github.com/dalathegreat/Battery-Emulator/wiki#where-do-i-get-the-hardware-needed) :robot: 
+- Follow the [installation guidelines](https://github.com/dalathegreat/Battery-Emulator/wiki/Installation-guidelines) section for how to install and commission your battery properly :notebook: 
 
 ## Where do I get the hardware needed?
-There are many hardware kits that can run the Battery-Emulator software. The cheapest and most common board is the LilyGo T-CAN485. For those that need more reliable hardware, here are some alternatives:
+There are many hardware kits that can run the Battery-Emulator software. The cheapest and most common board is the "LilyGo T-CAN485". For those that need more reliable and certifiable hardware, the "Stark CMR" is highly recommended. Here are all alternatives:
 
 |  Product |  Product Link | Notes | CAN interfaces |
 | :--------: | :---------: | :---------: | :---------: |
