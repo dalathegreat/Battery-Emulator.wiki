@@ -1,11 +1,19 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-# BYD Atto 3 battery pack information
-There are two versions of the battery, with varying voltage range depending on cell count. Make sure the pack you are intending to use, matches the voltage range required by your inverter.
+# Compatible BYD batteries
+There are two versions of the BYD battery, with varying voltage range depending on cell count. Make sure the pack you are intending to use, matches the voltage range required by your inverter! Also the Atto 3 is called Yuan Plus in some regions.
+
+50kWh BYD Atto 3 ✅ (Note on contactors below)
+60kWh BYD Atto 3 ✅
+60kWh BYD Seal ✅ 
+
+Confirmed working BYD Seal 60kWh battery example sticker:
+
+![image](https://github.com/user-attachments/assets/790449a8-5fcc-4685-a7ab-c549a4145c9c)
 
 > [!NOTE]  
-> If you intend to run two Atto3 batteries in [parallel](https://github.com/dalathegreat/Battery-Emulator/wiki/Double-Battery), make sure they are both the same model!
+> If you intend to run two BYD batteries in [parallel](https://github.com/dalathegreat/Battery-Emulator/wiki/Double-Battery), make sure they are both the same model!
 
 ### 50kWh Standard range
 Note: Contactor closing not yet stable on 50kWh batteries, they close and open again shortly. CAN log file wanted from 50kWh vehicle, so we can solve this!
@@ -24,7 +32,7 @@ Note: Contactor closing not yet stable on 50kWh batteries, they close and open a
 * Min pack voltage 125*3.0 = 375 V
 
 > [!IMPORTANT]  
-> If the Atto 3 pack is sourced from a crashed vehicle, the battery could be locked. This means it will refuse to activate the contactors AND no updating of SOC%. We estimate SOC% from battery voltage to workaround this issue. In this state, the battery BMS is still alive, balancing cells and receiving and sending CAN messages. Modifying the contactors switching is possible, as per info below. If the battery is not crashed, the contactors will turn on via CAN when the Battery-Emulator is started. 
+> If the battery pack is sourced from a crashed vehicle, the battery could be locked. This means it will refuse to activate the contactors AND no updating of SOC%. We estimate SOC% from battery voltage to workaround this issue. In this state, the battery BMS is still alive, balancing cells and receiving and sending CAN messages. Modifying the contactors switching is possible, as per info below. If the battery is not crashed, the contactors will turn on via CAN when the Battery-Emulator is started. 
 
 The extended range nominal 60.48 kWh BYD Atto 3 blade battery pack is 1.2m wide by 2.1m long and 120mm high, weighing 402kg. 
 The battery chemistry is LFP (LiFePO4). The battery configuration is 126s1p, estimated capacity of fully charged pack is 126 cells at nominal 3.2V x 150Ah connected in series = 60.48 kWh. Fully charged the pack produces total voltage of 445V max (3.5V/cell) and at 10% SOC, about 405V (3.2V/cell), as measured and monitored by OBD2 CarScanner during charging.
