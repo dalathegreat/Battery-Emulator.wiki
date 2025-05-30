@@ -2,6 +2,8 @@
 Here's a collection of 3d-printable parts that you can utilize in your build
 
 - LilyGo DIN rail: [Thingiverse - DIN Rail enclosure for Lilygo T-CAN-485 Module](https://www.thingiverse.com/thing:6788996)
+- LilyGo Vertical Din-rail case: (Printables: https://www.printables.com/model/1312677-lilygo-t-can485-dinrail-case)
+
 ## Kia/Hyundai 39/64kWh
 - AUX HV cover [AUX HV COVER KIA HYUNDAI.zip](https://github.com/user-attachments/files/18517606/AUX.HV.COVER.KIA.HYUNDAI.zip)
 - low voltage plug to collect all cables to 20mm pipe [LV COVER KIA HYUNDAI.zip](https://github.com/user-attachments/files/18517605/LV.COVER.KIA.HYUNDAI.zip)
