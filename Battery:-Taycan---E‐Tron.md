@@ -54,4 +54,7 @@ OBD data via Diagnostics Looking at Cell voltages 63% SOC total 751.2v 12-13mv D
 OBD Data from Carscanner App Toggling through menus and again ending with cell voltages display
 [CarScannerOBD.log](https://github.com/user-attachments/files/20393927/CarScannerOBD.log)
 
+LOG in CANFD standalone 30/05/2025
+[TaycanFDstanalone.log](https://github.com/user-attachments/files/20522032/TaycanFDstanalone.log)
+
  
