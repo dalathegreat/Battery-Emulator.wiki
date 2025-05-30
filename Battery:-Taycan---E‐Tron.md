@@ -57,4 +57,6 @@ OBD Data from Carscanner App Toggling through menus and again ending with cell v
 LOG in CANFD standalone 30/05/2025
 [TaycanFDstanalone.log](https://github.com/user-attachments/files/20522032/TaycanFDstanalone.log)
 
+![Screenshot 2025-05-30 152852](https://github.com/user-attachments/assets/24066fb1-3698-4ca7-b2ed-6de378ab818d)
+
  
