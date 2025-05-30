@@ -2,7 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 # Compatible BYD batteries
-There are two versions of the BYD battery, with varying voltage range depending on cell count. Make sure the pack you are intending to use, matches the voltage range required by your inverter! Also the Atto 3 is called Yuan Plus in some regions.
+The code supports two sizes of BYD batteries, with varying voltage range depending on cell count. Make sure the pack you are intending to use, matches the voltage range required by your inverter! Also the Atto 3 is called Yuan Plus in some regions.
 
 - 50kWh BYD Atto 3 ✅ (Note on contactors below)
 - 60kWh BYD Atto 3 ✅
