@@ -4,9 +4,9 @@
 # Compatible BYD batteries
 There are two versions of the BYD battery, with varying voltage range depending on cell count. Make sure the pack you are intending to use, matches the voltage range required by your inverter! Also the Atto 3 is called Yuan Plus in some regions.
 
-50kWh BYD Atto 3 ✅ (Note on contactors below)
-60kWh BYD Atto 3 ✅
-60kWh BYD Seal ✅ 
+- 50kWh BYD Atto 3 ✅ (Note on contactors below)
+- 60kWh BYD Atto 3 ✅
+- 60kWh BYD Seal ✅ 
 
 Confirmed working BYD Seal 60kWh battery example sticker:
 
