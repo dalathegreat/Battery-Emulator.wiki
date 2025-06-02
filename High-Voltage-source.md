@@ -14,15 +14,15 @@ The HIA4V1 has been used successfully to precharge the MEB battery's inverter po
 
 ![image](https://github.com/user-attachments/assets/582fdc58-b5f0-4438-b2fb-e2dad54a54a1)
 
-## Modified HIA4V1 (for Lilygo)
+## Modified HIA4V1 directly controlled via digital output ESP32 (for Lilygo and Stark CMR)
 
 The HIA4V1 contains a 555 based oscillator, with the output connected to a MOSFET. This MOSFET is 3v3 compatible, which means we can directly control it from an ESP32 based board like the lilygo.
 
 To do this:
 - first remove the 620 ohm smd resistor (marked 621) from the board. Easiest way to do this is put some solder on top of the resistor such that it covers both ends, melting the solder of both ends and thus releasing the resistor.  
 - In place of the above resistor, on the pad closest to the MOSFET, solder a small wire.
-- Connect this wire via a 330 ohm resistor to a pin on the lilygo (eg. io25).
-- Solder a gnd wire to gnd pin of the connector on the underside of the board (if the low voltage gnd of the HIA4V1 is already shared with the lilygo, this step is not necessary). And connect this to the gnd of the lilygo.
+- Connect this wire via a 330 ohm resistor to a pin on the lilygo (eg. io25) or Stark CMR (eg. io19 GPIO header).
+- Solder a gnd wire to gnd pin of the connector on the underside of the board (if the low voltage gnd of the HIA4V1 is already shared with the lilygo, this step is not necessary). And connect this to the gnd of the lilygo or connect to GND of Stark CMR GPIO header
 
 ![image](https://github.com/user-attachments/assets/d93ed573-9fe0-48fe-bb53-1e0afe9de697) 
 ![image](https://github.com/user-attachments/assets/7299e5d0-cd37-4e06-870f-e70b5531ad86) 
@@ -37,13 +37,12 @@ ledcWrite(PRECHARGE_PIN, 0); to turn the output off.
 
 Note that these values depend on the current the HIA4V1 has to provide. I also biased my board with 4x 140k resistors in series across the HV output (4x to increase voltage handling capability), to prevent very high output voltage in no-load situations (which may damage connected equipment).
 
-## Modified HIA4V1 (for Stark CMR)
-The Stark CMR HW has FET outputs directly powered from the main supply, which must be 12V for this to work.
+## Modified HIA4V1 for control via FET board (possible for Lilygo and Stark CMR)
 
 HIA4V1 modifications:
 * Remove 6 (marked) components on the primary side of the transformer
-* Bridge the primary side of the coil to the power pin
-* Add the output bias resistors 4x 140k (or equivalent) on the HV output pins, protected with shringsleve
+* Bridge the primary side of the coil to the power pin (A)
+* Add the output bias resistors 4x 140k (or equivalent) on the HV output pins, protected with shrinksleve (B)
 * Clearly mark the polarity of the HV output to avoid confusion
 
 Frontside modifications - Components to be removed and output polarity marking:
@@ -57,10 +56,11 @@ This method can also be used with the Lilygo HW if a seperate FET board is used,
 ToDO add link, for now google for: 15A 400W MOS FET Trigger Switch Drive Module PWM Regulator
 
 Wiring diagram:
-![image](https://github.com/user-attachments/assets/4db74f47-14b7-4729-9f44-a7decb872dc4)
+![image](https://github.com/user-attachments/assets/064f2aa2-7245-4f0c-81d4-f516adc01483)
+
 
 ## Decoupling inverter from battery during precharge
-During precharge the inverter will see a high voltage on its inputs pins. The inverter we have tested on will use this a trigger to startup. This will put a load on this high voltage while the contactors of the battery are not yet closed. This load will disrupt the precharging sequence and will cause the precharge to fail.
+During precharge the inverter will see a high voltage on its inputs pins. The inverters we have tested on will use this a trigger to startup. This will put a load on this high voltage while the contactors of the battery are not yet closed. This load will disrupt the precharging sequence and will cause the precharge to fail.
 In order to prevent this we decouple the positive input from the inverter while precharging. This is done via a normaly closed (NC) high voltage contact. When the precharge sequence is active, this contact will be opened, decoupling the battery and precharge circuit from the inverter.
 We use a normally closed contact, because this does not require any power during normal operation.
 
