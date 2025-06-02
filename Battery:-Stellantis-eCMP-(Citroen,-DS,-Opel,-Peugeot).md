@@ -36,15 +36,15 @@ The eCMP platform comes in three different physical sizes, A, B and C type:
 ### Wiring pinout
 The following pinout has been reverse engineered on an ë-C4
 
-- 1 (green) - CAN H
-- 2 (white) - CAN L
-- 5 (yellow) - 12v WAKE UP
-- 6 (green) - unknown
-- 7 (red) - 12v permanent
-- 10 (grey) - 12v permanent
+- 1 (green) - CAN H (Connect to Battery Emulator CAN H)
+- 2 (white) - CAN L (Connect to Battery Emulator CAN L)
+- 5 (yellow) - 12v WAKE UP (Connect to permanent 12V)
+- 6 (green) - Crash signal (12V via PWM, Relay/SSR needed, Battery Emulator pin X)
+- 7 (red) - 12v permanent (Connect to permanent 12V)
+- 10 (grey) - 12v permanent (Connect to permanent 12V)
 - 11 (yellow) - unknown
 - 12 (pink) - unknown
-- 14 (light grey) - GND 
+- 14 (light grey) - GND (Connect to GND for the 12V feed)
 
 ![image](https://github.com/user-attachments/assets/ef0daa40-60b6-499a-aadb-470a494c0de9)
 
