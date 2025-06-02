@@ -34,7 +34,7 @@ Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 Needs to be uncommented for the software to emulate the correct protocol. 
 
 > [!IMPORTANT]  
-> The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. Pylon options are located in the file `/Battery-Emulator/Software/src/inverter/FERROAMP-CAN.h`
+> The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. Pylon options are located in `/Battery-Emulator/Software/src/inverter/FERROAMP-CAN.h` and `/Battery-Emulator/Software/src/inverter/FERROAMP-CAN.cpp` files.
 
 - TOTAL_CELL_AMOUNT 420 // Edit steps of 30, as how much your battery Wh is. 30 = 3552Wh, so 420 = 49728Wh*
 - MODULES_IN_SERIES 4
@@ -44,7 +44,10 @@ Needs to be uncommented for the software to emulate the correct protocol.
 
 *If you want Ferroamp support to see our battery in correct way you can't change in 30 steps since the battery that matches EV-packs voltage comes in 4 modules 30x4=120. So to look good to Ferroamp support you can only change in steps of 120.
 
-<img width="725" alt="image" src="https://github.com/user-attachments/assets/989c0b80-7888-4dde-99a2-0c3110e45a77" />
+<img width="715" alt="image" src="https://github.com/user-attachments/assets/4acda483-4691-4fc0-a53c-3c5047bf31dd" />
+
+<img width="722" alt="image" src="https://github.com/user-attachments/assets/73cca1b1-be1d-470f-b63b-024f4f134fb9" />
+
 
 Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
 
