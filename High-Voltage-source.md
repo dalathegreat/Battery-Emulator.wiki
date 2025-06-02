@@ -78,18 +78,9 @@ The precharge code itself is located in the folder Software/src/communication/pr
 
 https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/src/communication/precharge_control/precharge_control.cpp
 
-At the time of writing (release 8.8.1) the following pins are used for all HW configurations
+At the time of writing (release 8.13.0) both Lilygo and Stark CMR are support out of the box.
 
-* Precharge PWM pin: PRECHARGE_PIN
-* Decoupling contactor pin: POSITIVE_CONTACTOR_PIN
-
-Note: If you use Stark CMR you have to manually update this. For Stark CMR the PRECHARGE_PIN cannot be used for a PWM signal, it has a relais. I (intent to) swap the pins around POSITIVE_CONTACTOR_PIN for PWM and PRECHARGE_PIN for decoupling, but this requires a manual code update. (still to be tested)
-
-The mapping of the pins towards the physical hardware can be found in the corresponding file linked to the hardware you use, located in the directory Software/src/devboard/hal.
+The mapping of the pins towards the physical hardware can be found in the corresponding file linked to the hardware you use, located in the directory Software/src/devboard/hal. Make sure to double check the connection is as expected.
 
 https://github.com/dalathegreat/Battery-Emulator/tree/main/Software/src/devboard/hal
 
-This is also the easiest location to when you are using Stark CMR to swap these pins around (32 and 25) 
-Using Pin 25 as Decoupling contactor and Pin 32 as Precharge PWM pin.
-
-![image](https://github.com/user-attachments/assets/5e5684ba-2e22-4883-a170-5ee2a776e3f8)
