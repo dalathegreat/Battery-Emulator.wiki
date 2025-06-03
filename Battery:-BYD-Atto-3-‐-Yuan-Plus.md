@@ -6,13 +6,19 @@ The code supports two sizes of BYD batteries, with varying voltage range dependi
 
 |  Product Type |  Byd Model  | Energy | Capacity | Nominal voltage | Status |
 | :-----------: | :---------: | :----: | :------: | :-------------: | :----: |
-| PA4 | Tang | 86.4kWh  | 150Ah | 640V | -
 | PE4 | Seal | 61.66kWh | 150Ah | 409.6V | ✅
-| PE5 | Seal   | 82.56kWh | 150Ah | 550.4V | ?
-| PE6 | ??   | 82.56kWh | 150Ah | 550.4V | -
-| PK3 | Dolphin | 49.92kWh | 150Ah | 332.8V | -
 | ??? | Atto 3 | 50kWh | ? | ? | ✅ (Note on contactors below)
 | P48 | Atto 3 | 60.48kWh | 150Ah | 403.2V | ✅ 
+
+Other BYD batteries (untested)
+
+|  Product Type |  Byd Model  | Energy | Capacity | Nominal voltage | Status |
+| :-----------: | :---------: | :----: | :------: | :-------------: | :----: |
+| PA4 | Tang | 86.4kWh  | 150Ah | 640V | -
+| PE5 | Seal   | 82.56kWh | 150Ah | 550.4V | -
+| PE6 | ??   | 82.56kWh | 150Ah | 550.4V | -
+| PK3 | Dolphin | 49.92kWh | 150Ah | 332.8V | -
+| P07 | T3     | 50.37kWh | 115Ah | 438V | -
 | P94 | Dolphin | 44.928kWh | 135Ah | 332.8V | -
 
 
