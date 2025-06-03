@@ -57,6 +57,7 @@ The Kostal inverter works via RS485. Connect pins A, B and GND from the Kostal c
 
 
 Use this tree of the battery emulator on a LilyGo: https://github.com/lewurm/Battery-Emulator/tree/rs485-sniffing
+Compile with Arduino ide ESP32 firmware 3.1.3.
 It will just print whatever bytes are seen on the RS485 line to the USB serial.
 
 In terms of wiring, connect A/B/GND accordingly between inverter and LilyGo.  Power the LilyGo via USB-C (connect to a Laptop) and observe the serial monitor.
