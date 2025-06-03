@@ -4,9 +4,17 @@
 # Compatible BYD batteries
 The code supports two sizes of BYD batteries, with varying voltage range depending on cell count. Make sure the pack you are intending to use, matches the voltage range required by your inverter! Also the Atto 3 is called Yuan Plus in some regions.
 
-- 50kWh BYD Atto 3 ✅ (Note on contactors below)
-- 60kWh BYD Atto 3 ✅
-- 60kWh BYD Seal ✅ 
+|  Product Type |  Byd Model  | Energy | Capacity | Nominal voltage | Status |
+| :-----------: | :---------: | :----: | :------: | :-------------: | :----: |
+| PA4 | Tang | 86.4kWh  | 150Ah | 640V | -
+| PE4 | Seal | 61.66kWh | 150Ah | 409.6V | ✅
+| PE5 | Seal   | 82.56kWh | 150Ah | 550.4V | ?
+| PE6 | ??   | 82.56kWh | 150Ah | 550.4V | -
+| PK3 | Dolphin | 49.92kWh | 150Ah | 332.8V | -
+| ??? | Atto 3 | 50kWh | ? | ? | ✅ (Note on contactors below)
+| P48 | Atto 3 | 60.48kWh | 150Ah | 403.2V | ✅ 
+| P94 | Dolphin | 44.928kWh | 135Ah | 332.8V | -
+
 
 Confirmed working BYD Seal 60kWh battery example sticker:
 
