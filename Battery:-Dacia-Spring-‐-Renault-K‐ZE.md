@@ -28,6 +28,7 @@ The battery contains a terminating resistor. The LV connector on the battery has
 The pin numbering is engraved on the LV connector (PT06A-12-10S)
 
 ![image](https://github.com/user-attachments/assets/e4a1b27a-2bc4-4510-8042-c181663d7c10)
+
 Try to source at least the LV connector, scrapers are happy to cut the cables and give them usually for free.
 If possible, get the HV connector too. Makes thinks look nicer
 
