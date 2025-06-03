@@ -14,7 +14,7 @@ Other BYD batteries (untested)
 
 |  Product Type |  Byd Model  | Energy | Capacity | Nominal voltage | Status |
 | :-----------: | :---------: | :----: | :------: | :-------------: | :----: |
-| PA4 | Tang | 86.4kWh  | 150Ah | 640V | -
+| PA4 | Tang | 86.4kWh  | 135Ah | 640V | -
 | PE5 | Seal   | 82.56kWh | 150Ah | 550.4V | -
 | PE6 | ??   | 82.56kWh | 150Ah | 550.4V | -
 | PK3 | Dolphin | 49.92kWh | 150Ah | 332.8V | -
