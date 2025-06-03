@@ -29,21 +29,21 @@ The pin numbering is engraved on the LV connector (PT06A-12-10S)
 
 ![image](https://github.com/user-attachments/assets/e4a1b27a-2bc4-4510-8042-c181663d7c10)
 
-Try to source at least the LV connector, scrapers are happy to cut the cables and give them usually for free.
-If possible, get the HV connector too. Makes thinks look nicer
+Try to source at least the LV connector; scrapers are happy to cut the cables and usually give them for free.
+Get the HV connector too. Makes things look nicer.
 
 Connect the battery to the Battery-Emulator according to this diagram:
 
 ![image](https://github.com/user-attachments/assets/aac860e3-4583-4f1b-b907-661e7918715c)
 
-12V power info: The preacharge+contactors consume 1,5A. The BMS itself uses 0,1A
+12V power info: The preacharge+contactors consume 1.5A. The BMS itself uses 0.1A
 
 ## Wiring, High voltage
 The battery has a service disconnect switch:
 
 ![image](https://github.com/user-attachments/assets/e0398e96-aebc-4601-a69f-fb7b70e43dbc)
 
-Note that there are two versions of the service disconnect switch. The 2021 model is different to 2022+. So if you purchase a service disconnect switch, make sure you get the correct model year!
+Note that there are two versions of the service disconnect switch. The 2021 model is different to 2022+. So, if you purchase a service disconnect switch, make sure you get the correct model year!
 
 ![image](https://github.com/user-attachments/assets/c82d67e5-d2c1-4b1d-a5e8-56345b29a886)
 
