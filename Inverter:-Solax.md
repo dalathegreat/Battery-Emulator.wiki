@@ -135,3 +135,6 @@ BMS port pin 4 is CAN-H pin 5 CAN-L (for Solax X3 G4). Connect only these two wi
 
 ## Notes about Ultra
 When using two batteries, the Ultra inverter only connects both batteries if the second one closes its contactor exactly at the time the inverter requests it to close. if both contactors are closed from the beginning then it will not turn on. I tried a bit the last days and the best option at least for tesla batteries is to start with inverter_allows_contactor_closing = false and after the inverter requests it set inverter_allows_contactor_closing = true. After that happened I will never reset it to false since tesla batteries sometimes won't be able to close the contactor any more.
+
+## Notes on Offgrid Solax
+Using any inverter in offgrid mode can result in overdischarging of the battery. Make sure you have a way for the Battery to open the contactors incase the battery gets overdischarged. Either use GPIO controller contactors, or make sure that the Battery-Emulator is able to open the contactors on demand. A good test is to use the "Open Contactors" button in the Battery-Emulator Webserver, and observe if the system is able to shut itself down. If the system does not shut down, it is not safe for offgrid use.
