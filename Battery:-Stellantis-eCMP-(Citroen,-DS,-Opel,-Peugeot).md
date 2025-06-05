@@ -58,10 +58,10 @@ Did your battery not come with all the required cables/plugs? No worries, here a
 High voltage connectors: https://a.aliexpress.com/_EImj7ZG
 
 
-Low voltage connector: 27ZRO-B-1A (unverified)
-Pins 0.3 to 0.5 mm$`^2`$: SZRO-A021T-M0.64 
-Pins 0.75 to 0.85 mm$`^2`$: SZRO-A031T-M0.64 
-Dummy Plug: WPHDP-H-1A-H
+- Low voltage connector: 27ZRO-B-1A (unverified)
+- Pins 0.3 to 0.5 mm$`^2`$: SZRO-A021T-M0.64 
+- Pins 0.75 to 0.85 mm$`^2`$: SZRO-A031T-M0.64 
+- Dummy Plug: WPHDP-H-1A-H
 
 ### Reverse engineering info
 Can Logs can be found here:
