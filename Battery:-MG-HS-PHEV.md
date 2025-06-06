@@ -2,6 +2,9 @@ WIP
 
 This integration is pending on logs from vehicle and battery
 
+## Specifications
+The 2018–present MG HS PHEV comes with a 16.6kWh battery.
+
 ## Connectors
 The MG HS PHEV battery has 3 separate HV connectors that require interlock to be seated (Orange), and a Low Voltage signal connector (Green). There are also two coolant ports that can be used for thermal management, left is inlet, right is outlet (optional)
 
