@@ -127,6 +127,17 @@ The "More battery info" page also now shows what is used. It will either show Es
 
 ![image](https://github.com/user-attachments/assets/44e9f944-8d1e-4641-b4c2-707cc47250a1)
 
+## SOC Drift overtime
+Workaround for drifted soc.
+Is you are using BMS soc and experiencing drifting soc, where the charge stops before soc reaching 100%.
+Over time the soc might drift further down and a way to regain  some capacity is to switch from
+BMS soc to soc estimated by voltage.
+Discharge the battery as low as you feel comfortable (BMS soc will at some point hit 0%, but keep going).
+Limit your discharge current towards the end, high current discharge will make the estimated soc inaccurate.
+When the battery is discharged to desired level switch back to BMS soc and charge the battery.
+Depending on how deep you discharged the battery it might not reach 100%, but hopefully get higher soc than earlier.
+From time to time this procedure may have to be repeated.
+
 ### How do I unlock a crashed battery?
 There are two methods to try and unlock the battery. Note, not everyone is able to unlock the battery for some reason still unknown. The methods are via More Battery Info page, and alternatively via CAN Replay
 
