@@ -10,4 +10,4 @@ The MG5 battery has 3 separate HV connectors that require interlock to be seated
 ## Low voltage connector
 MORE INFO NEEDED ON PINS
 
-![image](https://github.com/user-attachments/assets/6a83fa57-4c7d-4560-b952-2235dc0df403)
+![image](https://github.com/user-attachments/assets/2de82d5f-213d-452a-8158-8dc6ca4b2257)
