@@ -166,6 +166,7 @@ Attached pictures from packs that did not detect all cells. Root cause was water
 ## Explanation of messages in battery Emulator screen
 
 Main Page:
+
 Software: 8.13.0 Hardware: LilyGo T-CAN485 @ 76.7 °C	= Software version of BE and cpu temp.
 Uptime: 0 days, 16 hours, 28 minutes, 51 seconds	= Uptime of the board BE runs on.
 SSID: IoT RSSI:-84 dBm Ch: 1				= Signal strength of WiFi signal.
