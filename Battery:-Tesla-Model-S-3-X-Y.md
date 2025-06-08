@@ -58,7 +58,7 @@ All Model S/X packs are NCM/A chemistry
 
 Some Model 3/Y packs are LFP chemistry, and some are NCM/A chemistry.
 
-The code autodetects incase you have an LFP battery, but the detection method can take up to 5minutes. Incase you want to speed this up for additional safety, define `LFP_CHEMISTRY` in the `TESLA-BATTERY.h` file. Why define LFP you might ask? Well in some rare circumstances, like say you restart everything when the battery sits at true 100% charge, it will be treated as a NCM battery for the first few minutes of boot. This might overcharge the battery, until it figures out it is an LFP pack and should use the more restricted voltage range.
+The code autodetects incase you have an LFP battery, but the detection method can take up to 5minutes. Incase you want to speed this up for additional safety, define `LFP_CHEMISTRY` in the `USER_SETTINGS.h` file. Why define LFP you might ask? Well in some rare circumstances, like say you restart everything when the battery sits at true 100% charge, it will be treated as a NCM battery for the first few minutes of boot. This might overcharge the battery, until it figures out it is an LFP pack and should use the more restricted voltage range.
 
 ## Part numbers for Tesla Model 3 batteries
 Incase your battery is missing some wires/fuses, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
