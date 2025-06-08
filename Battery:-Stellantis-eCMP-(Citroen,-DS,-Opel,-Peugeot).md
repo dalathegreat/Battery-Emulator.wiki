@@ -66,4 +66,10 @@ High voltage connectors: https://a.aliexpress.com/_EImj7ZG
 ### Reverse engineering info
 Can Logs can be found here:
 
+### Unlocking the battery
+Under the "More Battery Info" page you can run collision unlock, contactor stuck unlock, and isolation error unlocking procedures. Remember to press the "Open contactors" button via the main page before running these requests, otherwise they wont work.
+
+![image](https://github.com/user-attachments/assets/bdf607c4-fab9-434d-9556-0f4473c7c886)
+
+
 https://drive.google.com/drive/folders/1S-Nf0dN5nZi71HhXIoM3GTydEk_VHHuM?usp=drive_link
