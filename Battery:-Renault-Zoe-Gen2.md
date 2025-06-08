@@ -31,7 +31,8 @@ Connect the pins from the battery to the Battery-Emulator, according to this dia
 Also the below circuit diagram included a CAN Filter (as required for some invertors) and the optional equipment stop button.
 
 
-![image](https://github.com/user-attachments/assets/fc38027d-60bd-47e2-9927-68114766d899)
+![image](https://github.com/user-attachments/assets/d17cd1da-b9cd-4cea-9581-ad978865f9a5)
+
 
 > [!NOTE]
 > This Zoe battery contains GND switched precharge relay and positive contactor. There is no negative contactor to control
