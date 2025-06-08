@@ -67,7 +67,7 @@ Incase your battery is missing some wires/fuses, here are the OEM part numbers a
 | Pyrofuse | 1064689 106469-00-J 1064689-00 10646900J 1064689-00 | https://www.amazon.com/dp/B0CBRQJL7B?psc=1&ref=ppx_yo2ov_dt_b_product_details |
 | HV connector | 1109000-00 | https://ingenext.ca/products/tesla-model-3-asy-hv-harn-rdu-m3-1109000-00-d |
 | X098 connector | 6189-7077 13 Pin Sumitomo Sealed Female | https://www.aliexpress.com/item/1005003491557509.html?spm=a2g0o.order_list.order_list_main.11.21ef1802JIEhLs  |
-| Penthouse socket | Torx Socket 10EPR | https://www.fcpeuro.com/products/epr-torx-plus-socket-set-1-4-drive-5-piece-cta-manufacturing-5064  |
+| Penthouse socket | Torx Socket 10EPR | https://www.fcpeuro.com/products/epr-torx-plus-socket-set-1-4-drive-5-piece-cta-manufacturing-5064 or https://vi.aliexpress.com/item/1005006015748803.html  |
 
 ## Replace the Pyrofuse
 The Pyrofuse is located inside penthouse cover. It blows if the car’s airbags go off, so it’s likely you’ll need to replace it. Whilst it is possible to bypass it (using a DC circuit breaker and 2 Ohm resistor across the monitoring pins) this is not recommended as the Pyro fuse self-monitors load and can trip on its own (even though the car central computer isn’t running) so it’s best to use a proper pyro fuse and retain the original safety functionality that it provides. This is probably the most dangerous part of the process. Refer to the safety section and ensure you’re wearing PPE
