@@ -103,6 +103,8 @@ In case your battery is missing some wires/disconnect switches, here are the OEM
 | High voltage connector 6kW PTC 297A6 3NA0A |  ~~[Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A6-3NA0A&_sacat=0)~~ Is not the right cable. |
 | 4ch SSR on DIN rail. Make sure you get DC-CN. | [AliExpress](https://aliexpress.com/item/1005007825084745.html) |
 
+A [Google spreadsheets](https://docs.google.com/spreadsheets/d/14ghFL5mUg0hlUOsraOJc9BExlsMp5ClRRITRSQVLfkA/edit?gid=0#gid=0) with parts and links for a Bissan 40kwh battery and 8 kW inverter (30A fuses)
+
 297A6 3NA0A does not fit, you have to cut a part of it to use the pins!
 
 ![image](https://github.com/user-attachments/assets/af589952-4466-4759-9177-cefb77387869)
