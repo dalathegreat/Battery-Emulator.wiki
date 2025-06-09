@@ -6,6 +6,7 @@
 Here are some frequently asked questions and good info on the LEAF batteries
 * The following info is valid for both LEAF and e-NV200
 * Remember to seat the service disconnect switch. Without this fitted, the battery will not output any voltage when contactors are closed.
+This is how the SDS is used [https://www.youtube.com/watch?v=tbo2Qzdj-Rg]((Youtube)).
 * If you are using the 2011-2012 24kWh battery, you can enable INTERLOCK_REQUIRED in the software for extra safety. Then the software checks that high voltage connectors are plugged in before you can start.
    * If you use INTERLOCK_REQUIRED on a 2013+ battery, both HV plugs need to be seated (80kW and 6kW heater)
    * For 2013+ it is recommended to not use INTERLOCK_REQUIRED due to the inconvenience of having to source both HV connectors
@@ -65,6 +66,10 @@ To keep things simple, it is recommended to use Solid State Relays (SSR). These 
 - (LilyGo) Positive Contactor pin 32 - Positive SSR + input
 - (LilyGo) Negative Contactor pin 33 - Negative SSR + input
 - (LilyGo) GND - All 3x SSR - input
+
+If you use SSR, uncomment the following line in the `USER_SETTINGS.h` file
+
+`//#define PWM_CONTACTOR_CONTROL //Enable this line to use PWM for CONTACTOR_CONTROL, which lowers power consumption and heat generation. CONTACTOR_CONTROL must be enabled.`
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/06e007b4-bc97-4f21-a37f-34016b46ac4a)
 
