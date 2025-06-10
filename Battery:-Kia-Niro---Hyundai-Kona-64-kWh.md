@@ -68,6 +68,9 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 | HV connector, Yura 110WP 2F, 18790 11883 |  KIA dealer, 11€ (Only has interlock, no HV pins)  |
 | Low voltage connector KET MG656922-5 (requires [C025](https://m.alibaba.com/x/AxdkCn?ck=pdp) and [C060](https://m.alibaba.com/x/AxdkCS?ck=pdp) pins) |  [Alibaba](https://m.alibaba.com/x/AxdkBM?ck=pdp)  |
 
+![image](https://github.com/user-attachments/assets/b61ec359-75c5-4edb-b241-133ff86c50be)
+
+
 
 ## Wiring info
 
