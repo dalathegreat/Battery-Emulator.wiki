@@ -61,3 +61,8 @@ Spring keeps the HV voltage between 218V (0% SOC) and 304V (100% SOC)
 You can adjust SOC min percentage and SOC max percentage from the emulator settings to keep the battery voltage somewhere in the above voltage range. Like -5 / 85 with current build (june 2025)
 
 If you see strange cell imbalance or HV voltages - reset the BMS: Pause charge/discharge, open contactors, cut 12V to the battery for ~30sec, then apply 12V again, close contactors, resume charge/discharge. Might need to reset the emulator
+
+## Completed builds:
+![2025-06-07-6133-s](https://github.com/user-attachments/assets/ca02455e-ae43-4dbe-91db-888d990cbf89)
+![2025-06-07-6131-s](https://github.com/user-attachments/assets/19080cc5-e3af-4e59-8cfe-8b09383e3c89)
+
