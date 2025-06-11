@@ -63,6 +63,7 @@ You can adjust SOC min percentage and SOC max percentage from the emulator setti
 If you see strange cell imbalance or HV voltages - reset the BMS: Pause charge/discharge, open contactors, cut 12V to the battery for ~30sec, then apply 12V again, close contactors, resume charge/discharge. Might need to reset the emulator
 
 ## Completed builds:
+DIY wooden support, with space for the fuse underneath
 ![2025-06-07-6133-s2](https://github.com/user-attachments/assets/2cfa7fa2-a4ad-4418-b04d-8a2654401de6)
 
 ![2025-06-07-6131-s](https://github.com/user-attachments/assets/19080cc5-e3af-4e59-8cfe-8b09383e3c89)
