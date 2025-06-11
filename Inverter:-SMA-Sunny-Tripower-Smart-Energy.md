@@ -60,3 +60,5 @@ Todo!
 ## Installation examples
 Please feel free to add!
 
+![image](https://github.com/user-attachments/assets/96d7a08e-04c1-4799-8d1b-9140ef9c7c6a)
+
