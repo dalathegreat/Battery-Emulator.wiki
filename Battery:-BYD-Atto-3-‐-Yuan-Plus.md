@@ -134,7 +134,7 @@ Some users experience a phenomenon where the battery’s SOC appears to drift wh
 > There is no permanent fix yet, but the following workaround can help recover some capacity.
 > Perform this procedure only when the drift noticeably affects available capacity. Frequent deep discharging can reduce battery lifespan.
 
-- Change the SOC method from BMS measured to voltage-based estimation.
+- Change the SOC method from BMS measured to voltage-based estimation. From version 8.14.0 this can be done from the "More Battery info" page.
 - Discharge the battery to a low but safe level. The deeper the discharge, the more capacity can be regained. However, this is a balancing act: going lower increases recovery potential but also risking battery health. Use your best judgment. Reduce discharge current near the end to avoid false low voltage readings. BMS SOC on the More info page will at some point show 0% while discharging, this is expected.
 - Revert to BMS measured SOC and charge the battery.
 
@@ -142,15 +142,15 @@ SOC may still not reach 100%, but charging should stop at a higher SOC than befo
 
 Repeat this procedure when necessary.
 
-### How do I unlock a crashed battery?
+## How do I unlock a crashed battery?
 There are two methods to try and unlock the battery. Note, not everyone is able to unlock the battery for some reason still unknown. The methods are via More Battery Info page, and alternatively via CAN Replay
 
-#### More Battery Info Unlock
+### More Battery Info Unlock
 There is a button in the "More Battery Info" page in the webserver, that when pressed will attempt to unlock the crashed battery.
 
 ![image](https://github.com/user-attachments/assets/61a5621a-5aa4-4a1c-88a3-92e9414e9226)
 
-#### CAN replay
+### CAN replay
 One user reported success by manually sending the CAN log file while the battery 
 
 [resetLockedBYD_v1.txt](https://github.com/user-attachments/files/20038227/resetLockedBYD_v1.txt)
