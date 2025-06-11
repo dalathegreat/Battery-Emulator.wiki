@@ -22,6 +22,7 @@ Double battery support is only available for highly stable battery types. The on
 - [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3) ✅
 - [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) ✅
 - [Kia-Hyundai 64/40 kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh)
+- Tesla support was removed, integration not stable enough :x: 
 
 If your batteries are not on this list, get in touch with a developer.
 
