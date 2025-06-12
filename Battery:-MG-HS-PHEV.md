@@ -14,4 +14,8 @@ The MG HS PHEV battery has 3 separate HV connectors that require interlock to be
 MORE INFO NEEDED ON PINS
 
 ![image](https://github.com/user-attachments/assets/2de82d5f-213d-452a-8158-8dc6ca4b2257)
+
+This pinout map is based on continuity testing with and identification of internal battery components.
 [MG HS battery front panel.xlsx](https://github.com/user-attachments/files/20715269/MG.HS.battery.front.panel.xlsx)
+
+
