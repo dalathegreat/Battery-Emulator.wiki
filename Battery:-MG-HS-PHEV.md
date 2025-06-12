@@ -18,4 +18,5 @@ MORE INFO NEEDED ON PINS
 This pinout map is based on continuity testing with and identification of internal battery components.
 [MG HS battery front panel.xlsx](https://github.com/user-attachments/files/20715269/MG.HS.battery.front.panel.xlsx)
 
-
+I think this is the connector. The one with the black face. I'll soon find out as I have one on order. there's a non-wired version too but this looks easier to implement.
+https://www.aliexpress.com/item/1005004815715620.html
