@@ -28,3 +28,5 @@ https://www.thingiverse.com/thing:7029497
 The lilygo has an internal voltage regulator, and input is rated at 5-12 volts. 
 Not all lillygos actually work on 5V. A higher input is needed often. 
 Some report issues above 12 volts, other run boards fine at 14.4 volts. It is not yet determined what causes these variations.
+
+It is recommended to use a PSU like [DC1036P](https://www.aliexpress.com/w/wholesale-DC1036P.html) or Well DC-HALE36-WL (36W)
