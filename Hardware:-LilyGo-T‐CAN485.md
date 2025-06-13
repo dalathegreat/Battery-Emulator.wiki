@@ -22,3 +22,4 @@ take this into consideration when building enclosures for it.
 
 There are several enclosure designs that can be 3D printed, so it can be mounted on a DIN rail.
  todo: add links to enclosure.
+The lilygo has an internal voltage regulator, and input is rated at 5-12 volts. Not all lillygos actually work on 5V. A higher input is needed often. Some report issues above 12 volts, other run boards fine at 14.4 volts. It is not yet determined what causes these variations.
