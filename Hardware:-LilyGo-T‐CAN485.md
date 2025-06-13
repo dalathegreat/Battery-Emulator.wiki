@@ -9,4 +9,8 @@ The hardware can be bought via sites like Aliexpress
 The hardware has more details on LilyGo's Github page
 https://github.com/Xinyuan-LilyGO/T-CAN485
 
-## Tips
+## Expanding the board
+The board comes with 1x CAN channel, and 1x RS485 channel. Some integrations need more than 1 channel, in these cases the LilyGo can be extended with add-on CAN channels:
+
+- [CAN add‐on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515))
+- [CAN-FD add on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD))
