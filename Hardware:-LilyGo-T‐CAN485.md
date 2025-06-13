@@ -21,4 +21,4 @@ Above 80 degrees the BE screen turns yellow as a warning, and above 95 degrees d
 take this into consideration when building enclosures for it.
 
 There are several enclosure designs that can be 3D printed, so it can be mounted on a DIN rail.
-# todo: add links to enclosure.
+ todo: add links to enclosure.
