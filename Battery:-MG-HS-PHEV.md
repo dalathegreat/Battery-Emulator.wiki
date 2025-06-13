@@ -4,6 +4,9 @@ This integration is pending on logs from vehicle and battery
 
 ## Specifications
 The 2018–present MG HS PHEV comes with a 16.6kWh battery.
+The 2024-psesent 2nd Generation MG HS PHEV comes with a 24.7kWh (Same as [Roewe RX5](https://en.wikipedia.org/wiki/Roewe_RX5)
+
+Initial focus has been on getting the 16.6kWh battery working with the Battery-Emulator
 
 ## Connectors
 The MG HS PHEV battery has 3 separate HV connectors that require interlock to be seated (Orange), and a Low Voltage signal connector (Green). There are also two coolant ports that can be used for thermal management, left is inlet, right is outlet (optional)
