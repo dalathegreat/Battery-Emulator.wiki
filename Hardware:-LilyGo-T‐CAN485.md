@@ -14,3 +14,11 @@ The board comes with 1x CAN channel, and 1x RS485 channel. Some integrations nee
 
 - [CAN add‐on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515))
 - [CAN-FD add on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD))
+
+## Enhancements notes, things to know
+The chip has the tendacy to run quite hot. Some people book good results by adding a heatsink on the chip, reducint heat.
+Above 80 degrees the BE screen turns yellow as a warning, and above 95 degrees damage is possible.
+take this into consideration when building enclosures for it.
+
+There are several enclosure designs that can be 3D printed, so it can be mounted on a DIN rail.
+# todo: add links to enclosure.
