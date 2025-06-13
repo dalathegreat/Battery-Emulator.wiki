@@ -22,6 +22,7 @@ If the situation is crifical (hot and direct sun), you can use a [Peltier elemen
 
 There are several enclosure designs that can be 3D printed, so it can be mounted on a DIN rail.
 https://www.thingiverse.com/thing:6788996
+
 https://www.thingiverse.com/thing:7029497
 
 The lilygo has an internal voltage regulator, and input is rated at 5-12 volts. 
