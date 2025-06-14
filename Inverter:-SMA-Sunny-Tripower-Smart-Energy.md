@@ -25,6 +25,8 @@ Keep in mind that you will also need automated contactor control via GPIO, or a 
 ## Connecting the Enable pin from Inverter to Battery-Emulator
 The inverter needs to be able to control the closing of the contactors. This is done via a signal, called the enable line. This Enable line is connected to GPIO 5 on the LilyGo board. Due to the signal being 12V, we need to step it down to 3.3V that the Battery-Emulator uses on its GPIO pins.
 
+NOTE: in some cases the GPIO 5 is already occupied by the battery (for example with a BMW i3 battery). An error will be thrown while compiling the battery emulator. The GPIO5 pin has to be assigned to e.g. GPIO 33
+
 This stepdown can be achieved with a resistor divider
 
 ![image](https://github.com/user-attachments/assets/20cf2d59-bac6-48bb-902e-a1cda7c16191)
@@ -55,7 +57,28 @@ The inverter needs to allow when to turn on the contactors for the pairing to wo
 After setting this up, flash the board!
 
 ## Inverter setup
-Todo!
+
+The SMA Hybrid inverter is sensitive when you try to install the battery to the inverter. Pairing the battery in the installation assistant is sometimes tricky 
+
+1. Power off the lillygo battery emulator
+2. Disconnect SMA CAN-bus connection
+3. Login to the SMA portal (your SMA inverter ip address )
+4. Start installation assistant (https://192.168.X.XXX/#/formwizard)
+5. Configure your SMA Portal till step 6 in the installation assistant.  (do not go to battery config yet)
+6. Power on the lillygo. Wait for the battery emulator to be fully booted
+7. Reconnect the SMA CAN-bus (https://192.168.X.XXX/#/formwizard) connection
+8. Go to step 7 in the installation assistant. It should be recognised. 
+9. Battery functional test:  charge/distcharge the battery, and proceed the installation assistance. 
+
+The battery should be recognised as a BYD Battery-Box Premium HVS battery. 
+
+Updating the battery emulator software requires (at least in 1 case) to disconnect the SMA CAN-bus to reboot. 
+1. Disconnect SMA CAN-bus
+2. Update battery emulator
+3. Wait for reboot 
+4. Connect SMA CAN-bus 
+5. Enjoy
+
 
 ## Installation examples
 Please feel free to add!
