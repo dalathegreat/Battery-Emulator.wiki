@@ -27,17 +27,37 @@ The inverter needs to be able to control the closing of the contactors. This is 
 
 NOTE: in some cases the GPIO 5 is already occupied by the battery (for example with a BMW i3 battery). An error will be thrown while compiling the battery emulator. The GPIO5 pin has to be assigned to e.g. GPIO 33
 
-This stepdown can be achieved with a resistor divider
+A small PCB with resistors and JST Connectors is a great way to stop down from 12v to ~3.3V. Parts list:
+* 2x 2.2K Ω resistor
+* 1x 1K Ω resistor
+* 1x 3K Ω resistor
+* 2x JST Connector 2 pins (1 for SMA Inverter enable line cables, 1 for Battery emulator cables)
 
-![image](https://github.com/user-attachments/assets/20cf2d59-bac6-48bb-902e-a1cda7c16191)
+
 
 The 1k resistor isn't technically needed but just in case there's a short it would limit the current into the LilyGo pin
 
-This is how the SBS should be connected to the lily/stark hardware 
-![image](https://github.com/user-attachments/assets/8666857d-613c-466e-995c-fb793470cb9e)
+Pin layout Custom PCB in the example below: 
+1. 12V Enable line SMA Tripower
+2. Ground SMA Tripower
+3. Ground Lillygo
+4. GPIO 05 or 33 (or a different pin that you configure) (Default is GPIO 05)
+
+This is how the connection for the SMA Hybrid Tripower would look like. 
+<img width="839" alt="image" src="https://github.com/user-attachments/assets/3869b235-45d9-4b68-b064-e87a63a9fd40" />
+
+pin layout 
+1. CAN-H
+2. 12V enable line 
+3. CAN-L
+4. Ground
+13. Fast-Stop
+14. Fast-Stop
+
+Fast-Stop is not required, but optional. this can be configured in the settings. This should turn off the inverter and open battery contacts in a safe way. **Not tested yet**
 
 > [!TIP]  
-> If you have the Stark CMR, you can wire the 11V enable line directly to SIGNAL IN (GPIO 2). The Stark CMR hardware does not require any resistors, it can take the full input voltage of the enable line
+> If you have the Stark CMR, you can wire the 12V enable line directly to SIGNAL IN (GPIO 2). The Stark CMR hardware does not require any resistors, it can take the full input voltage of the enable line
 
 ## Compiling the software for SMA Sunny Tripower inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
@@ -48,8 +68,7 @@ Needs to be uncommented for the software to emulate the correct protocol over CA
 
 `#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
 
-Also, Contactor control is required to let the Battery-Emulator decide when to turn on/off the battery
-
+**Some** batteries require Contactor control, if your battery requires this, enable Contactor control to let the Battery-Emulator decide when to turn on/off the battery
 `#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
 
 The inverter needs to allow when to turn on the contactors for the pairing to work. Apart from contactor control needed via GPIO, one of the pins will need to be used as an input, and "Allow contactors to close" signal from the inverter, also called the Enable line. This Enable line is connected to GPIO 5 on the LilyGo board. 
@@ -66,7 +85,7 @@ The SMA Hybrid inverter is sensitive when you try to install the battery to the 
 4. Start installation assistant (https://192.168.X.XXX/#/formwizard)
 5. Configure your SMA Portal till step 6 in the installation assistant.  (do not go to battery config yet)
 6. Power on the lillygo. Wait for the battery emulator to be fully booted
-7. Reconnect the SMA CAN-bus (https://192.168.X.XXX/#/formwizard) connection
+7. Reconnect the SMA CAN-bus connection
 8. Go to step 7 in the installation assistant. It should be recognised. 
 9. Battery functional test:  charge/distcharge the battery, and proceed the installation assistance. 
 
