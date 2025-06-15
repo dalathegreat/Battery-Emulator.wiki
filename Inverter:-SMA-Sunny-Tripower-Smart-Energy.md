@@ -46,7 +46,7 @@ Pin layout Custom PCB in the example below:
 This is how the connection for the SMA Hybrid Tripower would look like. 
 <img width="839" alt="image" src="https://github.com/user-attachments/assets/3869b235-45d9-4b68-b064-e87a63a9fd40" />
 
-pin layout 
+SMA Hybrid Communication pin layout 
 1. CAN-H
 2. 12V enable line 
 3. CAN-L
@@ -54,7 +54,7 @@ pin layout
 13. Fast-Stop
 14. Fast-Stop
 
-Fast-Stop is not required, but optional. this can be configured in the settings. This should turn off the inverter and open battery contacts in a safe way. **Not tested yet**
+Fast-Stop is not required, but optional. this can be configured in the inverter settings. This should turn off the inverter and open battery contacts in a safe way. **Not tested yet**
 
 > [!TIP]  
 > If you have the Stark CMR, you can wire the 12V enable line directly to SIGNAL IN (GPIO 2). The Stark CMR hardware does not require any resistors, it can take the full input voltage of the enable line
