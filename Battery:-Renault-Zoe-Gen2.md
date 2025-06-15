@@ -61,6 +61,21 @@ My 52kwh battery came with following part:
 
 Renault Zoe Gen 2 safety switch has continuity between terminals 1-2 and 3-4, as shown above. (Renault Zoe Gen 1 has continuity between terminal 1-4 and 2-3, there is also a fuse inside which Gen2 switch does not have).
 
+## NVROL reset
+
+### Why do we need to perform NVROL reset?
+"If the pack is in a state where it is confused about the time, you may need to reset it's NVROL memory. However, if the power is later power cycled, it will revert back to his previous confused state. Therefore, after resetting the NVROL you must enable "temporisation before sleep", and then stop streaming CAN message 0x373. It will then save the data and go to sleep. When the pack is confused, the state of charge may reset back to incorrect value every time the power is reset which will make it hard to use the battery. Balancing of the battery will also be halted in this state"
+
+### How do I perform this reset?
+Under the Webserver for the Battery-Emulator, select the "More Battery Info" page, and then press the "Perform NVROL reset" button, and "OK"
+
+![image](https://github.com/user-attachments/assets/e5b74fa7-24c7-476e-b6b4-0710748b6dfc)
+
+![image](https://github.com/user-attachments/assets/a10a748d-3d4d-4988-a705-c5ec04269239)
+
+![image](https://github.com/user-attachments/assets/d5833052-91cb-4b7a-96fc-91f28241642b)
+
+
 
 ## Example integration
 Wallmounted Zoe 41kWh battery:
