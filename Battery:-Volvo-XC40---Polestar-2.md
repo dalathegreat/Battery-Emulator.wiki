@@ -100,3 +100,9 @@ This feature was introduced in 8.1.0
 Use a heat gun to warm up the glued seal between the cover and the bay. Use a lever to open the cover then.
  
 ![image](https://github.com/user-attachments/assets/2ed5f90c-d2ee-4281-a6fa-640a322971ed)
+
+### No CAN comm issue
+When 12V power is applied to the battery and the LilyGo board, there is occasionally an issue where the CAN bus and the transceiver in the BMS control unit do not "wake up," making communication impossible. So far, I’ve found only one solution to this problem — adding an external MCP2515 module and configuring it for communication with the BMS. In this setup, everything works smoothly and without any issues, ensuring reliable data transmission over the CAN bus.
+
+![image](https://github.com/user-attachments/assets/46eba26b-c432-41c0-af01-3185dfbec21d)
+
