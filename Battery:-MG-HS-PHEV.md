@@ -20,6 +20,12 @@ MORE INFO NEEDED ON PINS
 
 This pinout map is based on continuity testing with and identification of internal battery components.
 [MG HS battery front panel.xlsx](https://github.com/user-attachments/files/20715269/MG.HS.battery.front.panel.xlsx)
+There are some pins on the bottom row that go to the same chip and I'm not certain what two of them are, so have marked them as do not connect +12V in case it causes damage. I could be wrong, so please update this if you can elaborate.
+I have a running system based on this.
+I have only used one of the 4 CAN channels available through the low voltage connector, but this is enough to run the battery emulator (although closing the HV contactors is WiP).
 
-I think this is the connector. The one with the black face. I'll soon find out as I have one on order. there's a non-wired version too but this looks easier to implement.
-https://www.aliexpress.com/item/1005004815715620.html
+This is the Low voltage connector plug: https://www.aliexpress.com/item/1005004815715620.html
+The one you need is the one with the black face.
+There's a non-wired version too for doing your own crimping but this looks easier to implement.
+
+https://photos.google.com/photo/AF1QipOlJWeciNvOgyZod3gaUIawTRTx1sv3Pop3tTNF
