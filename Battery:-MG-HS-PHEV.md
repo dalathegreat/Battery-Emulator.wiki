@@ -28,4 +28,4 @@ This is the Low voltage connector plug: https://www.aliexpress.com/item/10050048
 The one you need is the one with the black face.
 There's a non-wired version too for doing your own crimping but this looks easier to implement.
 
-https://photos.google.com/photo/AF1QipOlJWeciNvOgyZod3gaUIawTRTx1sv3Pop3tTNF
+![20250617_192645](https://github.com/user-attachments/assets/d4e6418f-37b9-4782-bdd7-2fc8629ef299)
