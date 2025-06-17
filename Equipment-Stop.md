@@ -38,6 +38,8 @@ Connect the Equipment stop button to the GPIO pins on the Stark CMR
 - GPIO Pin2 - Switch NC
 - VDC pin - Switch NC
 
+If youre using Stark CMR you do not need resistors, and 5v is preferred.
+
 <b>External Pull Resistors for Equipment Stop Button</b>
 
 <table >
