@@ -33,9 +33,10 @@ A small PCB with resistors and JST Connectors is a great way to stop down from 1
 * 1x 3K Ω resistor
 * 2x JST Connector 2 pins (1 for SMA Inverter enable line cables, 1 for Battery emulator cables)
 
-
-
 The 1k resistor isn't technically needed but just in case there's a short it would limit the current into the LilyGo pin
+
+> [!TIP]  
+> If you have the Stark CMR, you can wire the 12V enable line directly to SIGNAL IN (GPIO 2). The Stark CMR hardware does not require any resistors, it can take the full input voltage of the enable line
 
 Pin layout Custom PCB in the example below: 
 1. 12V Enable line SMA Tripower
@@ -51,13 +52,33 @@ SMA Hybrid Communication pin layout
 2. 12V enable line 
 3. CAN-L
 4. Ground
-13. Fast-Stop
+13. Fast-Stop 
 14. Fast-Stop
 
-Fast-Stop is not required, but optional. this can be configured in the inverter settings. This should turn off the inverter and open battery contacts in a safe way. **Not tested yet**
+Fast-Stop is not required, but optional. This should turn off the inverter (and open battery contacts?) in a safe way. 
 
-> [!TIP]  
-> If you have the Stark CMR, you can wire the 12V enable line directly to SIGNAL IN (GPIO 2). The Stark CMR hardware does not require any resistors, it can take the full input voltage of the enable line
+## Fast-Stop 
+Fast-Stop or emergency stop is a normally open connection. Closing the circuit (pin 13 to pin 14) will disable the inverter completely. PV input, battery and battery backup. 
+
+You can enable Fast-Stop in the settings of the inverter (Device parameters -> Device -> Inputs/outputs -> Digital input -> Fast shutdown via the digital input)
+
+When activated the following event will be triggered 
+`10513 -NSS quick stop: Stop through Digital inputs is executed`
+
+when deactivated the following event will be triggered  
+`10513 - NSS quick stop: Start through Digital inputs is executed (maybe it will start-up from itself... )`
+
+I was too impatient to wait for the inverter to startup (after 2 minutes I disconnected the inverter completely) I'm not sure if the inverter will start up to 'normal' if you wait longer (feel free to edit the wiki) 
+
+A known working solution to restart the inverter is: 
+1. Black switch on the side of the SMA Hybrid turned off
+2. Turn off 230v SMA hybrid
+3. Wait until all LEDS are off
+4. Enable your emergency stop to be open again 
+5. turn on 230v
+6. turn on black switch
+7. wait for SMA Hybrid
+8. it should start within 5 minutes. 
 
 ## Compiling the software for SMA Sunny Tripower inverters
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
@@ -98,6 +119,13 @@ Updating the battery emulator software requires (at least in 1 case) to disconne
 4. Connect SMA CAN-bus 
 5. Enjoy
 
+
+## Communicate with the inverter to charge/discharge
+For communication you need an energy meter. 
+This can be the SMA Energy meter (expensive) or a simulated SMA energy meter. 
+
+To simulate the SMA energy meter you can use Home Assistant and an energy meter (like HomeWizard)
+https://github.com/Roeland54/SMA-Energy-Meter-emulator 
 
 ## Installation examples
 Please feel free to add!
