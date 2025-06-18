@@ -79,6 +79,7 @@ After uploading the code to the Battery-Emulator, you can check cellvoltages, SO
 
 > [!IMPORTANT]
 > During first startup, RJXZS will report faults, thats why first thing you need to do is clear all events in bluetooth app by holding CLR button for a few seconds:
+>
 >![image](https://github.com/user-attachments/assets/15fdf801-aa48-4a5a-978c-81be7e82733b)
 >
 >All events which are stored inside RJXZS BMS are marked very well in battery emulator Event List:
