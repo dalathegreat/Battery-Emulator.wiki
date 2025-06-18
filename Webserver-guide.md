@@ -122,7 +122,11 @@ Via this page you can update the software. [See the page OTA Update for more inf
 ## Reboot Emulator
 This button will restart the emulator. Can be useful to get out of a latched error message blocking operation (critical cell condition, etc.). Pressing the button will prompt you, "Are you sure you want to reboot?"
 
-ℹ️ Rebooting the Emulator might open contactors! If you have configured the hardware to control contactors via GPIO (see [Automatic Contactor Control](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins)), they will open during a reboot!
+> [!Note]  
+> Rebooting the Emulator might open contactors! If you have configured the hardware to control contactors via GPIO (see [Automatic Contactor Control](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins)), they will absolutely open during a reboot! CAN controlled contactors have undefined behavior during reboot
+
+> [!Note]  
+> Rebooting the Emulator might put your inverter in a fault state. Some inverters take the reboot without any issues (Fronius Gen24), but others can properly lock themselves (SMA Tripower), and require a reset on the inverter side to get going again. 
 
 ## CAN logging
 See the page about [CAN logging](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging) for more information about the CAN logging function.
