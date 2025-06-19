@@ -52,12 +52,14 @@ After setting this up, flash the board(s)
 1. Start with checking that your battery contactors are closing, and that high voltage is present on the inverter input pins. 
 2. If the inverter has voltage, but is still throwing the BattVoltFault error, begin with modifying the **SOLAX-CAN.cpp** file with a text editor, located in the `Battery-Emulator/Software/src/inverter/SOLAX-CAN.cpp` folder.
 
-Change the #define rows at the top of the document to suit your setup
+Change the #define rows at the top of the document to suit your setup. Examples shown with Li-Ion cells in series, if you are using LFP follow the voltage ranges instead!
 
-|  98S |  96S (default) |  75S | 56S |
-| :--------: | :--------: | :---------: | :---------: |
-| NUMBER_OF_MODULES 7 | NUMBER_OF_MODULES 0 |  NUMBER_OF_MODULES 4 | NUMBER_OF_MODULES 6 |
-| BATTERY_TYPE 0x83 | BATTERY_TYPE 0x50 | BATTERY_TYPE 0x54 | BATTERY_TYPE 0x5B |
+|  108S [325-455V] |  98S [295-412V] |  96S (default) [290-404V] | 75S [225-315V] | 56S [170-235V] |
+| :--------: | :--------: | :--------: | :---------: | :---------: |
+| NUMBER_OF_MODULES 8 | NUMBER_OF_MODULES 7 | NUMBER_OF_MODULES 0 |  NUMBER_OF_MODULES 4 | NUMBER_OF_MODULES 6 |
+| BATTERY_TYPE 0x83 | BATTERY_TYPE 0x83 | BATTERY_TYPE 0x50 | BATTERY_TYPE 0x54 | BATTERY_TYPE 0x5B |
+
+Note, if you are using a custom DIY battery, make sure to define MAX_PACK_VOLTAGE_DV and MIN_PACK_VOLTAGE_DV in your battery header file!
 
 Feel free to experiment, and post what settings worked for your voltage range. The default values are OK for a 300-400V 96S battery.
 
