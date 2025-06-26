@@ -105,6 +105,9 @@ If you are having problems with the MCP2515 add-on chip not detecting/sending an
 - Verify cabling is correct
    - Take a multimeter, and flip the both boards upside down. Then with everything OFF, measure continuity for each pin pad on the bottom between MCP-LilyGo. All pins should have good continuity. If you have high resistance, you might have a corroded pin somewhere.
 
+## Testing that the interface works
+If you are unsure if the newly added add-on chip works, you can perform the following loopback test. Connect CAN-H and CAN-L to the native CAN channel with two wires, and set up the code to transmit messages via for instance the BYD_CAN protocol. Remember to configure the .inverter CAN channel to CAN_ADDON_MCP2515. Once it is all set up, use the [CAN logging page](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging) to verify that you get incoming RX messages that match the TX.
+
 ## End result
 End result, extra CAN channel added:
 
