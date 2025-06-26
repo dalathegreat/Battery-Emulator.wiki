@@ -13,6 +13,9 @@ There are 3x batteries available for the Zoe, This page focuses on the Gen2 52kW
 * 50kWh 2019-, Gen2
 * 52kWh 2020-, Gen2
 
+Stickers signaling that the battery is the Gen2 50/52kWh battery
+![test](https://github.com/user-attachments/assets/f5eeef97-0cc7-42e1-8659-e2bbb07c94c7)
+
 ## Zoe Gen2 pictures and pinout
 Credit goes to ljames28 for the excellent repo: https://github.com/ljames28/Renault-Zoe-PH2-ZE50-Canbus-LBC-Information
 
