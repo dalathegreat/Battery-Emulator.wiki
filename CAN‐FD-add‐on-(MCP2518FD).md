@@ -64,5 +64,8 @@ Example picture, board with 40.0Mhz crystal:
 
 The default settings are 500kbit/s arbitration bit rate, and 2 Mbit/s data bit rate. Incase you have a battery that needs some other bit rate settings, this can be changed in the Software.ino file.
 
+## Testing that the interface works
+If you are unsure if the newly added add-on chip works, you can perform the following loopback test. Connect CAN-H and CAN-L to the native CAN channel with two wires, and set up the code to transmit messages via for instance the BYD_CAN protocol. Remember to enable USE_CANFD_INTERFACE_AS_CLASSIC_CAN , and also to configure the .inverter CAN channel to CANFD_ADDON_MCP2518. Once it is all set up, use the [CAN logging page](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging) to verify that you get incoming RX messages that match the TX.
+
 ## Logging CAN-FD messages
 It is possible to log CAN messages via USB serial or Webserver, see the [CAN logging page](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging) for more info
