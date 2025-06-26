@@ -2,7 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## FAQ: Renault Zoe Battery Gen2
-The Renault Zoe Gen2 support was added on Nov/2024. Help wanted with updating this Wiki with more info on how to use the 50kWh battery!
+The Renault Zoe Gen2 support was added on Nov/2024. Help wanted with updating this Wiki with more info on how to use the 50/52kWh battery!
 
 :warning: There is still one open issue on the Zoe Gen2 integration, see https://github.com/dalathegreat/Battery-Emulator/issues/587
 
@@ -10,12 +10,13 @@ The Renault Zoe Gen2 support was added on Nov/2024. Help wanted with updating th
 There are 3x batteries available for the Zoe, This page focuses on the Gen2 52kWh battery
 * [22kWh 2012-2019, Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1)
 * [41kWh 2016-2019, Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1)
-* 52kWh 2019-, Gen2
+* 50kWh 2019-, Gen2
+* 52kWh 2020-, Gen2
 
-## Zoe 52kWh pictures and pinout
+## Zoe Gen2 pictures and pinout
 Credit goes to ljames28 for the excellent repo: https://github.com/ljames28/Renault-Zoe-PH2-ZE50-Canbus-LBC-Information
 
-Beware that the plug for previous generations battery fits the 52kw version but the pinout is different so it will not work.
+Beware that the plug for previous generations battery fits the Gen2 version but the pinout is different so it will not work.
 Allso note plug pinout is seen from the rear of the plug where the wires come out. If you cannot source a plug and are comfortable opening the battery, theres a handy industry std connector just on the inside, but the colors of wires change. (white visible below)
 ![image](https://github.com/user-attachments/assets/4465c968-0313-43d3-891f-a9bffd249863)
 ![connections](https://github.com/user-attachments/assets/1d5aa171-3da0-4ca1-b13e-3038e2d1f7e9)
@@ -41,7 +42,7 @@ Also the below circuit diagram included a CAN Filter (as required for some inver
 ## Part list
 Incase your battery is missing parts, here is a list of the spare part numbers along with purchase links
 
-## Part numbers for Renault Zoe 52kWh batteries
+## Part numbers for Renault Zoe Gen2 batteries
 
 |  Product |  Purchase Link |
 | :--------: | :---------: |
