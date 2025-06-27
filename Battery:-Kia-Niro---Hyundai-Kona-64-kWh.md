@@ -35,8 +35,8 @@ Here is a list of Kia / Hyundai stickers. The Number K is used for Kona, and Num
 - 37501 K4054 is Hyundai Kona 64kWh ✅ 
 - 375A0 K4403 is Hyundai Kona 40kWh ✅
 - 37501 K4454 is Hyundai Kona 40kWh ✅ 
-- 37501 G7200 is Hyundai Ioniq 28kWh
-- 37501 G7250 is Hyundai Ioniq 28kWh
+- 37501 G7200 is Hyundai Ioniq 28kWh (Uses HYUNDAI_IONIQ_28_BATTERY option)
+- 37501 G7250 is Hyundai Ioniq 28kWh (Uses HYUNDAI_IONIQ_28_BATTERY option)
 - 37501 G7650 is Hyundai Ioniq 40kWh
 - 37501 GI050 is Hyundai Ioniq 5 72kWh (For this battery see [EGMP](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)))
 - 37501 Q4000 is Kia Niro 64kWh ✅ 
