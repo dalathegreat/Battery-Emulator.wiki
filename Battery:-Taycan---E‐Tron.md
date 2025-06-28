@@ -17,6 +17,7 @@
 ### Wiring
 
 PIN 1: 12v supply
+Pin 3: 12v Supply
 PIN 2: GND
 PIN 4: Pilot line IN (High Voltage Interlock)
 Pin 5: 12v Ign 
