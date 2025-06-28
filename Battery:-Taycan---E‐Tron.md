@@ -16,7 +16,16 @@
 
 ### Wiring
 
-Only Pins 16 and 19 are populated in both Audi Etron GT and Porsche Taycan Batteries so thats where I have taken the CAN data from
+PIN 1: 12v supply
+PIN 2: GND
+PIN 4: Pilot line IN (High Voltage Interlock)
+Pin 5: 12v Ign 
+Pin 9: Pilot line OUT (High Voltage Interlock)
+Pin 16: CAN High
+Pin 19: CAN Low
+
+
+Only CAN Pins 16 and 19 are populated in both Audi Etron GT and Porsche Taycan Batteries so thats where I have taken the CAN data from
 
 ![image](https://github.com/user-attachments/assets/0030c09a-2c00-4ed6-8d5d-68ec32fdb4e6)
 
