@@ -21,6 +21,10 @@ PIN 2: GND
 PIN 4: Pilot line IN (High Voltage Interlock)
 Pin 5: 12v Ign 
 Pin 9: Pilot line OUT (High Voltage Interlock)
+Pin 10: Temp sensor Signal (pre-run)
+Pin 11: Temp Sensor Signal (return)
+Pin 15: Temp Sensor Ground (pre-Run)
+Pin 18: Temp Sensor Ground (return)
 Pin 16: CAN High
 Pin 19: CAN Low
 
