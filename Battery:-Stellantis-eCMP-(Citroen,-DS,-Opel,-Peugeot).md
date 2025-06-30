@@ -1,16 +1,11 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-## Integration ongoing :low_battery: 
-
-/* TODO:
-This integration is still ongoing. Here is what still needs to be done in order to use this battery type
-- Figure out contactor closing
-   - Which CAN messages need to be sent towards the battery?
-*/
+## Note on stationary storage :notebook: :zap: 
+To use the eCMP battery in stationary storage, the BMS needs to be isolated to keep contactors engaged. This requires opening the battery, exposing yourself to 400V. Only proceed with this battery if you are OK with High Voltage work. For the full procedure, see
 
 ### Supported Stellantis e-CMP batteries
-The following eCMP ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are currently being integrated
+The following eCMP ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are currently supported
 
 - Citroen ë-C4 (2020-)
 - DS DS3 (2020-)
@@ -63,8 +58,15 @@ High voltage connectors: https://a.aliexpress.com/_EImj7ZG
 - Pins 0.75 to 0.85 mm$`^2`$: SZRO-A031T-M0.64 
 - Dummy Plug: WPHDP-H-1A-H
 
-### Reverse engineering info
-Can Logs can be found here:
+### Isolating the BMS
+The eCMP BMS performs real time insulation monitoring. When installing the battery to a stationary storage system, the solar inverter will start to perform insulation monitoring. This means the vehicle monitoring is no longer required, and unfortunately on the eCMP this monitoring will incorrectly detect leakage and open contactors after 1 minute when in use.
+
+To get around this issue, we need to disable the insulation monitoring on the BMS. The only known way at this stage is to open up the battery, and insulate the BMS grounding points. This effectively disables the isolation monitoring from interfering with the contactors
+
+To perform this, open up the battery and locate the BMS. Isolate the part circled in red.
+
+![image](https://github.com/user-attachments/assets/97ab3cae-6055-4da7-b40b-8c060a31a741)
+
 
 ### Unlocking the battery
 Under the "More Battery Info" page you can run collision unlock, contactor stuck unlock, and isolation error unlocking procedures. Remember to press the "Open contactors" button via the main page before running these requests, otherwise they wont work.
@@ -72,4 +74,5 @@ Under the "More Battery Info" page you can run collision unlock, contactor stuck
 ![image](https://github.com/user-attachments/assets/bdf607c4-fab9-434d-9556-0f4473c7c886)
 
 
-https://drive.google.com/drive/folders/1S-Nf0dN5nZi71HhXIoM3GTydEk_VHHuM?usp=drive_link
+### Reverse engineering info
+Can Logs can be found here: https://drive.google.com/drive/folders/1S-Nf0dN5nZi71HhXIoM3GTydEk_VHHuM?usp=drive_link
