@@ -134,6 +134,7 @@ BMS port pin 4 is CAN-H pin 5 CAN-L (for Solax X3 G4). Connect only these two wi
 |  Problem |  Possible fix |
 | :--------: | :---------: |
 | Inverter stuck in "Waiting..." | Check that high voltage is present on inverter terminals, and that polarity is right way |
+| Contactors close, then after a few seconds they open. With the battery on its own, without inverter connected, contactors stay on. | Solax controls contactor opening, this is not working good on CAN controlled packs. See the [Notes on CAN controlled contactors](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax#notes-on-can-controlled-contactors) |
 
 ## Notes about Ultra
 When using two batteries, the Ultra inverter only connects both batteries if the second one closes its contactor exactly at the time the inverter requests it to close. if both contactors are closed from the beginning then it will not turn on. I tried a bit the last days and the best option at least for tesla batteries is to start with inverter_allows_contactor_closing = false and after the inverter requests it set inverter_allows_contactor_closing = true. After that happened I will never reset it to false since tesla batteries sometimes won't be able to close the contactor any more.
