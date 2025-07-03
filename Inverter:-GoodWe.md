@@ -2,9 +2,10 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Compatible Goodwe inverters
-* ET/BT
-* EH/BH
-* EHB
+* ET/BT :heavy_check_mark: 
+* EH/BH :heavy_check_mark: 
+* EHB :heavy_check_mark: 
+* A-ES :heavy_check_mark: 
 
 > [!WARNING]
 > An important point is to be prepared for potential issues if you have an RCD (residual current device) on the inverter's AC side while also using solar panels. In this case, you may need to replace the RCD with the 300mA version recommended in the manual, as a 30mA version might trip during the inverter's self-check process
