@@ -46,6 +46,8 @@ Example of double-rescaling:
 
 ![image](https://github.com/user-attachments/assets/43983611-d022-42c3-b1b5-daa35792a763)
 
+![scaled](https://github.com/user-attachments/assets/8bc93e51-742a-4342-ae87-820147ad44cd)
+
 After adding the battery, connect the LilyGo Modbus terminals to the inverter according to this diagram (LEAF battery example)
 
 ![FroniusWiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/2f461d3b-d8ee-4bd9-84b4-c99cc4fdbe0b)
