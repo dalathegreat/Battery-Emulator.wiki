@@ -22,6 +22,7 @@ You may experience unusual behavior even if all connections are correctly made.
 _Common issues include:_
 * Error codes 714 and 703 appearing in the iSolarCloud app
 * An "Inverter_missing" message on the LilyGO BMS interface
+
 If you encounter these errors, clear any faults, error codes, and battery emulator events, then wait a short while for the system to complete the automatic handshake. This should restore normal communication and operation.
 
 _successfully tested with:_
