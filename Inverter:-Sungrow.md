@@ -20,18 +20,18 @@ https://service.sungrowpower.com.au/TI_20210824_Approved%20battery%20declaration
 
 You may experience unusual behavior even if all connections are correctly made. 
 _Common issues include:_
-Error codes 714 and 703 appearing in the iSolarCloud app
-An "Inverter_missing" message on the LilyGO BMS interface
+* Error codes 714 and 703 appearing in the iSolarCloud app
+* An "Inverter_missing" message on the LilyGO BMS interface
 If you encounter these errors, clear any faults, error codes, and battery emulator events, then wait a short while for the system to complete the automatic handshake. This should restore normal communication and operation.
 
 _successfully tested with:_
-BYD CAN protocol
-Battery Emulator firmware version 8.14.1
-LCD firmware: SAPPHIRE-H_010 11.95.07
-MDSP firmware: SAPPHIRE-H_030.11.95.07 (Latest as of July 2025)
+* BYD CAN protocol
+* Battery Emulator firmware version 8.14.1
+* LCD firmware: SAPPHIRE-H_010 11.95.07
+* MDSP firmware: SAPPHIRE-H_030.11.95.07 (Latest as of July 2025)
 
 _Hardware configuration:_
-RJXZS BMS → CAN NATIVE (LilyGO) → Battery Emulator → MCP2515 CAN module (with J1 header jumped) → inverter using PIN5 and PIN7
+* RJXZS BMS → CAN NATIVE (LilyGO) → Battery Emulator → MCP2515 CAN module (with J1 header jumped) → inverter using PIN5 and PIN7
 
 
 ## Communication wiring
