@@ -16,7 +16,22 @@ https://service.sungrowpower.com.au/TI_20210824_Approved%20battery%20declaration
 
 **SUNGROW_CAN is currently under testing, as of Dec 2024.**
 
-Note: SH10RT(AU) - Your LilyGO/Inverter setup may exhibit unusual behavior even when everything is connected correctly. If you encounter error codes 714 and 703 on the Isolar cloud, or an 'Inverter_missing' error on the LilyGO BMS, wait until the next day. By then, the LilyGO should show a normal status. Afterward, ensure you clear any faults in the Isolar cloud to restore full functionality. This inverter only works with BYD CAN and has been confirmed to be work with the Sungrow V8.0 Dev firmware. Additionally, note that the battery might show as 100% in the Isolar cloud, regardless of its actual charge level. This configuration has been tested with a setup involving RJXZS BMS -> CAN NATIVE-LilyGO -> CAN2515 (with J1 header jumped) -> Inverter (using PIN5, PIN7).
+**Important Note for SH10RT(AU) Inverter Users:**
+
+You may experience unusual behavior even if all connections are correctly made. 
+_Common issues include:_
+Error codes 714 and 703 appearing in the iSolarCloud app
+An "Inverter_missing" message on the LilyGO BMS interface
+If you encounter these errors, clear any faults, error codes, and battery emulator events, then wait a short while for the system to complete the automatic handshake. This should restore normal communication and operation.
+
+_successfully tested with:_
+BYD CAN protocol
+Battery Emulator firmware version 8.14.1
+LCD firmware: SAPPHIRE-H_010 11.95.07
+MDSP firmware: SAPPHIRE-H_030.11.95.07 (Latest as of July 2025)
+
+_Hardware configuration:_
+RJXZS BMS → CAN NATIVE (LilyGO) → Battery Emulator → MCP2515 CAN module (with J1 header jumped) → inverter using PIN5 and PIN7
 
 
 ## Communication wiring
