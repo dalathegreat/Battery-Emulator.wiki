@@ -27,9 +27,10 @@ If you encounter these errors, clear any faults, error codes, and battery emulat
 
 _Successfully tested with:_
 * BYD CAN protocol
-* Battery Emulator firmware version 8.14.1
-* LCD firmware: SAPPHIRE-H_010 11.95.07
-* MDSP firmware: SAPPHIRE-H_030.11.95.07 (Latest as of July 2025)
+* Battery Emulator firmware version 8.0
+* LCD firmware:
+* MDSP firmware:
+
 
 _Hardware configuration:_
 * RJXZS BMS → CAN NATIVE (LilyGO) → Battery Emulator → MCP2515 CAN module (with J1 header jumped) → inverter using PIN5 and PIN7
