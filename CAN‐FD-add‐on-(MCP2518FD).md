@@ -69,10 +69,17 @@ If you are unsure if the newly added add-on chip works, you can perform the foll
 
 Test settings, for looping back CAN with SCHNEIDER_CAN
 
+![image](https://github.com/user-attachments/assets/02e479d0-bc47-4829-a798-8dde0a09ff4c)
+
 ![image](https://github.com/user-attachments/assets/2abc7c09-4b01-4343-a64a-5d1525dd3379)
 
 ![image](https://github.com/user-attachments/assets/13e9ba7d-bb55-4de4-9b9e-893050c3b6bf)
 
+Example where wires not connected:
+![image](https://github.com/user-attachments/assets/343bb195-806e-47b0-b450-3c0d342f9551)
+
+Example where wires connected:
+![image](https://github.com/user-attachments/assets/b079c6ba-6cd1-4ffd-9b7c-dcedd4064abc)
 
 
 ## Logging CAN-FD messages
