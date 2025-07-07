@@ -75,10 +75,12 @@ Test settings, for looping back CAN with SCHNEIDER_CAN
 
 ![image](https://github.com/user-attachments/assets/13e9ba7d-bb55-4de4-9b9e-893050c3b6bf)
 
-Example where wires not connected:
+Example where wires not connected: (Only TX, no RX messages)
+
 ![image](https://github.com/user-attachments/assets/343bb195-806e-47b0-b450-3c0d342f9551)
 
-Example where wires connected:
+Example where wires connected (Everything works, TX and RX incoming on native)
+
 ![image](https://github.com/user-attachments/assets/b079c6ba-6cd1-4ffd-9b7c-dcedd4064abc)
 
 
