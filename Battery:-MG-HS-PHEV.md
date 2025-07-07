@@ -1,7 +1,3 @@
-WIP
-
-This integration is pending on logs from vehicle and battery
-
 ## Specifications
 - The 2018–present MG HS PHEV comes with a 16.6kWh battery.
 - The 2024-psesent 2nd Generation MG HS PHEV comes with a 24.7kWh (Same as [Roewe RX5](https://en.wikipedia.org/wiki/Roewe_RX5)
