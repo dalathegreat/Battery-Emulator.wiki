@@ -109,6 +109,7 @@ Then verify the following
 
 It means that the Modbus connection is down. Verify that:
 - Polarity of M0+ and MO- is correct
+- Protective earth is attached in both Inverter and Battery side
 - Check that wires are seated correctly in the Fronius connector. It is very easy to miss that the wires are not pushed in all the way.
 - Try a different powersupply for the LilyGo. Powering it via USB from a computer can cause noise on the signal output. Powerbank or phone charger might have cleaner voltage output. If you see strange modbus errors, your powersupply might be noisy
 - Make sure the Battery-Emulator has a good modbus connection to the Inverter
