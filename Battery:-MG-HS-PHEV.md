@@ -28,3 +28,19 @@ The one you need is the one with the black face.
 There's a non-wired version too for doing your own crimping but this looks easier to implement.
 
 ![20250617_192645](https://github.com/user-attachments/assets/d4e6418f-37b9-4782-bdd7-2fc8629ef299)
+
+## Earth leakage
+
+The battery has two 90nF Y capacitors inside the contactor module between each HV output terminal and the battery case. When used with a transformerless inverter, these can result in an earth leakage current large enough to trip a 100mA RCD. Removing them is relatively simple, after removing the battery case and contactor module top housing.
+
+**Obligatory warning - taking the cover off a high voltage battery is dangerous. Remove the MSD first, wear insulating gloves, and check the voltage on all terminals before touching them.**
+
+This is the contactor module with the cover removed. The two problem capacitors are blue:
+
+![image](https://github.com/user-attachments/assets/db659c0a-f1c0-499b-b807-9e7a39aa8175)
+
+They can be removed by carefully snapping then off with pliers (they have very thin leads):
+
+![image](https://github.com/user-attachments/assets/febf6f8c-a299-4e72-952d-52f6969bf8aa)
+
+The covers can then be reassembled.
