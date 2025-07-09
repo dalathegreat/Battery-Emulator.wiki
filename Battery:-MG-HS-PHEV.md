@@ -8,7 +8,7 @@ Initial focus has been on getting the 16.6kWh battery working with the Battery-E
 
 The battery is fully usable if you bypass the contactors - it reports the live SoC, voltages and temperatures, but you don't benefit from the BMS's safety mechanisms such as over/under temperature protection and isolation failure detection.
 
-When using the BMS to control the contactors, and a Solax X1-AC battery inverter, it works for 1-2 hours before entering the isolation failure fault state, and requiring a 12V power cycle to reset. This is still under investigation.
+When using the BMS to control the contactors, a Solax X1-AC battery inverter, and the Y-capacitor modification, it seems likely to work reliably so far. (To be continued...)
 
 When and how the BMS manages cell balancing is currently unknown.
 
@@ -29,7 +29,11 @@ There's a non-wired version too for doing your own crimping but this looks easie
 
 ![20250617_192645](https://github.com/user-attachments/assets/d4e6418f-37b9-4782-bdd7-2fc8629ef299)
 
+### Power connections
+
 The battery needs a 12V-14V supply, and draws 600mA continuous with the contactors closed, and ~3A briefly when closing the contactors. It also needs a 12V signal to wake it up (via a 1kR resistor, or connected directly) as shown.
+
+### CAN connections
 
 It has (at least) three CAN buses:
 
@@ -55,13 +59,9 @@ Bridging all three buses does partially work, but the volume of messages seems t
 
 
 
-
-
-
-
 ## Earth leakage
 
-The battery has two 90nF Y capacitors inside the contactor module between each HV output terminal and the battery case. It is therefore important to ground/earth the battery case, since these will cause an earth leakage current of >20mA which could be hazardous if an ungrounded battery is touched.
+The battery has two 90nF Y capacitors inside the contactor module between each HV output terminal and the battery case. It is therefore important to ground/earth the battery case, since with a transformerless inverter these will cause an earth leakage current of >20mA which could be hazardous if an ungrounded battery is touched.
 
 Depending on your inverter and/or RCD, this current may be too high and trip the earth leakage detection. The easiest fix is to remove the capacitors and replace them with lower-valued ones. Check whether this is necessary by testing with your inverter/RCD first.
 
@@ -80,4 +80,3 @@ They can be removed by carefully snapping them off with pliers (they have very t
 The covers can then be replaced.
 
 The battery is unstable without any Y capacitors - the contactors may drop out after 1-2 hours with an insulation resistance error. Replacing the two 90nF capacitors with two 4.7nF Y-rated capacitors seems to be be enough to stop this occurring. This can either be done by soldering them to the wire stubs left behind after removing the old capacitors, or adding them elsewhere (eg, on the plug side of the HV connection).
-
