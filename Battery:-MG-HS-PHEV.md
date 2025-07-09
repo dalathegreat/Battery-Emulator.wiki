@@ -56,7 +56,21 @@ Bridging all three buses does partially work, but the volume of messages seems t
 > I have a running system based on this.
 > I have only used one of the 4 CAN channels available through the low voltage connector (CAN2), but this is enough to run the battery emulator (although closing the HV contactors is WiP).
 
+## High Voltage Interlock (HVIL)
 
+The HVIL connections under the MSD are bridged together by the MSD itself.
+
+The other HVIL connections on the front panel (on each of the three HV connectors) can be left alone, as the BMS doesn't care whether they're bridged or not.
+
+## Isolation resistance measurement
+
+The BMS checks the isolation resistance between the HV connections and the battery case, when closing the contactors, and every few seconds whilst the contactors are closed. If it decides that there is a problem, the contactors will open, and the BMS will go into error state 15. To reset it, the 12V must be removed and reapplied.
+
+There is a risk that your battery inverter's isolation checking may upset the battery's isolation resistance checking, or that the constantly varying potential of the HV terminals with respect to earth (due to the topology of transformerless inverters) may cause the BMS to drop out.
+
+The battery seems to work reliably with a Solax X1-AC, although unrelated RCD trips can cause the battery to go into the error state and need power cycling.
+
+If you are bypassing the contactors, then this checking does not occur.
 
 
 ## Earth leakage
