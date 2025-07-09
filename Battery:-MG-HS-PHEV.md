@@ -2,7 +2,13 @@
 - The 2018–present MG HS PHEV comes with a 16.6kWh battery. :heavy_check_mark: 
 - The 2024-present 2nd Generation MG HS PHEV comes with a 24.7kWh (Same as [Roewe RX5](https://en.wikipedia.org/wiki/Roewe_RX5)
 
-Initial focus has been on getting the 16.6kWh battery working with the Battery-Emulator
+Initial focus has been on getting the 16.6kWh battery working with the Battery-Emulator.
+
+## Current status
+
+The battery is fully usable if you bypass the contactors - it reports the live SoC, voltages and temperatures, but you don't benefit from the BMS's safety mechanisms such as over/under temperature protection and isolation failure detection.
+
+When using the BMS to control the contactors, and a Solax X1-AC battery inverter, it works for 1-2 hours before entering the isolation failure fault state, and requiring a 12V power cycle to reset. This is still under investigation.
 
 ## Connectors
 The MG HS PHEV battery has 3 separate HV connectors that require interlock to be seated (Orange), and a Low Voltage signal connector (Green). There are also two coolant ports that can be used for thermal management, left is inlet, right is outlet (optional)
@@ -15,23 +21,47 @@ The MG HS PHEV battery has 3 separate HV connectors that require interlock to be
 
 ![mg_lv_diagram](https://github.com/user-attachments/assets/03649def-0438-4281-b37f-5543aec52934)
 
-
-
-This pinout map is based on continuity testing with and identification of internal battery components.
-[MG HS battery front panel.xlsx](https://github.com/user-attachments/files/20715269/MG.HS.battery.front.panel.xlsx)
-There are some pins on the bottom row that go to the same chip and I'm not certain what two of them are, so have marked them as do not connect +12V in case it causes damage. I could be wrong, so please update this if you can elaborate.
-I have a running system based on this.
-I have only used one of the 4 CAN channels available through the low voltage connector, but this is enough to run the battery emulator (although closing the HV contactors is WiP).
-
 This is the Low voltage connector plug: https://www.aliexpress.com/item/1005004815715620.html
 The one you need is the one with the black face.
 There's a non-wired version too for doing your own crimping but this looks easier to implement.
 
 ![20250617_192645](https://github.com/user-attachments/assets/d4e6418f-37b9-4782-bdd7-2fc8629ef299)
 
+The battery needs a 12V-14V supply, and draws 600mA continuous with the contactors closed, and ~3A briefly when closing the contactors. It also needs a 12V signal to wake it up (via a 1kR resistor, or connected directly) as shown.
+
+It has (at least) three CAN buses:
+
+**CAN1** is (likely) the powertrain bus, which connects the main powertrain components. The battery outputs its vital statistics (voltage, SoC and temperatures) on this bus, and listens for the messages which control the contactors. This bus outputs about 500 messages/sec.
+
+**CAN2** is (likely) the wider status/diagnostics bus. This has fewer messages (80 msgs/s), and some messages are abridged (eg, it includes a scaled SoC but not real SoC, voltage or current). OBD requests (0x7e5) work over this bus, and can be used to query for detailed statistics such as SoH.
+
+**CANHV** seems to be the raw data from the HV-side controller in the BMS, and contains raw cell voltages and temperatures, and the current sensor output. This is useful for battery diagnostics, but has high rate of messages (1000 msgs/s).
+
+A connection to CAN1 should be sufficient to use the battery (pending a Battery Emulator update). It is also possible to bridge CAN1 and CAN2 together (connecting the high/low pins in parallel). This results in incorrect termination impedance, and the BMS receiving messages it was not expecting, but seems to work, and gives control over the contactors and vital statistics whilst still being able to query over OBD for extra detail.
+
+Battery-Emulator currently works with CAN1/CAN2 bridged, or a connection to CAN2 only and the contactors bypassed.
+
+Bridging all three buses does partially work, but the volume of messages seems to overload the BMS, with some OBD queries then going missing and not being responded to. The additional diagnostic messages that CANHV provides are not necessary for regular operation.
+
+> Reverse engineering notes:  
+> [MG HS battery front panel.xlsx](https://github.com/user-attachments/files/20715269/MG.HS.battery.front.panel.xlsx) -
+> this pinout map is based on continuity testing with and identification of internal battery components.
+> There are some pins on the bottom row that go to the same chip and I'm not certain what two of them are, so have marked them as do not connect +12V in case it causes damage. I could be wrong, so please update this if you can elaborate.
+> I have a running system based on this.
+> I have only used one of the 4 CAN channels available through the low voltage connector (CAN2), but this is enough to run the battery emulator (although closing the HV contactors is WiP).
+
+
+
+
+
+
+
+
 ## Earth leakage
 
 The battery has two 90nF Y capacitors inside the contactor module between each HV output terminal and the battery case. When used with a transformerless inverter, these can result in an earth leakage current large enough to trip a 100mA RCD. Removing them is relatively simple, after removing the battery case and contactor module top housing.
+
+Check whether this is necessary by testing with your inverter/RCD first. Also be aware that this may cause issues with the BMS isolation measurement (investigation is ongoing).
 
 **Obligatory warning - taking the cover off a high voltage battery is dangerous. Remove the MSD first, wear insulating gloves, and check the voltage on all terminals before touching them.**
 
