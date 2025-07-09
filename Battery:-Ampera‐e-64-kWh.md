@@ -12,6 +12,8 @@ The 60-66kWh battery in the GM BEV2 platform can be found in the following vehic
 ## Software setup
 To use the Bolt/Ampera battery, enable the line `#define BOLT_AMPERA_BATTERY` setting in USER_SETTINGS
 
+The battery uses 12V controlled contactors, so use `CONTACTOR_CONTROL` if you want Battery-Emulator to also control the contactors via GPIO
+
 ## Wiring diagrams
 
 The following diagrams will help you to connect to the CAN buses on the Opel/Chevy batteries:
