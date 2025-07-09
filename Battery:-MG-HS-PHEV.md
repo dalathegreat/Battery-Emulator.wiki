@@ -61,9 +61,11 @@ Bridging all three buses does partially work, but the volume of messages seems t
 
 ## Earth leakage
 
-The battery has two 90nF Y capacitors inside the contactor module between each HV output terminal and the battery case. When used with a transformerless inverter, these can result in an earth leakage current large enough to trip a 100mA RCD. Removing them is relatively simple, after removing the battery case and contactor module top housing.
+The battery has two 90nF Y capacitors inside the contactor module between each HV output terminal and the battery case. It is therefore important to ground/earth the battery case, since these will cause an earth leakage current of >20mA which could be hazardous if an ungrounded battery is touched.
 
-Check whether this is necessary by testing with your inverter/RCD first. Also be aware that this may cause issues with the BMS isolation measurement (investigation is ongoing).
+Depending on your inverter and/or RCD, this current may be too high and trip the earth leakage detection. The easiest fix is to remove the capacitors and replace them with lower-valued ones. Check whether this is necessary by testing with your inverter/RCD first.
+
+This is only necessary if you are using the battery contactors (and have not bypassed them). If the contactors are never closed, then this capacitance is never switched in.
 
 **Obligatory warning - taking the cover off a high voltage battery is dangerous. Remove the MSD first, wear insulating gloves, and check the voltage on all terminals before touching them.**
 
@@ -71,8 +73,11 @@ This is the contactor module with the cover removed. The two problem capacitors 
 
 ![image](https://github.com/user-attachments/assets/db659c0a-f1c0-499b-b807-9e7a39aa8175)
 
-They can be removed by carefully snapping then off with pliers (they have very thin leads):
+They can be removed by carefully snapping them off with pliers (they have very thin leads):
 
 ![image](https://github.com/user-attachments/assets/febf6f8c-a299-4e72-952d-52f6969bf8aa)
 
-The covers can then be reassembled.
+The covers can then be replaced.
+
+The battery is unstable without any Y capacitors - the contactors may drop out after 1-2 hours with an insulation resistance error. Replacing the two 90nF capacitors with two 4.7nF Y-rated capacitors seems to be be enough to stop this occurring. This can either be done by soldering them to the wire stubs left behind after removing the old capacitors, or adding them elsewhere (eg, on the plug side of the HV connection).
+
