@@ -1,6 +1,14 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
+## GM BEV2 platform
+The 60-66kWh battery in the GM BEV2 platform can be found in the following vehicles
+
+* Opel Ampera-E (2017-2021)
+* Chevrolet Bolt (2016-2023)
+
+2020+ models are 66kWh, earlier are 60kWh
+
 ## Software setup
 To use the Bolt/Ampera battery, enable the line `#define BOLT_AMPERA_BATTERY` setting in USER_SETTINGS
 
