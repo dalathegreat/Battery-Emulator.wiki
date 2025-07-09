@@ -1,5 +1,5 @@
 ### What is OTA?
-Over-the-Air (OTA) update is a mechanism that allows firmware updates to be deployed to ESP32 devices wirelessly, eliminating the need for physical connections. Elegant OTA is the library that facilitates this process on ESP32 microcontrollers.
+Over-the-Air (OTA) update is a mechanism that allows firmware updates to be deployed to ESP32 devices wirelessly, eliminating the need for physical connections. The Battery-Emulator uses the library Elegant OTA to achieve this.
 
 ### Prerequisites
 Before being able to use OTA, ensure you have the following prerequisites:
