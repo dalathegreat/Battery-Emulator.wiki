@@ -8,7 +8,7 @@ Initial focus has been on getting the 16.6kWh battery working with the Battery-E
 
 The battery is fully usable if you bypass the contactors - it reports the live SoC, voltages and temperatures, but you don't benefit from the BMS's safety mechanisms such as over/under temperature protection and isolation failure detection.
 
-When using the BMS to control the contactors, a Solax X1-AC battery inverter, and the Y-capacitor modification, it seems likely to work reliably so far. (To be continued...)
+When using the BMS to control the contactors, a Solax X1-AC battery inverter, and the Y-capacitor modification, it has occasional dropouts due to the BMS isolation failure detection being triggered, and needs power cycling to reset.
 
 When and how the BMS manages cell balancing is currently unknown.
 
