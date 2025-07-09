@@ -10,6 +10,8 @@ The battery is fully usable if you bypass the contactors - it reports the live S
 
 When using the BMS to control the contactors, and a Solax X1-AC battery inverter, it works for 1-2 hours before entering the isolation failure fault state, and requiring a 12V power cycle to reset. This is still under investigation.
 
+When and how the BMS manages cell balancing is currently unknown.
+
 ## Connectors
 The MG HS PHEV battery has 3 separate HV connectors that require interlock to be seated (Orange), and a Low Voltage signal connector (Green). There are also two coolant ports that can be used for thermal management, left is inlet, right is outlet (optional)
 
