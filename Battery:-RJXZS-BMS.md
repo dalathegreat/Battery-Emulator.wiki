@@ -51,6 +51,11 @@ Settings are configured on the RJXZS BMS via the TOPBMS smartphone app. The most
    - To figure out how many AH your battery holds, you can calculate it with ((kWh * 1000) / nominalV). For instance a 30kWh LEAF battery would be ((30 * 1000)/370V) = 81AH
 - It is recommended to activate function "Automatically Clear Capacity" - this will set SOC to 100% every time charge voltage limit is reached
 
+**Main settings description** [taken from RJXZS manual](https://github.com/user-attachments/files/19853501/4-192S.BMS.operation.manual.pdf)
+
+<img width="498" height="694" alt="image" src="https://github.com/user-attachments/assets/43dd8563-89b2-4cef-850d-1e85ac80ad77" />
+
+
 > [!CAUTION]
 > Failure to set correct voltage cutoff according to your battery chemistry can lead to catastrophic damage. For instance an Lifepo4 cell should charge max to 3.5V. Overcharging LFP cells to >4V will cause permanent damage and/or battery fire
 
