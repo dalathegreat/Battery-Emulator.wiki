@@ -9,6 +9,8 @@
 * HYD 15KTL
 * HYD 20KTL
 
+The inverters normally use PYLON_CAN, but you can also use the new SOFAR_CAN if you have multiple batteries
+
 ## Communication wiring
 The Sofar inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time that have termination resistors in all ends, the terminating resistor needs to be removed from the board. Please measure CAN termination if you have issues. This is explained in [CAN-troubleshooting](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting)
 
@@ -53,5 +55,11 @@ CAN-L  -  PIN 8
 In "Advanced Settings/Battery Parameters" choose `Pylontech` as battery type and set `01` as battery address (00 is default), save your settings. Check all fuses and everything else twice, then turn on Lilygo, and voila!
 
 ## Sofar CAN
-Sofar CAN is under development. Please use Pylon CAN in the meantime. See the attached .zip file for more info on this protocol
+This inverter can also use the dedicated SOFAR_CAN protocol. The bonus of this protocol, is that it supports multiple batteries, using separate IDs for each battery. 
+
+<img width="545" height="81" alt="image" src="https://github.com/user-attachments/assets/c57936a5-1d89-43b0-a9a9-58acdb10ebb2" />
+
+<img width="496" height="449" alt="image" src="https://github.com/user-attachments/assets/76cb7876-13ec-4c03-8c3b-c48c338f7a1c" />
+
+See the attached .zip file for more info on this protocol
 [SofarDocuments.zip](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/files/13260240/SofarDocuments.zip)
