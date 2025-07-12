@@ -1,3 +1,4 @@
+
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
@@ -89,6 +90,12 @@ Hence, the resulting 9 internal wires plug into a 10-pin connector, one (#4) of 
 ``
 ## Connection diagram
 The connection diagram is derived from the wiring in the discussion above. Most of these designations require confirmation, although the CAN-H and CAN-L have been properly assigned.
+
+
+<img width="815" height="341" alt="BYD_Atto_BK51_pinout" src="https://github.com/user-attachments/assets/47efe4ca-eff8-4fc8-8b03-2c1cb02ddfe6" />
+<img width="933" height="490" alt="BYD_Atto_BK51_wiring" src="https://github.com/user-attachments/assets/d7a6202b-e222-40bd-8775-baa04a1be094" />
+
+Note: Next images has wrong pin numbers and erratic wiring diagram: 
 
 ![image](https://github.com/user-attachments/assets/62d84efa-7aa0-403d-9c66-ac2c3b4d6861)
 
