@@ -8,7 +8,7 @@ Initial focus has been on getting the 16.6kWh battery working with the Battery-E
 
 The battery is fully usable if you bypass the contactors - it reports the live SoC, voltages and temperatures, but you don't benefit from the BMS's safety mechanisms such as over/under temperature protection and isolation failure detection.
 
-When using the BMS to control the contactors, a Solax X1-AC battery inverter, and the Y-capacitor modification, it has occasional dropouts due to the BMS isolation failure detection being triggered, and needs power cycling to reset.
+The battery is currently working with the contactors controlled by the BMS, although modification may be necessary due to earth leakage currents and/or isolation resistance measurement issues - this depends on your particular inverter and RCD.
 
 When and how the BMS manages cell balancing is currently unknown.
 
@@ -62,26 +62,35 @@ The HVIL connections under the MSD are bridged together by the MSD itself.
 
 The other HVIL connections on the front panel (on each of the three HV connectors) can be left alone, as the BMS doesn't care whether they're bridged or not.
 
-## Isolation resistance measurement
-
-The BMS checks the isolation resistance between the HV connections and the battery case, when closing the contactors, and every few seconds whilst the contactors are closed. If it decides that there is a problem, the contactors will open, and the BMS will go into error state 15. To reset it, the 12V must be removed and reapplied.
-
-There is a risk that your battery inverter's isolation checking may upset the battery's isolation resistance checking, or that the constantly varying potential of the HV terminals with respect to earth (due to the topology of transformerless inverters) may cause the BMS to drop out.
-
-The battery seems to work reliably with a Solax X1-AC, although unrelated RCD trips can cause the battery to go into the error state and need power cycling.
-
-If you are bypassing the contactors, then this checking does not occur.
-
-
-## Earth leakage
+## Earth leakage / isolation resistance testing
 
 The battery has two 90nF Y capacitors inside the contactor module between each HV output terminal and the battery case. It is therefore important to ground/earth the battery case, since with a transformerless inverter these will cause an earth leakage current of >20mA which could be hazardous if an ungrounded battery is touched.
 
-Depending on your inverter and/or RCD, this current may be too high and trip the earth leakage detection. The easiest fix is to remove the capacitors and replace them with lower-valued ones. Check whether this is necessary by testing with your inverter/RCD first.
+Depending on your inverter and/or RCD, this current may be too high and trip the earth leakage detection, in which case you will need to modify the capacitor circuit to reduce the leakage. Check whether this is necessary by testing with your inverter/RCD first.
 
-This is only necessary if you are using the battery contactors (and have not bypassed them). If the contactors are never closed, then this capacitance is never switched in.
+The BMS seems to rely on these capacitors when checking the isolation resistance between the HV connections and the battery case - when closing the contactors, and every few seconds whilst the contactors are closed. If it decides that there is a problem, the contactors will open, and the BMS will go into error state 15. To reset it, the 12V must be removed and reapplied.
+
+This modification is only necessary if you are using the battery contactors (and have not bypassed them). If the contactors are never closed, then this capacitance is never switched in, and the battery never performs isolation resistance testing either.
 
 **Obligatory warning - taking the cover off a high voltage battery is dangerous. Remove the MSD first, wear insulating gloves, and check the voltage on all terminals before touching them.**
+
+### Option 1: Disconnecting the capacitors from ground
+
+The isolation resistance measuring circuit does not have a DC connection to the case - it seems to rely on these Y capacitors to conduct the AC isolation resistance measuring waveforms. It is therefore possible to disconnect the centerpoint of the capacitors from the chassis ground, leaving them as an effective 45nF capacitance between the HV terminals, and simulating an infinite isolation resistance.
+
+This can be done by removing the ground connection from the chassis to the contactor board, which is the dangling wire here (ignore the missing capacitor!):
+
+<img width="934" height="744" alt="image" src="https://github.com/user-attachments/assets/4ed66d77-8cbe-4d20-b64d-3453d7b0b702" />
+
+and reinstalling the screw without the wire, and then insulating the dangling wire with some heatshrink:
+
+<img width="1078" height="757" alt="Screenshot_20250712_120242" src="https://github.com/user-attachments/assets/b84a76d4-11cc-436a-ad3d-2a8735b451c2" />
+
+The battery should now pass its isolation resistance tests, with the battery case still grounded, and a much lower earth leakage current.
+
+### Option 2: Changing the capacitors for lower values (not recommended)
+
+You can also remove the capacitors instead, but they will need to be replaced with smaller value (eg, 4.7nF capacitors) to keep the isolation measurement tests from failing.
 
 This is the contactor module with the cover removed. The two problem capacitors are blue:
 
@@ -90,7 +99,5 @@ This is the contactor module with the cover removed. The two problem capacitors 
 They can be removed by carefully snapping them off with pliers (they have very thin leads):
 
 ![image](https://github.com/user-attachments/assets/febf6f8c-a299-4e72-952d-52f6969bf8aa)
-
-The covers can then be replaced.
 
 The battery is unstable without any Y capacitors - the contactors may drop out after 1-2 hours with an insulation resistance error. Replacing the two 90nF capacitors with two 4.7nF Y-rated capacitors seems to be be enough to stop this occurring. This can either be done by soldering them to the wire stubs left behind after removing the old capacitors, or adding them elsewhere (eg, on the plug side of the HV connection).
