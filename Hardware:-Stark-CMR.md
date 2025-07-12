@@ -44,9 +44,9 @@ Start by watching this [quickstart guide](https://www.youtube.com/watch?v=hcl2Gd
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/hcl2GdHc0Y0/0.jpg)](https://www.youtube.com/watch?v=hcl2GdHc0Y0)
 
-Set the following options in the top of the Arduino IDE, Tools section
+Set the following options in the top of the Arduino IDE, Tools section (same as other hardwares)
 
-![image](https://github.com/user-attachments/assets/84606550-c159-4a21-a868-35f11da77049)
+<img width="393" height="364" alt="image" src="https://github.com/user-attachments/assets/cbdf090b-62de-4be1-985b-7f50f96ce455" />
 
 Make sure that `HW_STARK` is set in the USER_SETTINGS.h file
 
