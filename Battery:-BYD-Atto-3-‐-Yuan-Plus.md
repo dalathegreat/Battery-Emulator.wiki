@@ -93,13 +93,12 @@ The connection diagram is derived from the wiring in the discussion above. Most 
 
 ![image](https://github.com/user-attachments/assets/62d84efa-7aa0-403d-9c66-ac2c3b4d6861)
 
-Note: This wiring diagram is erratic:
+Note: This wiring diagram is erratic, connector is mirrored, +12V to the pins 4+5, canbus: 8+9 and GND: 17+18:
 
 ![image](https://github.com/user-attachments/assets/5a4bea45-2146-45b8-8427-889871b2bffc)
 
-## LV connector pinout and wiring 
-<img width="489" height="205" alt="BYD_Atto_BK51_pinout" src="https://github.com/user-attachments/assets/47efe4ca-eff8-4fc8-8b03-2c1cb02ddfe6" />
-<img width="489" height="257" alt="BYD_Atto_BK51_wiring" src="https://github.com/user-attachments/assets/d7a6202b-e222-40bd-8775-baa04a1be094" />
+<img width="489" height="205" alt="BYD_Atto_BK51_pinout" src="https://github.com/user-attachments/assets/47efe4ca-eff8-4fc8-8b03-2c1cb02ddfe6"/>
+<img width="489" height="257" alt="BYD_Atto_BK51_wiring" src="https://github.com/user-attachments/assets/d7a6202b-e222-40bd-8775-baa04a1be094"/>
 
 <img width="489" height="373" alt="BYD_Atto_connector" src="https://github.com/user-attachments/assets/f07df045-60cb-4f0a-9e0f-fe589f58e362"/>
 
