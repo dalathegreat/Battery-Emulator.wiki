@@ -8,7 +8,7 @@ Initial focus has been on getting the 16.6kWh battery working with the Battery-E
 
 The battery is fully usable if you bypass the contactors - it reports the live SoC, voltages and temperatures, but you don't benefit from the BMS's safety mechanisms such as over/under temperature protection and isolation failure detection.
 
-The battery is currently working with the contactors controlled by the BMS, although modification may be necessary due to earth leakage currents and/or isolation resistance measurement issues - this depends on your particular inverter and RCD.
+The battery is currently working with the contactors controlled by the BMS, although modification may be necessary due to earth leakage currents and/or isolation resistance measurement issues - this depends on your particular inverter and RCD. Occasional trips (1-2/day) may occur due to isolation measurement failures, requiring a power cycle.
 
 When and how the BMS manages cell balancing is currently unknown.
 
@@ -86,7 +86,7 @@ and reinstalling the screw without the wire, and then insulating the dangling wi
 
 <img width="1078" height="757" alt="Screenshot_20250712_120242" src="https://github.com/user-attachments/assets/b84a76d4-11cc-436a-ad3d-2a8735b451c2" />
 
-The battery should now pass its isolation resistance tests, with the battery case still grounded, and a much lower earth leakage current.
+The battery should now pass its isolation resistance tests, with the battery case still grounded, and a much lower earth leakage current. However you may still have occasional isolation resistance failures (1-2/day), requiring a power cycle to reset. This is currently under investigation.
 
 ### Option 2: Changing the capacitors for lower values (not recommended)
 
