@@ -68,11 +68,14 @@ The battery has two 90nF Y capacitors inside the contactor module between each H
 
 Depending on your inverter and/or RCD, this current may be too high and trip the earth leakage detection, in which case you will need to modify the capacitor circuit to reduce the leakage. Check whether this is necessary by testing with your inverter/RCD first.
 
-The BMS seems to rely on these capacitors when checking the isolation resistance between the HV connections and the battery case - when closing the contactors, and every few seconds whilst the contactors are closed. If it decides that there is a problem, the contactors will open, and the BMS will go into error state 15. To reset it, the 12V must be removed and reapplied.
+The BMS seems to rely on these capacitors when checking the isolation resistance between the HV connections and the battery case - when closing the contactors, and every few seconds whilst the contactors are closed. If it decides that there is a problem, the contactors will open, and the BMS will go into error state 15. To reset it, the 12V must be removed and reapplied. The isolation measurement of your inverter (which is usually performed whilst it is connecting) may cause the BMS to detect an isolation failure.
 
-This modification is only necessary if you are using the battery contactors (and have not bypassed them). If the contactors are never closed, then this capacitance is never switched in, and the battery never performs isolation resistance testing either.
+These modifications are only necessary if you are using the battery contactors (and have not bypassed them). If the contactors are never closed, then this capacitance is never switched in, and the battery never performs isolation resistance testing either.
 
 **Obligatory warning - taking the cover off a high voltage battery is dangerous. Remove the MSD first, wear insulating gloves, and check the voltage on all terminals before touching them.**
+
+**The high voltages within the pack are reasonably well contained once the MSD is removed, but be careful around the orange-wrapped wires and connectors which may have ~175V between them.**
+
 
 ### Option 1: Disconnecting the capacitors from ground
 
@@ -88,9 +91,22 @@ and reinstalling the screw without the wire, and then insulating the dangling wi
 
 The battery should now pass its isolation resistance tests, with the battery case still grounded, and a much lower earth leakage current. However you may still have occasional isolation resistance failures (1-2/day), requiring a power cycle to reset. This is currently under investigation.
 
-### Option 2: Changing the capacitors for lower values (not recommended)
+### Option 2: Floating the BMS ground above the case ground
 
-You can also remove the capacitors instead, but they will need to be replaced with smaller value (eg, 4.7nF capacitors) to keep the isolation measurement tests from failing.
+There are two connections between the battery case and the electronics within:
+
+- inside the contactor module (as disconnected in Option 1 above)
+- underneath one of the BMS mounting bolts to the battery case
+
+If you disconnect both, then the BMS ground will no longer be referenced to the battery case. You can then run an extra wire between the GND screw in the contactor module (shown in the image above), and the case of the BMS, which will act as a stand-in for the battery case, and keep the isolation measurement completely separate.
+
+You will also need to use a isolated 12V power supply (a 2-pin power supply with no earth pin) to power the BMS, and also the attached Battery Emulator hardware (unless you are using isolated CAN), to ensure that there is no current path between the BMS case and the inverter's ground.
+
+This has proven reliable so far, with no trips due to isolation measurement failures.
+
+### Option 3: Changing the capacitors for lower values (not recommended)
+
+You can also remove the capacitors instead, but they will need to be replaced with smaller value (eg, 4.7nF capacitors) to keep the isolation measurement tests from regularly failing.
 
 This is the contactor module with the cover removed. The two problem capacitors are blue:
 
@@ -100,4 +116,4 @@ They can be removed by carefully snapping them off with pliers (they have very t
 
 ![image](https://github.com/user-attachments/assets/febf6f8c-a299-4e72-952d-52f6969bf8aa)
 
-The battery is unstable without any Y capacitors - the contactors may drop out after 1-2 hours with an insulation resistance error. Replacing the two 90nF capacitors with two 4.7nF Y-rated capacitors seems to be be enough to stop this occurring. This can either be done by soldering them to the wire stubs left behind after removing the old capacitors, or adding them elsewhere (eg, on the plug side of the HV connection).
+The battery is unstable without any Y capacitors - the contactors may drop out after 1-2 hours with an insulation resistance error. Replacing the two 90nF capacitors with two 4.7nF Y-rated capacitors seems to reduce (but not completely eliminate) these errors. This can either be done by soldering them to the wire stubs left behind after removing the old capacitors, or adding them elsewhere (eg, on the plug side of the HV connection).
