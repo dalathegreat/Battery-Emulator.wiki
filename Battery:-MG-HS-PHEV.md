@@ -98,9 +98,9 @@ There are two connections between the battery case and the electronics within:
 - inside the contactor module (as disconnected in Option 1 above)
 - underneath one of the BMS mounting bolts to the battery case
 
-If you disconnect both, then the BMS ground will no longer be referenced to the battery case. You can then run an extra wire between the GND screw in the contactor module (shown in the image above), and the case of the BMS, which will act as a stand-in for the battery case, and keep the isolation measurement completely separate.
+If you disconnect both, then the BMS ground will no longer be referenced to the battery case. You can then run an extra wire between the GND screw in the contactor module (shown in the image above), and the case of the BMS, which will bypass the battery case, and keep the isolation measurement completely separate. The wire will not carry much current, but should be well insulated as it will pass close to the main battery terminals.
 
-You will also need to use a isolated 12V power supply (a 2-pin power supply with no earth pin) to power the BMS, and also the attached Battery Emulator hardware (unless you are using isolated CAN), to ensure that there is no current path between the BMS case and the inverter's ground.
+You will also need to use an isolated 12V power supply (a 2-pin power supply with no earth pin) to power the BMS as well as the Battery Emulator hardware (unless you are using isolated CAN), to ensure that there is no current path between the BMS case and the inverter's ground.
 
 This has proven reliable so far, with no trips due to isolation measurement failures.
 
