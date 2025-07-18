@@ -8,11 +8,19 @@ Initial focus has been on getting the 16.6kWh battery working with the Battery-E
 
 The battery is fully usable if you bypass the contactors - it reports the live SoC, voltages and temperatures, but you don't benefit from the BMS's safety mechanisms such as over/under temperature protection and isolation failure detection.
 
-The battery is currently working with the contactors controlled by the BMS, although modification may be necessary due to earth leakage currents and/or isolation resistance measurement issues - this depends on your particular inverter and RCD. Occasional trips (1-2/day) may occur due to isolation measurement failures, requiring a power cycle.
+The battery is currently working with the contactors controlled by the BMS, although modification may be necessary due to earth leakage currents and/or isolation resistance measurement issues - this depends on your particular inverter and RCD. Occasional trips may occur (possibly caused by the inverter's own isolation measurement routine), every 1-3 days, requiring a 12V power cycle.
 
-When and how the BMS manages cell balancing is currently unknown.
+When and how the BMS manages cell balancing is currently unknown, although early indications suggest that it is automatically balancing (when used via the contactors).
+
+## Roadmap
+
+- Update and test Battery Emulator with new CAN1 message integration. (pending)
+- Add a circuit to allow BE to reset the BMS after isolation measurement failures.
+- Gain more real-world feedback from testing.
+- Update documentation with clearer recommendations.
 
 ## Connectors
+
 The MG HS PHEV battery has 3 separate HV connectors that require interlock to be seated (Orange), and a Low Voltage signal connector (Green). There are also two coolant ports that can be used for thermal management, left is inlet, right is outlet (optional)
 
 ![image](https://github.com/user-attachments/assets/cd617625-00ae-407e-b454-3f0df73e0a9a)
@@ -33,11 +41,13 @@ There's a non-wired version too for doing your own crimping but this looks easie
 
 The battery needs a 12V-14V supply, and draws 600mA continuous with the contactors closed, and ~3A briefly when closing the contactors. It also needs a 12V signal to wake it up (via a 1kR resistor, or connected directly) as shown.
 
+To reduce potential issues with the isolation measurement, it is preferable to have a 12V supply that is isolated from the grid (eg, powered from a 2-pin double-insulated adapter).
+
 ### CAN connections
 
-It has (at least) three CAN buses:
+The battery has (at least) three CAN buses:
 
-**CAN1** is (likely) the powertrain bus, which connects the main powertrain components. The battery outputs its vital statistics (voltage, SoC and temperatures) on this bus, and listens for the messages which control the contactors. This bus outputs about 500 messages/sec.
+**CAN1** is (likely) the powertrain bus, which connects the main powertrain components. The battery outputs its vital statistics (voltages, SoC and temperatures) on this bus, and listens for the messages which control the contactors. This bus outputs about 500 messages/sec.
 
 **CAN2** is (likely) the wider status/diagnostics bus. This has fewer messages (80 msgs/s), and some messages are abridged (eg, it includes a scaled SoC but not real SoC, voltage or current). OBD requests (0x7e5) work over this bus, and can be used to query for detailed statistics such as SoH.
 
@@ -49,7 +59,8 @@ Battery-Emulator currently works with CAN1/CAN2 bridged, or a connection to CAN2
 
 Bridging all three buses does partially work, but the volume of messages seems to overload the BMS, with some OBD queries then going missing and not being responded to. The additional diagnostic messages that CANHV provides are not necessary for regular operation.
 
-> Reverse engineering notes:  
+> Previous reverse engineering notes:
+>
 > [MG HS battery front panel.xlsx](https://github.com/user-attachments/files/20715269/MG.HS.battery.front.panel.xlsx) -
 > this pinout map is based on continuity testing with and identification of internal battery components.
 > There are some pins on the bottom row that go to the same chip and I'm not certain what two of them are, so have marked them as do not connect +12V in case it causes damage. I could be wrong, so please update this if you can elaborate.
@@ -68,14 +79,15 @@ The battery has two 90nF Y capacitors inside the contactor module between each H
 
 Depending on your inverter and/or RCD, this current may be too high and trip the earth leakage detection, in which case you will need to modify the capacitor circuit to reduce the leakage. Check whether this is necessary by testing with your inverter/RCD first.
 
-The BMS seems to rely on these capacitors when checking the isolation resistance between the HV connections and the battery case - when closing the contactors, and every few seconds whilst the contactors are closed. If it decides that there is a problem, the contactors will open, and the BMS will go into error state 15. To reset it, the 12V must be removed and reapplied. The isolation measurement of your inverter (which is usually performed whilst it is connecting) may cause the BMS to detect an isolation failure.
+The BMS seems to rely on these capacitors when checking the isolation resistance between the HV connections and the battery case - when closing the contactors, and every few seconds whilst the contactors are closed. If it decides that there is a problem, the contactors will open, and the BMS will go into error state 15. To reset it, the 12V must be removed and reapplied. 
+
+Isolation failure errors may be triggered by your inverter's own isolation tests (which are usually performed whilst it is connecting). The extent and inconvenience of this will depend on your exact inverter - a Solax X1-AC seems to only perform these tests before connecting, so as long as the inverter runs continuously without dropping out (or going into standby), it does not seem to trigger isolation failures in the BMS.
 
 These modifications are only necessary if you are using the battery contactors (and have not bypassed them). If the contactors are never closed, then this capacitance is never switched in, and the battery never performs isolation resistance testing either.
 
 **Obligatory warning - taking the cover off a high voltage battery is dangerous. Remove the MSD first, wear insulating gloves, and check the voltage on all terminals before touching them.**
 
 **The high voltages within the pack are reasonably well contained once the MSD is removed, but be careful around the orange-wrapped wires and connectors which may have ~175V between them.**
-
 
 ### Option 1: Disconnecting the capacitors from ground
 
@@ -102,11 +114,11 @@ If you disconnect both, then the BMS ground will no longer be referenced to the 
 
 You will also need to use an isolated 12V power supply (a 2-pin power supply with no earth pin) to power the BMS as well as the Battery Emulator hardware (unless you are using isolated CAN), to ensure that there is no current path between the BMS case and the inverter's ground.
 
-This has proven reliable so far, with no trips due to isolation measurement failures.
+This has proven more reliable than Option 1 alone, with fewer isolation measurement failure trips.
 
 ### Option 3: Changing the capacitors for lower values (not recommended)
 
-You can also remove the capacitors instead, but they will need to be replaced with smaller value (eg, 4.7nF capacitors) to keep the isolation measurement tests from regularly failing.
+You can leave the internal grounds connected and remove the capacitors instead, but they will need to be replaced with smaller value (eg, 4.7nF capacitors) to keep the isolation measurement tests from regularly failing.
 
 This is the contactor module with the cover removed. The two problem capacitors are blue:
 
