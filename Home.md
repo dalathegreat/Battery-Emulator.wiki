@@ -97,6 +97,7 @@ Be sure to checkout the [installation guidelines](https://github.com/dalathegrea
 | Kia | [EV6](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-EV6) | | ⚠️ Testing ongoing |
 | Land Rover | [Land Rover](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Land-Rover) | | ⚠️ Untested base added |
 | Mitsubishi | [i-Miev](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | 16 | ✅ ( :star: )  | 310-370V
+| MG | [HS PHEV](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-MG-HS-PHEV) | 16 | ✅ ( :star: )  | 310-404V
 | Nissan | [Ariya](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-Ariya) | 87/63 | ⚠️ (CAN logs wanted!) | 
 | Nissan | [LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/30/40/62 | ✅ ( :star::star::star: )  | 300-400V
 | Nissan | [e-NV200](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/40 | ✅ ( :star::star::star: )  | 300-400V
