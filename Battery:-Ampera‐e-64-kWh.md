@@ -20,7 +20,7 @@ The following diagrams will help you to connect to the CAN buses on the Opel/Che
 
 > [!NOTE]
 > These batteries have multiple CAN buses that needs to be jumpered together to form one large CAN bus
-
+    the resistor on the Lilygo must be removed
 Example, development environment with contactor control via GPIO, and all 3x CAN buses connected together as one single bus
 
 ![image](https://github.com/user-attachments/assets/6a2346d0-837f-47a7-946c-3925cf8d6d8f)
