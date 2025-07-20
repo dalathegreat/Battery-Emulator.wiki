@@ -58,3 +58,10 @@ Compiling the software for LEAF PDM support is done by enabling `NISSANLEAF_CHAR
 To charge via the PDM, connect an EVSE to the Type1/2 port. This will activate the PDM, and it will start powertransfer into the battery. You can monitor the process via the webserver.
 
 The EVSE can be powered via grid, or via an emergency generator. Keep in mind the PDM will only use one phase, 3.3kW(16A) or 6.6kW(32A) max. If you use an EVSE with max 8A, for example the LEAF portable wallcharger, it will only consume max 8A (1.8kW).
+
+**Example:** If you use a small, portable gas generator like the Honda EU22i (2.2kW), select 8A on the Type 2 Charger. 
+This will signal the PDM to charge with a max of 8A.
+The Type 2 charging standard requires a minimum of 6A for charging.
+
+If you have a generator larger than the maximum PDM power rating (e.g., more than 7 kW), set the charger to 32 A.
+Schuko outlets support a max of 16A (3.1 kW).
