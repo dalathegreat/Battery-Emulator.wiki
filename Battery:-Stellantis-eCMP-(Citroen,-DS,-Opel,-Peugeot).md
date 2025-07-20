@@ -34,7 +34,7 @@ The following pinout has been reverse engineered on an ë-C4
 - 1 (green) - CAN H (Connect to Battery Emulator CAN H)
 - 2 (white) - CAN L (Connect to Battery Emulator CAN L)
 - 5 (yellow) - 12v WAKE UP (Connect to permanent 12V)
-- 6 (green) - Crash signal (12V via PWM, Relay/SSR needed, Battery Emulator pin X)
+- 6 (green) - Crash signal (Connect to permanent 12V)
 - 7 (red) - 12v permanent (Connect to permanent 12V)
 - 10 (grey) - 12v permanent (Connect to permanent 12V)
 - 11 (yellow) - unknown
