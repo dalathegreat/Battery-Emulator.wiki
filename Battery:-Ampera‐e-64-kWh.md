@@ -12,6 +12,9 @@ The 60-66kWh battery in the GM BEV2 platform can be found in the following vehic
 ## Software setup
 To use the Bolt/Ampera battery, enable the line `#define BOLT_AMPERA_BATTERY` setting in USER_SETTINGS
 
+I use 3x  this relais and it works 
+https://nl.aliexpress.com/item/1005005622431177.html?spm=a2g0o.order_list.order_list_main.126.d91579d2FEesY4&gatewayAdapt=glo2nld
+
 The battery uses 12V controlled contactors, so use `CONTACTOR_CONTROL` if you want Battery-Emulator to also control the contactors via GPIO
 
 ## Wiring diagrams
