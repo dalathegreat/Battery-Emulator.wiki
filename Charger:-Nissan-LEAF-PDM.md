@@ -29,7 +29,7 @@ The PDM also has the AC input Type1/Type2 connector that needs to be connected t
 
 ### Cooling the charger 🥵 
 The charger will get hot when in use. It has coolant ports for liquid cooling. Running the charger dry will only work for a few minutes, after that it will shut off. So having coolant circulating thru it is mandatory. A good waterpump option is the Nissan LEAF waterpump, or a generic electric circulation pump.
-Tesla Model S uses the [same pump](https://s.click.aliexpress.com/e/_oFSMvEO) and it's 50% cheaper.
+Tesla Model S uses the [same pump](https://s.click.aliexpress.com/e/_oCcqWTy) and it's 50% cheaper.
 
 The inlet is marked in this picture:
 
