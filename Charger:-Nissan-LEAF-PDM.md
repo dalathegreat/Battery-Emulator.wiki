@@ -38,7 +38,8 @@ Nissan LEAF waterpump pinout:
 - Brown pin 1 - 12V
 - Yellow/black pin 2 - GND
 
-![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/c2ee8390-c5c2-4df7-8a78-b284fb8d82a2)
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/c2ee8390-c5c2-4df7-8a78-b284fb8d82a2) ![Leaf water pump pinout](https://github.com/user-attachments/assets/0e522701-1406-42e3-b6e5-ac71cdbd781c)
+
 
 ℹ️ The LEAF waterpump takes 8 seconds to start after supplying power to it.
 
