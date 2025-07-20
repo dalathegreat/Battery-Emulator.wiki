@@ -7,7 +7,7 @@ The 60-66kWh battery in the GM BEV2 platform can be found in the following vehic
 * Opel Ampera-E (2017-2021)
 * Chevrolet Bolt (2016-2023)
 
-2020+ models are 66kWh, earlier are 60kWh
+2020+ models are 64 KWh, earlier are 57 kWh
 
 ## Software setup
 To use the Bolt/Ampera battery, enable the line `#define BOLT_AMPERA_BATTERY` setting in USER_SETTINGS
