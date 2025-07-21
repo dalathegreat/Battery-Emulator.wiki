@@ -9,32 +9,12 @@
 * Sungrow SH3.0/3.6/4.0/5.0/6.0RS: **Australia** No BYD support, (SUNGROW_CAN is under development)
    * SH5.0RS AU on [old inverter software](https://github.com/dalathegreat/Battery-Emulator/issues/670#issuecomment-2546911926) works on BYD_CAN
 * Sungrow SH8.0RS/SH10RS, SH15T-25T: **Australia** No BYD support, (SUNGROW_CAN is under development)
-* Sungrow SH15/20/25T: question: Unclear which protocol to use
+* Sungrow SH15/20/25T: ✅ (BYD_CAN) 
 
-Note: In some countried support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumored to even be dropped in the SHxRT models. If you have a model that cannot use BYD_CAN, try to use SUNGROW_CAN to emulate a Sungrow SBR064 battery instead. As of June 2024, Australia has officially dropped all support for batteries other than Sungrow:
+Note: In some countried support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumored to even be dropped in the SHxRT models. You can use older firmware for your inverter to get it working, OR if you have a model that cannot use BYD_CAN, try to use SUNGROW_CAN to emulate a Sungrow SBR064 battery instead. As of June 2024, Australia has officially dropped all support for batteries other than Sungrow:
 https://service.sungrowpower.com.au/TI_20210824_Approved%20battery%20declaration%20for%20sungrow%20hybrid%20inverters_V16_EN-1.pdf
 
 **SUNGROW_CAN is currently under testing, as of Dec 2024.**
-
-**Important Note for SH10RT(AU) Inverter Users:**
-
-You may experience unusual behavior even if all connections are correctly made. 
-_Common issues include:_
-* Error codes 714 and 703 appearing in the iSolarCloud app
-* An "Inverter_missing" message on the LilyGO BMS interface
-
-If you encounter these errors, clear any faults, error codes, and battery emulator events, then wait a short while for the system to complete the automatic handshake. This should restore normal communication and operation.
-
-_Successfully tested with:_
-* BYD CAN protocol
-* Battery Emulator firmware version 8.0
-* LCD firmware:
-* MDSP firmware:
-
-
-_Hardware configuration:_
-* RJXZS BMS → CAN NATIVE (LilyGO) → Battery Emulator → MCP2515 CAN module (with J1 header jumped) → inverter using PIN5 and PIN7
-
 
 ## Communication wiring
 > [!NOTE]
@@ -120,3 +100,26 @@ When turning the system on, follow this startup procedure. Work quick, to avoid 
 
 ## Notes on startup
 Also, the sungrow is a bit finnicky with startup timing, For me the following works everytime 100% : From everything down, startup the complete system, inverter, then battery emulator and then battery (in short order). As soon as the emulator complains about missing inverter, reboot the emulator. Do this 2 or 3 times,  and eventually the inverter checks and emulator checks will run in sync and they will happily talk to eachother and continue to do so
+
+## Troubleshooting
+
+User note on Firmware: Just updated my SH10RT from SAPPHIRE-H 03011.95.01 to .95.07 and had no data. After a downgrade to 95.01 all data came back. 
+
+**Important Note for SH10RT(AU) Inverter Users:**
+
+You may experience unusual behavior even if all connections are correctly made. 
+_Common issues include:_
+* Error codes 714 and 703 appearing in the iSolarCloud app
+* An "Inverter_missing" message on the LilyGO BMS interface
+
+If you encounter these errors, clear any faults, error codes, and battery emulator events, then wait a short while for the system to complete the automatic handshake. This should restore normal communication and operation.
+
+_Successfully tested with:_
+* BYD CAN protocol
+* Battery Emulator firmware version 8.0
+* LCD firmware:
+* MDSP firmware:
+
+
+_Hardware configuration:_
+* RJXZS BMS → CAN NATIVE (LilyGO) → Battery Emulator → MCP2515 CAN module (with J1 header jumped) → inverter using PIN5 and PIN7
