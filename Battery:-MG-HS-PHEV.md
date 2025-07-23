@@ -12,6 +12,8 @@ The battery will sometimes detect an isolation failure during inverter startup a
 
 Battery voltage and current, min/max cell temperatures, and individual cell voltages are reported to BE. The battery appears to be balancing automatically (when the contactors are used, at least).
 
+The latest working BE code is available on this branch: https://github.com/jonny5532/Battery-Emulator/tree/feature/mg-hs-phev-updates-testing (the main branch has yet to be made fully compatible).
+
 ## Connectors
 
 The MG HS PHEV battery has 3 separate HV connectors that require interlock to be seated (Orange), and a Low Voltage signal connector (Green). There are also two coolant ports that can be used for thermal management, left is inlet, right is outlet (optional)
