@@ -36,9 +36,9 @@ There's a non-wired version too for doing your own crimping but this looks easie
 
 <img width="735" height="793" alt="Screenshot_20250723_092641" src="https://github.com/user-attachments/assets/77a43edf-323f-42f8-8774-ab5cfcb604e7" />
 
-Since the relay is driven directly by a 3.3V logic output, it should either be an SSR or have an optocoupler driver (for example, something like https://www.aliexpress.com/item/1005009437309369.html as shown below). The NO terminals shown are the normally-open ones (connected together when the relay is energised). You may need to loop the 12V and GND to the coil driver side (but make sure the input is active-high, such that a 3.3V input turns the relay on, and try and keep coil-ground and input ground isolated).
+Since the relay is driven directly by a 3.3V logic output, it should either be an SSR or have an optocoupler driver (for example, something like https://www.aliexpress.com/item/1005008543878552.html as shown below). The NO terminals shown are the normally-open ones (connected together when the relay is energised). You may need to loop the 12V and GND to the coil driver side (but make sure the input is active-high, such that a 3.3V input turns the relay on, and try and keep coil-ground and input ground isolated).
 
-<img width="423" height="369" alt="image" src="https://github.com/user-attachments/assets/159ef119-4a0d-45e5-9348-7d1fbd0e9877" />
+<img width="357" height="280" alt="image" src="https://github.com/user-attachments/assets/abc83ffa-a2de-4438-96aa-359bf03cd366" />
 
 ### Power connections
 
