@@ -2,22 +2,15 @@
 - The 2018–present MG HS PHEV comes with a 16.6kWh battery. :heavy_check_mark: 
 - The 2024-present 2nd Generation MG HS PHEV comes with a 24.7kWh (Same as [Roewe RX5](https://en.wikipedia.org/wiki/Roewe_RX5)
 
-Initial focus has been on getting the 16.6kWh battery working with the Battery-Emulator.
+Initial focus has been on getting the 16.6kWh battery working with Battery-Emulator (BE).
 
 ## Current status
 
-The battery is fully usable if you bypass the contactors - it reports the live SoC, voltages and temperatures, but you don't benefit from the BMS's safety mechanisms such as over/under temperature protection and isolation failure detection.
+The battery is under testing but seems to be fully usable, either by bypassing the contactors, or adding a relay that can reset the BMS when it occasionally locks out.
 
-The battery is currently working with the contactors controlled by the BMS, although modification may be necessary due to earth leakage currents and/or isolation resistance measurement issues - this depends on your particular inverter and RCD. Occasional trips may occur (possibly caused by the inverter's own isolation measurement routine), every 1-3 days, requiring a 12V power cycle.
+The battery will sometimes detect an isolation failure during inverter startup and open its contactors, requiring a 12V power cycle to reset. BE can detect this and cycle the BMS using the relay within two seconds.
 
-When and how the BMS manages cell balancing is currently unknown, although early indications suggest that it is automatically balancing (when used via the contactors).
-
-## Roadmap
-
-- Update and test Battery Emulator with new CAN1 message integration. (pending)
-- Add a circuit to allow BE to reset the BMS after isolation measurement failures.
-- Gain more real-world feedback from testing.
-- Update documentation with clearer recommendations.
+Battery voltage and current, min/max cell temperatures, and individual cell voltages are reported to BE. The battery appears to be balancing automatically (when the contactors are used, at least).
 
 ## Connectors
 
@@ -36,6 +29,14 @@ The one you need is the one with the black face.
 There's a non-wired version too for doing your own crimping but this looks easier to implement.
 
 ![20250617_192645](https://github.com/user-attachments/assets/d4e6418f-37b9-4782-bdd7-2fc8629ef299)
+
+### Wiring diagram
+
+<img width="735" height="793" alt="Screenshot_20250723_092641" src="https://github.com/user-attachments/assets/77a43edf-323f-42f8-8774-ab5cfcb604e7" />
+
+Since the relay is driven directly by a 3.3V logic output, it should either be an SSR or have an optocoupler driver (for example, something like https://www.aliexpress.com/item/1005009437309369.html as shown below). The NO terminals shown are the normally-open ones (connected together when the relay is energised).
+
+<img width="423" height="369" alt="image" src="https://github.com/user-attachments/assets/159ef119-4a0d-45e5-9348-7d1fbd0e9877" />
 
 ### Power connections
 
