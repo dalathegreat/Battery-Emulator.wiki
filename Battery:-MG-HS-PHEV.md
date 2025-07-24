@@ -36,10 +36,20 @@ There's a non-wired version too for doing your own crimping but this looks easie
 
 <img width="735" height="793" alt="Screenshot_20250723_092641" src="https://github.com/user-attachments/assets/77a43edf-323f-42f8-8774-ab5cfcb604e7" />
 
-Since the relay is driven directly by a 3.3V logic output, it should either be an SSR or have an optocoupler driver (for example, something like https://www.aliexpress.com/item/1005008543878552.html as shown below). The NO terminals shown are the normally-open ones (connected together when the relay is energised). You may need to loop the 12V and GND to the coil driver side (but make sure the input is active-high, such that a 3.3V input turns the relay on, and try and keep coil-ground and input ground isolated).
+Since the relay is driven directly by a 3V logic output, it should either be an SSR or have an optocoupler driver (for example, something like https://www.aliexpress.com/item/1005006579751839.html). The NO terminals shown are the normally-open ones (connected together when the relay is energised).
 
-<img width="357" height="280" alt="image" src="https://github.com/user-attachments/assets/abc83ffa-a2de-4438-96aa-359bf03cd366" />
+<img width="1920" height="623" alt="image" src="https://github.com/user-attachments/assets/54dcbe20-461f-4346-bc3b-0438eebd1949" />
 
+For the above relay board:
+- remove the jumper
+- connect the LilyGo IO32 to IN
+- connect the LilyGo GND to CT (the center of the jumper pins)
+- connect DC- to the supply GND
+- connect NO to the 12V supply
+- connect CM to the battery 12V connections
+- connect NO to DC+ with a loop wire
+
+If you are using a FOTEK style SSR, beware that they often won't trigger as low as 3V, despite claiming to.
 
 ### Power connections
 
