@@ -38,7 +38,7 @@ There's a non-wired version too for doing your own crimping but this looks easie
 
 Since the relay is driven directly by a 3V logic output, it should either be an SSR or have an optocoupler driver (for example, something like https://www.aliexpress.com/item/1005006579751839.html). The NO terminals shown are the normally-open ones (connected together when the relay is energised).
 
-<img width="1920" height="623" alt="image" src="https://github.com/user-attachments/assets/54dcbe20-461f-4346-bc3b-0438eebd1949" />
+<img width="957" height="309" alt="image" src="https://github.com/user-attachments/assets/8bda5222-3b29-4ca0-8758-6d81a1fb494c" />
 
 For the above relay board:
 - remove the jumper
