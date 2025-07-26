@@ -15,6 +15,9 @@ Make sure the contactor assembly (Left picture, silver box) is included with the
 > [!CAUTION]
 > If you want to use Battery-Emulator to read info, check cells, on a standalone battery before buying, comment out any sending of 0x140 messages in the VOLVO-SPA-BATTERY.cpp file. Otherwise it will try to close contactors, and without the DC/DC converter it will permanently lock the contactors as welded. See further down for more info on DC/DC requirement
 
+### Measurements
+148x176cm and about 500kg
+
 ## Battery specifications / Serial numbers
 The following SPA platform batteries are supported, checkbox on those confirmed by users to work
 
