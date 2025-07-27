@@ -82,7 +82,7 @@ After setting this up, flash the board!
 | Inverter app showing "Battery Communication Failure" | Check that high voltage is present on inverter terminals, and that polarity is right way. Check that CAN communication is up via the CAN logging webserver page. |
 
 ## Reading values from the inverter
-There is an excellent repository (available here)[https://github.com/marcelblijleven/goodwe] for sniffing data from Goodwe inverters on the network
+There is an excellent repository [available here](https://github.com/marcelblijleven/goodwe) for sniffing data from Goodwe inverters on the network
 
 # Controlling the inverter via Home Assistant
 
