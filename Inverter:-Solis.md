@@ -3,7 +3,7 @@
 
 ## Compatible Solis inverters
 * RHI-3P(5-10)K-HVES-5G ✅
-* RHI-3P10K-HVES-5G ✅
+* RHI-3P10K-HVES-5G ✅ (can also use PYLON protocol)
 * S6-EH1P10K-H-US-APST ✅
 * S6-EH1P(3.8-11.4)K-H-US ✅
 * S6-EH3P(3-10)K-H-AU ✅
