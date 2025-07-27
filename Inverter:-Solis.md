@@ -47,5 +47,14 @@ The sequence that seems to work most reliably is to get the battery up and runni
 
 ![image](https://github.com/user-attachments/assets/5d48cb09-8140-4c02-8439-ed77ef6b1800)
 
+## Tips for connectivity
+
+Note that the supplied web portal is a bit hit and miss, data only **updates every 5 minutes** via the supplied datalogger dongle.
+
+You can also use the local debug mode of the app via Bluetooth, and you'd get real time data (**updates every 5sec**).
+
+You can also connect the inverter via RS485, for instance via a Waveshare USB to RS485 dongle, and connect this to for instance a raspberry Pi5 to get data out instantly
+
+
 
 
