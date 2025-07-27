@@ -10,6 +10,11 @@ The solution is to periodically reset the 12V power going into the BMS. This can
 
 This makes it possible to use the problematic BMS (like Nissan LEAF batteries) continuously, without any worry of SOC% drifting overtime.
 
+By default the system will power off for 30 seconds during the daily reboots. This time can be tweaked in the Webserver settings if you want the reset to be shorter or longer. Some batteries are OK with as short resets as 2 seconds. Here is the setting:
+
+<img width="363" height="95" alt="image" src="https://github.com/user-attachments/assets/d5731ec2-c1e2-4dcb-9758-16374e5fc86a" />
+
+
 ## Periodic reset at specific time intervals
 By default the PERIODIC_BMS_RESET feature will reset 24h after the Battery-Emulator was last powercycled. For a more refined reset, for instance in the middle of the night when no sun is shining and you can afford the small downtime, you can use the `PERIODIC_BMS_RESET_AT` feature. 
 
