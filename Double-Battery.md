@@ -15,6 +15,12 @@ The batteries get connected in parallel. This means the voltage stays the same, 
 > [!CAUTION]
 > Do not connect packs in series. There are no safeties implemented for operation in series connection!
 
+### Which inverters are supported?
+Double-Battery can be run on all inverters. The inverter will think that there is just one large battery attached.
+
+> [!Note]  
+> Double-Battery should not be confused with Dual Input inverters. Dual input can have 2 separate batteries operating at the same time (Foxess for instance).  
+
 ### Which batteries are supported?
 Double battery support is only available for highly stable battery types. The ones with checkmark have been confirmed working well.
 
