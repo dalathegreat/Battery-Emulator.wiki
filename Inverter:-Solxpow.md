@@ -3,7 +3,8 @@
 
 ## Compatible Solxpow inverters
 * SOLXPOW X3-12K ✅
-* PowMr SolxPow X3 20kW ✅
+* SOLXPOW X3 20kW ✅
+* Solinteg Integ-m-10-20kw (rebrand)
 * Feel free to add more known working inverters to the list!
 
 ## Compiling the software for Solxpow inverters
