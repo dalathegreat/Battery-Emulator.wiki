@@ -4,3 +4,9 @@
 ## Compatible Growatt WIT inverters
 Note that the WIT inverters use a separate protocol (GROWATT_WIT) compared to the [smaller Growatt HV inverters](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt-HV)
 * WIT 50-100K-HU/AU
+
+## Inverter protocol specification
+Here is the inverter CAN definitions:
+
+[GROWATT BATTERY BMS CAN COMMUNICATION PROTOCOL V1.1 (EXTERNAL)-1.pdf](https://github.com/user-attachments/files/21463500/GROWATT.BATTERY.BMS.CAN.COMMUNICATION.PROTOCOL.V1.1.EXTERNAL.-1.pdf)
+
