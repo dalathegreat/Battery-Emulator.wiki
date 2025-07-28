@@ -3,6 +3,7 @@
 
 ## Compatible Solxpow inverters
 * SOLXPOW X3-12K ✅
+* PowMr SolxPow X3 20kW ✅
 * Feel free to add more known working inverters to the list!
 
 ## Compiling the software for Solxpow inverters
