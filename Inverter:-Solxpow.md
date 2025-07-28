@@ -8,41 +8,12 @@
 
 ## Compiling the software for Solxpow inverters
 
-### Modification of Pylon
-The Solxpow inverters use a slightly modified version of the Pylontech HV protocol. We do not have this protocol ready, but you can use the normal Pylontech protocol with a slight modification to get your inverter going.
-
-Edit the file found in Battery-Emulator/Software/src/inverter/PYLON-CAN.cpp
-
-Add this  at the top of the program
-
-CAN_frame PYLON_7330 = {.FD = false,
-.ext_ID = true,
-.DLC = 8,
-.ID = 0x7330
-.data = {0x58, 0x58, 0x58, 0x58, 0x58, 0x58, 0x58, 0x58}};
-CAN_frame PYLON_7340 = {.FD = false,
-.ext_ID = true,
-.DLC = 8,
-.ID = 0x7340
-.data = {0x58, 0x58, 0x58, 0x58, 0x58, 0x58, 0x58, 0x58}};
-
-And add this in the function:
-
-void send_setup_info() { //Ensemble information
-#ifdef SEND_0
-transmit_can_frame(&PYLON_7310, can_config.inverter);
-transmit_can_frame(&PYLON_7320, can_config.inverter);
-transmit_can_frame(&PYLON_7330, can_config.inverter); transmit_can_frame(&PYLON_7340, can_config.inverter);
-#endif
-
-
-
 ### USER_SETTINGS
 Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
-`#define PYLON_CAN        //Enable this line to emulate a "High Voltage Pylontech battery" over CAN bus`
+`#define SOLXPOW_CAN        //Enable this line to emulate a "Solxpow compatible battery" over CAN bus`
 
-Needs to be uncommented for the software to emulate the Pylon protocol
+Needs to be uncommented for the software to emulate the Pylon protocol properly fo Solxpow
 
 Next step is then to select the battery that you intend to use,  make sure the following line is uncommented:
 
