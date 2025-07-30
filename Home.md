@@ -24,7 +24,11 @@ There are many hardware kits that can run the Battery-Emulator software. The che
 > There is no way to purchase a pre-programmed device. This is a hobbyist open source project. You will be responsible for loading the software and setting it up correctly for your components. There is however a [support Discord group](https://www.patreon.com/dala) available.
 
 ## Supported inverters list
-The following solar inverters have support. Remember to double check that the voltage range of your inverter matches the battery you intend to use. Click the link in the "Vendor" tab to get a more detailed page about how to set up a specific inverter with the Battery-Emulator
+The following solar inverters have support. Remember to double check that the voltage range of your inverter matches the battery you intend to use. Click the link in the "Vendor" tab to get a more detailed page about how to set up a specific inverter with the Battery-Emulator. Also pay attention to the star rating to see how easy the inverter is to use.
+
+- :star: Compatible, but requires significant effort to setup and operate. Not recommended for beginners.
+- :star::star: Works well with some limitations.
+- :star::star::star: Very well supported inverter. Multiple success stories. Beginner friendly.
 
 |  Vendor |  Product Name | phases | Supported | Notes | Battery voltage |
 | :--------: | :---------: | :---------: | :---------: | :---------: | :---------: |
@@ -37,8 +41,8 @@ The following solar inverters have support. Remember to double check that the vo
 | [FoxESS](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-FoxESS-H1-H3-AC1-KH) | [FoxESS H3/AC3](https://www.fox-ess.com/3-phase/) | 3 | ✅ | Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!| 180-600V
 | [FoxESS](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-FoxESS-H1-H3-AC1-KH) | [FoxESS H3 Smart](https://www.fox-ess.com/3-phase/) | 3 | ✅ | Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!| 100-800V
 | [FoxESS](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-FoxESS-H1-H3-AC1-KH) | [FoxESS H3 Pro](https://www.fox-ess.com/3-phase/) | 3 | ✅ | Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!| 150-850V
-| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | [Primo Gen24 Plus](https://www.fronius.com/en-gb/uk/solar-energy/installers-partners/products-solutions/residential-energy-solutions/gen24plus-inverter-with-flexible-backup-power) | 1 |✅||150-455V (Precharge inside inverter)
-| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | [Symo Gen24 Plus](https://www.fronius.com/en-gb/uk/solar-energy/installers-partners/products-solutions/residential-energy-solutions/gen24plus-inverter-with-flexible-backup-power) | 3 |✅||160-531V (Precharge inside inverter)
+| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | [Primo Gen24 Plus](https://www.fronius.com/en-gb/uk/solar-energy/installers-partners/products-solutions/residential-energy-solutions/gen24plus-inverter-with-flexible-backup-power) | 1 |✅ ( :star::star::star: )||150-455V (Precharge inside inverter)
+| [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | [Symo Gen24 Plus](https://www.fronius.com/en-gb/uk/solar-energy/installers-partners/products-solutions/residential-energy-solutions/gen24plus-inverter-with-flexible-backup-power) | 3 |✅ ( :star::star::star: )||160-531V (Precharge inside inverter)
 | [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Symo Hybrid 3.0/4.0/5.0-3-S |  |✅||150-455V
 | [Fronius](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) | Verto Plus 15-33kW |  |⚠️ | Untested, works with HVS / HVM|xxx-700V
 | [GE](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | GEH5.0/8.6/10-1U-10 | 1 |✅| GEH10 Tested. Made by GoodWe |
