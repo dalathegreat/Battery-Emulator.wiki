@@ -32,6 +32,16 @@ There's a non-wired version too for doing your own crimping but this looks easie
 
 ![20250617_192645](https://github.com/user-attachments/assets/d4e6418f-37b9-4782-bdd7-2fc8629ef299)
 
+This is how Molex and MG label the terminals in the connector:
+
+<img width="897" height="691" alt="32 Pin Molex MG" src="https://github.com/user-attachments/assets/c861d665-c3be-4730-85f8-0cb66423f792" />
+
+Here is a list of functions for those pins:
+
+<img width="433" height="731" alt="32 Pin Molex pins" src="https://github.com/user-attachments/assets/614483c8-d20d-4561-af03-816e2e74fbb5" />
+
+Lots of useful information here: https://cardiagn.com/2022-2024-mg-ehs-hybrid-service-and-repair-manual-incl-wiring/
+
 ### Wiring diagram
 
 <img width="735" height="793" alt="Screenshot_20250723_092641" src="https://github.com/user-attachments/assets/77a43edf-323f-42f8-8774-ab5cfcb604e7" />
