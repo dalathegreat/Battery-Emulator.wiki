@@ -36,7 +36,7 @@ This is how Molex and MG label the terminals in the connector:
 
 <img width="897" height="691" alt="32 Pin Molex MG" src="https://github.com/user-attachments/assets/c861d665-c3be-4730-85f8-0cb66423f792" />
 
-Here is a list of functions for those pins:
+Here is a list of functions for those pins on the 2022 on model:
 
 <img width="433" height="731" alt="32 Pin Molex pins" src="https://github.com/user-attachments/assets/614483c8-d20d-4561-af03-816e2e74fbb5" />
 
