@@ -56,7 +56,7 @@ For this purpose, either an existing connector can be used or the new one must b
 
 The original TE connector is restricted, no information will be given by TE, but it can be found via Aliexpress or Alibaba (some will arrive without terminals/receptacles, ask the seller up front). The easiest and quickest way to get the connector housing is to buy it as a spare part from a VAG dealer.
  
-![5Q0973733A](https://github.com/user-attachments/assets/4b77d6af-af83-4009-b9ce-e6635c5e641b)
+![5Q0973733A](https://github.com/user-attachments/assets/e9e3a3b6-62aa-420d-a08c-9b16484c30ed)
 
 - Connector housing (complete spare part kit including connector cover etc. but without pins):
     TE-Part: 0-2315221-1 or 5-2315221-1
