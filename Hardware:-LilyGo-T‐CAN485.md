@@ -14,6 +14,18 @@ The board comes with 1x CAN channel, and 1x RS485 channel. Some integrations nee
 - [CAN add‐on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515))
 - [CAN-FD add on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD))
 
+### Expanding the board with more IO
+The SD card slot can be used to gain more pins. This can be useful on setups that need lots of inputs/outputs, for instance double CAN, contactor control and/or enable line inputs. To use the SD card slot, you will need a "SD Card breakout board"
+
+<img width="435" height="234" alt="image" src="https://github.com/user-attachments/assets/37a66543-d2c4-496e-bb81-4c2de2bb13af" />
+
+By installing one of these breakout boards, you can then remap the src/devboard/hal/hw_lilygo.h file to suit your newfound pins
+
+- GPIO_NUM_2 corresponds to ???
+- GPIO_NUM_13 corresponds to ???
+- GPIO_NUM_14 corresponds to CLK
+- GPIO_NUM_15 corresponds to ???
+
 ## Enhancements notes, things to know
 The chip has the tendacy to run quite hot. Some people book good results by adding a RAM or Raspberry Pi heatsinks on the chip, reducint the heat.
 Above 80 degrees the BE screen turns yellow as a warning, and above 95 degrees damage is possible.
