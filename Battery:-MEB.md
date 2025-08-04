@@ -54,8 +54,10 @@ For this purpose, either an existing connector can be used or the new one must b
 
 ![Slot_C_female](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/49a4ab06-c9c7-477e-99b5-e3e0d976b126)
 
-The original TE connector is restricted, no information will be given by TE, but it can be found via Aliexpress or Alibaba (some will arrive without terminals/receptacles, ask the seller up front). Just look for:
-- Connector housing: ZSB 0-2315190-1
+The original TE connector is restricted, no information will be given by TE, but it can be found via Aliexpress or Alibaba (some will arrive without terminals/receptacles, ask the seller up front). The easiest and quickest way to get the connector housing is to buy it as a spare part from a VAG dealer. Just look for:
+- Connector housing (complete spare part kit including connector cover etc. but without pins):
+    TE-Part: 0-2315221-1 or 5-2315221-1
+    VAG-Part: 5Q0 973 733 A
 - Small pins 0.5x0.4mm: 1-2177909-1 (or 2177909-1)
 - Large pins 1.2x0.6mm: 7-1452671-1
 - 3D printed cover for the connector [meb_CAN_cover_v1.zip](https://github.com/user-attachments/files/19849815/meb_CAN_cover_v1.zip)
