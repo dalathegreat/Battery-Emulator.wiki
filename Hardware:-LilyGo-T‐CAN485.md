@@ -23,10 +23,10 @@ The SD card slot can be used to gain more pins. This can be useful on setups tha
 
 By installing one of these breakout boards, you can then remap the src/devboard/hal/hw_lilygo.h file to suit your newfound pins
 
-- GPIO_NUM_2 corresponds to ???
-- GPIO_NUM_13 corresponds to ???
-- GPIO_NUM_14 corresponds to CLK
-- GPIO_NUM_15 corresponds to ???
+- GPIO_NUM_2 corresponds to DAT0  (SD_MISO)
+- GPIO_NUM_13 corresponds to DAT3 (SD_CS)
+- GPIO_NUM_14 corresponds to CLK  (SD_SCLK)
+- GPIO_NUM_15 corresponds to CMD  (SD_MOSI)
 
 ## Enhancements notes, things to know
 The chip has the tendacy to run quite hot. Some people book good results by adding a RAM or Raspberry Pi heatsinks on the chip, reducint the heat.
