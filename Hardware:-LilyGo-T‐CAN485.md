@@ -1,5 +1,7 @@
 ## Hardware basics
-The LilyGo T-CAN485 is what the Battery-Emulator originally started development with. It is a very inexpensive microcontroller, that runs the entire project with a breeze.
+The LilyGo T-CAN485 is what the Battery-Emulator originally started development with. It is a very cheap microcontroller, that runs the entire project easily.
+
+<img width="561" height="204" alt="image" src="https://github.com/user-attachments/assets/2c40dcc5-b2f3-4f32-80e9-8fa4c88c830a" />
 
 ## Purchase link
 The hardware can be bought via sites like [AliExpress](https://www.aliexpress.com/item/1005003624034092.html)
