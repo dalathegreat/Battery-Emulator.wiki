@@ -104,7 +104,7 @@ Sizing your fuses depends on your target kW and battery voltage. You will genera
 Example calculation, 5kW inverter with a Nissan LEAF battery (300-400VDC).
 I=P/U - 5000W/300V=16.6A , *120% = **20A fuse required**
 ```
-Fuses can either be DC Ceramic, or DC DIN-mounted fuses. Make sure the fuse you are purchasing is certified for DC and for the voltage range of your battery. Look for gBat DC fuses that are certified for use in your country.
+Fuses can either be DC Ceramic, or DC DIN-mounted fuses. Make sure the fuse you are purchasing is certified for DC and for the voltage range of your battery. Look for gBat DC fuses that are certified for use in your country (IEC 60269-7 or similar).
 
 [DF Electric PMX Fuse Holders](https://www.dfelectric.es/products/pmx-fuse-holders/)
 
