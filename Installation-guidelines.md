@@ -112,6 +112,12 @@ Fuses can either be DC Ceramic, or DC DIN-mounted fuses. Make sure the fuse you 
 
 [DF Electric 22x58 40-80A 600V DC fuses](https://www.dfelectric.es/products/cyl-gbat-fuse-links-600v-dc/22x58-cylindrical-gbat-fuse-link-600v-dc/)
 
+Don't buy cheap products from AliExpress unless you intend to burn your house down (images courtesy of WJD on Dala's EV Discord);
+
+![IMG-20250729-WA0004](https://github.com/user-attachments/assets/1aa0c27c-055f-4951-97c5-f55a45be60f0)
+
+![20250729_181646](https://github.com/user-attachments/assets/c3daaebe-cb1e-4502-b395-5daee44ddb37)
+
 #### Disconnect switches
 Some countries have legislation that dictate a need for DC disconnect switches (also known as DC isolation switch). The idea behind this is that these switches will be installed in a place where first responders and firefighters can easily turn off your solar/battery combination. Check your local legislation to see if this is required in your area
 
