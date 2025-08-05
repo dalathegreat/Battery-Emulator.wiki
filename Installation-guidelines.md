@@ -121,9 +121,10 @@ Don't buy cheap products from AliExpress unless you intend to burn your house do
 #### Disconnect switches
 Some countries have legislation that dictate a need for DC disconnect switches (also known as DC isolation switch). The idea behind this is that these switches will be installed in a place where first responders and firefighters can easily turn off your solar/battery combination. Check your local legislation to see if this is required in your area
 
-![image](https://github.com/user-attachments/assets/26e26adc-a226-4249-a277-8e4c19581b82)
+<img width="600" height="600" alt="1170104_1_5" src="https://github.com/user-attachments/assets/ea8b7746-1911-48f4-a694-e6193fcf6eb6" />
 
-[IP66 Waterproof 32A 1000V Disconect Switch](https://vi.aliexpress.com/item/1005008129967562.html)
+
+[IP67 Waterproof 32A 1000V Disconnect Switch](https://imopc.com/imo_uk_gbp_view/enclosed-dc-switch-ip66-6249d58eb8c4a.html)
 
 ### Protective earth
 The battery case **needs** to be connected to protective earth (PE). This is required for a few technical and safety reasons;
