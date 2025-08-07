@@ -57,6 +57,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Huawei-SUN2000) | SUN2000 | | ❌ Requires DC/DC converter, NOT supported
 | [Ingeteam](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Ingeteam) | [STORAGE 1Play TL M (3-6 kW)](https://www.ingeteam.com/us/en-us/sectors/energy-storage/p15_57_42/storage-1play-tlm.aspx) | 1 |✅||
 | KACO | [Blueplanet hybrid 6.0- 10.0 TL3](https://kaco-newenergy.com/products/blueplanet-hybrid-100-tl3) | 3 | ⚠️ | Untested, works with HVS / HVM
+| [Maple Leaf Northern Fox](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-FoxESS-H1-H3-AC1-KH) | [H1-H3-AC1-KH](https://solarpowerstore.ca/products/fox-h1-ac1-split-phase-hybrid-inverter?variant=45975399399639) | 1/3 | ✅ ( :star::star: ) | Rebranded FoxESS inverter | 150-850V
 | [Kostal Plenticore](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Kostal) | N/A | | ✅ ( :star: ) | RS485 | 120-650V
 | [Schneider](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Schneider) | XW PRO | | ⚠️ :zap: | Testing ongoing! | 48V
 | [SMA Sunny Boy Storage](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-SMA-Sunny-Boy-Storage) | [2.5 / 3.7 / 5.0 / 6.0](https://www.sma.de/en/products/battery-inverters/sunny-boy-storage-37-50-60) | | ✅ ( :star: )
