@@ -12,9 +12,11 @@ Follow these instructions if you have a compatible device that doesn't yet have 
 
 4. TBD: Wifi access point instructions.
 
+This will factory-reset your device, wiping any saved settings from any previous Battery Emulator installation.
+
 # Upgrading
 
-Here we assume you already have Battery emulator running on your device with access to the web interface.
+Here we assume you already have Battery emulator running on your device with access to the web interface. 
 
 1. Download the appropriate **update** image for your hardware from [release assets](https://github.com/dalathegreat/Battery-Emulator/releases)
 
@@ -23,3 +25,5 @@ Here we assume you already have Battery emulator running on your device with acc
 3. Select the update image file you downloaded.
 
 4. OTA update page should update the firmware and reboot the device.
+
+Any settings you have saved will be preserved.
