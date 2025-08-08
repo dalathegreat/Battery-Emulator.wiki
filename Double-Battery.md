@@ -35,7 +35,7 @@ If your batteries are not on this list, get in touch with a developer.
 
 #### CAN communication
 
-:information_source: If your inverter does not support seeing automotive CAN messages and need a separate channel, double-battery support is not available for your inverter. Inverter should be connected to same CAN channel as Battery 1
+:information_source: If your inverter does not support seeing automotive CAN messages and need a separate channel, you need a CAN-Filter. https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-filter-hardware
 
 If you are using LilyGo:
 * The first battery connects to CAN on the LilyGo. 
@@ -62,11 +62,12 @@ Connect the high voltage lines like in this diagram. Remember to place fuses bot
 The system will automatically close the contactors on the Battery 2, if it falls within 3.0V of the Battery 1.
 
 #### Externally controlled contactors
-This gets a bit trickier. The Battery-Emulator has automatic control over battery 1, but there is no way to automate the closing of contactors on battery 2. You could wire up both batteries to turn on at the same time, but this requires them to be equalized once manually before wiring them up. The risk with this is that if the system is powered off for a long time, the batteries might drift apart from each other in SOC% and voltage level. Then when the system is powered on again, one battery will dump massive amounts of current into the other one, blowing fuses.
+To control the second battery from the software, install an extra control relay in the cabinet.
+Wire Battery nr2 pos and neg relay wires (together) to this extera external relay. ( Battery nr2 precharge wire can be ignored)
+On a Stark_CMR installation use GPIO pin 19, or on a Lilygo installation use GPIO pin 15 as control signal for this external relay.
+Uncomment //#define CONTACTOR_CONTROL_DOUBLE_BATTERY in the software
+When battery nr2 voltage matches Battery nr1 the extra relay will engage and combine the two batterys.
 
-So for now there are two options.
-- Manually engaging the secondary battery contactors when voltage matches on both sides. (Requires large effort to start) 
-- Locking together both batteries via automated contactor control via GPIO (Riskier)
 
 ### Taking Double Battery into use.
 To start with, set up the USER_SETTINGS files. Here are the settings for a typical Nissan LEAF double battery setup using a [CAN MCP2515 add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515)) chip.
