@@ -16,8 +16,12 @@ The board comes with 1x CAN channel, and 1x RS485 channel. Some integrations nee
 - [CAN add‐on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515))
 - [CAN-FD add on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD))
 
-### Expanding the board with more IO
-The SD card slot can be used to gain more pins. This can be useful on setups that need lots of inputs/outputs, for instance double CAN, contactor control and/or enable line inputs. To use the SD card slot, you will need a "SD Card breakout board"
+Example, LilyGo + MCP2515 board
+
+<img width="800" height="540" alt="image" src="https://github.com/user-attachments/assets/ef588bf5-1317-4ce5-bbad-8a204b7565c7" />
+
+### Expanding the board with more IO pins
+The SD card slot can be used to gain more pins. This can be useful on setups that need lots of inputs/outputs, for instance add-on CAN + contactor control and/or enable line inputs. To use the SD card slot, you will need a "SD Card breakout board"
 
 <img width="435" height="234" alt="image" src="https://github.com/user-attachments/assets/37a66543-d2c4-496e-bb81-4c2de2bb13af" />
 
