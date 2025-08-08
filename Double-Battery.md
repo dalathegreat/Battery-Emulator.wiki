@@ -62,11 +62,11 @@ Connect the high voltage lines like in this diagram. Remember to place fuses bot
 The system will automatically close the contactors on the Battery 2, if it falls within 3.0V of the Battery 1.
 
 #### Externally controlled contactors
-To control the second battery from the software, install an extra control relay in the cabinet.
+To control the second battery from the software, install an extra relay in the cabinet.
 
-Wire Battery nr2 pos and neg relay wires (together) to this extera external relay. ( Battery nr2 precharge wire can be ignored)
+Wire Battery nr2 pos and neg relay wires (together) to this extra external relay. ( Battery nr2 precharge wire can be ignored)
 
-On a Stark_CMR installation use GPIO pin 19, or on a Lilygo installation use GPIO pin 15 as control signal for this external relay.
+On a Stark_CMR installation use GPIO pin 19, or on a Lilygo installation use GPIO pin 15 as control signal for this extra external relay.
 
 Uncomment //#define CONTACTOR_CONTROL_DOUBLE_BATTERY in the software
 
