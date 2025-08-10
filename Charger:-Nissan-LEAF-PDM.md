@@ -16,9 +16,9 @@ The PDM has a 36pin Yazaki connector that handles all low voltage signals.
 
 - Pin 9 - 12V
 - Pin 10 - Ground
-- Pin 11 - CAN L on Emulator (parallel to the emulator)
+- Pin 11 - CAN L on Emulator (parallel to the emulator with the battery)
 - Pin 18 - 12V
-- Pin 27 - CAN H on Emulator (parallel to the emulator)
+- Pin 27 - CAN H on Emulator (parallel to the emulator with the battery)
 - Pin 29 - Connect to white wire on the Type1 port (For type 2 connect to the green wire)
 - Pin 30 - Connect to green wire on the Type1 port (For type 2 connect to the white wire)
 
