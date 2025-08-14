@@ -3,7 +3,7 @@
 
 ## Supported PDMs 🏅 
 There are two different 2013+ LEAF charger (PDM) variants that work with the Battery-Emulator as a charger. One is 3.3kW, and the other is 6.6kW (both are only 1-phase chargers). There is a sticker on the PDM that signals how fast it can charge.
-![Nissan_PDM](https://github.com/user-attachments/assets/7ed74e15-2afb-4206-bea5-f970398ccb0d) ![PDM66](https://github.com/user-attachments/assets/2ed77eca-f245-4cdd-9bd2-1c2f0abdd9be) 
+![Nissan_PDM](https://github.com/user-attachments/assets/7ed74e15-2afb-4206-bea5-f970398ccb0d) ![PDM66](https://github.com/user-attachments/assets/f9d58156-b7b1-4e42-9418-c8030b98aac8)
 
 The following LEAF PDMs are supported:
 - 2011 to 2012 ZE0 ❌  Not supported!
