@@ -20,8 +20,13 @@ The PDM has a 36pin Yazaki connector that handles all low voltage signals.
 - Pin 11 - CAN L on Emulator (parallel to the emulator with the battery)
 - Pin 18 - 12V
 - Pin 27 - CAN H on Emulator (parallel to the emulator with the battery)
-- Pin 29 - Connect to white wire on the Type1 port (For type 2 connect to the green wire)
-- Pin 30 - Connect to green wire on the Type1 port (For type 2 connect to the white wire)
+- Pin 29 - Connect to white wire on the Type1 port (For type 2 connect to the green wire - PP)
+- Pin 30 - Connect to green wire on the Type1 port (For type 2 connect to the white wire - CP)
+
+## Type 2 AC wiring
+![type2_socket](https://github.com/user-attachments/assets/d696ed7b-081c-4681-9227-ad356272bdd3) ![type2_wires](https://github.com/user-attachments/assets/09a7b13b-f0e7-43ec-83d2-4746558c084a) ![type 2](https://github.com/user-attachments/assets/3938087e-6348-4532-af8a-856fb16ed28d)
+
+
 
 ## High voltage wiring diagram ⚡ 
 The PDM has two high voltage connectors, battery and A/C compressor. Both can be used to connect to the battery. If you use the A/C compressor connector, the wires are quite thin so they are not recommended for 6.6kW charging, max 3.3kW
