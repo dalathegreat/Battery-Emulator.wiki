@@ -24,9 +24,7 @@ The PDM has a 36pin Yazaki connector that handles all low voltage signals.
 - Pin 30 - Connect to green wire on the Type1 port (For type 2 connect to the white wire - CP)
 
 ## Type 2 AC wiring
-![type2_socket](https://github.com/user-attachments/assets/d696ed7b-081c-4681-9227-ad356272bdd3) ![type2_wires](https://github.com/user-attachments/assets/09a7b13b-f0e7-43ec-83d2-4746558c084a) ![type 2](https://github.com/user-attachments/assets/3938087e-6348-4532-af8a-856fb16ed28d)
-
-
+![type_2](https://github.com/user-attachments/assets/cffdf79a-fa16-49c6-a0b4-66cded3ef0c3) ![type2_socket](https://github.com/user-attachments/assets/2e0564f8-53c6-45a7-836e-229fa1ddeac3) ![type2_wires](https://github.com/user-attachments/assets/0c2158db-5ac6-4187-b1c8-d8e1574d1a10)
 
 ## High voltage wiring diagram ⚡ 
 The PDM has two high voltage connectors, battery and A/C compressor. Both can be used to connect to the battery. If you use the A/C compressor connector, the wires are quite thin so they are not recommended for 6.6kW charging, max 3.3kW
