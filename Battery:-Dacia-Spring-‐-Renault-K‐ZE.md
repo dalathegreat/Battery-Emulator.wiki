@@ -30,7 +30,7 @@ The pin numbering is engraved on the LV connector (PT06A-12-10S)
 ![image](https://github.com/user-attachments/assets/e4a1b27a-2bc4-4510-8042-c181663d7c10)
 
 Try to source at least the LV connector; scrapers are happy to cut the cables and usually give them for free.
-Get the HV connector too. Makes things look nicer.
+Get the HV connector too. Makes things look nicer. Search for HV cable and connector on [eBay](https://www.ebay.com/sch/i.html?_nkw=296954420R), part#: 296954420R
 
 Connect the battery to the Battery-Emulator according to this diagram:
 
