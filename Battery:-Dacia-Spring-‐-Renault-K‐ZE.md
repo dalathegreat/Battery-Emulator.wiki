@@ -38,6 +38,9 @@ Connect the battery to the Battery-Emulator according to this diagram:
 
 12V power info: The preacharge+contactors consume 1.5A. The BMS itself uses 0.1A
 
+Use a relay board (NO) (5V or 12V) to apply GND to the pin.
+Pin 2AE / 2AD / 2AC all accept a GND signal to be toggled on.
+
 ## Wiring, High voltage
 The battery has a service disconnect switch:
 
