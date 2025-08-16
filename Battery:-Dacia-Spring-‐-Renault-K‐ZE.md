@@ -30,7 +30,7 @@ The pin numbering is engraved on the LV connector (PT06A-12-10S)
 ![image](https://github.com/user-attachments/assets/e4a1b27a-2bc4-4510-8042-c181663d7c10)
 
 Try to source at least the LV connector; scrapers are happy to cut the cables and usually give them for free.
-Get the HV connector too. Makes things look nicer. Search for HV cable and connector on [eBay](https://www.ebay.com/sch/i.html?_nkw=296954420R), part#: 296954420R
+Get the HV connector too. Makes things look nicer. Search for HV cable and connector on [eBay](https://www.ebay.com/sch/i.html?_nkw=297A21306R), part#: 297A21306R
 
 Connect the battery to the Battery-Emulator according to this diagram:
 
@@ -51,8 +51,7 @@ Note that there are two versions of the service disconnect switch. The 2021 mode
 ![image](https://github.com/user-attachments/assets/c82d67e5-d2c1-4b1d-a5e8-56345b29a886)
 
 
-The polarity of the High Voltage outputs can be seen here, Left is positive, Right is negative.
-Part number for HV connector is: 297A21306R.
+The polarity of the High Voltage outputs can be seen here, Left is **positive**, Right is **negative**.
 
 ![image](https://github.com/user-attachments/assets/f36c31a2-b476-4668-ba5e-5c57924bff90)
 
@@ -64,7 +63,7 @@ Do **NOT** use PWM_CONTACTOR_CONTROL.
 Spring keeps the HV voltage between 218V (0% SOC) and 304V (100% SOC)
 You can adjust SOC min percentage and SOC max percentage from the emulator settings to keep the battery voltage somewhere in the above voltage range. Like -5 / 85 with current build (june 2025)
 
-If you see strange cell imbalance or HV voltages - reset the BMS: Pause charge/discharge, open contactors, cut 12V to the battery for ~30sec, then apply 12V again, close contactors, resume charge/discharge. Might need to reset the emulator
+If you see strange cell imbalance or HV voltages - reset the BMS: Pause charge/discharge, open contactors, cut 12V to the battery for ~30sec, then apply 12V again, close contactors, resume charge/discharge. You might need to reset the emulator.
 
 ## Completed builds:
 DIY wooden support, with space for the fuse underneath
