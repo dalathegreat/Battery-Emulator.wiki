@@ -56,6 +56,7 @@ Part number for HV connector is: 297A21306R.
 
 ## Compiling the software
 Enable the `CMFA_EV_BATTERY` option in USER_SETTINGS.h
+Do **NOT** use PWM_CONTACTOR_CONTROL.
 
 Spring keeps the HV voltage between 218V (0% SOC) and 304V (100% SOC)
 You can adjust SOC min percentage and SOC max percentage from the emulator settings to keep the battery voltage somewhere in the above voltage range. Like -5 / 85 with current build (june 2025)
