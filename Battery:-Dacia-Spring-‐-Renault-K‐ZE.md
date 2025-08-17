@@ -56,7 +56,8 @@ The polarity of the High Voltage outputs can be seen here, Left is **positive**,
 
 
 ## Compiling the software
-Enable the `CMFA_EV_BATTERY` option in USER_SETTINGS.h
+Enable the `CMFA_EV_BATTERY` option in USER_SETTINGS.h.
+
 Do **NOT** use PWM_CONTACTOR_CONTROL.
 
 Spring keeps the HV voltage between 218V (0% SOC) and 304V (100% SOC)
