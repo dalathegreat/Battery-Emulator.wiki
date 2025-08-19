@@ -5,6 +5,9 @@
 * SOLXPOW X3-12K ✅
 * SOLXPOW X3 20kW ✅
 * Solinteg Integ-m-10-20kw (rebrand)
+* Wattsonic (rebrand)
+* HD24 Hybrid-Wechselrichter (rebrand)
+* M-TEC Energy-Butler (rebrand)
 * Feel free to add more known working inverters to the list!
 
 ## Compiling the software for Solxpow inverters
