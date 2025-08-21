@@ -19,13 +19,13 @@ So can it be that the battery donor car is from 2020 or 2021 but has received th
 
 ## Specifications
 * 64kWh, 98s, 352v nominal, 180Ah (Approx size 147cm w x 197cm l x 33cm) ~450kg
-   * Note: 64kWh, 96S 358V, 68kWh net ( **37501-AO050** ) 2022+ is not supported. See part numbers for more info
+   * Note: 64kWh, 96S 358V, 68kWh net ( **37501-AO050** ) 2022+ uses CAN-FD! See part numbers for more info
 * 39kWh, 90s, 324v nominal, 120Ah (Approx size 147cm w x 197cm l x 33cm) ~350kg
 
 ## Part numbers for batteries
 Here is a list of Kia / Hyundai stickers. The Number K is used for Kona, and Number Q is used for Niro. ✅ means that someone has succesfully used the pack with the Battery-Emulator
 
-- 37501 AO050 is Hyundai Kona / Kia e-niro 64kWh ❌ This battery uses CAN-FD, not compatible.
+- 37501 AO050 is Hyundai Kona / Kia e-niro 64kWh ✅ This battery uses CAN-FD, Use `KIA_HYUNDAI_64_FD_BATTERY` option in software!
 - 37501 CV050 is Kia EV6 78kWh (For this battery see [EGMP](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)))
 - 37501 DD150 is Hyundai Kona 64kWh ✅ 
 - 37501 DD151 is Hyundai Kona 64kWh ✅ 
@@ -142,9 +142,9 @@ There are STL files available to 3D print covers for the unused battery connecto
 
 
 ## Special notes on 37501-AO050 battery
-There is a 2022-2023 Hyundai Kona or Kia e-niro battery that is currently NOT SUPPORTED by the emulator. It is CATL made, it consist in 24 modules(2.835 kwh) x 4 cells(3.7v), configured 96s1p(358v in total) 64.8kwh(68.4 in total)
+There is a 2022+ Hyundai Kona or Kia e-niro battery that uses CAN-FD, that comes with a AO050 part number sticker. It is CATL made, it consist in 24 modules(2.835 kwh) x 4 cells(3.7v), configured 96s1p(358v in total) 64.8kwh(68.4 in total)
 
-This battery has the part number 37501-AO050 , and this battery talks CAN-FD. This battery is not yet supported by the Battery-Emulator. Log files needed from a functional vehicle that uses this battery!
+This battery has the part number 37501-AO050, and this battery requires a CAN-FD hardware interface. Easiest to get a [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR), but you can also add a [CANFD addon interface](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD)). To use this battery, enable the `KIA_HYUNDAI_64_FD_BATTERY` option in the software.
 
 ![image](https://github.com/user-attachments/assets/5e20fa9b-7586-4032-9b2d-74c1ffafcb0a)
 
