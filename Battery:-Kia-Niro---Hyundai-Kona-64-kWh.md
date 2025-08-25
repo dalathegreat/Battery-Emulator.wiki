@@ -116,6 +116,19 @@ see picture for positive ( red ) and negative ( black ).
 
 [Battery specs.pdf](https://github.com/dalathegreat/Battery-Emulator/files/15015806/Battery.specs.pdf)
 
+#### Notes on type of HV cable
+39kwh (2022) was with metal silver HV socket, 64kwh pack was 2020 with orange plastic HV socket. And these HV sockets looks same but they are mechanically different. For easiest way, try to get the HV cable from the same vehicle that you are getting the battery from!
+
+Silver one needs HV cable p/n 91662K4000 (Picture below)
+Orange one needs HV cable p/n 91662K4100
+
+<img width="1267" height="380" alt="image" src="https://github.com/user-attachments/assets/52c55356-db0a-4b67-aba7-0debbba0a857" />
+
+The two cables side by side
+
+<img width="1252" height="561" alt="image" src="https://github.com/user-attachments/assets/455b6f77-dc47-4d82-8502-0302e3c0397e" />
+
+
 ## HVIL
 The battery packs has interlock monitoring on all high voltage connections. To get the contactors to engage, the battery needs to see that all plugs have been seated. If you dont have the original plugs, these are the HVIL connectors that need to be connected together to make the battery think the connectors are seated:
 
