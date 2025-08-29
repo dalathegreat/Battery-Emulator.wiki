@@ -23,6 +23,8 @@ The PDM has a 36pin Yazaki connector that handles all low voltage signals.
 - Pin 29 - Connect to white wire on the Type1 port (For type 2 connect to the green wire - PP)
 - Pin 30 - Connect to green wire on the Type1 port (For type 2 connect to the white wire - CP)
 
+![pins](https://github.com/user-attachments/assets/8896625a-a2fa-4628-8c40-ab39baa0bfa6)
+
 ## Type 2 AC wiring
 ![type_2](https://github.com/user-attachments/assets/cffdf79a-fa16-49c6-a0b4-66cded3ef0c3) ![type2_socket](https://github.com/user-attachments/assets/2e0564f8-53c6-45a7-836e-229fa1ddeac3) ![type2_wires](https://github.com/user-attachments/assets/0c2158db-5ac6-4187-b1c8-d8e1574d1a10)
 
