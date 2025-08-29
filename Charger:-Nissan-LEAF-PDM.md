@@ -51,7 +51,7 @@ Nissan LEAF waterpump pinout:
 ### Charging 12V battery 🔋 
 The PDM will output 12V when running. You can use this to charge a 12V lead acid battery (or supply power to a water pump for cooling!). The 12V circuit can be loaded to 1.5kW max. Connect the positive and negative lead as shown in this picture:
 
-![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/9b8cd328-341f-44a3-a35a-d6c1fcb35d5a)
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/9b8cd328-341f-44a3-a35a-d6c1fcb35d5a) ![12v](https://github.com/user-attachments/assets/7c88a787-193f-4362-a602-b746d9c4ab9f)
 
 ### Software setup 💻 
 Compiling the software for LEAF PDM support is done by enabling `NISSANLEAF_CHARGER` option in the `USER_SETTINGS.h` file. After uploading the software to the board, you will have a new view in the webserver. When charging is active you can monitor the power coming from the charger.
