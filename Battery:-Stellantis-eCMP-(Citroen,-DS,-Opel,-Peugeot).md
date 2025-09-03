@@ -37,8 +37,8 @@ The following pinout has been reverse engineered on an ë-C4
 - 6 (green) - Crash signal (Connect to permanent 12V)
 - 7 (red) - 12v permanent (Connect to permanent 12V)
 - 10 (grey) - 12v permanent (Connect to permanent 12V)
-- 11 (yellow) - unknown
-- 12 (pink) - unknown
+- 11 (yellow) - HVIL (Connect to pin 12)
+- 12 (pink) - HVIL (Connect to pin 11)
 - 14 (light grey) - GND (Connect to GND for the 12V feed)
 
 ![image](https://github.com/user-attachments/assets/ef0daa40-60b6-499a-aadb-470a494c0de9)
