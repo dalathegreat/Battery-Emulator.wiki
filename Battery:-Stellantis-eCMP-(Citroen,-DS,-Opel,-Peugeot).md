@@ -11,7 +11,7 @@ The following eCMP ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are cu
 - DS DS3 (2020-)
 - Opel/Vauxhall Corsa-e/Mokka-e (2019-)
 - Peugeot e-208/e-2008(2020-)
-- Partner/Vivaro/Proace (2020-)
+- Jumpy/Partner/Vivaro/Proace (2020-)
 
 ### Battery dimensions
 The battery weighs approximately 350kg
