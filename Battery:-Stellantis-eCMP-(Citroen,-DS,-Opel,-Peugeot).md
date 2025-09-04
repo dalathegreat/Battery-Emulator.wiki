@@ -23,6 +23,10 @@ The same Stellantis eCMP platform integration can be used for **some** Toyota/Ci
 - Peugeot Expert / Traveller :question: 
 - Maybe more, feel free to add
 
+### Supported 44kWh & 82kWh ?stellantis? platform batteries
+- I'm scared to even list all these...
+
+
 ### Battery dimensions
 The battery weighs approximately 350kg
 
