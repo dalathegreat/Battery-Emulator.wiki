@@ -3,6 +3,13 @@
 
 # BMW i3 60 / 94 / 120AH battery pack info
 
+## Supported BMW batteries
+
+- BMW i3 60 Ah, 18.2 kWh 2013+
+- BMW i3 94 Ah, 27.2 kWh 2017+
+- BMW i3 120 Ah, 37.9 kWh 2019+
+- Mini Cooper Electric (F56) 94Ah, 32.6kWh 2019+
+
 ## Word of caution when buying i3 batteries ⚠️
 
 > [!IMPORTANT] 
