@@ -37,6 +37,10 @@ Also the below circuit diagram included a CAN Filter (as required for some inver
 
 ![image](https://github.com/user-attachments/assets/d17cd1da-b9cd-4cea-9581-ad978865f9a5)
 
+Example Wiring Diagram: Stark CMR + Zoe Gen2
+
+<img width="1064" height="764" alt="image" src="https://github.com/user-attachments/assets/d1f5507c-12c8-42d3-8015-d8de2acc90d9" />
+
 
 > [!NOTE]
 > This Zoe battery contains GND switched precharge relay and positive contactor. There is no negative contactor to control
