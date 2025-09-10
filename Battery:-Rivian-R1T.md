@@ -24,9 +24,7 @@ The battery LV connector part number is PT00051975 , and can be sourced via Ebay
 - Light blue wire DO NOT CONNECT TO ANYTHING
 - White whire DO NOT CONNECT TO ANYTHING
 
-The low voltage connector has the following pinout
-
-IMAGE MISSING
+<img width="682" height="279" alt="image" src="https://github.com/user-attachments/assets/b3c34e24-fb85-44f0-9362-70ec8ccd7331" />
 
 ## High voltage connectons
 The high voltage connections have the following pinout and polarity
