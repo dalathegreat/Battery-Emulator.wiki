@@ -87,7 +87,7 @@ Increases battery life. If enabled, the system will rescale SOC% between the con
 
 
 > [!NOTE]
-> For some battery types (LFP especially), rescaling SOC% prevents the battery from top-balancing properly. For these it is better to turn this feature off
+> For some battery chemistries (LFP especially), rescaling SOC% prevents the battery from top-balancing properly. For these chemistries it is recommended only to rescale the bottom section (e.g. using 20-100%) 
 
 > [!TIP]
 > Starting from software 8.10.0, it is now possible to do [negative rescaling](https://github.com/dalathegreat/Battery-Emulator/pull/1040)
