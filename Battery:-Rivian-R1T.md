@@ -27,6 +27,17 @@ The battery LV connector part number is PT00051975 , and can be sourced via Ebay
 <img width="682" height="279" alt="image" src="https://github.com/user-attachments/assets/b3c34e24-fb85-44f0-9362-70ec8ccd7331" />
 
 ## High voltage connectons
-The high voltage connections have the following pinout and polarity
+There are two options for tapping into the high voltage system.
+
+Option 1.
+Use the non-proprietary ones. These connectors are 3-4mm² , and can take 30A max
+
+Option 2.
+Use any orange HV connector. These are rated 500A max peak. You can use the DCFC connector, or the motor drive connector.
+
+It is recommended to go with Option2,  part number PT00001586-K, it is fairly long
+
+<img width="1267" height="521" alt="image" src="https://github.com/user-attachments/assets/5e191d0e-38a8-4a7f-b397-ed536bffcd3e" />
+
 
 IMAGE MISSING
