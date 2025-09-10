@@ -39,5 +39,5 @@ It is recommended to go with Option2,  part number PT00001586-K, it is fairly lo
 
 <img width="1267" height="521" alt="image" src="https://github.com/user-attachments/assets/5e191d0e-38a8-4a7f-b397-ed536bffcd3e" />
 
-
-IMAGE MISSING
+## High Voltage Interlock (HVIL)
+The battery pack has a few HVIL loops that need to be seated. You can add jumpers on the connectors you are not using, so for instance if you use the DCFC HV connector, attach jumpers on all unused HV ports. Be careful also to isolate the connectors, so nobody accidentally touches them when the pack is in operation.
