@@ -13,6 +13,16 @@ The Rivian R1T comes in three different battery sizes. A checkbox means that an 
 <img width="775" height="451" alt="image" src="https://github.com/user-attachments/assets/054867a1-af30-48c3-b2a0-657e7ef63b00" />
 
 ## Pinout Low voltage
+The battery LV connector part number is PT00051975 , and can be sourced via Ebay. 
+
+- All red wires go to 12V, which should be 13.8V minimum, so using a lead acid battery that is being charged is recommended, alternatively a lab PSU providing enough amperage and voltage.
+- All black wires go to GND
+- All green/blue twisted pairs are CAN.
+   - Battery CAN is unstriped green wire CAN-H, and blue wire CAN-L
+   - Failover CAN is yellow striped green and blue
+   - Platform CAN (this is the one we want!) is white striped green CAN-H and blue CAN-L (Connect this to Battery-Emulator)
+- Light blue wire DO NOT CONNECT TO ANYTHING
+- White whire DO NOT CONNECT TO ANYTHING
 
 The low voltage connector has the following pinout
 
