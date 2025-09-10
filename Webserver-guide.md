@@ -87,7 +87,7 @@ Increases battery life. If enabled, the system will rescale SOC% between the con
 
 
 > [!NOTE]
-> For some battery types, it is good to periodically let the battery charge to 100%, to allow for the BMS to re-calibrate. This can be performed once per month/half year. Check your batteries wiki for more info if this procedure is required.
+> For some battery types (LFP especially), rescaling SOC% prevents the battery from top-balancing properly. For these it is better to turn this feature off
 
 > [!TIP]
 > Starting from software 8.10.0, it is now possible to do [negative rescaling](https://github.com/dalathegreat/Battery-Emulator/pull/1040)
