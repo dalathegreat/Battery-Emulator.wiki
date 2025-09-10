@@ -7,6 +7,9 @@ The Rivian R1T comes in three different battery sizes. A checkbox means that an 
 - 135 kWh, x kg Samsung ✅
 - 149 kWh, x kg
 
+> [!WARNING]  
+> If the battery pack is sourced from a crashed vehicle, the battery could be permanently locked. That means contactors will not turn on, and values will NOT update via CAN. Right now we have no way of unlocking a crashed battery, it requires assistance from Rivian. If the battery is not crashed, the contactors will turn on when the battery gets CAN data from the Battery-Emulator 
+
 <img width="775" height="451" alt="image" src="https://github.com/user-attachments/assets/054867a1-af30-48c3-b2a0-657e7ef63b00" />
 
 ## Pinout Low voltage
