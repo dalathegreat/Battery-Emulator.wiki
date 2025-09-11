@@ -27,11 +27,20 @@ The battery LV connector part number is **PT00051975** , and can be sourced via 
 <img width="682" height="279" alt="image" src="https://github.com/user-attachments/assets/b3c34e24-fb85-44f0-9362-70ec8ccd7331" />
 
 ## High voltage connectons
-The battery has a large amount of connectors available for tapping into the high voltage system. Some connections only have 3mm² wiring (OBC, EAC, DC/DC), others 95mm² internal wiring (FDU, DCFC). Due to this, it is recommended to use the largest connector
+The battery has a large amount of connectors available for tapping into the high voltage system. Some connections only have 3-4mm² wiring (OBC, EAC, DC/DC), others 95mm² internal wiring (FDU, DCFC). Due to this, it is recommended to use the largest connector if possible
 
-It can be sourced via Ebay, Part number **PT00001586-K**, wiring attached to it is fairly long. This connector plugs into for instance the DCFC port.
+One alternative for **lower power connections**: This connector plugs into for instance the DC/DC port It can be sourced via Ebay, Part number **PT00001586-K**, wiring attached to it is fairly long.
 
 <img width="1267" height="521" alt="image" src="https://github.com/user-attachments/assets/5e191d0e-38a8-4a7f-b397-ed536bffcd3e" />
+
+Another alternative for **high power connections**: This connector plugs into the DCFC port and handles 500A peak. It can be found on Ebay by searching for "Rivian Charge port door cable"
+
+<img width="734" height="689" alt="image" src="https://github.com/user-attachments/assets/685d9713-bdb0-4c64-b23b-f9b2a6a9eee2" />
+
+<img width="530" height="603" alt="image" src="https://github.com/user-attachments/assets/c803dbf0-ef28-435e-abbe-33d7ae30cdf5" />
+
+> [!NOTE]  
+> Low power connection handles max 30A, High power connection handles max 500A. Choose wisely according to your inverter need!
 
 ## High Voltage Interlock (HVIL)
 The battery pack has a few HVIL loops that need to be seated. You can add jumpers on the connectors you are not using, so for instance if you use the DCFC HV connector, attach jumpers on all unused HV ports. Be careful also to isolate the connectors, so nobody accidentally touches them when the pack is in operation.
