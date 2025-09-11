@@ -13,7 +13,7 @@ The Rivian R1T comes in three different battery sizes. A checkbox means that an 
 <img width="775" height="451" alt="image" src="https://github.com/user-attachments/assets/054867a1-af30-48c3-b2a0-657e7ef63b00" />
 
 ## Pinout Low voltage
-The battery LV connector part number is PT00051975 , and can be sourced via Ebay. 
+The battery LV connector part number is **PT00051975** , and can be sourced via Ebay. 
 
 - All red wires go to 12V, which should be 13.8V minimum, so using a lead acid battery that is being charged is recommended, alternatively a lab PSU providing enough amperage and voltage.
 - All black wires go to GND
@@ -27,15 +27,9 @@ The battery LV connector part number is PT00051975 , and can be sourced via Ebay
 <img width="682" height="279" alt="image" src="https://github.com/user-attachments/assets/b3c34e24-fb85-44f0-9362-70ec8ccd7331" />
 
 ## High voltage connectons
-There are two options for tapping into the high voltage system.
+The battery has a large amount of connectors available for tapping into the high voltage system. Some connections only have 3mm² wiring (OBC, EAC, DC/DC), others 95mm² internal wiring (FDU, DCFC). Due to this, it is recommended to use the largest connector
 
-Option 1.
-Use the non-proprietary ones. These connectors are 3-4mm² , and can take 30A max
-
-Option 2.
-Use any orange HV connector. These are rated 500A max peak. You can use the DCFC connector, or the motor drive connector.
-
-It is recommended to go with Option2,  part number PT00001586-K, it is fairly long
+It can be sourced via Ebay, Part number **PT00001586-K**, wiring attached to it is fairly long. This connector plugs into for instance the DCFC port.
 
 <img width="1267" height="521" alt="image" src="https://github.com/user-attachments/assets/5e191d0e-38a8-4a7f-b397-ed536bffcd3e" />
 
