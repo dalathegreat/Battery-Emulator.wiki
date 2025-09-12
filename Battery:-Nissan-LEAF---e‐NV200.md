@@ -159,6 +159,12 @@ The 2013+ batteries have an external high voltage heater port. The port can be p
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a5390194-4a78-43bf-b764-cb2c6341721a)
 
+## Alternative Service Disconnect Switch
+
+Here is an [3D printed SDS for Nizzsan Leaf ZE1](https://www.printables.com/model/1337831-nissan-leaf-ze1-service-disconnect-plug/related)
+
+![3d_ZE1_SDS](https://github.com/user-attachments/assets/86266cc2-61f1-42b6-b13b-f9d8cf6ccf30)
+
 ## Examples of wiring installs
 Here are some examples on how to wire up the high voltage output from the battery, into a fusebox or DC junction box.
 
