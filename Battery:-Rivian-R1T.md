@@ -6,7 +6,6 @@ The Rivian R1T comes in three different battery sizes. A checkbox means that an 
 - Gen1 105 kWh, x kg Lifepo4
 - Gen1 135 kWh, x kg Samsung NCM ✅
 - Gen1 149 kWh, x kg Samsung NCM
-
 - Gen2 NOT SUPPORTED :x:
 
 > [!WARNING]  
