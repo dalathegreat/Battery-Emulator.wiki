@@ -12,3 +12,8 @@ The hardware can be bought via sites like AliExpress, or the official [LilyGo st
 ## Hardware info
 The hardware has more details on LilyGo's Github page
 https://github.com/Xinyuan-LilyGO/T-2Can
+
+> [!NOTE]
+> This has an included Antenna that needs to be mounted for good Wifi performance. Failure to install this will lead to connectivity issues
+
+<img width="292" height="312" alt="image" src="https://github.com/user-attachments/assets/078b4c52-9de2-4290-9cba-8106e7984277" />
