@@ -32,11 +32,11 @@ The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it 
 * Model : 2024 RWD - China manufactured pack - Part number 1666969-55-F ✅ (NOTE: Requires DIGITAL_HVIL)
 * ? (feel free to add specs of your known working packs) 
 
-Note that 2024 and onwards might require setting the DIGITAL_HVIL option in the .header file ( EXP_TESLA_BMS_DIGITAL_HVIL , found in TESLA-BATTERY.h)
+Note that 2024 and onwards might require setting the "Digital HVIL (2024+)" option in the Settings page to get contactor closing to work
+
+<img width="561" height="81" alt="image" src="https://github.com/user-attachments/assets/4ea80e09-23a6-4d67-a70a-df51f4083b55" />
 
 Also note that Tesla Model S/X needs to be newer than 2020+ to work with the current code!
-
-Note: 2025-07-22 - Native CAN for the battery interface will cause the ESP32 to lock up - since additional full car emulation added
 
 If you're looking at an existing pack and are wanting to try and decipher more information about it, you can try looking here for serial number information [Tesla Model 3 2024 service manual](https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-70E58915-D9C5-42E4-BB41-3CA992532667.html).
 Tesla Model 3 Electrical Reference can be found [Here](https://service.tesla.com/docs/Model3/ElectricalReference/).
