@@ -12,6 +12,9 @@ Next up, you need to connect to the Battery-Emulator to either your home Wifi, o
 ### A: Connect to your home network
 To have the Battery-Emulator accessible in your home network, you need to enter your home wifi credentials into the `USER_SETTINGS.cpp` file. The lines `ssid` and `password` will have placeholders, REPLACE_ME..., this is where you enter your home network credentials. After the file has been modified, flash it onto the hardware via USB.
 
+> [!NOTE]  
+> SSID can max be 63 chars, and password needs to be atleast 8 chars!
+
 When the board boots, it will attempt to connect to the wifi network you specified. Your router will give it a unique IP, so next up is figuring out what the actual address is. There are a few options you can do
 
 - Connect temporarily to the Battery-Emulator wifi network, navigate to 192.168.4.1 via a webbrowser, and read out the IP address it got
