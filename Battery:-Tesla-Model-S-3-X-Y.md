@@ -55,6 +55,10 @@ Example, LilyGo board with 12V battery used to test a Tesla Model Y battery, whi
 
 ![image](https://github.com/user-attachments/assets/5472a78a-e78b-40f4-b212-8053c00a4940)
 
+### Configuring the Settings
+
+<img width="543" height="386" alt="image" src="https://github.com/user-attachments/assets/ed56967b-ba80-4b57-b76f-e3638701ca6a" />
+
 ### Note on LFP chemistry
 All Model S/X packs are NCM/A chemistry
 
