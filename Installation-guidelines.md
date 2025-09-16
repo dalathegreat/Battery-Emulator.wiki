@@ -68,7 +68,7 @@ Example: Shipping container
 
 
 ### Wires and fuses
-DC wire sizing is a very important part of planning your battery build. Most inverters accept 6mm² or 10mm²(check your inverter manual for more inf), but most EV packs are 50mm². This creates a small problem, you will need to step down this wire size. When stepping down, it's a good idea to install fuses directly near the battery, to protect your wiring. 
+DC wire sizing is a very important part of planning your battery build. Most inverters accept 6mm² or 10mm²(check your inverter manual for more info), but most EV packs are 50mm². This creates a small problem, you will need to step down this wire size. When stepping down, it's a good idea to install fuses directly near the battery, to protect your wiring. 
 
 Note: Since multiple people have assumed 4-way connecting blocks to be 2x2, resulting in short circuit, please make sure to double check continuity for all components before installing!
 
@@ -106,6 +106,9 @@ Example calculation, 5kW inverter with a Nissan LEAF battery (300-400VDC).
 I=P/U - 5000W/300V=16.6A , *120% = **20A fuse required**
 ```
 Fuses can either be DC Ceramic, or DC DIN-mounted fuses. Make sure the fuse you are purchasing is certified for DC and for the voltage range of your battery. Look for gBat DC fuses that are certified for use in your country (IEC 60269-7 or similar).
+
+> [!CAUTION]
+> Polarized DC breakers should not be used. These are only intended for solar DC, with one direction of current flow. If these are used on batteries that have bi-directional current flow, they will break. For this reason, gBat fuses are recommended!
 
 [DF Electric PMX Fuse Holders](https://www.dfelectric.es/products/pmx-fuse-holders/)
 
