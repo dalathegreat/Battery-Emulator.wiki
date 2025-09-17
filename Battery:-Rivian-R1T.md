@@ -20,8 +20,8 @@ The battery LV connector part number is **PT00051975** , and can be sourced via 
 - All black wires go to GND
 - All green/blue twisted pairs are CAN.
    - Battery CAN is unstriped green wire CAN-H, and blue wire CAN-L
-   - Failover CAN is yellow striped green and blue
-   - Platform CAN (this is the one we want!) is white striped green CAN-H and blue CAN-L (Connect this to Battery-Emulator)
+   - Failover CAN is white striped green CAN-H and blue CAN-L
+   - Platform CAN (this is the one we want!) is yellow striped green CAN-H and blue CAN-L(Connect this to Battery-Emulator)
 - Light blue wire DO NOT CONNECT TO ANYTHING
 - White whire DO NOT CONNECT TO ANYTHING
 
