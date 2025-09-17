@@ -80,7 +80,7 @@ Note: Since multiple people have assumed 4-way connecting blocks to be 2x2, resu
 
 * DC cabling should also be installed in a conduit, to avoid any external factors damaging the insulation around the wires. The conduit material can either be plastic or aluminium, depends on what's typical in your region.
 
-* Avoid installing communication wires next to high voltage wiring, in order to avoid signal interference
+* Avoid installing communication wires next to high voltage wiring, in order to avoid signal interference. Keep 300mm distance between AC / DC / CAN cabling at all times when possible to avoid interference
 
 > [!CAUTION]
 > Verify polarity of HV system before wiring it to the inverter. Many EV batteries don't have markings which side is +/-, so doing a test run without the inverter connected is a good idea to ensure polarity. Incorrect polarity will destroy your system
