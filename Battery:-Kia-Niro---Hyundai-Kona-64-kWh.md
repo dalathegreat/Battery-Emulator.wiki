@@ -25,7 +25,10 @@ So can it be that the battery donor car is from 2020 or 2021 but has received th
 ## Part numbers for batteries
 Here is a list of Kia / Hyundai stickers. The Number K is used for Kona, and Number Q is used for Niro. ✅ means that someone has succesfully used the pack with the Battery-Emulator
 
-- 37501 AO050 is Hyundai Kona / Kia e-niro 64kWh ✅ This battery uses CAN-FD, Use `KIA_HYUNDAI_64_FD_BATTERY` option in software!
+- 37501 AO050 is Hyundai Kona / Kia e-niro 64kWh ✅ This battery uses **CAN-FD**, Use `Kia 64kWh **FD** Battery` option in software!
+<img width="499" height="70" alt="image" src="https://github.com/user-attachments/assets/c3a891aa-b0f1-494e-9b71-dde90da6b2dc" />
+
+
 - 37501 CV050 is Kia EV6 78kWh (For this battery see [EGMP](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)))
 - 37501 DD150 is Hyundai Kona 64kWh ✅ 
 - 37501 DD151 is Hyundai Kona 64kWh ✅ 
