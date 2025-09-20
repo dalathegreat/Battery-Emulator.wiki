@@ -25,14 +25,14 @@ The board comes with 2 CAN channels. One is labelled CAN-A , and the other one i
 
 The interfaces correspond to the following options in the Battery-Emulator software
 
-- CAN-A -> **Native CAN**
+- CAN-A -> **CAN MCP 2515 Add-on**
    - CANLA (CAN-LOW)
    - CANHA (CAN-HIGH)
-- CAN-B -> **CAN MCP 2515 Add-on**
+- CAN-B -> **Native CAN**
    - CANLB (CAN-LOW)
    - CANHB (CAN-HIGH)
 
-Example configuration, Nissan LEAF battery connected to CAN-A , and a Deye inverter connected to CAN-B
+Example configuration, Nissan LEAF battery connected to CAN-B , and a Deye inverter connected to CAN-A
 
 <img width="499" height="352" alt="image" src="https://github.com/user-attachments/assets/9158a529-4cc7-480c-bcbd-2570feb9b425" />
 
