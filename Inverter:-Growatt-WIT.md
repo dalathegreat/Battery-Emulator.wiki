@@ -10,3 +10,9 @@ Here is the inverter CAN definitions:
 
 [GROWATT BATTERY BMS CAN COMMUNICATION PROTOCOL V1.1 (EXTERNAL)-1.pdf](https://github.com/user-attachments/files/21463500/GROWATT.BATTERY.BMS.CAN.COMMUNICATION.PROTOCOL.V1.1.EXTERNAL.-1.pdf)
 
+## Which protocol to use
+For this inverter type, use the option called "Growatt WIT compatible battery via CAN" under the "Inverter Protocol" setting
+
+<img width="490" height="63" alt="image" src="https://github.com/user-attachments/assets/86a278cc-986b-4696-a99f-9cd3573023bb" />
+
+
