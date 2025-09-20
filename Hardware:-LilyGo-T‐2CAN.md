@@ -26,5 +26,7 @@ The board comes with 2 CAN channels. One is labelled CAN-A , and the other one i
 The interfaces correspond to the following options in the Battery-Emulator software
 
 - CAN-A -> Native CAN
+   - CANLA (CAN-LOW)
+   - CANHA (CAN-HIGH)
 - CAN-B -> CAN MCP 2515 Add-on
 
