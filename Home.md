@@ -148,18 +148,14 @@ Emergency charging batteries via a generator, supported via the following standa
 ## Shunts
 * [BMW S-BOX](https://github.com/dalathegreat/Battery-Emulator/wiki/Shunt:BMW-SBOX)
 
-## How do I configure the software for my inverter?
-All the changes to the software are done in the `USER_SETTINGS.h` file, located in the Software folder. At the top of this file, you can select which battery and which inverter protocol should be in use. If you are unsure which protocol you need, check the specific page for the inverter you are using linked here in the Wiki.
+## How do I configure the software for my battery/inverter?
 
+<img width="500" height="317" alt="image" src="https://github.com/user-attachments/assets/41ca33b3-5eb7-4847-9de5-3a5b2b74147c" />
 
-## How do I make changes to CAN configuration?
-Start by watching this [quickstart guide](https://www.youtube.com/watch?v=hcl2GdHc0Y0) , it touches on how to change the can_config
+All the changes to the software are done on the _Change Settings_ page, which can be accessed thru the Webserver. At the top of this webpage, you can select which battery, inverter protocol and what interface they are connected to. If you are unsure which protocol you need, check the specific page for the battery/inverter you are using linked here in the Wiki
 
-For advanced setups where you add CAN channels, you will need to change which channel a component is connected to. This is done in the `USER_SETTINGS.cpp` file.
-
-Example, you want to change which CAN channel the inverter is connected to, since you added an MCP2515 chip. We then change the line `.inverter = CAN_NATIVE,` into the correct interface, `.inverter = CAN_ADDON_MCP2515,`
-
-Example 2, you want to change which interface the battery connects to, since it needs CAN-FD add-on. We then change the line `.battery = CAN_NATIVE,` into the correct interface, `.battery = CANFD_NATIVE,`
+## How do I know what battery/inverter interface to use
+This depends which hardware you are using for the Battery-Emulator. For instance Stark CMR uses "Native CAN" for CAN1, and "Native CAN FD" for CAN2. See the Wiki page for the hardware you are using for more info
 
 ## Status LED
 The board has a built in LED that is used to signal current status. With this feature, it is easy to at a glance catch what info the board is getting. It will show the current colors:
