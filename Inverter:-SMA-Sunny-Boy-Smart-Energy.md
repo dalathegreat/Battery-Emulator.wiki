@@ -90,8 +90,6 @@ For this inverter type, use the option called "BYD Battery-Box HVS over SMA CAN"
 
 The inverter needs to allow when to turn on the contactors for the pairing to work. Apart from contactor control needed via GPIO, one of the pins will need to be used as an input for the inverter allow signal, and "Allow contactors to close" signal from the inverter, also called the Enable line. This Enable line is connected to GPIO 5 on the LilyGo T-CAN485 board, and on the Stark CMR it is GPIO 2
 
-After setting this up, flash the board!
-
 ## Inverter setup
 
 The SMA Hybrid inverter is sensitive when you try to install the battery to the inverter. Pairing the battery in the installation assistant is sometimes tricky 
