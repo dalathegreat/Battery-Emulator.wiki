@@ -2,7 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Notes on RS485
-Kostal uses a proprietary RS485 protocol. The protocol uses the RS485 pins on the Battery-Emulator hardware, which can be started by enabling the `BYD_KOSTAL_RS485` option in `USER_SETTINGS.h`
+Kostal uses a proprietary RS485 protocol. The protocol uses the RS485 pins on the Battery-Emulator hardware and has been mostly decoded. The integration is mostly stable.
 
 ## Compatible Kostal inverters 
 A checkmark (✅) indicates that an user has reported back successfully using the Battery-Emulator.
@@ -20,15 +20,10 @@ Note that for some models the battery feature is optional, and needs to be activ
 
 ![image](https://github.com/user-attachments/assets/ac0a8dfe-8b48-4c6c-aded-c154839fe218)
 
-## Notes on CAN controlled contactors
+## Which protocol to use
+For this inverter type, use the option called "BYD battery via Kostal RS485" under the "Inverter Protocol" setting. Also set the "Inverter Interface" to the "RS485" option.
 
-Important
-
-Kostal is one of the few protocols that writes inverter_allows_contactor_closing to False from time to time. This works great with GPIO controlled contactors, but on battery packs that are only controllable via CAN (Like Tesla/BMW), this does not play nice. Tesla batteries like to treat contactor opening requests as a really bad thing, and require 12V removal to get going again.
-
-To get around this issue, you can modify the Kostal file, KOSTAL-RS485.cpp , to change all lines that say inverter_allows_contactor_closing = false; to instead be inverter_allows_contactor_closing = true;
-
-Alternatively, you can modify the specific battery implementation to skip looking at the inverter_allows_contactor_closing requirement.
+<img width="488" height="66" alt="image" src="https://github.com/user-attachments/assets/7553fd7d-5445-4114-9370-70e54dc6f860" />
 
 ## Communication wiring
 
