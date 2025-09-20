@@ -79,6 +79,8 @@ This is an example wiring diagram for connecting the Stark CRM, a Nissan Leaf ba
 ![SCMR Leaf Fronius wiring diagram](https://redispose.se/image/catalog/scmr_wiring_leaf_fro.png)
 _Notes: All connections marked GND on the SCMR are joined via the GND plane of the PCB. 5V is the suggested voltage level for the E-stop in this case but it will also work using 12V or 3.3V._
 
+The configuration for the above example would look like this:
+
 The next wiring diagram shows an example for wiring a Renault Zoe battery. This differs from the previous example as the contactors use _low side_ switching, i.e. the contactors will be closed when the dedicated pins from the contactors on the battery are "shorted to ground". 
 ![image](https://github.com/user-attachments/assets/51b37e32-053a-4db3-bb11-d250ebb60649)
 
