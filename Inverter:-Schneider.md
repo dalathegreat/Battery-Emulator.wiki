@@ -16,15 +16,9 @@ The Schneider inverter works via CAN. The CAN connection is done at the Gateway
 
 ℹ️ Grounding is extremely important. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
 
-## Compiling the software for Schneider inverters
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
+## Which protocol to use
+For this inverter type, use the option called "Schneider V2 SE BMS CAN" under the "Inverter Protocol" setting
 
-`#define SCHNEIDER_CAN    //Enable this line to emulate a "Schneider Version 2: SE BMS" over CAN bus`
-
-Needs to be uncommented for the software to emulate the Schneider protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
-
-`#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
-
-After setting this up, flash the board!
+<img width="493" height="71" alt="image" src="https://github.com/user-attachments/assets/169f796f-2cd7-440b-b942-3906049db6d9" />
 
 ## Installation examples
