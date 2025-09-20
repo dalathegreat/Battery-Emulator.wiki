@@ -81,6 +81,8 @@ _Notes: All connections marked GND on the SCMR are joined via the GND plane of t
 
 The configuration for the above example would look like this:
 
+<img width="534" height="887" alt="image" src="https://github.com/user-attachments/assets/521d84d1-ed0a-47f9-ba9c-b26f861f1497" />
+
 The next wiring diagram shows an example for wiring a Renault Zoe battery. This differs from the previous example as the contactors use _low side_ switching, i.e. the contactors will be closed when the dedicated pins from the contactors on the battery are "shorted to ground". 
 ![image](https://github.com/user-attachments/assets/51b37e32-053a-4db3-bb11-d250ebb60649)
 
