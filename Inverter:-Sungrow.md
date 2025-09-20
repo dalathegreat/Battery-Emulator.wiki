@@ -4,14 +4,16 @@
 
 
 ## Compatible Sungrow Inverters
-* Sungrow SH5.0/6.0/8.0/10RT: ✅ (BYD_CAN) 
-* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: ✅ (BYD_CAN)
-* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: **Australia** No BYD support, (SUNGROW_CAN is under development)
-   * SH5.0RS AU on [old inverter software](https://github.com/dalathegreat/Battery-Emulator/issues/670#issuecomment-2546911926) works on BYD_CAN
-* Sungrow SH8.0RS/SH10RS, SH15T-25T: **Australia** No BYD support, (SUNGROW_CAN is under development)
-* Sungrow SH15/20/25T: ✅ (BYD_CAN) 
+The Sungrow inverters commonly uses "BYD Battery-Box Premium HVS over CAN Bus", abbreviated BYD CAN
 
-Note: In some countried support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumored to even be dropped in the SHxRT models. You can use older firmware for your inverter to get it working, OR if you have a model that cannot use BYD_CAN, try to use SUNGROW_CAN to emulate a Sungrow SBR064 battery instead. As of June 2024, Australia has officially dropped all support for batteries other than Sungrow:
+* Sungrow SH5.0/6.0/8.0/10RT: ✅ (BYD CAN) 
+* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: ✅ (BYD CAN)
+* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: **Australia** No BYD support, ("Sungrow SBR065 battery over CAN bus" protocol is under development)
+   * SH5.0RS AU on [old inverter software](https://github.com/dalathegreat/Battery-Emulator/issues/670#issuecomment-2546911926) works on BYD CAN
+* Sungrow SH8.0RS/SH10RS, SH15T-25T: **Australia** No BYD support, ("Sungrow SBR065 battery over CAN bus" protocol is under development)
+* Sungrow SH15/20/25T: ✅ (BYD CAN) 
+
+Note: In some countried support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumored to even be dropped in the SHxRT models. You can use older firmware for your inverter to get it working, OR if you have a model that cannot use BYD CAN, try to use "Sungrow SBR065 battery over CAN bus" instead. As of June 2024, Australia has officially dropped all support for batteries other than Sungrow:
 https://service.sungrowpower.com.au/TI_20210824_Approved%20battery%20declaration%20for%20sungrow%20hybrid%20inverters_V16_EN-1.pdf
 
 **SUNGROW_CAN is currently under testing, as of Dec 2024.**
@@ -40,11 +42,7 @@ Some Sungrow inverters seem to have CAN communication issues when the battery an
 
 Sungrow Inverters have the wiring diagram on the side of the Inverter, check this, some are different. As at 2024, the inverter wiring diagram for an 'SHxxRS' Inverter is:
 
-
-
-
 ![image](https://github.com/user-attachments/assets/10559cad-8eda-4e8e-a661-1f467bddc2ac)
-
 
 
 Note: Sungrow inverters also have an inbuilt FUSE on the battery terminals. CHeck the data Spec sheet:
@@ -52,16 +50,10 @@ Note: Sungrow inverters also have an inbuilt FUSE on the battery terminals. CHec
 ![image](https://github.com/user-attachments/assets/57f27e41-27ce-480f-aafe-d7e82b6dcb61)
 
 
-## Compiling the software for Sungrow inverters
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
+## Which protocol to use
+For this inverter type, use the option called "BYD Battery-Box Premium HVS over CAN Bus" under the "Inverter Protocol" setting
 
-`#define BYD_CAN       //Enable this line to emulate a "BYD Battery-Box Premium HVS" over CAN Bus`
-
-Needs to be uncommented for the software to emulate the BYD protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
-
-`#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
-
-After setting this up, flash the board!
+<img width="484" height="68" alt="image" src="https://github.com/user-attachments/assets/a85dbc6b-0464-4176-bddd-21a719f9ea15" />
 
 ## Setting up the Sungrow inverter for self-consumption mode2
 ℹ️ If you want to limit export power into the grid (feed-in) you will need to use Sungrow Smartmeter.
