@@ -38,20 +38,6 @@ Maximum current per GPIO must not exceed 20mA<br/>
 * 2 x Momentary switches for SoC manual reset and flash (GPIO-0 to GND) functions<br/>
 * 1 x JTAG header<br/>
 
-### Flashing settings
-
-Start by watching this [quickstart guide](https://www.youtube.com/watch?v=hcl2GdHc0Y0)
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/hcl2GdHc0Y0/0.jpg)](https://www.youtube.com/watch?v=hcl2GdHc0Y0)
-
-Set the following options in the top of the Arduino IDE, Tools section (same as other hardwares)
-
-<img width="393" height="364" alt="image" src="https://github.com/user-attachments/assets/cbdf090b-62de-4be1-985b-7f50f96ce455" />
-
-Make sure that `HW_STARK` is set in the USER_SETTINGS.h file
-
-![image](https://github.com/user-attachments/assets/2137eab6-118f-4948-ae34-5f5a67d99b44)
-
 ### Where can I get one?
 Additional information on the Stark CMR and upcoming related products is available at [redispose.se](https://redispose.se) where you also have the option to buy the unit<br/>
 On the [project discord](https://www.patreon.com/c/dala) you'll find a thread called "Stark Hardware" where you can chat to Stark CMR users.<br/>
@@ -62,6 +48,14 @@ You're also welcome to contact [Johan](mailto:info@redispose.se) directly if you
 
 [Latest instruction manual SCMR02](https://redispose.se/documents/latest.php?type=SCMR02)
 
+## Installing the software
+Follow the [quickstart guide](https://github.com/dalathegreat/Battery-Emulator?tab=readme-ov-file#how-to-install-the-software-) to install the Battery-Emulator software onto the board for the initial setup
+
+## Over the air (OTA) software updates
+When updating this board [OTA](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update), be sure to select the software marked for this board. The files will be marked like this, signaling that this is **Stark** hardware
+
+`BE_vX.Y.Z_StarkCMR.ota.bin`
+
 ### Example connection diagram
 This is an example wiring diagram for connecting the Stark CRM, a Nissan Leaf battery pack, a Fronius inverter and an E-stop button (NC). This diagram shows _high side_ switching contactors which is found in most battery packs. I.e. +12V is "fed into" the battery on the dedicated pins to close the contactors.
 ![SCMR Leaf Fronius wiring diagram](https://redispose.se/image/catalog/scmr_wiring_leaf_fro.png)
@@ -70,7 +64,3 @@ _Notes: All connections marked GND on the SCMR are joined via the GND plane of t
 The next wiring diagram shows an example for wiring a Renault Zoe battery. This differs from the previous example as the contactors use _low side_ switching, i.e. the contactors will be closed when the dedicated pins from the contactors on the battery are "shorted to ground". 
 ![image](https://github.com/user-attachments/assets/51b37e32-053a-4db3-bb11-d250ebb60649)
 
-## Over the air (OTA) software updates
-When updating this board [OTA](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update), be sure to select the software marked for this board. The files will be marked like this, signaling that this is **Stark** hardware
-
-`BE_vX.Y.Z_StarkCMR.ota.bin`
