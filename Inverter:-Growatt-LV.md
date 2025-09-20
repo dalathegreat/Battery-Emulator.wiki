@@ -14,9 +14,7 @@ The Growatt LV compatible inverters works via CAN. The LilyGo board can have bot
 
 ℹ️ Grounding is extremely important. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
 
-## Compiling the software for Growatt LV inverters
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
+## Which protocol to use
+For this inverter type, use the option called "Growatt Low Voltage (48V) protocol via CAN" under the "Inverter Protocol" setting
 
-`//#define GROWATT_LV_CAN      //Enable this line to emulate a "48V Growatt Low Voltage battery" over CAN bus`
-
-Needs to be uncommented for the software to emulate the correct protocol. 
+<img width="483" height="68" alt="image" src="https://github.com/user-attachments/assets/59dbc006-7e94-438b-906c-c110c01ec242" />
