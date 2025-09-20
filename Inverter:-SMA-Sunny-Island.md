@@ -9,13 +9,7 @@
 > [!IMPORTANT]
 > The Sunny Island inverters are rated for 48V. Make sure the battery you intend to use matches the voltage requirement!
 
-## Compiling the software for SMA Sunny Island inverters
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
+## Which protocol to use
+For this inverter type, use the option called "SMA Low Voltage (48V) protocol via CAN" under the "Inverter Protocol" setting
 
-`#define SMA_LV_CAN       //Enable this line to emulate a "SMA Sunny Island 48V battery" over CAN bus`
-
-Needs to be uncommented for the software to emulate the SMA specific LV protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use the 48V Renault Twizy battery, make sure the following line is uncommented:
-
-`#define RENAULT_TWIZY_BATTERY`
-
-After setting this up, flash the board!
+<img width="484" height="64" alt="image" src="https://github.com/user-attachments/assets/303f755c-a578-42f8-a3dc-b10a8fe6a0ea" />
