@@ -26,17 +26,9 @@ The Growatt HV inverter works via CAN. The LilyGo board can have both a CAN batt
 
 ℹ️ Grounding is extremely important. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
 
-## Compiling the software for Growatt inverters
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
+## Which protocol to use
+For this inverter type, use the option called "Growatt High Voltage protocol via CAN Bus" under the "Inverter Protocol" setting
 
-`#define GROWATT_HV_CAN   //Enable this line to emulate a "Growatt High Voltage v1.10 battery" over CAN bus`
-
-Needs to be uncommented for the software to emulate the correct protocol. 
-
-Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
-
-`#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
-
-After setting this up, flash the board!
+<img width="491" height="66" alt="image" src="https://github.com/user-attachments/assets/fb698e38-2087-4247-88c4-5eaf024fc8d7" />
 
 ## Connecting the low voltage wiring
