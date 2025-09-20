@@ -25,35 +25,25 @@ This can be solved in a few ways:
 
 ## Compatible FoxESS inverters
 * FoxESS H1
-   * Use `FOXESS_CAN` primarily.
-   * Can also use `SOLAX_CAN` protocol, but some values will be wrong
+   * Use `FoxESS compatible HV2600/ECS4100` primarily.
+   * Can also use `SolaX Triple Power LFP over CAN bus` protocol, but some values will be wrong
 * FoxESS H3
-   * Uses `FOXESS_CAN` protocol
+   * Uses `FoxESS compatible HV2600/ECS4100` protocol
 * FoxESS AC1
-   * Uses `SOLAX_CAN` protocol
+   * Uses `SolaX Triple Power LFP over CAN bus` protocol
 * FoxESS KH
-   * Works with both `SOLAX_CAN` and `FOXESS_CAN` protocols
+   * Works with both `SolaX Triple Power LFP over CAN bus` and `FoxESS compatible HV2600/ECS4100` protocols
 ## Communication wiring
 The FoxESS inverter works via CAN. Connect the Inverter side Pin 4 & 5 to the Battery-Emulator
 
 ![image](https://github.com/user-attachments/assets/60c3b180-035d-4ebe-820c-83edeae1625e)
 
+## Which protocol to use
+For this inverter type, use the option called "FoxESS compatible HV2600/ECS4100" under the "Inverter Protocol" setting
 
-## Compiling the software for FoxESS inverters
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. Depending on which inverter model you use, select either the Solax or the Foxess protocol.
-
-`#define SOLAX_CAN        //Enable this line to emulate a "SolaX Triple Power LFP" over CAN bus`
-
-`#define FOXESS_CAN       //Enable this line to emulate a "HV2600/ECS4100 battery" over CAN bus`
-
-Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
-
-`#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
-
-After setting this up, flash the board.
+<img width="495" height="63" alt="image" src="https://github.com/user-attachments/assets/4ef7e184-0b84-4296-96b7-de925626be7d" />
 
 ## Troubleshooting
-
 
 |  Problem |  Possible fix |
 | :--------: | :---------: |
