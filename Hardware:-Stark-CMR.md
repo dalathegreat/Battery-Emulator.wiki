@@ -69,6 +69,7 @@ The interfaces correspond to the following options in the Battery-Emulator softw
 - CAN-2 -> **Native CAN FD**
    - CAN 2L (CAN-LOW)
    - CAN 2H (CAN-HIGH)
+   - Note, this channel can be used as classic CAN by enabling "Use CanFD as classic CAN" option
 - RS485 -> **RS485 / Modbus**
    - RS485 A
    - RS485 B
