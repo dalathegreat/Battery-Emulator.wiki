@@ -17,3 +17,14 @@ https://github.com/Xinyuan-LilyGO/T-2Can
 > This has an included Antenna that needs to be mounted for good Wifi performance. Failure to install this will lead to connectivity issues
 
 <img width="292" height="312" alt="image" src="https://github.com/user-attachments/assets/078b4c52-9de2-4290-9cba-8106e7984277" />
+
+## Interfaces
+The board comes with 2 CAN channels. One is labelled CAN-A , and the other one is CAN-B
+
+<img width="193" height="249" alt="image" src="https://github.com/user-attachments/assets/00c63c75-1a98-475b-9464-976c271ffacc" />
+
+The interfaces correspond to the following options in the Battery-Emulator software
+
+- CAN-A -> Native CAN
+- CAN-B -> CAN MCP 2515 Add-on
+
