@@ -42,11 +42,6 @@ For this inverter type, use the option called "Ferroamp Pylon battery over CAN B
 
 *If you want Ferroamp support to see our battery in correct way you can't change in 30 steps since the battery that matches EV-packs voltage comes in 4 modules 30x4=120. So to look good to Ferroamp support you can only change in steps of 120.
 
-<img width="715" alt="image" src="https://github.com/user-attachments/assets/4acda483-4691-4fc0-a53c-3c5047bf31dd" />
-
-<img width="722" alt="image" src="https://github.com/user-attachments/assets/73cca1b1-be1d-470f-b63b-024f4f134fb9" />
-
-
 ## Troubleshooting
 Experiences with various troubles and solutions.
 1) Ensure ESO(s) and EnergyHub are updated to latest firmware. (Call FerroAmp support and confirm!)
