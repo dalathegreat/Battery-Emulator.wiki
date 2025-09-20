@@ -53,7 +53,7 @@ Make sure that `HW_STARK` is set in the USER_SETTINGS.h file
 ![image](https://github.com/user-attachments/assets/2137eab6-118f-4948-ae34-5f5a67d99b44)
 
 ### Where can I get one?
-Additional information on the Stark CMR and upcoming related products is available at [redispose.se](https://redispose.se) where you also have the option to buy the unit when available.<br/>
+Additional information on the Stark CMR and upcoming related products is available at [redispose.se](https://redispose.se) where you also have the option to buy the unit<br/>
 On the [project discord](https://www.patreon.com/c/dala) you'll find a thread called "Stark Hardware" where you can chat to Stark CMR users.<br/>
 You're also welcome to contact [Johan](mailto:info@redispose.se) directly if you have any questions regarding the hardware.
 
@@ -69,3 +69,8 @@ _Notes: All connections marked GND on the SCMR are joined via the GND plane of t
 
 The next wiring diagram shows an example for wiring a Renault Zoe battery. This differs from the previous example as the contactors use _low side_ switching, i.e. the contactors will be closed when the dedicated pins from the contactors on the battery are "shorted to ground". 
 ![image](https://github.com/user-attachments/assets/51b37e32-053a-4db3-bb11-d250ebb60649)
+
+## Over the air (OTA) software updates
+When updating this board [OTA](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update), be sure to select the software marked for this board. The files will be marked like this, signaling that this is **Stark** hardware
+
+`BE_vX.Y.Z_StarkCMR.ota.bin`
