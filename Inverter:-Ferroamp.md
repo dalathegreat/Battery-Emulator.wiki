@@ -26,15 +26,13 @@ The Ferroamp inverter works via CAN. The LilyGo board can have both a CAN batter
 
 [PD10008_ESS-Power-Case-Installation-Manual_A02b.pdf](https://github.com/user-attachments/files/16394301/PD10008_ESS-Power-Case-Installation-Manual_A02b.pdf)
 
-## Compiling the software for Ferroamp inverters
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
-
-`//#define FERROAMP_CAN     //Enable this line to emulate a "Pylon 4x96V Force H2" over CAN Bus`
-
-Needs to be uncommented for the software to emulate the correct protocol. 
+## Which protocol to use
+For this inverter type, use the option called "Ferroamp Pylon battery over CAN Bus" under the "Inverter Protocol" setting
 
 > [!IMPORTANT]  
-> The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. Pylon options are located in `/Battery-Emulator/Software/src/inverter/FERROAMP-CAN.h` and `/Battery-Emulator/Software/src/inverter/FERROAMP-CAN.cpp` files.
+> The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. If 0 is left as default values, the below options will be used
+
+<img width="565" height="273" alt="image" src="https://github.com/user-attachments/assets/45385065-27bf-4585-b1b7-0aaa5d33a7b4" />
 
 - TOTAL_CELL_AMOUNT 420 // Edit steps of 30, as how much your battery Wh is. 30 = 3552Wh, so 420 = 49728Wh*
 - MODULES_IN_SERIES 4
@@ -48,10 +46,6 @@ Needs to be uncommented for the software to emulate the correct protocol.
 
 <img width="722" alt="image" src="https://github.com/user-attachments/assets/73cca1b1-be1d-470f-b63b-024f4f134fb9" />
 
-
-Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
-
-`#define NISSAN_LEAF_BATTERY         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
 
 ## Troubleshooting
 Experiences with various troubles and solutions.
