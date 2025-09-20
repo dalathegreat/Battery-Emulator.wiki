@@ -56,16 +56,10 @@ When the low voltage communication is handled, also connect the high voltage sid
 
 ![HighVoltageWiringFronius](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/16d30e40-314d-45cf-88c3-c7ca73bee1c4)
 
-## Compiling the software for Fronius inverters
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
+## Which protocol to use
+For this inverter type, use the option called "BYD 11kWh HVM battery over Modbus" under the "Inverter Protocol" setting. Also select the Inverter interface as "Modbus"
 
-`#define BYD_MODBUS       //Enable this line to emulate a "BYD 11kWh HVM battery" over Modbus RTU`
-
-Needs to be uncommented for the software to emulate the BYD protocol over Modbus. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
-
-`#define NISSAN_LEAF_BATTERY`
-
-After setting this up, flash the board!
+<img width="490" height="65" alt="image" src="https://github.com/user-attachments/assets/bc1d1e6b-3fec-437e-b2c5-74f48c652b49" />
 
 ## Starting and stopping the system
 When turning the system on, follow this startup procedure. Work quick, to avoid the inverter getting stuck in battery not detected mode.
