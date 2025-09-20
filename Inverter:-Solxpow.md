@@ -10,20 +10,10 @@
 * M-TEC Energy-Butler (rebrand)
 * Feel free to add more known working inverters to the list!
 
-## Compiling the software for Solxpow inverters
+## Which protocol to use
+For this inverter type, use the option called "Solxpow compatible battery" under the "Inverter Protocol" setting
 
-### USER_SETTINGS
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
-
-`#define SOLXPOW_CAN        //Enable this line to emulate a "Solxpow compatible battery" over CAN bus`
-
-Needs to be uncommented for the software to emulate the Pylon protocol properly fo Solxpow
-
-Next step is then to select the battery that you intend to use,  make sure the following line is uncommented:
-
-`#define you BATTERY_TYPE_<your type of battery>`
-
-After setting this up, flash the board
+<img width="573" height="221" alt="image" src="https://github.com/user-attachments/assets/c27c393f-343c-42cf-8954-d6b6eeaa9c89" />
 
 ## Reverse engineering info
 The Solxpow inverters use a slightly modified version of the Pylontech HV protocol
