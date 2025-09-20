@@ -43,22 +43,15 @@ This is how the SBS should be connected to the lily/stark hardware
 > [!TIP]  
 > If you have the Stark CMR, you can wire the 11V enable line (B) directly to SIGNAL IN (GPIO 2) and SMA GND (C) directly to SIGNAL GND. The Stark CMR hardware does not require any resistors, it can take the full input voltage of the enable line as is.
 
-## Compiling the software for SMA Sunny Boy Storage inverters
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
+## Which protocol to use
+For this inverter type, use the option called "BYD Battery-Box HVS over SMA CAN" under the "Inverter Protocol" setting
 
-`#define SMA_BYD_HVS_CAN  //Enable this line to emulate a "BYD Battery-Box HVS 10.2KW battery" (SMA compatible) over CAN bus`
+<img width="490" height="73" alt="image" src="https://github.com/user-attachments/assets/3d6dfb3d-6fef-4bec-9d87-b61ede4d45be" />
 
-needs to be uncommented for the software to emulate the SMA specific BYD H protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
+<img width="434" height="43" alt="image" src="https://github.com/user-attachments/assets/41921be0-8880-4253-a833-7ca6997fa25f" />
 
-`#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
 
-Also, Contactor control is required to let the Battery-Emulator decide when to turn on/off the battery using automated contactor control via GPIO
-
-`#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
-
-The inverter needs to allow when to turn on the contactors for the pairing to work. Apart from contactor control needed via GPIO, one of the pins will need to be used as an input, and "Allow contactors to close" signal from the inverter, also called the Enable line. This Enable line is connected to GPIO 5 on the LilyGo board. 
-
-After setting this up, flash the board!
+The inverter needs to allow when to turn on the contactors for the pairing to work. Apart from contactor control needed via GPIO, one of the pins will need to be used as an input for the inverter allow signal, and "Allow contactors to close" signal from the inverter, also called the Enable line. This Enable line is connected to GPIO 5 on the LilyGo T-CAN485 board, and on the Stark CMR it is GPIO 2
 
 ## Inverter setup
 For the SMA battery configuration process (pairing) to succeed, the following conditions must be fulfilled:
