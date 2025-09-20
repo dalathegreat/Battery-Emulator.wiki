@@ -1,5 +1,5 @@
 ## Hardware basics
-The LilyGo T-2CAN is a double CAN board, excellent for integrations that require separate CAN controllers. It is very easy to use this board compared to the LilyGo T‐CAN485
+The LilyGo T-2CAN is a double CAN board, excellent for integrations that require separate CAN controllers. It is very easy to use this board on multi-CAN systems compared to the LilyGo T‐CAN485
 
 > [!NOTE]
 > This board does NOT support Modbus inverters, or RS484 batteries!
