@@ -18,6 +18,9 @@ https://github.com/Xinyuan-LilyGO/T-2Can
 
 <img width="292" height="312" alt="image" src="https://github.com/user-attachments/assets/078b4c52-9de2-4290-9cba-8106e7984277" />
 
+## Installing the software
+Follow the [quickstart guide](https://github.com/dalathegreat/Battery-Emulator?tab=readme-ov-file#how-to-install-the-software-) to install the Battery-Emulator software onto the board for the initial setup
+
 ## Interfaces
 The board comes with 2 CAN channels. One is labelled CAN-A , and the other one is CAN-B
 
