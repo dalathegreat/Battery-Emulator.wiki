@@ -41,7 +41,6 @@ If you connected everything correctly, you will see data on the display:
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a1f7d4a4-dd8d-4107-8e03-bfd86afd8d68)
 
 
-
 ## Installation examples
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/8db4bdcc-679a-4cc8-94b7-669189b3a414)
 
