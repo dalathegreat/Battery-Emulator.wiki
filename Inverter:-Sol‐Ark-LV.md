@@ -4,9 +4,7 @@
 ## Compatible Sol-Ark Low Voltage (48V) inverters
 Please add info!
 
-## Compiling the software for Sol-Ark inverters
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
+## Which protocol to use
+For this inverter type, use the option called "Sol-Ark LV protocol over CAN bus" under the "Inverter Protocol" setting
 
-`#define SOL_ARK_LV_CAN       //Enable this line to emulate a "Sol-Ark compatible LV battery" over CAN bus`
-
-Needs to be uncommented for the software to emulate the Sol-Ark protocol over CAN.
+<img width="481" height="62" alt="image" src="https://github.com/user-attachments/assets/5fcccfae-847d-435e-aacf-7f8551a6c15d" />
