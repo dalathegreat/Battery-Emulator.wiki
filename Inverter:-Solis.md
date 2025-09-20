@@ -18,16 +18,11 @@ The Solis inverter works via CAN. The LilyGo board can have both a CAN battery a
 
 ℹ️ Grounding is extremely important. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
 
-## Compiling the software for Solis inverters
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
 
-`#define BYD_CAN       //Enable this line to emulate a "BYD Battery-Box Premium HVS" over CAN Bus`
+## Which protocol to use
+For this inverter type, use the option called "BYD Battery-Box Premium HVS over CAN Bus" under the "Inverter Protocol" setting
 
-Needs to be uncommented for the software to emulate the BYD protocol over CAN. Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
-
-`#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
-
-After setting this up, flash the board!
+<img width="484" height="68" alt="image" src="https://github.com/user-attachments/assets/a85dbc6b-0464-4176-bddd-21a719f9ea15" />
 
 In the Solis inverter settings, select the "BYD-HVS/HVM/HVL" option:
 
