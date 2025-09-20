@@ -36,3 +36,8 @@ Example configuration, Nissan LEAF battery connected to CAN-A , and a Deye inver
 
 <img width="499" height="352" alt="image" src="https://github.com/user-attachments/assets/9158a529-4cc7-480c-bcbd-2570feb9b425" />
 
+## Over the air (OTA) software updates
+When updating this board [OTA](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update), be sure to select the software marked for this board. The files will be marked like this, signaling that this is **T-2CAN** hardware
+
+`BE_vX.Y.Z_LilygoT-2CAN.ota.bin`
+
