@@ -7,7 +7,7 @@
 * Sunny Boy Storage 5.0 (SBS-5.0) :heavy_check_mark: 
 * Sunny Boy Storage 6.0 (SBS-6.0) :heavy_check_mark: 
 
-All these use the `SMA_BYD_HVS_CAN` setting!
+All these use the `SMA compatible BYD Battery-Box HVS` setting!
 
 # Word of caution, isolated CAN ⚠️
 This inverter does not handle a CAN connected EV battery on the same channel.
@@ -44,7 +44,7 @@ This is how the SBS should be connected to the lily/stark hardware
 > If you have the Stark CMR, you can wire the 11V enable line (B) directly to SIGNAL IN (GPIO 2) and SMA GND (C) directly to SIGNAL GND. The Stark CMR hardware does not require any resistors, it can take the full input voltage of the enable line as is.
 
 ## Which protocol to use
-For this inverter type, use the option called "BYD Battery-Box HVS over SMA CAN" under the "Inverter Protocol" setting
+For this inverter type, use the option called "SMA compatible BYD Battery-Box HVS" under the "Inverter Protocol" setting
 
 <img width="490" height="73" alt="image" src="https://github.com/user-attachments/assets/3d6dfb3d-6fef-4bec-9d87-b61ede4d45be" />
 
