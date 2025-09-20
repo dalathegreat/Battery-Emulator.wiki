@@ -21,6 +21,11 @@ https://github.com/Xinyuan-LilyGO/T-2Can
 ## Installing the software
 Follow the [quickstart guide](https://github.com/dalathegreat/Battery-Emulator?tab=readme-ov-file#how-to-install-the-software-) to install the Battery-Emulator software onto the board for the initial setup
 
+## Over the air (OTA) software updates
+When updating this board [OTA](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update), be sure to select the software marked for this board. The files will be marked like this, signaling that this is **T-2CAN** hardware
+
+`BE_vX.Y.Z_LilygoT-2CAN.ota.bin`
+
 ## Interfaces
 The board comes with 2 CAN channels. One is labelled CAN-A , and the other one is CAN-B
 
@@ -38,9 +43,3 @@ The interfaces correspond to the following options in the Battery-Emulator softw
 Example configuration, Nissan LEAF battery connected to CAN-B , and a Deye inverter connected to CAN-A
 
 <img width="499" height="352" alt="image" src="https://github.com/user-attachments/assets/9158a529-4cc7-480c-bcbd-2570feb9b425" />
-
-## Over the air (OTA) software updates
-When updating this board [OTA](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update), be sure to select the software marked for this board. The files will be marked like this, signaling that this is **T-2CAN** hardware
-
-`BE_vX.Y.Z_LilygoT-2CAN.ota.bin`
-
