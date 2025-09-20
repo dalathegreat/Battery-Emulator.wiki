@@ -4,7 +4,7 @@
 ## Compatible SMA inverters
 * SMA Sunny Boy Smart Energy 3.6 / 4.0 / 5.0 / 6.0-50 Hybrid Inverter :heavy_check_mark: 
 
-All these options use the "BYD Battery-Box HVS over SMA CAN" protocol
+All these options use the **SMA compatible BYD Battery-Box HVS** protocol
 
 # Word of caution, isolated CAN ⚠️
 This inverter does not handle a CAN connected EV battery on the same channel.
@@ -81,7 +81,7 @@ A known working solution to restart the inverter is:
 8. it should start within 5 minutes. 
 
 ## Which protocol to use
-For this inverter type, use the option called "BYD Battery-Box HVS over SMA CAN" under the "Inverter Protocol" setting
+For this inverter type, use the option called "SMA compatible BYD Battery-Box HVS" under the "Inverter Protocol" setting
 
 <img width="490" height="73" alt="image" src="https://github.com/user-attachments/assets/3d6dfb3d-6fef-4bec-9d87-b61ede4d45be" />
 
