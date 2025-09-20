@@ -56,7 +56,24 @@ When updating this board [OTA](https://github.com/dalathegreat/Battery-Emulator/
 
 `BE_vX.Y.Z_StarkCMR.ota.bin`
 
-### Example connection diagram
+## Interfaces
+The board comes with 2 CAN channels, the second one of them being capable of CAN-FD. The board also has an RS485 channel, which can be used for Modbus inverters or RS485 batteries.
+
+<img width="377" height="243" alt="image" src="https://github.com/user-attachments/assets/4e8ffc8b-642d-4d4d-8cfb-c80f2be35d69" />
+
+The interfaces correspond to the following options in the Battery-Emulator software
+
+- CAN-1 -> **Native CAN**
+   - CAN 1L (CAN-LOW)
+   - CAN 1H (CAN-HIGH)
+- CAN-2 -> **Native CAN FD**
+   - CAN 2L (CAN-LOW)
+   - CAN 2H (CAN-HIGH)
+- RS485 -> **RS485 / Modbus**
+   - RS485 A
+   - RS485 B
+
+## Example connection diagram
 This is an example wiring diagram for connecting the Stark CRM, a Nissan Leaf battery pack, a Fronius inverter and an E-stop button (NC). This diagram shows _high side_ switching contactors which is found in most battery packs. I.e. +12V is "fed into" the battery on the dedicated pins to close the contactors.
 ![SCMR Leaf Fronius wiring diagram](https://redispose.se/image/catalog/scmr_wiring_leaf_fro.png)
 _Notes: All connections marked GND on the SCMR are joined via the GND plane of the PCB. 5V is the suggested voltage level for the E-stop in this case but it will also work using 12V or 3.3V._
