@@ -33,44 +33,38 @@ This can be solved in three ways:
 
 ℹ️ Grounding is extremely important for Solax inverters. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
 
-## Compiling the software for Solax inverters
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
+## Which protocol to use
+For this inverter type, use the option called "SolaX Triple Power LFP over CAN bus" under the "Inverter Protocol" setting
 
-`#define SOLAX_CAN        //Enable this line to emulate a "SolaX Triple Power LFP" over CAN bus`
-
-Needs to be uncommented for the software to emulate the Solax protocol over CAN. 
-
-Next step is then to select the battery that you intend to use,  make sure the following line is uncommented:
-
-`#define you BATTERY_TYPE_<your type of battery>`
-
-After setting this up, flash the board(s)
+<img width="569" height="160" alt="image" src="https://github.com/user-attachments/assets/4b5a3db7-bd5b-447a-81f5-e6e2da420cbe" />
 
 > [!IMPORTANT]  
 > If you see a **BattVoltFault** fault code on the inverter, you might need to edit the CAN data content. This can happen if you use a 60S battery instead of 96S battery. Follow the steps below
 
 1. Start with checking that your battery contactors are closing, and that high voltage is present on the inverter input pins. 
-2. If the inverter has voltage, but is still throwing the BattVoltFault error, begin with modifying the **SOLAX-CAN.cpp** file with a text editor, located in the `Battery-Emulator/Software/src/inverter/SOLAX-CAN.cpp` folder.
+2. If the inverter has voltage, but is still throwing the BattVoltFault error, "Reported module count" and the "Reported battery type" option
 
-Change the #define rows at the top of the document to suit your setup. Examples shown with Li-Ion cells in series, if you are using LFP follow the voltage ranges instead!
+<img width="556" height="69" alt="image" src="https://github.com/user-attachments/assets/668d9452-4933-4232-915c-50605571f7a9" />
+
+Change the settings to suit your voltage range
 
 |  108S [325-455V] |  98S [295-412V] |  96S (default) [290-404V] | 75S [225-315V] | 56S [170-235V] |
 | :--------: | :--------: | :--------: | :---------: | :---------: |
-| NUMBER_OF_MODULES 8 | NUMBER_OF_MODULES 7 | NUMBER_OF_MODULES 0 |  NUMBER_OF_MODULES 4 | NUMBER_OF_MODULES 6 |
-| BATTERY_TYPE 0x83 | BATTERY_TYPE 0x83 | BATTERY_TYPE 0x50 | BATTERY_TYPE 0x54 | BATTERY_TYPE 0x5B |
+| Reported module count 8 | Reported module count 7 | Reported module count 0 |  Reported module count 4 | Reported module count 6 |
+| Reported battery type 131 | Reported battery type 131 | Reported battery type 80 | Reported battery type 84 | Reported battery type 91 |
 
-Note, if you are using a custom DIY battery, make sure to define MAX_PACK_VOLTAGE_DV and MIN_PACK_VOLTAGE_DV in your battery header file!
+Note, if you are using a custom DIY battery, make sure to define the max voltages accordingly!
 
 Feel free to experiment, and post what settings worked for your voltage range. The default values are OK for a 300-400V 96S battery.
 
 ## Notes on CAN controlled contactors
 
 > [!IMPORTANT]  
-> Solax is one of the few protocols that writes inverter_allows_contactor_closing to False from time to time. This works great with GPIO controlled contactors, but on battery packs that are only controllable via CAN (Like Tesla), this does not play nice. Tesla batteries like to treat contactor opening requests as a really bad thing, and require 12V removal to get going again.
+> Solax is one of the few protocols that demands contactors to open from time to time. This works great with GPIO controlled contactors, but on battery packs that are only controllable via CAN (Like Tesla), this does not play nice. Tesla batteries like to treat contactor opening requests as a really bad thing, and require 12V removal to get going again.
 
-To get around this issue, you can modify the Solax file, SOLAX-CAN.cpp , to change all lines that say `inverter_allows_contactor_closing = false;` to instead be `inverter_allows_contactor_closing = true;`
+To get around this issue for instance on Tesla batteries, enable the "Inverter should ignore contactors" checkbox
 
-Alternatively, you can modify the specific battery implementation to skip looking at the inverter_allows_contactor_closing requirement.
+<img width="430" height="30" alt="image" src="https://github.com/user-attachments/assets/014235d2-de37-4f7c-b1d5-44537c77ec4c" />
 
 ## Reverse engineering information
 
