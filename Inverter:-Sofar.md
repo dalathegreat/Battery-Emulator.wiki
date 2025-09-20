@@ -9,7 +9,7 @@
 * HYD 15KTL
 * HYD 20KTL
 
-The inverters normally use PYLON_CAN, but you can also use the new [SOFAR_CAN](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sofar#sofar-can) if you have multiple batteries
+The inverters started out development with using "Pylontech battery over CAN bus", but you can also use the new [SOFAR_CAN](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sofar#sofar-can) if you have multiple batteries. At the moment it is recommended to use Sofar CAN!
 
 ## Communication wiring
 The Sofar inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time that have termination resistors in all ends, the terminating resistor needs to be removed from the board. Please measure CAN termination if you have issues. This is explained in [CAN-troubleshooting](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting)
@@ -18,29 +18,19 @@ The Sofar inverter works via CAN. The LilyGo board can have both a CAN battery a
 
 ℹ️ Grounding is extremely important. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
 
-## Compiling the software for Sofar inverters
-* Set the basics parameters of your battery in USER_SETTINGS.cpp
-* In USER_SETTINGS.h uncomment battery type which you’re going to use
+## Which protocol to use
+For this inverter type, use the option called "Sofar BMS (Extended) via CAN" under the "Inverter Protocol" setting
 
-* Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
-
-`#define PYLON_CAN		 //Enable this line to emulate a "Pylontech battery" over CAN bus`
-
-Needs to be uncommented for the software to emulate the Pylon protocol over CAN. 
+<img width="505" height="96" alt="image" src="https://github.com/user-attachments/assets/bdf5d609-1927-4191-9f4d-f856fd4ea7d5" />
 
 > [!IMPORTANT]  
-> The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. Pylon options are located in the file `/Battery-Emulator/Software/src/inverter/PYLON-CAN.cpp`
+> If you try to use Pylon: The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. Pylon options are located in the file `/Battery-Emulator/Software/src/inverter/PYLON-CAN.cpp`
 
 Note also that Sofar inverters need to have some special flags set in the PYLON-CAN.cpp file. Uncomment both #define SEND_1 and #define INVERT_LOW_HIGH_BYTES and #define SET_30K_OFFSET
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/d62e2b82-de76-44dc-805d-167e61d4f6ae)
 
-
-Next step is then to select the battery that you intend to use, for instance if you use LEAF battery, make sure the following line is uncommented:
-
-`#define BATTERY_TYPE_LEAF         // See NISSAN-LEAF-BATTERY.h for more LEAF battery settings`
-
-After setting this up, flash the board!
+Due to this, it is better to use Sofar CAN instead!
 
 ## Inverter Wiring
 Connect HV cables to battery terminals using OEM connectors. Highly advised to add ~32A DC fuse between.
@@ -56,7 +46,7 @@ CAN-L  -  PIN 8
 In "Advanced Settings/Battery Parameters" choose `Pylontech` as battery type and set `01` as battery address (00 is default), save your settings. Check all fuses and everything else twice, then turn on Lilygo, and voila!
 
 ## Sofar CAN
-This inverter can also use the dedicated SOFAR_CAN protocol. The bonus of this protocol, is that it supports multiple batteries, using separate IDs for each battery. 
+This inverter can also use the dedicated "Sofar BMS (Extended) via CAN" protocol. The bonus of this protocol, is that it supports multiple batteries, using separate IDs for each battery. 
 
 In "Advanced Settings/Battery Parameters" choose `Sofar` as battery type and set address accordingly to address set in Battery Emulator.
 To run two separate batteries on two different DC terminals first you have to enable `BAT 1` and `BAT 2` in Input channel setting. Then, when setting parameters for each batteries use two different address for `BAT 1` and `BAT 2`. 
