@@ -15,6 +15,7 @@ WIP
 
 Connect the following pins:
 - Pin 1 to 12V constant
+- Pin 5 to 12V constant
 - Pin 6 to 12V constant
 - Pin 25 to GND for 12V
 - Pin 26 to GND for 12V
