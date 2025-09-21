@@ -57,16 +57,7 @@ All the following options use
 - 37501 Q4053 is Kia eSoul/Niro 64kWh ✅ 
 - 37501 Q4151 is Kia Niro 64kWh ✅ 
 
-## How to compile the software for this battery type
-Make sure that the settings in the `USER_SETTINGS.h` file are correct. The line:
-
-`#define KIA_HYUNDAI_64_BATTERY`
-
-Needs to be uncommented for the software to interface correctly with the battery.
-
-Next step is then to select the inverter protocol that you intend to use. After setting this up, press compile and upload to the board!
-
-remark;
+Remark;
 It is possible the BMS in the battery needs a 12v powercycle for 10 ~ 20 sec , after that or at the same time boot the Lilly and contractors are closed and HIGH VOLTAGE !! is active on the battery pins.
 
 This also applies when a emergency knob/button is installed in the interlock lus. when lus is interupted the whole battery systems needs a 12v powercycle to be active again.
