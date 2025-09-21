@@ -10,6 +10,7 @@ The battery is modular, and can be arranged in 1-8 stacks to raise/lower the out
 
 ![image](https://github.com/user-attachments/assets/741cc1b0-d5de-401b-a133-a0f6eae841f7)
 
-## Configuration
+## Software configuration
+For this battery type, use the option called "FoxESS HV/2600/ECS4100 OEM battery" under the "Battery Protocol" setting
 
-To enable support for FoxESS OEM battery protocol, enable the line `#define FOXESS_BATTERY` in USER_SETTINGS.h 
+<img width="597" height="119" alt="image" src="https://github.com/user-attachments/assets/a139f0d8-15aa-40b0-8460-9801fdb0d30f" />
