@@ -45,8 +45,13 @@ Shared between the following models -
   * peak 239 kW (10 sec)
   * continuous 188 kW 
 
+## Software configuration
+For this battery type, use the option called "Kia/Hyundai EGMP platform" under the "Battery Protocol" setting
+
+<img width="654" height="154" alt="image" src="https://github.com/user-attachments/assets/ccf7b077-02bc-44e7-b422-8b2fa83d3982" />
+
 ## Note on CAN-FD
-The 800V battery architecture uses CAN-FD, so incase you plan on integrating this battery, you will need to get the [CAN-FD chip add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD))
+The 800V battery architecture uses CAN-FD, so incase you plan on integrating this battery, you will need to get the [CAN-FD chip add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD)) , or even easier, get the Stark CMR hardware
 
 ## Wiring diagram
 See [KIA EV6 Battery](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-EV6)
