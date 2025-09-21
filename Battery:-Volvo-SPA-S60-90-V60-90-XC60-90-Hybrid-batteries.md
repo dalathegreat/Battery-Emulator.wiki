@@ -12,7 +12,13 @@ So everything before MY2022 is assumed to be 96 cells batteries with capacity 10
 Testing is ongoing with the 18.83kWh (51 Ah) battery with serial number 32336936 and it's assumed that the other batteries of the same capacity should behave the same way. Some of the CAN communication is shared with full electric Volvo SPA platform but not all.
 
 > [!CAUTION]
-> If you want to use Battery-Emulator to read info, check cells, on a standalone battery before buying, comment out any sending of 0x140 messages in the VOLVO-SPA-BATTERY.cpp file. Otherwise it will try to close contactors, and without the DC/DC converter it will permanently lock the contactors as welded. See further down for more info on DC/DC requirement
+> If you want to use Battery-Emulator to read info, check cells, on a standalone battery before buying, comment out any sending of 0x140 messages in the VOLVO-SPA-BATTERY.cpp file and build a custom .bin file with this mod. Otherwise it will try to close contactors, and without the DC/DC converter it will permanently lock the contactors as welded. See further down for more info on DC/DC requirement
+
+## Software configuration
+For this battery type, use the option called "Volvo PHEV battery" under the "Battery Protocol" setting
+
+<img width="592" height="73" alt="image" src="https://github.com/user-attachments/assets/35dad928-d920-4d5e-acec-f6180a09c2dc" />
+
 
 ## Battery specifications / Serial numbers
 The following SPA platform batteries are supported, checkbox on those confirmed by users to work
