@@ -93,6 +93,12 @@ Connect the wiring as follow:
 * Pin 8 Refrigerant valve (NOT USED)
 
 #### 15WUP-Signal
+
+The GPIO that controls the WUP signal depends on your BE hardware:
+- LilyGo T-CAN485: GPIO 25 (For double bat GPIO 32 is used for secondary BMW i3 battery)
+- Stark CMR: GPIO 25 (For double bat GPIO 32 is used for secondary BMW i3 battery)
+- LilyGo T-2CAN: GPIO 40 (For double bat GPIO 38 is used for secondary BMW i3 battery)
+
 The wakeup signal needs to be actuated by the Battery-Emulator, and as soon as messages start to come through from the battery we reply. This ensures a reliable startup. Same goes for rebooting/shutting down the battery. The Battery-Emulator sets WUP to low incase we need to command the BMS off.
 
 Since the LilyGo board has 3.3V logic on the GPIO pins, we need to use a solid state relay in order to boost the 3.3V -> 12V. Example connection using 1x ASR-10DD solid state relay:
