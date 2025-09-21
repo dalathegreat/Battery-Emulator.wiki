@@ -7,9 +7,9 @@ Renault Zoe support is still being developed. The Kangoo shares a fair share of 
 ## Variants of the Kangoo
 There are 2x batteries available for the Kangoo:
 * 22kWh 2011-2016
-   * Can be used with the `RENAULT_KANGOO_BATTERY` setting
+   * Can be used with the `Renault Kangoo` setting
 * 33kWh 2017-2021
-   * Can be used with Zoe Gen1 software setting! `RENAULT_ZOE_GEN1_BATTERY`
+   * Can be used with Zoe Gen1 software setting: `Renault Zoe Gen1 22/40kWh`
 
 Physical size;
 * Weight 295 kg (22kWh)
