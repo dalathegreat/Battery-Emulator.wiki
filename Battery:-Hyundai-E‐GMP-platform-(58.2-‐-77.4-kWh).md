@@ -23,6 +23,9 @@ Shared between the following models -
 * nominal voltage 144*3.66=527 V
 * max voltage 144*4.2=604.8 V
 * min voltage 144*3=432 V
+* Applications
+  * 37501GI100 is Ioniq 5, to 2022
+  * 37501GI150 is Ioniq 5, 2022 to 2023
 
 ### 72.6kWh battery
 * weight approx. 450kg
@@ -44,6 +47,16 @@ Shared between the following models -
 * power
   * peak 239 kW (10 sec)
   * continuous 188 kW 
+* Applications
+  * 37501-GI300 is Ioniq 5
+  * 37501-GI301 is Ioniq 5
+  * 37501-GI351 is Ioniq 5
+  * 37501-KL450 is Ioniq 6
+
+### 84.0 kWh battery
+* 192s2p
+* Applications
+  * 37501-NI050 is Ioniq 5 N
 
 ## Software configuration
 For this battery type, use the option called "Kia/Hyundai EGMP platform" under the "Battery Protocol" setting
