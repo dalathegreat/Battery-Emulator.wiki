@@ -1,16 +1,7 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-## FAQ: Nissan LEAF / e-NV200 battery
-Here are some frequently asked questions and good info on the LEAF batteries
-* The following info is valid for both LEAF and e-NV200
-* Remember to seat the service disconnect switch. Without this fitted, the battery will not output any voltage when contactors are closed.
-This is how the SDS is used [(Youtube)](https://www.youtube.com/watch?v=tbo2Qzdj-Rg).
-* If you are using the 2011-2012 24kWh battery, you can enable INTERLOCK_REQUIRED in the software for extra safety. Then the software checks that high voltage connectors are plugged in before you can start.
-   * If you use INTERLOCK_REQUIRED on a 2013+ battery, both HV plugs need to be seated (80kW and 6kW heater)
-   * For 2013+ it is recommended to not use INTERLOCK_REQUIRED due to the inconvenience of having to source both HV connectors
-* LEAF battery specific limits are found in the "USER_SETTINGS.h" file
-* The default %-limits for battery charging 800(80%) and discharging 200(20%) is excellent for maximizing battery life. 
+# Nissan LEAF / e-NV200 battery
 
 ## Physical size
 The Leaf battery packs (24/30/40kWh) are all the same physical size. The 62kWh battery however is 40mm taller.
@@ -25,11 +16,23 @@ The e-NV200 battery pack is 1578 (L) x 1102 (W) x 266 (H) mm and is packaged dif
 
 ![e-NV200 24/40kWh battery pack](https://www-asia.nissan-cdn.net/content/dam/Nissan/hong-kong/vehicles/e-nv200/product_code/product_version/performance/nv200-performance-battery.jpg.ximg.l_12_m.smart.jpg)
 
+## Software configuration
+For this battery type, use the option called "Nissan LEAF battery" under the "Battery Protocol" setting
+
+<img width="598" height="146" alt="image" src="https://github.com/user-attachments/assets/d02bde1e-80c5-464e-9b81-31459391bd9c" />
+
+* If you are using the 2011-2012 24kWh battery, you can enable "Interlock required" in the software for extra safety. Then the software checks that high voltage connectors are plugged in before you can start.
+   * If you use "Interlock required" on a 2013+ battery, both HV plugs need to be seated (80kW and 6kW heater)
+   * For 2013+ it is recommended to **not** use "Interlock required" due to the inconvenience of having to source both HV connectors, and instead just block off the unused HV port with some insulating material
+
 ## Wiring diagram
 The following pictures show an example of hooking up a LEAF battery to a Fronius Gen24 inverter. The same diagram can be useful for planning other inverter combinations.
 
 > [!NOTE]  
 > The LEAF battery requires a 12V supply capable of delivering 1.5A
+
+Remember to seat the service disconnect switch. Without this fitted, the battery will not output any voltage when contactors are closed.
+This is how the SDS is used [(Youtube)](https://www.youtube.com/watch?v=tbo2Qzdj-Rg).
 
 **Here's how to connect the high voltage lines**
 
