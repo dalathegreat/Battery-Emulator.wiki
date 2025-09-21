@@ -13,6 +13,11 @@ The Rivian R1T comes in three different battery sizes. A checkbox means that an 
 
 <img width="775" height="451" alt="image" src="https://github.com/user-attachments/assets/054867a1-af30-48c3-b2a0-657e7ef63b00" />
 
+## Software configuration
+For this battery type, use the option called "Rivian R1T large 135kWh battery" under the "Battery Protocol" setting
+
+<img width="588" height="76" alt="image" src="https://github.com/user-attachments/assets/b0f853bc-8fa0-41aa-b674-51456bd36c64" />
+
 ## Pinout Low voltage
 The battery LV connector part number is **PT00051975** , and can be sourced via Ebay. 
 
