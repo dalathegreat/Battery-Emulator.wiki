@@ -45,6 +45,11 @@ You can test a battery before buying it, with a simple LilyGo+CANFD add-on board
 
 For even more info on the MEB battery, you can get ODIS to read out full error registers
 
+## Software configuration
+For this battery type, use the option called "Volkswagen Group MEB platform via CAN-FD" under the "Battery Protocol" setting
+
+<img width="584" height="74" alt="image" src="https://github.com/user-attachments/assets/8c590cd1-39af-4134-a37a-634c33abd667" />
+
 ## LV connector
 
 ![MEB_connector](https://github.com/dalathegreat/Battery-Emulator/assets/166173233/9c84a1bc-9cde-47c7-a47b-0a484e8a7624)
