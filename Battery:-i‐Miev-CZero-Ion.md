@@ -27,6 +27,13 @@ Handle precharge/contactors manually or use [GPIO control](https://github.com/da
 * C22-3 Positive contactor
 * C22-6 Negative contactor
 
+## Software configuration
+For this battery type, use the option called "I-Miev / C-Zero / Ion Triplet" under the "Battery Protocol" setting
+
+<img width="641" height="146" alt="image" src="https://github.com/user-attachments/assets/fcf3a0df-c661-479b-85b2-88fcc7b55b39" />
+
+Also remember to configure the allowed charging power, since we do not read this value via CAN.
+
 ## Example installation
 From left, Solax X3 hybrid 15d inverter, in the middle LilyGo with dual can solution, on the right on the floor i-miev battery and the grey box contains 12V 4Ah battery relays to drive contactors and mitsubishi BMU (Battery is pre 2016, so external BMU mandatory).
 
