@@ -2,9 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## FAQ: Renault Zoe Battery Gen2
-The Renault Zoe Gen2 support was added on Nov/2024. Help wanted with updating this Wiki with more info on how to use the 50/52kWh battery!
-
-:warning: There is still one open issue on the Zoe Gen2 integration, see https://github.com/dalathegreat/Battery-Emulator/issues/587
+The Renault Zoe Gen2 has good support in the Battery-Emulator project. Note that confused packs need NVROL reset, more info on that further down in this Wiki
 
 ## Variants of the Zoe
 There are 3x batteries available for the Zoe, This page focuses on the Gen2 52kWh battery
@@ -15,6 +13,11 @@ There are 3x batteries available for the Zoe, This page focuses on the Gen2 52kW
 
 Stickers signaling that the battery is the Gen2 50/52kWh battery
 ![test](https://github.com/user-attachments/assets/f5eeef97-0cc7-42e1-8659-e2bbb07c94c7)
+
+## Software configuration
+For this battery type, use the option called "Renault Zoe Gen2 50kWh" under the "Battery Protocol" setting
+
+<img width="593" height="73" alt="image" src="https://github.com/user-attachments/assets/986663b5-f444-4608-8f01-fe87f9bd5158" />
 
 ## Zoe Gen2 pictures and pinout
 Credit goes to ljames28 for the excellent repo: https://github.com/ljames28/Renault-Zoe-PH2-ZE50-Canbus-LBC-Information
@@ -86,16 +89,10 @@ Under the Webserver for the Battery-Emulator, select the "More Battery Info" pag
 > [!NOTE]
 > The reset requires a 30 seconds sleep after completion. To sleep properly, all CAN communication is halted. If the Battery is connected to the same CAN channel as an inverter, this inverter will prevent the sleep cycle. So in order to properly do the NVROL-sleep, a dedicated CAN channel for the Zoe battery is required
 
-
-
 ## Example integration
 Wallmounted Zoe 41kWh battery:
 
 ![image](https://github.com/user-attachments/assets/b0ae3208-20d0-49ce-bdd9-02c55e61906b)
 
 ![image](https://github.com/user-attachments/assets/e76f45c0-2298-4718-acf3-5234c18a0eb4)
-
-
-
-
 
