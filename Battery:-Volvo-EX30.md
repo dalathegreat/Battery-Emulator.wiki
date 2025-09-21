@@ -3,6 +3,8 @@
 
 # Volvo EX30 battery wiki
 
+## Under construction :construction: 
+
 ## Battery specifications / Serial numbers
 The following batteries are available for the EX30
 * 55kWh LFP
