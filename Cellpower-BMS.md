@@ -15,4 +15,10 @@ Start by connecting the CAN port of the BMS, to the Native CAN port on the Batte
    - Third option is to use [Stark CMR board](https://github.com/dalathegreat/Battery-Emulator/wiki/Stark-CMR)
    - Fourth option is to use [Double LilyGo](https://github.com/dalathegreat/Battery-Emulator/wiki/Double-LilyGo) setup
 
-Compile the software with the `#define CELLPOWER_BMS` option enabled in `USER_SETTINGS.h`. Also remember to tweak the battery limits in `CELLPOWER-BMS.h` file
+## Software configuration
+For this battery type, use the option called "Cellpower BMS" under the "Battery Protocol" setting. Also make sure to configure the interface to Native CAN
+
+<img width="665" height="350" alt="image" src="https://github.com/user-attachments/assets/c178679f-3bb4-4b66-b0f1-8797e87f24ac" />
+
+Also remember to configure all battery limits to suite the battery you are using!
+
