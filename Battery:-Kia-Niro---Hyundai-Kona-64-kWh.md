@@ -30,9 +30,13 @@ Here is a list of Kia / Hyundai stickers. The Number K is used for Kona, and Num
 
 - 37501 GI050 is Hyundai Ioniq 5 72kWh (For this battery see [EGMP](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)))
 - 37501 CV050 is Kia EV6 78kWh (For this battery see [EGMP](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)))
-- 37510 E4050 is [Kia Soul 27kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Soul-27kWh) ❌ (pinout unclear)
-- 37501 G7200 is Hyundai Ioniq 28kWh (Uses HYUNDAI_IONIQ_28_BATTERY option)
-- 37501 G7250 is Hyundai Ioniq 28kWh (Uses HYUNDAI_IONIQ_28_BATTERY option)
+- 37510 E4050 is [Kia Soul 27kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Soul-27kWh) ❌ (not supported,pinout unclear)
+
+All Ioniq 28kWh packs use the following options
+<img width="598" height="76" alt="image" src="https://github.com/user-attachments/assets/13415e8b-cb18-436e-9a41-f0ca83418433" />
+
+- 37501 G7200 is Hyundai Ioniq 28kWh
+- 37501 G7250 is Hyundai Ioniq 28kWh
 
 All the following options use
 
