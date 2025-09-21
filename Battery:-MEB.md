@@ -111,7 +111,7 @@ You can check if your battery fulfils the required preconditions, by opening the
 <img src="https://github.com/user-attachments/assets/6f33fab1-0b2c-47cf-935d-17e0c3ef423b" alt="Status" width="250"/>
 
 ### Hardware list
-- Lilygo TCAN / Stark CMS module, see main wiki page
+- Lilygo TCAN / Stark CMR module, see main wiki page
 - CANFD addon board, see: [CANFD addon wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD))
 - A high voltage boost convertor, eg. the HIA4V1, see above
 - Low voltage connector + pins, see above
@@ -120,10 +120,7 @@ You can check if your battery fulfils the required preconditions, by opening the
 - High voltage DC circuit breakers + eg. din rail clamps to go from 50mm2 to smaller diameter wire (if using the motor invertor connector)
 - Nice-to-have: Emergency/maintenance shutdown button, preferably protected against accidental turn on with a lock [Eg one of these](https://nl.aliexpress.com/item/1005006825289029.html)
 
-### Software checklist
-- Enable #define MEB_BATTERY in USER_SETTINGS.h
-- Enable #define CAN_FD in USER_SETTINGS.h
-- Set .battery = CAN_ADDON_FD_MCP2518 in USER_SETTINGS.cpp
+NOTE: For beginners it is much easier to use the Stark CMR with this battery, compared to the LilyGo boards.
 
 ### Strange behaviors
 #### Pilotline does not function as expected:
@@ -135,10 +132,10 @@ Alternative option may be to remove 12V from T30C (ignition), which directly res
 
 ### Info for specific inverters
 #### Solax G4
-Set the following at the top of SOLAX-CAN.cpp:
+Set the following Solax settings to get the battery to work
 
-\#define NUMBER_OF_MODULES 8
-\#define BATTERY_TYPE 0x83
+NUMBER_OF_MODULES 8
+BATTERY_TYPE 131
 
 # Unlocking a MEB battery
 
