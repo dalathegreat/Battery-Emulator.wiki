@@ -5,7 +5,7 @@
 The Renault Zoe Gen2 has good support in the Battery-Emulator project. Note that confused packs need NVROL reset, more info on that further down in this Wiki
 
 ## Variants of the Zoe
-There are 3x batteries available for the Zoe, This page focuses on the Gen2 52kWh battery
+There are 4x batteries available for the Zoe, This page focuses on the Gen2 50/52kWh battery
 * [22kWh 2012-2019, Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1)
 * [41kWh 2016-2019, Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1)
 * 50kWh 2019-, Gen2
