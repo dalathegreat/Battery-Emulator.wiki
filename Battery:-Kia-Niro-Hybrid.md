@@ -1,8 +1,13 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-### WIP
+### WIP :construction: 
 This page contains info on how to re-use the Kia Niro Hybrid batteries (Also applies to Hyundai Kona Hybrid)
+
+## Software configuration
+For this battery type, use the option called "Kia/Hyundai Hybrid" under the "Battery Protocol" setting
+
+<img width="588" height="72" alt="image" src="https://github.com/user-attachments/assets/dae0acdf-a988-44f9-965e-d515980b5bf5" />
 
 ## Specifications
 There are two variants of the hybrid battery, HEV and PHEV. Currently only HEV batteries have been tested, but PHEV might also work.
