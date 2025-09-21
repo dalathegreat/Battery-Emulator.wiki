@@ -140,7 +140,10 @@ With the penthouse lid open, there are jumpers for the two HV-connectors. In thi
 ## HVIL Troubleshooting
 There seems to be many hardware and firmware revisions of the Tesla Model 3/Y battery. Not all batteries will allow for contactor closing easily. Incase you run into a battery that cannot close contactors, you might have to tweak some resistor values between pin 1 and 3 (try 60 and 120 ohms first). 
 
-It is recommended to turn on `DEBUG_VIA_USB` in the `USER_SETTINGS.h` file to get more info why HVIL is not allowing to close. Below are some messages you can encounter, along with troubleshooting tips:
+It is recommended to turn on `Enable general logging via USB serial` OR `Enable general logging via Webserver` in the settings page get more info why HVIL is not allowing to close. Below are some messages you can encounter, along with troubleshooting tips:
+
+<img width="556" height="271" alt="image" src="https://github.com/user-attachments/assets/8600bc98-b779-496f-b536-ced7ffe52e88" />
+
 
 | Symptom | Fix   |
 | :-----: | :---: |
