@@ -44,6 +44,12 @@ The eCMP platform comes in three different physical sizes, A, B and C type:
 
 ![image](https://github.com/user-attachments/assets/5ca3b9fd-e8e7-4845-a48e-15f114df6585)
 
+## Software configuration
+For this battery type, use the option called "Stellantis ECMP battery" under the "Battery Protocol" setting
+
+<img width="591" height="74" alt="image" src="https://github.com/user-attachments/assets/3e1a7684-045e-40a9-aa94-60d13f858e0b" />
+
+
 ### Wiring pinout
 The following pinout has been reverse engineered on an ë-C4
 
