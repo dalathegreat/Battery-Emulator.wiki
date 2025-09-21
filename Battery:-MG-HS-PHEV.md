@@ -14,6 +14,11 @@ Battery voltage and current, min/max cell temperatures, and individual cell volt
 
 The latest working BE code is available on this branch: https://github.com/jonny5532/Battery-Emulator/tree/feature/mg-hs-phev-updates-testing (the main branch has yet to be made fully compatible).
 
+## Software configuration
+For this battery type, use the option called "MG HS PHEV 16.6kWh battery" under the "Battery Protocol" setting
+
+<img width="590" height="75" alt="image" src="https://github.com/user-attachments/assets/44fd103c-55ff-4b2e-b0c6-bd4a6d11bdd0" />
+
 ## Connectors
 
 The MG HS PHEV battery has 3 separate HV connectors that require interlock to be seated (Orange), and a Low Voltage signal connector (Green). There are also two coolant ports that can be used for thermal management, left is inlet, right is outlet (optional)
