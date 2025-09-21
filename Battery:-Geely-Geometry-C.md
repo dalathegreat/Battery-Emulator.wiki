@@ -8,6 +8,10 @@ There are two variants of the Geometry C battery
 
 ![image](https://github.com/user-attachments/assets/05151684-7736-4f99-bce8-7540da7cfceb)
 
+## Software configuration
+For this battery type, use the option called "Geely Geometry C" under the "Battery Protocol" setting
+
+<img width="591" height="113" alt="image" src="https://github.com/user-attachments/assets/fbe82e6b-d9ab-4af4-b720-dd45cb3fdfde" />
 
 ### Wiring diagram
 
