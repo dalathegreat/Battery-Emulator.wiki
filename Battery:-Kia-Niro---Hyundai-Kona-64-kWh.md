@@ -160,7 +160,7 @@ There are STL files available to 3D print covers for the unused battery connecto
 ## Special notes on 37501-AO050 battery
 There is a 2022+ Hyundai Kona or Kia e-niro battery that uses CAN-FD, that comes with a AO050 part number sticker. It is CATL made, it consist in 24 modules(2.835 kwh) x 4 cells(3.7v), configured 96s1p(358v in total) 64.8kwh(68.4 in total)
 
-This battery has the part number 37501-AO050, and this battery requires a CAN-FD hardware interface. Easiest to get a [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR), but you can also add a [CANFD addon interface](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD)). To use this battery, enable the `KIA_HYUNDAI_64_FD_BATTERY` option in the software.
+This battery has the part number 37501-AO050, and this battery requires a CAN-FD hardware interface. Easiest to get a [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR), but you can also add a [CANFD addon interface](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD)). To use this battery, enable the `Kia 64kWh FD battery` option in the software.
 
 ![image](https://github.com/user-attachments/assets/5e20fa9b-7586-4032-9b2d-74c1ffafcb0a)
 
