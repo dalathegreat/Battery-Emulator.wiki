@@ -15,17 +15,12 @@ SWA HV Batteries - With enough voltage range to be used as HV
 - SWA-409.6V50 ✅
 - If you try one that works, please add it to this list!
 
-## Compiling the software for Pylon batteries
+## Software configuration
+For this battery type, use the option called "Pylon compatible battery" under the "Battery Protocol" setting
 
-Make sure that the settings in the "USER_SETTINGS.h" file are correct. The line:
+<img width="670" height="271" alt="image" src="https://github.com/user-attachments/assets/396556c8-d4f6-4dd4-bd1c-c3a74b1b2111" />
 
-#define PYLON_BATTERY
-
-Needs to be uncommented for the software to emulate the Pylon battery support via CAN. Next step is then to select the inverter that you intend to use, for instance if you use the Fronius Modbus BYD, make sure the following line is uncommented:
-
-#define BYD_MODBUS  //Enable this line to emulate a "BYD 11kWh HVM battery" over Modbus RTU
-
-After setting this up, flash the board!
+Finally, remember to configure the voltage limits to match the Pylon battery you are using (e.g. 180-228V)
 
 ## References used
 - https://www.eevblog.com/forum/programming/pylontech-sc0500-protocol-hacking/
