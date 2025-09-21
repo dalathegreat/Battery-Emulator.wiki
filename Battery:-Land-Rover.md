@@ -1,4 +1,4 @@
-### WIP
+### Work in progress integration :construction: 
 
 ## Land Rover battery variants
 Following is a list of PHEV/EV Land Rover/Jaguar models that have lithium batteries that can be used by the Battery-Emulator
@@ -6,7 +6,9 @@ Following is a list of PHEV/EV Land Rover/Jaguar models that have lithium batter
 * Range Rover (L405) [2012–2021]
 * Range Rover Sport (L494) [2013–2022]
    * 13.1 kWh Lithium ion (PHEV)
-   * Software selection: RANGE_ROVER_PHEV
+   * Software selection: Range Rover 13kWh PHEV battery (L494/405)
+
+<img width="590" height="67" alt="image" src="https://github.com/user-attachments/assets/e3ed6117-df5b-4121-8946-0d2abd775f4e" />
 
 * Discovery Sport 1/2 (L550)
 * Range Rover Evoque 2 (L551) [2019 – present]
