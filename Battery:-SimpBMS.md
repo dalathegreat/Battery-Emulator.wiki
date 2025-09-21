@@ -24,3 +24,10 @@ https://evshop.eu/en/bms/280-simp-bms-battery-management-system.html still seem 
 ****Attention!**** Different SimpBMS clones have different pin layouts in the RJ45 connector. In the original schematic, CAN is on pins 7 and 8, while pins 3, 4, and 1, 2 are 12V. However, I have a clone where CAN is on pins 1 and 2. As a result, you can easily burn the CAN chip if you connect it incorrectly!
 
 Also be aware to enter the settings and setup correctly for you pack. The setting _pack end of charge current_ should be set to 0 when used for static storage or else the BMS will report the value as the allowed charge current even when full.
+
+## Software configuration
+For this battery type, use the option called "SIMPBMS battery" under the "Battery Protocol" setting
+
+<img width="666" height="266" alt="image" src="https://github.com/user-attachments/assets/8d5cd421-155b-4d41-b93f-f327063b5118" />
+
+Also remember to configure all cellvoltage limits and pack design voltage limits according to your battery build
