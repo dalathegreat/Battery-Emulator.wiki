@@ -1,4 +1,5 @@
 
+## Seres 3 under construction :construction: 
 
 ## Battery
 53.61 kWh 
