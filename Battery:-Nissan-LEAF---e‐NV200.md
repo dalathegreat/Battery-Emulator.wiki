@@ -59,9 +59,9 @@ Using switches and manual timing, it is possible to turn on the precharge(A), ne
 ### Automatic control 🤖
 The LilyGo hardware can act on its own, and turn on/off the contactors/precharge resistor when the battery says it is OK and turn off when not OK to proceed. This is done via the 3.3V digital output header that is located on the board. To use these, you need to solder a 2x6 row connector onto the board. After the row connector is fitted, you can connect a flat ribbon cable between the pins, and the relays.
 
-To enable the feature in the software, uncomment the following line in the `USER_SETTINGS.h` file
+To enable the feature in the software, Enable the "Contactor control via GPIO" option on the Settings page
 
-`#define CONTACTOR_CONTROL     //Enable this line to have pins 25,32,33 handle automatic precharge/contactor+/contactor- closing sequence`
+<img width="505" height="42" alt="image" src="https://github.com/user-attachments/assets/86b3a437-d56b-4107-a369-fb6a04d0e7da" />
 
 To keep things simple, it is recommended to use Solid State Relays (SSR). These can be activated with 3Volt, and control large DC currents. Follow this schematic to complete the circuit:
 - (LilyGo) Precharge pin 25 - Precharge SSR + input
@@ -69,9 +69,9 @@ To keep things simple, it is recommended to use Solid State Relays (SSR). These 
 - (LilyGo) Negative Contactor pin 33 - Negative SSR + input
 - (LilyGo) GND - All 3x SSR - input
 
-If you use SSR, uncomment the following line in the `USER_SETTINGS.h` file
+OPTIONAL: If you use SSR relays with the LilyGo, you can also enable PWM mode for reduced power consumption. Here are parameters confirmed working with the LEAF contactors+PWM
 
-`//#define PWM_CONTACTOR_CONTROL //Enable this line to use PWM for CONTACTOR_CONTROL, which lowers power consumption and heat generation. CONTACTOR_CONTROL must be enabled.`
+<img width="624" height="118" alt="image" src="https://github.com/user-attachments/assets/6616719e-95b1-4f0d-889e-2a6b8b676574" />
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/06e007b4-bc97-4f21-a37f-34016b46ac4a)
 
