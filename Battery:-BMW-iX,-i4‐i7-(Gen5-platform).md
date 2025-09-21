@@ -19,9 +19,15 @@ Unlike i3, Gen5 now uses CAN-FD on the external side, and ISO-SPI between SME > 
 | Total weight                                        | 500.9 kg                                     | 561 kg                                       |
 | Cooling system                                      | Coolant                                      | Coolant                                      |
 
+## Software configuration
+For this battery type, use the option called "BMW iX and i4-7 platform" under the "Battery Protocol" setting
+
+<img width="654" height="152" alt="image" src="https://github.com/user-attachments/assets/63b01717-62f4-4cc1-b03d-dd45246823b4" />
+
+Also remember to configure the allowed charging power, since we do not read this value via CAN.
 
 ## Note on CAN-FD
-The Gen5 BMW battery architecture uses CAN-FD, so if you plan on integrating this battery, you will need to get the [CAN-FD chip add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD))
+The Gen5 BMW battery architecture uses CAN-FD, so if you plan on integrating this battery, you will need to get the [CAN-FD chip add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD)) , or even easier is to just get the Stark CMR hardware
 
 # Pin Assignments at Plug Connector A332*1B
 
