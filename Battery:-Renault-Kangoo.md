@@ -11,6 +11,9 @@ There are 2x batteries available for the Kangoo:
 * 33kWh 2017-2021
    * Can be used with Zoe Gen1 software setting: `Renault Zoe Gen1 22/40kWh`
 
+<img width="393" height="91" alt="image" src="https://github.com/user-attachments/assets/78a9d568-298a-4753-8f80-f0ebb5d135e9" />
+
+
 Physical size;
 * Weight 295 kg (22kWh)
 * Weight 260 kg (33kWh)
