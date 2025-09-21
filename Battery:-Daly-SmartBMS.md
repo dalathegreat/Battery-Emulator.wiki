@@ -23,7 +23,14 @@ It comes with CAN and RS485 communication. For battery emulator integration the 
 - Set the daly bms [custom configuration variables](https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/src/battery/DALY-BMS.h#L5-L9)
 - The Daly BMS does not communicate maximum charging voltages or currents. We calculate our own based on SoC and preconfigured maximums. Make sure to [configure the min/max voltage/currents in the user settings](https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/USER_SETTINGS.h#L147-L155)
 
-## Setup
+## Software configuration
+For this battery type, use the option called "DALY RS485" under the "Battery Protocol" setting. Also make sure to configure the interface to RS485.
+
+<img width="663" height="269" alt="image" src="https://github.com/user-attachments/assets/fa4a3bea-6420-445b-a0a9-2a1cb55dd81c" />
+
+Lastly, configure the design voltages and max allowed cell voltages to suit the chemistry you are using.
+
+## Hardware Setup
 Wire the BMS according to the [official wiring guide](https://www.dalybms.com/16s-bms-wiring-tutorial/):
 ![image](https://github.com/user-attachments/assets/96b988e8-1b78-499c-b603-c0ad4bd045d1)
 
