@@ -22,8 +22,12 @@ Example, Zoe battery being tested with a Stark CMR and Lead acid battery before 
 
 ![image](https://github.com/user-attachments/assets/3a6bce99-7fe3-4a51-bc78-aa33992c478a)
 
-## Compiling the software for Gen1 Zoe
-When using the 22/41kWh Gen1 battery, be sure to enable the line `#define RENAULT_ZOE_GEN1_BATTERY` in the `USER_SETTINGS.h` file. You can also enable [Automated Contactor Control via GPIO pins](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins) to automatically turn on the conactors when the emulator turns on, skipping the need for manually supplying power to the pins.
+## Software configuration
+For this battery type, use the option called "Renault Zoe Gen1 22/40kWh" under the "Battery Protocol" setting
+
+<img width="591" height="79" alt="image" src="https://github.com/user-attachments/assets/1f6fa23d-ad15-436a-9197-3ac8a3c1dbd8" />
+
+Note that you can also enable "Contactor Control via GPIO" to automate the closing/opening of contactors
 
 ## Safety fuse/switch
 Note the battery fuse. Do not confuse it with the version from the 52kWh battery, using the incorrect one could result in blown fuses or worse. Use OEM fuse, part no: **TBC** (This part no. is for the sticker not the fuse: 993B1 5333R)
