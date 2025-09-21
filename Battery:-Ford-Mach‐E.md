@@ -16,6 +16,7 @@ WIP
 Connect the following pins:
 - Pin 1 to 12V constant
 - Pin 6 to 12V constant
+- Pin 25 to GND for 12V
 - Pin 26 to GND for 12V
 - Pin 15 or 21 to CAN-L on Battery-Emulator
 - Pin 16 or 22 to CAN-H on Battery-Emulator
