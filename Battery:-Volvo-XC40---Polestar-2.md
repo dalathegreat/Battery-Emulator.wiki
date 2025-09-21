@@ -32,6 +32,12 @@ The following SPA platform batteries are supported, checkbox on those confirmed 
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/4ff233b6-1e9a-4492-a166-45a6d78af3f1)
 
+## Software configuration
+For this battery type, use the option called "Volvo / Polestar 69/78kWh SPA battery" under the "Battery Protocol" setting
+
+<img width="592" height="72" alt="image" src="https://github.com/user-attachments/assets/a806096a-cd6b-490c-90c2-4bef79b962b2" />
+
+
 ## Wiring diagram, low voltage
 Connect HVIL2_EXT_IN and HVIL2_EXT_OUT together with a cable. (this will close the HVIL loop in BECM.)
 Dont forget the driveline connector. When using the 4wd it's only for on the connector to the rear axle. If you have a different type it can be multiple connectors. For the wiring diagram see https://www.loopybunny.co.uk/schematics/MY24_Schematic.pdf
@@ -84,18 +90,6 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 | Low voltage 48pin connector |  [Aliexpress](https://a.aliexpress.com/_ExZIFZS)   |
 | Low voltage 48pin connector with cable (take black one) |  [Aliexpress](https://www.aliexpress.com/item/1005004818455812.html?srcSns=sns_Copy&spreadType=socialShare&bizType=ProductDetail&social_params=61005201509&aff_fcid=852b913266dc4024815ddb438eb8b7d6-1740411633747-06052-_EzfBvMG&tt=MG&aff_fsk=_EzfBvMG&aff_platform=default&sk=_EzfBvMG&aff_trace_key=852b913266dc4024815ddb438eb8b7d6-1740411633747-06052-_EzfBvMG&shareId=61005201509&businessType=ProductDetail&platform=AE&terminal_id=84fbcc707632424bb0d05791812b9bdb&afSmartRedirect=y)   |
 | DC-DC converter |  [Aliexpress](https://a.aliexpress.com/_EvAwmxw)   |
-
-## How to compile the software for this battery type
-Make sure that the settings in the `USER_SETTINGS.h` file are correct. The line:
-
-`#define VOLVO_SPA_BATTERY`
-
-Needs to be uncommented for the software to interface correctly with the battery.
-
-Next step is then to select the inverter protocol that you intend to use. After setting this up, press compile and upload to the board!
-
-### CAN controlled contactors
-This feature was introduced in 8.1.0
 
 ## Handy tips
 
