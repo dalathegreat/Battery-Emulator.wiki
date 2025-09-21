@@ -28,6 +28,11 @@ Crashed BMW i3 battery being reset with an EoS tester:
 
 [<img src="https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e" width="300">](https://github.com/user-attachments/assets/781376d0-bf34-4a67-aebb-283b9179f42e)
 
+## Software configuration
+For this battery type, use the option called "BMW i3" under the "Battery Protocol" setting
+
+<img width="611" height="81" alt="image" src="https://github.com/user-attachments/assets/61968afa-4839-49fc-ae89-14f3dd82879f" />
+
 ## Connection diagram
 
 ### High voltage connector
