@@ -10,6 +10,12 @@ Preface, the entire Battery-Emulator project sets out to achieve safe re-use of 
 
 ## Custom DIY battery with Orion BMS
 
+## Software configuration
+For this battery type, use the option called "DIY battery with Orion BMS (Victron setting)" under the "Battery Protocol" setting
+
+<img width="668" height="272" alt="image" src="https://github.com/user-attachments/assets/71e3c0e4-49e0-44b4-9a29-f984289a42af" />
+
+Also remember to configure the designed voltage for your pack, and the chemistry/cellvoltage limits
 
 ## Setting up the BMS
 
