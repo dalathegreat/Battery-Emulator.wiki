@@ -24,9 +24,10 @@ Connect the following:
 
 ![bild](https://github.com/user-attachments/assets/5eef57fc-0951-4a0a-8ff0-24c0061a00cb)
 
+## Software configuration
+For this battery type, use the option called "Santa Fe PHEV" under the "Battery Protocol" setting
 
-# Compiling the software for this battery
-In the USER_SETTINGS.h file, enable the line that contains `#define SANTA_FE_PHEV_BATTERY`. Enabling is done by removing the two `//` before the line. Then select the inverter protocol you want to use and upload to the board!
+<img width="603" height="74" alt="image" src="https://github.com/user-attachments/assets/f37188ae-3a8d-412d-be92-f23455b1715c" />
 
 # Credits
 Credits go to maciek16c for the CAN findings!
