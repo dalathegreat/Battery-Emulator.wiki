@@ -1,5 +1,7 @@
 ### Battery specifications
 
+## Work in progress integration :construction: 
+
 Kia Soul EV had two types of batteries:
 
 * E375 cell is a 37.5Ah cell. This is the cell used in the **27 kWh Kia Soul EV from June 2014 to June 2017**. It is NMC622 LMO Free
