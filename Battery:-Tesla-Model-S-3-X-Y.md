@@ -55,16 +55,24 @@ Example, LilyGo board with 12V battery used to test a Tesla Model Y battery, whi
 
 ![image](https://github.com/user-attachments/assets/5472a78a-e78b-40f4-b212-8053c00a4940)
 
-### Configuring the Settings
+## Software configuration
+For this battery type, use the option called "Tesla Model 3/Y", or "Tesla Model S/X" under the "Battery Protocol" setting
 
 <img width="543" height="386" alt="image" src="https://github.com/user-attachments/assets/ed56967b-ba80-4b57-b76f-e3638701ca6a" />
+
+Configure all the options correctly, according to what pack size and from which country the donor car came from. This is very important to get right, otherwise fault codes will be active on the battery side.
+
+Manual charging/discharge power also needs to be set, due to not being able to use the values sent by the BMS yet.
 
 ### Note on LFP chemistry
 All Model S/X packs are NCM/A chemistry
 
 Some Model 3/Y packs are LFP chemistry, and some are NCM/A chemistry.
 
-The code autodetects incase you have an LFP battery, but the detection method can take up to 5minutes. Incase you want to speed this up for additional safety, define `LFP_CHEMISTRY` in the `USER_SETTINGS.h` file. Why define LFP you might ask? Well in some rare circumstances, like say you restart everything when the battery sits at true 100% charge, it will be treated as a NCM battery for the first few minutes of boot. This might overcharge the battery, until it figures out it is an LFP pack and should use the more restricted voltage range.
+The code autodetects incase you have an LFP battery, but the detection method can take up to 5minutes. Incase you want to speed this up for additional safety, configure "Battery chemistry" as LFP. Why you might ask? Well in some rare circumstances, like say you restart everything when the battery sits at true 100% charge, it will be treated as a NCM battery for the first few minutes of boot. This might overcharge the battery, until it figures out it is an LFP pack and should use the more restricted voltage range.
+
+<img width="592" height="33" alt="image" src="https://github.com/user-attachments/assets/7c5e8fec-d371-4306-a19f-83cd45d30a23" />
+
 
 ## Part numbers for Tesla Model 3 batteries
 Incase your battery is missing some wires/fuses, here are the OEM part numbers and purchase links. Do note that it might be cheaper to source from your local scrapyard!
