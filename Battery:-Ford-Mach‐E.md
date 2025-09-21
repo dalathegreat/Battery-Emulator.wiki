@@ -22,8 +22,7 @@ Connect the following pins:
 - Pin 26 to GND for 12V
 - Pin 15 or 21 to CAN-L on Battery-Emulator
 - Pin 16 or 22 to CAN-H on Battery-Emulator
-- Pin 21? to a 1000kOhm resistor?
-- Pin 7? to a 1000kOhm resistor?
+- Pin 21? to a 1000kOhm resistor? and back to pin 7?
 
 Note: The battery does NOT contain a terminating resistor, so it is a good idea to add a 120 Ohm resistor between CAN-L and CAN-H on the battery side.
 
