@@ -150,7 +150,7 @@ Example of capacitor integrated at point where wire gauge is reduced, inside exc
 
 [<img src="https://github.com/user-attachments/assets/c1b0c422-e0db-43bb-825e-ee71174ca28f" width="300">](https://github.com/user-attachments/assets/c1b0c422-e0db-43bb-825e-ee71174ca28f)
 
-## Software setup
+## Important info when used with BYD CAN inverter
 > [!NOTE] 
 > If you intend on using BYD-CAN with the BMW i3, the battery needs to be on a separate CAN bus. The BMW i3 is using the same CAN IDs as BYD do, so if you try to run them both on the same bus the IDs will collide and values get interpreted wrong
 
