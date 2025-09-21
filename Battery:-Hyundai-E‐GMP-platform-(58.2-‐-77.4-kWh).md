@@ -23,9 +23,13 @@ Shared between the following models -
 * nominal voltage 144*3.66=527 V
 * max voltage 144*4.2=604.8 V
 * min voltage 144*3=432 V
+* Cell type NCM811
 * Applications
-  * 37501GI100 is Ioniq 5, to 2022
-  * 37501GI150 is Ioniq 5, 2022 to 2023
+  * 37501-GI100 is Ioniq 5, to 2022
+  * 37501-GI150 is Ioniq 5, 2022 to 2023
+
+### 63.0kWh battery
+* 144s2p
 
 ### 72.6kWh battery
 * weight approx. 450kg
@@ -33,6 +37,7 @@ Shared between the following models -
 * nominal voltage 180*3.66=659 V
 * max voltage 180*4.2=756 V
 * min voltage 180*3=540 V
+* Cell type NCM811
 
 ### 77.4kWh battery 
 * weight 
@@ -47,6 +52,7 @@ Shared between the following models -
 * power
   * peak 239 kW (10 sec)
   * continuous 188 kW 
+* Cell type NCM811
 * Applications
   * 37501-GI300 is Ioniq 5
   * 37501-GI301 is Ioniq 5
