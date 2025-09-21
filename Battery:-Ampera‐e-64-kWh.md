@@ -9,13 +9,19 @@ The 60-66kWh battery in the GM BEV2 platform can be found in the following vehic
 
 2020+ models are 64 KWh, earlier are 57 kWh
 
-## Software setup
-To use the Bolt/Ampera battery, enable the line `#define BOLT_AMPERA_BATTERY` setting in USER_SETTINGS
+## Software configuration
+For this battery type, use the option called "Chevrolet Bolt EV/Opel Ampera-E" under the "Battery Protocol" setting
 
-I use 3x  this relais and it works 
+<img width="656" height="156" alt="image" src="https://github.com/user-attachments/assets/bdabd2b7-e76f-47d6-abb3-c2205705b160" />
+
+Also remember to configure the allowed charging power, since we do not read this value via CAN.
+
+The battery uses 12V controlled contactors, so use `Contactor Control via GPIO` if you want Battery-Emulator to also control the contactors via GPIO
+
+<img width="514" height="49" alt="image" src="https://github.com/user-attachments/assets/7cc2dd92-0c19-4dfe-97f8-e5a74b855dee" />
+
+One user reported using 3x this type of relay with the LilyGo hardware 
 https://nl.aliexpress.com/item/1005005622431177.html?spm=a2g0o.order_list.order_list_main.126.d91579d2FEesY4&gatewayAdapt=glo2nld
-
-The battery uses 12V controlled contactors, so use `CONTACTOR_CONTROL` if you want Battery-Emulator to also control the contactors via GPIO
 
 ## Wiring diagrams
 
