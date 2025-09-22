@@ -35,7 +35,7 @@ The Lilygo also has a 3V3 to 5V boost switch-mode power supply (it is used for t
 #### Alternative hardware
 [Another board](https://www.aliexpress.com/item/1005007349452566.html) built around the same "MCP2518FD Pro" chip has been shown to work once the oscillator is configured to `OSC_20MHz` - see details below
 
-![CAN_FD_Lilygo](https://github.com/user-attachments/assets/221a4f73-edcb-4148-81c4-130ae16bab66)
+![CAN_FD_Lilygo](https://github.com/user-attachments/assets/6a917a9d-e0cf-4429-b9b0-a4551e21c674)
 
 The labelling on this board is slightly different:
 
