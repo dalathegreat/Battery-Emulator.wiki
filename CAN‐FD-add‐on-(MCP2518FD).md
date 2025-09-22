@@ -14,12 +14,13 @@ The hardware used is an inexpensive chip, "MCP2518FD Pro", which can be purchase
 
 ![lilygo-and-canfd](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/26c54d4e-2558-4dbf-b2ab-3f1112f54264)
 
-
-    SCK  -> Pin 12
-    MOSI -> Pin 5
-    MISO -> Pin 34
-    CS   -> Pin 18
-    INT  -> Pin 35
+    MCP2518FD -> Lilygo
+    ___________________
+    SCK  -> IO 12
+    MOSI -> IO 5
+    MISO -> IO 34
+    CS   -> IO 18
+    INT  -> IO 35
     GND (next to 3V3) -> Any GND pin on LilyGo
     3V3  -> VDD on LilyGo
     GND (next to 5V) -> Any GND pin on LilyGo (+ to GND on external 5V source)
@@ -36,11 +37,13 @@ The Lilygo also has a 3V3 to 5V boost switch-mode power supply (it is used for t
 
 The labelling on this board is slightly different:
 
-    SCK -> Pin 12
-    SDI -> Pin 5
-    SDO -> Pin 34
-    nCS -> Pin 18
-    INT -> Pin 35
+    MCP2518FD -> Lilygo
+    ___________________
+    SCK -> IO 12
+    SDI -> IO 5
+    SDO -> IO 34
+    nCS -> IO 18
+    INT -> IO 35
     GND (next to 3V3) -> Any GND pin on LilyGo
     3V3 -> VDD on LilyGo
     GND (next to 5V) -> Any GND pin on LilyGo (+ to GND on external 5V source)
