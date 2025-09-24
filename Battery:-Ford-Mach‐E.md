@@ -1,5 +1,17 @@
-WIP
+UNDER CONSTRUCTION, WIKI WIP :construction: 
 
+## Battery specifications
+A checkbox indicates that the battery has been tested and confirmed working
+
+- Model years 2020-2022
+   - 68 kWh
+   - 88 kWh
+- Model years 2023-present
+   - 70-73 kWh
+   - 88 kWh
+   - 91 kWh
+
+## Wiring diagrams
 
 [Powertrain_2.pdf](https://github.com/user-attachments/files/18338107/Powertrain_2.pdf)
 
