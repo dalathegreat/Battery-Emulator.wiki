@@ -66,6 +66,8 @@ To get around this issue for instance on Tesla batteries, enable the "Inverter s
 
 <img width="430" height="30" alt="image" src="https://github.com/user-attachments/assets/014235d2-de37-4f7c-b1d5-44537c77ec4c" />
 
+This will make Battery Emulator ignore requests from the inverter to open contactors, and always report to the inverter that the contactors are closed (regardless of their actual state), preventing the inverter from waiting for the contactors to open.
+
 ## Reverse engineering information
 
 Some interesting findings based on dynamically changing some of the CAN values for testing:
