@@ -43,3 +43,9 @@ Note: The battery does NOT contain a terminating resistor, so it is a good idea 
 ## Wiring, High voltage
 
 <img width="930" height="382" alt="image" src="https://github.com/user-attachments/assets/ce63fdbd-bc2e-4a31-98d5-503f03909bfa" />
+
+### High voltage interlocks
+Jumpers need to be fitted on interlock detection pins, to make the battery believe the HV connectors are seated OK
+
+<img width="547" height="274" alt="image" src="https://github.com/user-attachments/assets/a7fd6411-7028-40da-a510-c9b1c0c627e8" />
+
