@@ -20,6 +20,7 @@ The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it 
 * Model 3/Y: 1666968-00-C ✅ 
 * Model 3/Y: 1522312-00-D ✅ 
 * Model 3/Y: 2022 RWD - China manufactured pack - LFP cells - Part number 1666969-00-C ✅ 
+* Model 3/Y: 1666969-24-E (enable Digital HVIL in settings)
 * Model 3/Y: 2022 RWD - China manufactured pack - LFP cells (60 kWh) - Part number 1666969-00-D ✅ 
 * Model 3/Y: 2021 RWD - China manufactured pack - LFP cells - Part number 1567439-00-D ✅ 
 * Model 3/Y: 2021 RWD - China manufactured pack - LFP cells - Part number 1567439-00-C ✅ 
