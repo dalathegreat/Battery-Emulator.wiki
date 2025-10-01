@@ -19,6 +19,9 @@ A checkbox indicates that the battery has been tested and confirmed working
 
 [Socket C4239.docx](https://github.com/user-attachments/files/18338109/Socket.C4239.docx)
 
+Detailed LV connector C144 
+[C144.pdf](https://github.com/user-attachments/files/22634843/C144.pdf)
+
 ## Wiring diagram, Low Voltage
 
 <img width="534" height="453" alt="image" src="https://github.com/user-attachments/assets/ac6e2c64-678c-4310-9651-18acdffaf2c0" />
