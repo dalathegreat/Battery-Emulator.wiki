@@ -27,6 +27,7 @@ The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it 
 * Model 3/Y: 2022 AWD - Part number 1700012-00-C ✅ 
 * Model 3/Y: 2022 AWD - 1700012-00-B ✅ 
 * Model 3/Y: 2023 AWD - 1700012-99-B ✅ 
+* Model 3/Y: 2023 AWD - 1700012-00-C ✅ 
 * Model 3/Y: 2023 1733002-D2-B Berlin "Bladerunner" ✅ 
 * Model 3/Y: 2019 AWD - USA manufactured pack - Part number 1104423-00-M ✅ 
 * Model 3/Y: 2022 AWD - China manufactured pack - Part number 1700012-00-B ✅ 
