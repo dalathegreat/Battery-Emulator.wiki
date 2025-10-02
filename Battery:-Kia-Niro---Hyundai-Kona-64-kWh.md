@@ -111,6 +111,11 @@ Note: PIN side (pack) layout. Not female connector side.
 
 ## HighVoltage Wiring
 
+Overview of battery, cooling ports, low voltage connector, HVDC connectors
+
+<img width="1282" height="637" alt="image" src="https://github.com/user-attachments/assets/1bc23cc4-e7e2-4e84-be17-0f821d0c6e68" />
+
+
 see picture for positive ( red ) and negative ( black ).
 
 ![HV-pos-neg](https://github.com/dalathegreat/Battery-Emulator/assets/32966723/0de40916-e188-4b77-b3ce-c195e672c912)
