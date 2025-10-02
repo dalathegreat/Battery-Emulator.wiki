@@ -32,18 +32,19 @@ Detailed LV connector C144 pin description
 <img width="899" height="395" alt="image" src="https://github.com/user-attachments/assets/df23902c-92b0-49ae-a159-34fbd98cba8a" />
 
 Connect the following pins:
-- Pin 1 to 12V constant
-- Pin 2 to ??? (This is Crash signal)
+- Pin 1 to 12V constant (BMS+)
 - Pin 5 to 12V constant
 - Pin 6 to 12V constant
-- Pin 8 to 12V constant
+- Pin 8 to 12V constant (Relay Control)
 - Pin 25 to GND for 12V
 - Pin 26 to GND for 12V
 - Pin 15 or 21 to CAN-L on Battery-Emulator
 - Pin 16 or 22 to CAN-H on Battery-Emulator
-- Pin 21? to a 1000kOhm resistor? and back to pin 7?
+
+
 
 Note: The battery does NOT contain a terminating resistor, so it is a good idea to add a 120 Ohm resistor between CAN-L and CAN-H on the battery side.
+
 
 
 ## Wiring, High voltage
