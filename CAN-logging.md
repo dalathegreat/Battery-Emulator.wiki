@@ -12,6 +12,9 @@ If you intend to log CAN messages from a functional vehicle, remember to:
 > [!NOTE]  
 > CAN logging via Webserver does not store all messages due to limited RAM. If you need to log absolutely everything, do it via USB or to SD-CARD
 
+> [!NOTE]  
+> Some mobile phone browsers can have issues displaying long data lists. If you see no data, try using a Desktop PC / Laptop
+
 Start by accessing the [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide)
 
 On the main page, there is a button named "CAN logger" .When opened, the system starts logging CAN messages. This is disabled by default to not disturb the system.
