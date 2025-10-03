@@ -2,29 +2,13 @@
 Over-the-Air (OTA) update is a mechanism that allows firmware updates to be deployed to ESP32 devices wirelessly, eliminating the need for physical connections. The Battery-Emulator uses the library Elegant OTA to achieve this.
 
 ### Prerequisites
-Before being able to use OTA, ensure you have the following prerequisites:
-* `#define WEBSERVER` enabled in the `USER_SETTINGS.h` file on the already flashed software
+Before being able to use OTA update, ensure you have the following prerequisites:
 * A Wifi connection established to the board
-   * Either a direct connection to the board
-   * OR a connection via a router (see `USER_SETTINGS.cpp` for Wifi settings)
+   * Either a direct connection to the board (192.168.4.1 IP after connecting to the BatteryEmulator network (default password 123456789)
+   * OR a connection via a router (see [quickstart video](https://youtu.be/sR3t7j0R9Z0) for how to connect Battery-Emulator hardware directly to your home network)
 
 > [!TIP]
-> Starting from version 7.0.0 , many settings are stored to persistent memory. This means that all the things you configure in Webserver (Wifi settings, max charge/discharge rate, SOC scaling settings, Battery capacity) dont have to be configured again. The system will use the previously set settings automatically!
-
-### Generating the .bin File via Arduino IDE
-To use the OTA feature, you need to generate a firmware binary (.bin) file from your Arduino IDE project. Follow these steps:
-* Open your Arduino IDE and load the new Battery-Emulator release you want to update to the board.
-* Configure your settings, the following are mandatory:
-   * Correct battery & inverter choice (`USER_SETTINGS.h`)
-   * Which hardware you use (`USER_SETTINGS.h`)
-   * CAN configuration (`USER_SETTINGS.cpp`)
-* Generate the .bin file, via "Sketch", "Export Compiled Binary"
-
-![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c5083ec7-e10f-422d-9f3c-386da669775c)
-* This will create a folder called Build where you opened the Software.ino file
-
-![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/92eb920b-e808-4029-a163-02452c34bb3d)
-* Inside the Build folder, locate the "software.ino.bin" file. This is the file to be uploaded to the board.
+> Starting from version 7.0.0 , many settings are stored to persistent memory. This means that all the things you configure in Webserver (Wifi settings, max charge/discharge rate, SOC scaling settings, Battery capacity) don't have to be configured again. The system will use the previously set settings automatically!
 
 ### Performing the OTA update
 * Start by navigating to the web address (Note that IP will be different compared to direct / router connection)
@@ -36,7 +20,7 @@ To use the OTA feature, you need to generate a firmware binary (.bin) file from 
 
 ![image](https://github.com/user-attachments/assets/cb8a72f1-48f5-46a6-b3b7-58abacc8ba14)
 
-* Select the `Software.ino.bin` file found in the '...\Battery-Emulator\Software\build\esp32.esp32.esp32\' folder, that you generated previously
+* Select the `.bin` file that you want to update to
 
 * Flashing will commence, once completed you will see this message:
 
