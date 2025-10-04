@@ -33,8 +33,7 @@ Connect the Equipment stop button to the GPIO pins on the LilyGo
 
 #### Stark CMR
 
-If you're using Stark CMR v2 you do not need resistors, and 5v is preferred.
-Connect 5VDC to one side of the NC E-stop and the other side of the E-stop to SIG IN. Then connect SIG GND to GND.
+If you're using Stark CMR v2 you do not need resistors as it has an isolated signal input which can be used with 3.3VDC, 5VDC or 12VDC. 5VDC is preferred. Connect 5VDC to one side of the NC E-stop and the other side of the E-stop to SIG IN. Then connect SIG GND to GND.
 
 _Stark CMR v1 does not have a dedicated Signal input, use the resistor method as with the lilygo._<br>
 _- GPIO Pin2 - Switch NC_<br>
