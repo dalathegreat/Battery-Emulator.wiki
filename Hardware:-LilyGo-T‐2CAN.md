@@ -1,8 +1,8 @@
 ## Hardware basics
-The LilyGo T-2CAN is a double CAN board, excellent for integrations that require separate CAN controllers. It is very easy to use this board on multi-CAN systems compared to the LilyGo T‐CAN485.
+The LilyGo T-2CAN is a dual CAN board, excellent for integrations that require separate CAN controllers. It is very easy to use this board on multi-CAN systems compared to the LilyGo T‐CAN485. The CAN interfaces are both galvanically isolated, making it safe to use with inverters such as Solax.
 
 > [!NOTE]
-> This board does not support Modbus/RS485 or CAN-FD batteries/inverters natively, without [add-ons](#add-ons).
+> This board does not support Modbus/RS485 or CAN FD natively, although both can be [added on](#add-ons).
 
 <img width="525" height="228" alt="image" src="https://github.com/user-attachments/assets/5237ad57-bf97-4e99-8645-f658b34a1813" />
 
@@ -46,6 +46,11 @@ Example configuration, Nissan LEAF battery connected to CAN-B , and a Deye inver
 
 ## <a name="add-ons"></a>Add-ons
 
+The T-2CAN has two SH-1.0mm QWIIC connectors with two GPIOs each, and unpopulated solder pads for power and 21 more GPIOs. This allows you to add some modules without soldering, and even more by making connections to the solder pads underneath.
+
+> [!NOTE]
+> The onboard 3.3V regulator (RT9080) is only rated for 600mA output, which does not leave much spare for add-ons (the ESP32 requires 500mA minimum). The 5V rail has much more capacity (3A), so if you need significant amounts of current at 3.3V you will need an additional regulator or external power.
+
 ### Modbus/RS485 (solderless)
 
 You can connect a 4-pin auto-direction TTL-RS485 module to the T-2CAN via the first SH-1.0mm connector. LilyGo sell a [pre-made SH-1.0mm to Dupont cable](https://lilygo.cc/products/dupont-cable). The modules are readily available on Aliexpress:
@@ -70,11 +75,16 @@ You can either solder directly to the pins, or attach a 2x13P header and use a r
 <img width="352" height="284" alt="image" src="https://github.com/user-attachments/assets/0277b763-a9c2-40ff-b4a7-ebae4a113276" /> 
 <img width="408" height="381" alt="image" src="https://github.com/user-attachments/assets/ed94ef69-827d-44ac-adfb-21ad8d0c3d2f" />
 
-#### MCP2518 CAN-FD module
+#### MCP2518 CAN FD module
 
-A MCP2518 CAN-FD module can be connected to the green pins on the diagram above. This can be attached with a 2x5 Dupont connector to the top section of the pin headers.
+A MCP2518 CAN FD module can be connected to the green pins on the diagram above. This can be attached with a 2x5 Dupont connector to the top section of the pin headers. This provides a third non-isolated interface capable of CAN FD (required by some batteries), in addition to the existing two isolated ones.
 
 #### LED
 
 You can attach a WS2812B LED to the board, connecting to IO35, 3V3 and GND. It may be easiest to solder this directly to the board using thin jumper wires.
+
+#### Contactors
+
+The contactor outputs provide a 3.3V logic signal, which is insufficient to drive a contactor directly. You can drive relays via a transistor or optoisolator buffer, or use solid state relays (SSRs) which turn on fully at 3V (the power rails may sag below 3.3V).
+
 
