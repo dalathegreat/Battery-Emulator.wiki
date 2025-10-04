@@ -1,8 +1,8 @@
 ## Hardware basics
-The LilyGo T-2CAN is a double CAN board, excellent for integrations that require separate CAN controllers. It is very easy to use this board on multi-CAN systems compared to the LilyGo T‐CAN485
+The LilyGo T-2CAN is a double CAN board, excellent for integrations that require separate CAN controllers. It is very easy to use this board on multi-CAN systems compared to the LilyGo T‐CAN485.
 
 > [!NOTE]
-> This board does NOT support Modbus inverters, or RS484 batteries!
+> This board does not support Modbus/RS485 or CAN-FD batteries/inverters natively, without [add-ons][#add-ons].
 
 <img width="525" height="228" alt="image" src="https://github.com/user-attachments/assets/5237ad57-bf97-4e99-8645-f658b34a1813" />
 
@@ -43,3 +43,18 @@ The interfaces correspond to the following options in the Battery-Emulator softw
 Example configuration, Nissan LEAF battery connected to CAN-B , and a Deye inverter connected to CAN-A
 
 <img width="499" height="352" alt="image" src="https://github.com/user-attachments/assets/9158a529-4cc7-480c-bcbd-2570feb9b425" />
+
+## <a name="add-ons"></a>Add-ons
+
+### Modbus/RS485
+
+You can connect a 4-pin auto-direction TTL-RS485 module to the T-2CAN via the first SH-1.0mm connector. LilyGo sell a [pre-made SH-1.0mm to Dupont cable](https://lilygo.cc/products/dupont-cable). The modules are readily available on Aliexpress:
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/acc52eea-165e-44f4-a88c-bf2dc9f02262" /> 
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/079effb4-5350-4c1c-b9c3-ba6c6e7f9472" />
+
+The connections should be made like this (the colours match the LilyGo cable):
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/10bb0648-469b-4fdd-bdd9-674cadadd4dc" />
+
+Note that TX is connected to RX and vice versa - this is deliberate, the module is connected backwards from the ESP32S3 defaults. This is to avoid the bootloader chatter which is sent out of TX on boot, being sent on to the bus.
