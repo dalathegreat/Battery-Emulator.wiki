@@ -49,7 +49,7 @@ Example configuration, Nissan LEAF battery connected to CAN-B , and a Deye inver
 The T-2CAN has two SH-1.0mm QWIIC connectors with two GPIOs each, and unpopulated solder pads for power and 21 more GPIOs. This allows you to add some modules without soldering, and even more by making connections to the solder pads underneath.
 
 > [!NOTE]
-> The onboard 3.3V regulator (RT9080) is only rated for 600mA output, which does not leave much spare for add-ons (the ESP32 requires 500mA minimum). The 5V rail has much more capacity (3A), so if you need significant amounts of current at 3.3V you will need an additional regulator or external power.
+> The onboard 3.3V regulator (RT9080) is only rated for 600mA output, which does not leave much spare for add-ons (the ESP32S3 requires 500mA minimum). The 5V rail has much more capacity (3A), so if you need significant amounts of current at 3.3V you will need an additional regulator or external power.
 
 ### Modbus/RS485 (solderless)
 
@@ -62,7 +62,7 @@ The connections should be made like this (the colours match the LilyGo cable):
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/10bb0648-469b-4fdd-bdd9-674cadadd4dc" />
 
-Note that TX is connected to RX and vice versa - this is deliberate, the module is connected backwards from the ESP32S3 defaults. This is to avoid the bootloader chatter which is sent out of TX on boot, being sent on to the bus.
+Note that TX is connected to RX and vice versa - this is deliberate, the module is connected backwards from the ESP32S3 defaults. This is to avoid bootloader chatter being sent over the bus on startup or reboot.
 
 ### Expansion header
 
@@ -70,10 +70,9 @@ The underside of the board has pads for a 26-pin 2.54mm-pitch pin header.
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/0e2513c9-1ee2-430f-b2a2-e1d0e213ee98" />
 
-You can either solder directly to the pins, or attach a 2x13P header and use a ribbon connector or Duponts.
+You can either solder directly to the pads, or attach a 2x13P header and use a ribbon connector or Duponts.
 
-<img width="352" height="284" alt="image" src="https://github.com/user-attachments/assets/0277b763-a9c2-40ff-b4a7-ebae4a113276" /> 
-<img width="408" height="381" alt="image" src="https://github.com/user-attachments/assets/ed94ef69-827d-44ac-adfb-21ad8d0c3d2f" />
+<img width="352" height="284" alt="image" src="https://github.com/user-attachments/assets/0277b763-a9c2-40ff-b4a7-ebae4a113276" /> <img width="300" alt="image" src="https://github.com/user-attachments/assets/ed94ef69-827d-44ac-adfb-21ad8d0c3d2f" />
 
 #### MCP2518 CAN FD module
 
@@ -85,6 +84,6 @@ You can attach a WS2812B LED to the board, connecting to IO35, 3V3 and GND. It m
 
 #### Contactors
 
-The contactor outputs provide a 3.3V logic signal, which is insufficient to drive a contactor directly. You can drive relays via a transistor or optoisolator buffer, or use solid state relays (SSRs) which turn on fully at 3V (the power rails may sag below 3.3V).
+The contactor outputs provide a 3.3V logic signal, which is insufficient to drive a contactor directly. You can drive relays via a transistor or optoisolator buffer, or use solid state relays (SSRs) which turn on fully at 3V (the voltage may sag below 3.3V).
 
 
