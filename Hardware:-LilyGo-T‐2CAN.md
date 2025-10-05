@@ -80,7 +80,7 @@ A MCP2518 CAN FD module can be connected to the green pins on the diagram above.
 
 #### LED
 
-You can attach a WS2812B LED to the board, connecting to IO35, 3V3 and GND. It may be easiest to solder this directly to the board using thin jumper wires.
+You can attach a WS2812B LED to the board, connecting to IO35, 5V and GND. It may be easiest to solder this directly to the board using thin jumper wires. It is preferable to use the 5V rather than 3.3V supply as it has more spare capacity.
 
 #### Contactors
 
