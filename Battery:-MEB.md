@@ -103,6 +103,7 @@ If CAN communication is lost, contactors open right away (Nice safety feature!)
 
 The Pilotline circuit needs to be closed, without this connection, the control unit will not allow the contactors to be closed. It is therefore necessary to connect pins **16** and **22**.
 If this Pilotline circuit is broken, the Battery-Emulator raises an event.
+The KL30C message on the "More battery info" page shows the status of the +12VDC ignition input (pin C5). This needs to be high (12VDC) to allow the battery to operate.
 
 Another requirement from the BMS, it evaluates the presence of voltage on the external terminals of the battery before closing the contactors. Under normal circumstances in the car, the main inverter starts generating the actual voltage (depending on battery model and SOC, 300-450V) from the 12V battery. The battery controller detects this external voltage, if it is close enough (within a few volts), and if everything else is OK, the battery is switched on. This is to prevent arcing of the contactors, an alternative to precharge resistor. The same approach is required when the battery is outside the car and you want to turn it on. You need an external voltage source that connects to the battery terminals (output to the motor inverter) and puts the same voltage of the battery on those terminals to within a few volts. Then it is only possible to switch on the battery by command via the CAN bus. For info on high voltage sources, see [this page](https://github.com/dalathegreat/Battery-Emulator/wiki/High-Voltage-source).
 
