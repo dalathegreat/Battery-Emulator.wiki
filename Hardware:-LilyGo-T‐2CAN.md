@@ -46,7 +46,7 @@ Example configuration, Nissan LEAF battery connected to CAN-B , and a Deye inver
 
 ## <a name="add-ons"></a>Add-ons
 
-The T-2CAN has two SH-1.0mm QWIIC connectors with two GPIOs each, and unpopulated solder pads for power and 21 more GPIOs. This allows you to add some modules without soldering, and even more by making connections to the solder pads underneath.
+The T-2CAN has two SH-1.0mm connectors with two GPIOs each, and unpopulated solder pads for power and 21 more GPIOs. This allows you to add some modules without soldering, and even more by making connections to the solder pads underneath.
 
 > [!NOTE]
 > The onboard 3.3V regulator (RT9080) is only rated for 600mA output, which does not leave much spare for add-ons (the ESP32S3 requires 500mA minimum). The 5V rail has much more capacity (3A), so if you need significant amounts of current at 3.3V you will need an additional regulator or external power.
@@ -85,5 +85,3 @@ You can attach a WS2812B LED to the board, connecting to IO35, 5V and GND. It ma
 #### Contactors
 
 The contactor outputs provide a 3.3V logic signal, which is insufficient to drive a contactor directly. You can drive relays via a transistor or optoisolator buffer, or use solid state relays (SSRs) which turn on fully at 3V (the voltage may sag below 3.3V).
-
-
