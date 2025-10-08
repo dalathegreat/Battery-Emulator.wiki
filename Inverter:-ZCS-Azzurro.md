@@ -5,7 +5,7 @@
 TODO: Add list
 
 ## Which protocol to use
-For this inverter type, use the option called "Pylontech battery over CAN" under the "Inverter Config" setting
+For this inverter type, use the option called "Pylontech battery over CAN" under the "Inverter Config" setting. Send group 1 might be needed if inverter throws error.
 
 <img width="597" height="162" alt="image" src="https://github.com/user-attachments/assets/8a5821f5-f2b1-474f-8bc5-781384b339ca" />
 
