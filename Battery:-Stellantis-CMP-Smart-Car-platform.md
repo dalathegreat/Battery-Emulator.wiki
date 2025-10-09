@@ -30,4 +30,8 @@ The main HV connector is an APTIV 35561611 RCS1200 SW F0T7-144-23 connector
 
 <img width="756" height="630" alt="image" src="https://github.com/user-attachments/assets/6a179f32-5777-4a49-913f-614371220e1d" />
 
+There is also another HV connector on the back used for the DC fastcharging port. It has a separate HVIL loop.
+
+<img width="676" height="435" alt="image" src="https://github.com/user-attachments/assets/d76b5190-a8de-4ee8-9347-64d4ecd1ddc6" />
+
 
