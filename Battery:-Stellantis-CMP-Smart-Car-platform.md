@@ -35,3 +35,7 @@ There is also another HV connector on the back used for the DC fastcharging port
 <img width="676" height="435" alt="image" src="https://github.com/user-attachments/assets/d76b5190-a8de-4ee8-9347-64d4ecd1ddc6" />
 
 
+## Software configuration
+To use this battery, select the "Stellantis CMP Smart Car Battery" battery option
+
+<img width="676" height="435" alt="image" src="https://github.com/user-attachments/assets/89175457-fb28-4704-b41c-193a43bab0ea" />
