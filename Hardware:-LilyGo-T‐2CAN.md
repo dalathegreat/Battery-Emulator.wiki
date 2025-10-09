@@ -60,13 +60,13 @@ You can connect a 4-pin auto-direction TTL-RS485 module to the T-2CAN via the fi
 
 The connections should be made like this (the colours match the LilyGo cable):
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/10bb0648-469b-4fdd-bdd9-674cadadd4dc" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/17dace35-356c-4359-a665-e9e8ce2f333b" />
 
 RS485 needs a 120 ohm termination resistor at each end of the bus, for best performance. This may need manually enabling on your RS485 module. For example, the blue modules have empty 'R13' pads which need a solder blob bridging them to enable the 120 ohm termination:
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/844864f9-7cad-4d89-866b-1a3914c19304" />
 
-Note that TX is connected to RX and vice versa - this is deliberate, the module is connected backwards from the ESP32S3 defaults. This is to avoid bootloader chatter being sent over the bus on startup or reboot. **Note note: This is under scrutiny at the moment and may change back in a future release.**
+The TX/RX pins are also used by the bootloader when the ESP32 starts up, which sends a brief chunk of debugging information onto the bus at 115200. This will hopefully be ignored by attached RS485 devices - if there are problems, it may be possible to burn an efuse on the ESP32S3 to disable this.
 
 ### Expansion header
 
