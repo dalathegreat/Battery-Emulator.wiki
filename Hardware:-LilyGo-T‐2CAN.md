@@ -60,7 +60,7 @@ You can connect a 4-pin auto-direction TTL-RS485 module to the T-2CAN via the fi
 
 The connections should be made like this (the colours match the LilyGo cable):
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/17dace35-356c-4359-a665-e9e8ce2f333b" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/ca1f9619-5ea8-40ca-811f-482ca10adf04" />
 
 RS485 needs a 120 ohm termination resistor at each end of the bus, for best performance. This may need manually enabling on your RS485 module. For example, the blue modules have empty 'R13' pads which need a solder blob bridging them to enable the 120 ohm termination:
 
