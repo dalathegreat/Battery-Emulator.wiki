@@ -17,6 +17,7 @@ An even better way to tackle this is with the use of a CAN isolator between the 
 
 Failure to implement any of the above solutions will lead to the VP231 CAN transceiver chip burning up! 🔥
 
+Alternatively, using hardware with built-in galvanic isolation (such as the [LilyGo T-2CAN](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware%3A-LilyGo-T‐2CAN/)) should avoid this problem without imposing extra power supply requirements.
 
 # Word of caution, isolated CAN
 ⚠️ This inverter does not handle a CAN connected EV battery on the same channel.
@@ -27,6 +28,7 @@ This can be solved in three ways:
 * You can [add an isolated MCP2515 CAN channel](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515))
 * You can [add an isolated MCP2518 CANFD channel, and run it in classic CAN mode](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD))
 * You can use the [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR) hardware
+* You can use the [LilyGo T-2CAN](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware%3A-LilyGo-T‐2CAN/) hardware
 * You can use a [CAN filter](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-filter-hardware) between inverter and the rest of the system 
 
 ℹ️ The inverter contains a 120 Ohm terminating resistor on CAN-H/L pins
