@@ -139,11 +139,21 @@ The currently supported commands are
 - RESUME - Resumes from the paused state
 - RESTART - Triggers a restart of the battery emulator
 - STOP - Triggers the stop feature of the battery emulator
+- SET_LIMITS - Sets a temporary charge and/or discharge limit
 
 e.g. BE/command/BMSRESET
 
-## Usage
-Ideas for usage would be charge/discharge automation (if your inverter supports charge/discharge limits from the battery), manipulating other functionality that the battery emulator has control over, or simply overriding data. Be creative but careful 😺 
+## SET_LIMITS
+
+Sets a temporary charge and/or discharge limit for the period of [timeout] seconds which overrides any battery or manual limit in settings. Battery Emulator will use the lowest max_charge and max_discharge from the battery, manual setting or temporary setting.
+
+Limits are set as deciAmpere i.e. 300 = 30.0 A
+
+| Parameter | Data Type | Default |
+| --------- | -------- | ------- |
+| max_charge | number | | disable limit|
+| max_discharge | number | disable limit |
+| timeout | seconds | 30 |
 
 # QoS and LWT
 - Publishing defaults to QoS 0, you can override this by updating MQTT_QOS in USER_SETTINGS.h. If you set a QoS of 1 or higher the battery emulator could crash if the message queue overflows.
