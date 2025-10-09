@@ -155,6 +155,15 @@ Limits are set as deciAmpere i.e. 300 = 30.0 A
 | max_discharge | number | disable limit |
 | timeout | seconds | 30 |
 
+Example payload (Max Charge 30A, Max Discharge 40A, Timeout 60 seconds):
+```
+{
+  "max_charge": 300,
+  "max_discharge": 400,
+  "timeout": 60
+}
+```
+
 # QoS and LWT
 - Publishing defaults to QoS 0, you can override this by updating MQTT_QOS in USER_SETTINGS.h. If you set a QoS of 1 or higher the battery emulator could crash if the message queue overflows.
 - Subscription is limited to QoS 1
