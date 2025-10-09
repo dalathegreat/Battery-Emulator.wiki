@@ -25,3 +25,9 @@ The following vehicles are part of the CMP Smart Car platform according to Wikip
 From left to right, liquid cooling ports, HV connector, LV connector
 <img width="1350" height="578" alt="image" src="https://github.com/user-attachments/assets/718ae510-e706-43d9-a9bf-2f9141cb2aa6" />
 
+## HV connector
+The main HV connector is an APTIV 35561611 RCS1200 SW F0T7-144-23 connector
+
+<img width="756" height="630" alt="image" src="https://github.com/user-attachments/assets/6a179f32-5777-4a49-913f-614371220e1d" />
+
+
