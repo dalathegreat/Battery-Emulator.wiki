@@ -24,6 +24,30 @@ One user reported using 3x this type of relay with the LilyGo hardware
 https://nl.aliexpress.com/item/1005005622431177.html?spm=a2g0o.order_list.order_list_main.126.d91579d2FEesY4&gatewayAdapt=glo2nld
 
 ## Wiring diagrams
+Connect the low voltage wiring like this:
+
+X358 connector (black) 
+-Pin 1 & 2 should be grounded (if pin 1 has 5V we lock the battery?)
+-Pin 3 12v+ positive contactor
+-Pin 4 12v+ negative contactor
+-Pin 5 12v+ positive contactor for aux connector 
+-Pin 7 12v+ precharge
+-Pin 8 is coolant temp, pin 9 is ref. to pin 8.
+-Pin 10 to ground
+
+X357 connector (gray)
+-Pin 1 fused with 10A (+12V)
+-Pin 2 we wake up the sensors (+12V)
+-Pin 3 & 4 relevant CAN H/L (?)
+-Pin 5 & 6 relevant CAN H/L (?)
+-Pin 7 & 8 relevant CAN H/L (?)
+-Pin 9 is blocking ignition if we feed 5V
+-Pin 10 wake up BMS (+12V)
+-Pin 11 wake up communication (+12V)
+-Pin 12 to ground
+
+All three CAN's should be connected to BE device.
+
 
 The following diagrams will help you to connect to the CAN buses on the Opel/Chevy batteries:
 
