@@ -9,7 +9,7 @@ The Smart Car platform comes with:
 44kWh battery
 <img width="809" height="838" alt="image" src="https://github.com/user-attachments/assets/542b259e-b44d-45f4-acea-5b68303efcc0" />
 
-The following vehicles are part of the CMP Smart Car platform
+The following vehicles are part of the CMP Smart Car platform according to Wikipedia
 - Citroën C3 (CC21) (2022–present, Asia, South Africa, Latin America)[21]
 - Citroën C3 Aircross (CC24) (2023–present, Asia, South Africa, Latin America)[22]
 - Citroën C3/e-C3 IV (2024–present, Europe)[23]
@@ -20,3 +20,8 @@ The following vehicles are part of the CMP Smart Car platform
 - Fiat Multipla (coming 2025)[24][25][26]
 - Fiat pickup (coming 2025)
 - Fiat Fastback (coming 2026)
+
+## Connectors
+From left to right, liquid cooling ports, HV connector, LV connector
+<img width="1350" height="578" alt="image" src="https://github.com/user-attachments/assets/718ae510-e706-43d9-a9bf-2f9141cb2aa6" />
+
