@@ -4,7 +4,7 @@
 ### Supported CMP Smart Car batteries
 The Smart Car platform comes with:
 - 29kWh LFP battery
-- 44kWh LFP battery, 140Ah, 100S
+- 44kWh LFP battery, 140Ah, 100S, 150x115x30cm dimensions, 350kg
 
 44kWh battery
 <img width="809" height="838" alt="image" src="https://github.com/user-attachments/assets/542b259e-b44d-45f4-acea-5b68303efcc0" />
