@@ -49,6 +49,11 @@ For this battery type, use the option called "Stellantis ECMP battery" under the
 
 <img width="591" height="74" alt="image" src="https://github.com/user-attachments/assets/3e1a7684-045e-40a9-aa94-60d13f858e0b" />
 
+### HV connection
+There are High Voltage Interlock (HVIL) connections that need to be seated on the battery. Depending on which battery you get, there will be multiple pins to jumper.
+
+Example of jumpered HVIL on unused HV connector
+<img width="1112" height="667" alt="image" src="https://github.com/user-attachments/assets/3664687f-5375-4a1d-a7e2-6d728fef3afa" />
 
 ### Wiring pinout
 The following pinout has been reverse engineered on an ë-C4
