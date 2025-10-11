@@ -72,6 +72,14 @@ My 52kwh battery came with following part:
 
 Renault Zoe Gen 2 safety switch has continuity between terminals 1-2 and 3-4, as shown above. (Renault Zoe Gen 1 has continuity between terminal 1-4 and 2-3, there is also a fuse inside which Gen2 switch does not have).
 
+### High Voltage Interlock (HVIL)
+The battery has two HVIL circuits that need to be shorted together to get the battery to think that connectors are seated.
+
+- Service disconnect needs to be fitted
+- High voltage connector needs to be fitted
+
+If one of these are missing, the Event HVIL Failure (EVENT_HVIL_FAILURE) will be triggered.
+
 ## NVROL reset
 
 ### Why do we need to perform NVROL reset?
