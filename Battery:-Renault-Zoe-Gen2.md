@@ -75,10 +75,10 @@ Renault Zoe Gen 2 safety switch has continuity between terminals 1-2 and 3-4, as
 ### High Voltage Interlock (HVIL)
 The battery has two HVIL circuits that need to be shorted together to get the battery to think that connectors are seated.
 
-- Service disconnect needs to be fitted
+- Service disconnect needs to be fitted (Note, get the correct one!)
 - High voltage connector needs to be fitted
 
-If one of these are missing, the Event HVIL Failure (EVENT_HVIL_FAILURE) will be triggered.
+If one of these are missing, the Event HVIL Failure (EVENT_HVIL_FAILURE) will be triggered. To recover from this mode, power everything down, fit both connectors, and power back up. Note that there are multiple versions of the service disconnect switch for Renault batteries, so get the one specifically for the Zoe Gen2
 
 ## NVROL reset
 
