@@ -22,9 +22,7 @@ Alternative purchase links, goes under the name TOPBMS / CLEVERBMS
 * https://www.aliexpress.com/item/1005007491715620.html
 
 ### Where do I get technical support?
-- [RJXZS 192S - Supplier Manuals & Downloads](https://www.cleverbms.com/list_14/111.html)\
-The link isn't available any longer. It seems that they are reachable now via the website of TOPBMS. Try this one:
-- [RJXZS 192S - Supplier Manuals & Downloads](https://www.topbms.com/list_14/111.html)
+- [RJXZS 192S - Supplier Manuals & Downloads](https://www.topbms.com/picture/)
 
 ### Where do I get the User Manual?
 User Manual can be found here: 
