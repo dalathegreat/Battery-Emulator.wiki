@@ -101,14 +101,14 @@ Be sure to checkout the [installation guidelines](https://github.com/dalathegrea
 | Dacia | [Spring](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Dacia-Spring-%E2%80%90-Renault-K%E2%80%90ZE) | 27 | ✅ ( :star::star: ) | 216-302V
 | Ford | [Mustang Mach-E](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ford-Mach%E2%80%90E) | 66/88 | ✅ ( :star: ) | 300-410V
 | Geely | [Geometry C](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Geely-Geometry-C) | 53/70 | ⚠️ Testing ongoing | 270-417V*
-| Hyundai |  [E‐GMP platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) |58.2/72.6/77.4| ⚠️ (Integration ongoing!) | 430-806V | SoC not updating, contactors not closing 
+| Hyundai |  [E‐GMP platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) |58.2/72.6/77.4/84| ⚠️ (Integration ongoing!) | 430-806V | SoC not updating, contactors not closing 
 | Hyundai | [Kona 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh) | 39/64 | ✅ ( :star::star::star: )  | 230-410V*
 | Hyundai | [Kona Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro-Hybrid) | 2 | ⚠️ Testing ongoing | 
 | Hyundai | [Santa Fe PHEV](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-Santa-Fe-PHEV) | 14 | ✅ ( :star::star: )  | 290-400V
 | Jaguar | [I-PACE](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Jaguar-I%E2%80%90PACE) | 90 | ⚠️ Testing ongoing | 
 | Kia | [e-Niro 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh) | 39/64 | ✅ ( :star::star::star: )  | 230-410V*
 | Kia | [Niro Hybrid](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro-Hybrid) | 2/9 | ⚠️ Testing ongoing |
-| Kia | [EV6](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-EV6) | | ⚠️ Testing ongoing |
+| Kia | [EV6](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-EV6) | 58.2/72.6/77.4 | ⚠️ Testing ongoing | 430-806V | SoC not updating, contactors not closing 
 | Land Rover | [Land Rover](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Land-Rover) | | ⚠️ Untested base added |
 | Mini | [Cooper electric](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) | 32 | ✅ ( :star::star::star: )  | 270-400V
 | Mitsubishi | [i-Miev](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | 16 | ✅ ( :star: )  | 310-370V
