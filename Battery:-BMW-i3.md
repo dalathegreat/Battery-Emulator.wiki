@@ -5,9 +5,11 @@
 
 ## Supported BMW batteries
 
-- BMW i3 60 Ah, 18.2 kWh 2013+
-- BMW i3 94 Ah, 27.2 kWh 2017+
-- BMW i3 120 Ah, 37.9 kWh 2019+
+All i3 batteries have the following length/width/height 1660mm x 964mm x 174mm
+
+- BMW i3 60 Ah, 18.2 kWh, 233kg, 2013+
+- BMW i3 94 Ah, 27.2 kWh, 256kg, 2017+
+- BMW i3 120 Ah, 37.9 kWh, 273kg 2019+
 - Mini Cooper Electric (F56) 94Ah, 32.6kWh 2019+
 
 ## Word of caution when buying i3 batteries ⚠️
