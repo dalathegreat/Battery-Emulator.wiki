@@ -57,7 +57,7 @@ Incase your battery is missing parts, here is a list of the spare part numbers a
 |  Product |  Purchase Link |
 | :--------: | :---------: |
 | Battery communication connector, Yazaki 7283-8854-30 (plastic shell, female) + contacts and seals acc. datasheet or complete set at Aliexpress. Battery has the male connector. |  [AliExpress](https://de.aliexpress.com/item/4000174903780.html)   |
-| High voltage connector 297A26138R (However these 'may' also work 297A6-5SH1A OR 297A22581R) |  [Ebay](https://www.ebay.com/p/17067914686)   |
+| High voltage connector complete cable assembly 297A26138R (However these 'may' also work 297A6-5SH1A OR 297A22581R) or RCS800 connector shell (1x) 13974469 + contacts (2x) 13893887 + retainer (2x) 13893889 + seal (2x) 13893888|  [Ebay](https://www.ebay.com/p/17067914686)   |
 | *Safety switch/fuse OEM Part no. 297C 126 45R | Renault UK quoted £43.89+VAT   |
 
 *Please note not all safety switches are the same there is at least 2 versions, using the incorrect one could result in blown fuses or worse.
