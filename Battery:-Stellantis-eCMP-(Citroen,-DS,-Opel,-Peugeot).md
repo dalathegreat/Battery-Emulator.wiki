@@ -85,18 +85,33 @@ High voltage connectors: https://a.aliexpress.com/_EImj7ZG
 - Pins 0.75 to 0.85 mm$`^2`$: SZRO-A031T-M0.64 
 - Dummy Plug: WPHDP-H-1A-H
 
-### Isolating the BMS
+### Disabling isolation monitoring via HW modification
 
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 The eCMP BMS performs real time insulation monitoring. When installing the battery to a stationary storage system, the solar inverter will start to perform insulation monitoring. This means the vehicle monitoring is no longer required, and unfortunately on the eCMP this monitoring will incorrectly detect leakage and open contactors after 1 minute when in use.
 
+#### Step 1, isolating BMS by floating it
+
 To get around this issue, we need to disable the insulation monitoring on the BMS. The only known way at this stage is to open up the battery, and insulate the BMS grounding points. This effectively disables the isolation monitoring from interfering with the contactors
 
 To perform this, open up the battery and locate the BMS. Isolate the part circled in red.
 
 ![image](https://github.com/user-attachments/assets/97ab3cae-6055-4da7-b40b-8c060a31a741)
+
+#### Step 2, Install capacitors
+
+Place 2x Y capacitors 10nf in:
+              BAT+ and GND
+              BAT- and GND
+
+<img width="2072" height="2174" alt="image" src="https://github.com/user-attachments/assets/4da22d11-7b03-4956-8bd8-65e4e080cd2b" />
+
+<img width="1207" height="682" alt="image" src="https://github.com/user-attachments/assets/3b12dba5-67f9-41e1-bee6-6f6cf88ba79f" />
+
+#### Step 3, Insulate CAN bus from inverter
+CAN needs to be on separate GND plane compared to inverter. 
 
 
 ### Unlocking the battery
