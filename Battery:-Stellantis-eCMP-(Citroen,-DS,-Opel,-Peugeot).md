@@ -102,9 +102,9 @@ To perform this, open up the battery and locate the BMS. Isolate the part circle
 
 #### Step 2, Install capacitors
 
-Place 2x Y capacitors 10nf in:
-              BAT+ and GND
-              BAT- and GND
+On this PCB inside the battery, place 2x Y capacitors 10nF between:
+- BAT+ and GND
+- BAT- and GND
 
 <img width="320" height="333" alt="image" src="https://github.com/user-attachments/assets/596d3673-cde4-4c02-8cb6-7788e396086d" />
 
