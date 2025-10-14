@@ -2,7 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Note on stationary storage :notebook: :zap: 
-To use the eCMP battery in stationary storage, the BMS needs to be isolated to keep contactors engaged. This requires opening the battery, exposing yourself to 400V. Only proceed with this battery if you are OK with High Voltage work. For the full procedure, see [this section of the wiki](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-eCMP-(Citroen,-DS,-Opel,-Peugeot)#isolating-the-bms)
+To use the eCMP battery in stationary storage, the BMS needs to be isolated to keep contactors engaged. This requires opening the battery, exposing yourself to 400V. Only proceed with this battery if you are OK with High Voltage work. For the full procedure, see [this section of the wiki](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-eCMP-(Citroen,-DS,-Opel,-Peugeot)#disabling-isolation-monitoring-via-hw-modification)
 
 ### Supported Stellantis e-CMP batteries
 The following eCMP ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are currently supported
@@ -111,8 +111,7 @@ On this PCB inside the battery, place 2x Y capacitors 10nF between:
 <img width="1207" height="682" alt="image" src="https://github.com/user-attachments/assets/3b12dba5-67f9-41e1-bee6-6f6cf88ba79f" />
 
 #### Step 3, Insulate CAN bus from inverter
-CAN needs to be on separate GND plane compared to inverter. 
-
+CAN needs to be on separate GND plane compared to inverter. Use a CAN opto isolator, or a board that has isolation between CAN chips like for instance the LilyGo T-2CAN
 
 ### Unlocking the battery
 Under the "More Battery Info" page you can run collision unlock, contactor stuck unlock, and isolation error unlocking procedures. Remember to press the "Open contactors" button via the main page before running these requests, otherwise they wont work.
