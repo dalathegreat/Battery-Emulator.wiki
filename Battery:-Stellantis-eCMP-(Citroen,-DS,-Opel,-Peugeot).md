@@ -106,7 +106,7 @@ Place 2x Y capacitors 10nf in:
               BAT+ and GND
               BAT- and GND
 
-<img width="2072" height="2174" alt="image" src="https://github.com/user-attachments/assets/4da22d11-7b03-4956-8bd8-65e4e080cd2b" />
+<img width="320" height="333" alt="image" src="https://github.com/user-attachments/assets/596d3673-cde4-4c02-8cb6-7788e396086d" />
 
 <img width="1207" height="682" alt="image" src="https://github.com/user-attachments/assets/3b12dba5-67f9-41e1-bee6-6f6cf88ba79f" />
 
