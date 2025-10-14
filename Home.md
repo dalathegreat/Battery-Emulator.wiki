@@ -163,9 +163,10 @@ This depends which hardware you are using for the Battery-Emulator. For instance
 ## Status LED
 The board has a built in LED that is used to signal current status. With this feature, it is easy to at a glance catch what info the board is getting. It will show the current colors:
 * Pulses 🟢 if all is well and BMS is active
-* Pulses 🔵 if CAN wires are disconnected, wrong polarity, or incorrect terminating resistor setup. Check wiring!
 * Pulses 🟡 if battery has entered a warning state
 * Solid 🔴 if battery goes into a fault state
+
+By visiting the "Events" page in the Webserver, you can see which specific warnings/faults are active
 
 ## CAN wiring troubleshooting
 
@@ -210,11 +211,7 @@ Safety features run on Battery-Emulator side:
 > [!TIP]  
 > You can also add an [equipment stop button](https://github.com/dalathegreat/Battery-Emulator/wiki/Equipment-Stop) to the Battery-Emulator, to increase the amount of safety.
 
-
 ## Connectivity
 The board has wifi, and supports running a [Webserver that you can connect to for real time values](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide), [Over The Air updates](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update) (OTA), cellmonitoring, changing settings and more. See the [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide) page for more info on how to use the system
 
 For those into home automation, the code also supports [MQTT](https://github.com/dalathegreat/Battery-Emulator/wiki/MQTT) 
-
-## Alternative hardware
-There is also an excellent Raspberry Pi integration available here: https://gitlab.com/pelle8/batteryemulator This version focuses more on power users that want to experiment more than the LilyGo "Set and forget" solution does. Say you want to integrate charging only during certain hours, spotpricing etc., then the Raspberry Pi solution made by Per Carlen is the way to go! You can also use both hardware at the same time, use LilyGo for the control, and use Raspberry for additional statistic-gathering!
