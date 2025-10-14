@@ -21,15 +21,11 @@ For instance, 3x ASR-10DD can be used. ASR-M02DD is a din mounted version. If yo
 
 ### Software setup
 
-To enable the feature in the software, uncomment the following line in the `USER_SETTINGS.h` file
+To enable the feature in the software, Enable the "Contactor Control via GPIO" option under Hardware Config, Save and reboot
 
-`#define CONTACTOR_CONTROL`
+<img width="556" height="94" alt="image" src="https://github.com/user-attachments/assets/04782f6b-500b-4851-8241-b6222e7f81f1" />
 
-The precharge duration can also be configured by tuning the: 
-
-`#define PRECHARGE_TIME_MS 500`
-
-By default a 500 millisecond long precharge is performed. This value should be set to account for the resistance and capacitance of the inverter you use. 
+By default a 100 millisecond long precharge is performed. This value should be set to account for the resistance and capacitance of the inverter you use. 
 
 > [!NOTE]
 > Normally EVs perform a much more robust precharge, measuring motor inverter voltage and basing precharge duration based on this info, but since we dont have this info available a simple timer is used. Not optimal, but better than nothing!
@@ -65,16 +61,13 @@ Note the "X" on both contactors, even though the emulator is in active state and
 NOTE: with some Leaf BMS (so far only noticed on the 30kWh 2016) the line batteryAllowsContactorClosing = true is never set: https://github.com/dalathegreat/Battery-Emulator/blob/d759946cc41882576b6c27be095fffe0f47ba191/Software/src/battery/NISSAN-LEAF-BATTERY.cpp#L745 . This prevents the automatic contactor sequence. A workaround is to force the value to always true. So if you are having problems with the contactor sequence, change the above line to datalayer.system.status.battery_allows_contactor_closing = true;
 
 ### PWM control for lower power draw 🧊 
-Optional: It is also possible to reduce power consumption of keeping the big contactors engaged via PWM control. This requires Solid State Relays (SSR). The PWM signal will very quickly turn on/off the SSR, and still keep the contactor engaged. Do be careful, and test this properly before using it. It is very much depending on what SSR and battery contactor combination you use. PWM values can be tweaked in the Software.ino file
+Optional: It is also possible to reduce power consumption of keeping the big contactors engaged via PWM control. This requires Solid State Relays (SSR). The PWM signal will very quickly turn on/off the SSR, and still keep the contactor engaged. Do be careful, and test this properly before using it. It is very much depending on what SSR and battery contactor combination you use. 
 
-To use the PWM function, uncomment both of these lines in the `USER_SETTINGS.h` file.
+To use the PWM function, enable the "PWM contactor control" option
 
-`#define CONTACTOR_CONTROL`
+<img width="550" height="154" alt="image" src="https://github.com/user-attachments/assets/e27e03c4-ad0d-404f-be21-5405102e5a57" />
 
-`#define PWM_CONTACTOR_CONTROL`
-
-![image](https://github.com/user-attachments/assets/dbe595ca-19f8-467c-9cab-6611f05b4823)
-
+By default we use a Hold value of 250, which is suitable for Nissan LEAF contactors. Tweak this value to suit your contactors
 
 ## Benefits of PWM
 * Less load on the 12V supply
