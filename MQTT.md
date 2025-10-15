@@ -164,6 +164,10 @@ Example payload (Max Charge 30A, Max Discharge 40A, Timeout 60 seconds):
 }
 ```
 
+Example of Webserver visualizing that a Remote MQTT limit is in use
+
+<img width="490" height="363" alt="image" src="https://github.com/user-attachments/assets/51266daa-0288-4f66-8dbf-33bb6daeac51" />
+
 # QoS and LWT
 - Publishing defaults to QoS 0, you can override this by updating MQTT_QOS in USER_SETTINGS.h. If you set a QoS of 1 or higher the battery emulator could crash if the message queue overflows.
 - Subscription is limited to QoS 1
