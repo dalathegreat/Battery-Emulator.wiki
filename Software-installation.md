@@ -2,17 +2,39 @@
 
 Follow these instructions if you have a compatible device that doesn't yet have Battery emulator installed.
 
-1. Download the appropriate **factory** image for your hardware from [release assets](https://github.com/dalathegreat/Battery-Emulator/releases)
+## Web installer
 
-2. Run the following command:
+The easiest way to install Battery Emulator is via the Web Installer, using a compatible browser (Chrome/Edge).
 
-`foobar TBD `
+1. Visit https://dalathegreat.github.io/BE-Web-Installer/
 
-3. Power up the device.
+2. Follow the instructions to plug in your device over USB, erase it, and flash a suitable factory image.
 
-4. TBD: Wifi access point instructions.
+## Manual installation (via terminal)
 
-This will factory-reset your device, wiping any saved settings from any previous Battery Emulator installation.
+If you are unable to use the Web Installer, you can download and flash a factory image yourself.
+
+1. Find and download the appropriate factory image for your device from https://github.com/dalathegreat/BE-Web-Installer/tree/main/images
+
+2. Open up a terminal and `cd` to the folder you downloaded the factory image to.
+
+3. Plug in your device over USB and run `esptool` to flash the factory image. This will involve installing `esptool` first.
+
+  - If you have Python3 and `pip` available:
+    ```sh
+    pip install esptool
+    esptool write-flash -e 0 BE_v9.1.4_LilygoT-CAN485.factory.bin
+    ```
+  - Or by installing `uv` (see https://docs.astral.sh/uv/getting-started/installation/) and using that:
+    ```sh
+    uv tool run --from=esptool esptool write-flash -e 0 BE_v9.1.4_LilygoT-CAN485.factory.bin
+    ```
+    (change the filename above to match the file you downloaded).
+4. Reset or unplug/replug the device so that it starts up.
+
+5. Connect to the `BatteryEmulator` WiFi SSID, password 123456789
+
+6. Go to http://192.168.4.1 and configure the device (connecting it to your own WiFi, and/or changing the AP WiFi password).
 
 # Upgrading
 
