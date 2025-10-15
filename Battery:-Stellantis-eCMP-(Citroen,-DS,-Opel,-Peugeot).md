@@ -11,7 +11,6 @@ The following eCMP ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are cu
 - DS DS3 (2020-)
 - Opel/Vauxhall Corsa-e/Mokka-e (2019-)
 - Peugeot e-208/e-2008(2020-)
-- Jumpy/Partner/Vivaro/Proace (2020-)
 
 ### Supported 50kWh & 75kWh VAN? platform batteries
 The same Stellantis eCMP platform integration can be used for **some** Toyota/Citroen/Fiat/Opel/Peugeot/Vauxhall van batteries. These batteries come in 50 and 75kWh sizes. It is still unclear what packs work, and which require more integration. It is also unclear what specific platform these batteries are.
