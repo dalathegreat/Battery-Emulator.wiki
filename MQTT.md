@@ -164,6 +164,8 @@ Example payload (Max Charge 30A, Max Discharge 40A, Timeout 60 seconds):
 }
 ```
 
+Once the timeout expires it will revert back to unrestricted power. If you want to cancel your set limit quickly, you can send a new message with a short timeout, for instance 1 second.
+
 Example of Webserver visualizing that a Remote MQTT limit is in use
 
 <img width="490" height="363" alt="image" src="https://github.com/user-attachments/assets/51266daa-0288-4f66-8dbf-33bb6daeac51" />
