@@ -5,7 +5,7 @@
 To use the eCMP battery in stationary storage, the BMS needs to be isolated to keep contactors engaged. This requires opening the battery, exposing yourself to 400V. Only proceed with this battery if you are OK with High Voltage work. For the full procedure, see [this section of the wiki](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-eCMP-(Citroen,-DS,-Opel,-Peugeot)#disabling-isolation-monitoring-via-hw-modification)
 
 ### Supported Stellantis e-CMP batteries
-The following eCMP ( Peugeot, Citroën, DS, Opel och Vauxhall ) batteries are currently supported
+The following eCMP ( Peugeot, Citroën, DS, Opel/Vauxhall ) batteries are currently supported
 
 - Citroen ë-C4 (2020-)
 - DS DS3 (2020-)
