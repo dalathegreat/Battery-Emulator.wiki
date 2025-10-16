@@ -47,6 +47,7 @@ The eCMP platform comes in three different physical sizes, A, B and C type:
 For this battery type, use the option called "Stellantis ECMP battery" under the "Battery Protocol" setting
 
 <img width="591" height="74" alt="image" src="https://github.com/user-attachments/assets/3e1a7684-045e-40a9-aa94-60d13f858e0b" />
+
 ![image](https://github.com/user-attachments/assets/3e1a7684-045e-40a9-aa94-60d13f858e0b)
 
 ### HV connection
