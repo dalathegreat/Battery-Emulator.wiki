@@ -46,8 +46,6 @@ The eCMP platform comes in three different physical sizes, A, B and C type:
 ## Software configuration
 For this battery type, use the option called "Stellantis ECMP battery" under the "Battery Protocol" setting
 
-<img width="591" height="74" alt="image" src="https://github.com/user-attachments/assets/3e1a7684-045e-40a9-aa94-60d13f858e0b" />
-
 ![image](https://github.com/user-attachments/assets/3e1a7684-045e-40a9-aa94-60d13f858e0b)
 
 ### HV connection
@@ -107,14 +105,13 @@ On this PCB inside the battery, place 2x Y capacitors 10nF between:
 - BAT+ and GND
 - BAT- and GND
 
-<img width="320" height="333" alt="image" src="https://github.com/user-attachments/assets/596d3673-cde4-4c02-8cb6-7788e396086d" />
+![image](https://github.com/user-attachments/assets/596d3673-cde4-4c02-8cb6-7788e396086d)
 
-<img width="1207" height="682" alt="image" src="https://github.com/user-attachments/assets/3b12dba5-67f9-41e1-bee6-6f6cf88ba79f" />
+![image](https://github.com/user-attachments/assets/3b12dba5-67f9-41e1-bee6-6f6cf88ba79f)
 
 Alternatively, the same capacitors can be installed on the OUTSIDE of the battery, for a much safer install, not requiring dismantling the contactor box
 
-<img width="606" height="836" alt="image" src="https://github.com/user-attachments/assets/88fd79af-64b6-4e45-8568-2138d44d6520" />
-
+![image](https://github.com/user-attachments/assets/88fd79af-64b6-4e45-8568-2138d44d6520)
 
 #### Step 3, Insulate CAN bus from inverter
 CAN needs to be on separate GND plane compared to inverter. Use a CAN opto isolator, or a board that has isolation between CAN chips like for instance the LilyGo T-2CAN
