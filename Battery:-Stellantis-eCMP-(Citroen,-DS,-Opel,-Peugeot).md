@@ -77,7 +77,7 @@ This platform shares its low voltage connector with the [Stellantis SMP platform
 Did your battery not come with all the required cables/plugs? No worries, here are the part numbers and purchase links!
 
 High voltage connectors: https://a.aliexpress.com/_EImj7ZG
-
+Class-Y Capacitors 10NF 400V: https://a.aliexpress.com/_EH7Rw0k
 
 - Low voltage connector: 27ZRO-B-1A (unverified)
 - Pins 0.3 to 0.5 mm$`^2`$: SZRO-A021T-M0.64 
