@@ -53,6 +53,10 @@ There are High Voltage Interlock (HVIL) connections that need to be seated on th
 
 Example of jumpered HVIL on unused HV connector
 <img width="1112" height="667" alt="image" src="https://github.com/user-attachments/assets/3664687f-5375-4a1d-a7e2-6d728fef3afa" />
+Example of jumpered HVIL on unused HV connector
+<img width="1112" height="667" alt="image" src="https://github.com/user-attachments/assets/3664687f-5375-4a1d-a7e2-6d728fef3afa" />
+![image](https://github.com/user-attachments/assets/3e1a7684-045e-40a9-aa94-60d13f858e0b)
+
 
 ### Wiring pinout
 The following pinout has been reverse engineered on an ë-C4
