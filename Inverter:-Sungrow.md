@@ -112,7 +112,7 @@ _Successfully tested with:_
 * LCD firmware:
 * MDSP firmware:
 
-* Sungrow SBRXXX emulation over CAN bus
+_Sungrow SBRXXX emulation over CAN bus_
 * Battery Emulator firmware version 9.1.4
 * SH10RS (AU)
 * LCD (ARM) firmware: SUNSTONE-H_01011.02.55
