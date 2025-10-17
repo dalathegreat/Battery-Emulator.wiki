@@ -8,19 +8,19 @@ The Sungrow inverters commonly uses "BYD Battery-Box Premium HVS over CAN Bus", 
 
 * Sungrow SH5.0/6.0/8.0/10RT: ✅ (BYD CAN) 
 * Sungrow SH3.0/3.6/4.0/5.0/6.0RS: ✅ (BYD CAN)
-* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: **Australia** No BYD support, ("Sungrow SBR065 battery over CAN bus" protocol is under development)
+* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: **Australia** No BYD support, ("Sungrow SBRXXX battery over CAN bus" protocol is in beta)
    * SH5.0RS AU on [old inverter software](https://github.com/dalathegreat/Battery-Emulator/issues/670#issuecomment-2546911926) works on BYD CAN
-* Sungrow SH8.0RS/SH10RS, SH15T-25T: **Australia** No BYD support, ("Sungrow SBR065 battery over CAN bus" protocol is under development)
+* Sungrow SH8.0RS/SH10RS, SH15T-25T: **Australia** No BYD support, ("Sungrow SBRXXX battery over CAN bus" protocol is in beta)
 * Sungrow SH15/20/25T: ✅ (BYD CAN) 
 
-Note: In some countried support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumored to even be dropped in the SHxRT models. You can use older firmware for your inverter to get it working, OR if you have a model that cannot use BYD CAN, try to use "Sungrow SBR065 battery over CAN bus" instead. As of June 2024, Australia has officially dropped all support for batteries other than Sungrow:
+Note: In some countries support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumoured to even be dropped in the SHxRT models. You can use older firmware for your inverter to get it working, OR if you have a model that cannot use BYD CAN, try to use "Sungrow SBRXXX battery over CAN bus" instead. As of June 2024, Australia has officially dropped all support for batteries other than Sungrow:
 https://service.sungrowpower.com.au/TI_20210824_Approved%20battery%20declaration%20for%20sungrow%20hybrid%20inverters_V16_EN-1.pdf
 
-**SUNGROW_CAN is currently under testing, as of Dec 2024.**
+**SUNGROW_CAN is currently functional as a beta, as of Oct 2025.**
 
 ## Communication wiring
 > [!NOTE]
-> It is recommended to have the Sungrow on a dedicated CAN channel for maximum safety and stability
+> It is required to have the Sungrow on a dedicated CAN channel for maximum safety and stability. Sungrow SBRXXX uses a bitrate of 250k which is also likely different to the battery you will be using.
 
 The Sungrow inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time that have termination resistors in all ends, the terminating resistor needs to be removed from the board. Please measure CAN termination if you have issues. This is explained in [CAN-troubleshooting](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting)
 
@@ -45,7 +45,7 @@ Sungrow Inverters have the wiring diagram on the side of the Inverter, check thi
 ![image](https://github.com/user-attachments/assets/10559cad-8eda-4e8e-a661-1f467bddc2ac)
 
 
-Note: Sungrow inverters also have an inbuilt FUSE on the battery terminals. CHeck the data Spec sheet:
+Note: Sungrow inverters also have an inbuilt FUSE on the battery terminals. Check the data Spec sheet:
 [SH3.0_3.6_4.0_5.0_6.0RS](https://aus.sungrowpower.com/upload/file/20210816/SH3.0_3.6_4.0_5.0_6.0RS-UEN-Ver11-20210629.pdf)
 ![image](https://github.com/user-attachments/assets/57f27e41-27ce-480f-aafe-d7e82b6dcb61)
 
@@ -70,7 +70,7 @@ Settings at Winet-S local web interface
 Settings at isolarcloud.com
 <img width="1724" alt="isolarcloud_energy_management_parameters" src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5539972/84b4265e-d53f-4357-b793-32b2b2a7d762">
 
-Note, it takes 10-15minutes for the icloud software to update the details for the Inverter.
+Note, it takes 10-15minutes for the iSolarCloud software to update the details for the Inverter.
 
 ## Starting and stopping the system (Leaf specific)
 When turning the system on, follow this startup procedure. Work quick, to avoid the inverter getting stuck in battery not detected mode.
@@ -111,6 +111,14 @@ _Successfully tested with:_
 * Battery Emulator firmware version 8.0
 * LCD firmware:
 * MDSP firmware:
+
+* Sungrow SBRXXX emulation over CAN bus
+* Battery Emulator firmware version 9.1.4
+* SH10RS (AU)
+* LCD (ARM) firmware: SUNSTONE-H_01011.02.55
+* MDSP firmware: SUNSTONE-H_03021.01.09
+* SDSP firmware: SUNSTONE-H_04011.02.03
+* AFCI firmware: AFCI_06002.10.11
 
 
 _Hardware configuration:_
