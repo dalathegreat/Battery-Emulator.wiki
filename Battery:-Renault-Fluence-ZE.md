@@ -7,4 +7,9 @@ There are 2x batteries available for the Fluence:
    * Can be used with Zoe Gen1 software setting! `Renault Zoe Gen1 22/40kWh`
 
 ## Pictures
-Info is missing on the Fluence ZE. If you have wiring diagrams, pictures of the battery, connectors, feel free to share!
+
+### 22kWh connector and pinout
+
+![WhatsApp Image 2025-10-17 at 16 00 00](https://github.com/user-attachments/assets/03299b62-140c-4452-8112-a34bcb25ebcc)
+
+
