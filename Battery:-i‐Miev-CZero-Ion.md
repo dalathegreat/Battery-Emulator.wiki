@@ -39,3 +39,6 @@ From left, Solax X3 hybrid 15d inverter, in the middle LilyGo with dual can solu
 
 ![image](https://github.com/user-attachments/assets/eb2b710d-e4c2-4e38-a59f-4c837c621289)
 
+## Further reading
+Checkout this repository for more information on the triplet battery: https://github.com/dadantech/czero-ev-battery
+
