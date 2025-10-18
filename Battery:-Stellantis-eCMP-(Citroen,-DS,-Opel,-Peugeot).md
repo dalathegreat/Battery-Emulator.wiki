@@ -115,8 +115,11 @@ On this PCB inside the battery, place 2x Y capacitors 10nF between:
 ![image](https://github.com/user-attachments/assets/3b12dba5-67f9-41e1-bee6-6f6cf88ba79f)
 
 Alternatively, the same capacitors can be installed on the OUTSIDE of the battery, for a much safer install, not requiring dismantling the contactor box
+<img width="1751" height="1197" alt="image" src="https://github.com/user-attachments/assets/2de5b9ac-c922-4189-851f-e40f2d98d163" />
 
 ![image](https://github.com/user-attachments/assets/88fd79af-64b6-4e45-8568-2138d44d6520)
+
+
 
 #### Step 3, Insulate CAN bus from inverter
 CAN needs to be on separate GND plane compared to inverter. Use a CAN opto isolator, or a board that has isolation between CAN chips like for instance the LilyGo T-2CAN
