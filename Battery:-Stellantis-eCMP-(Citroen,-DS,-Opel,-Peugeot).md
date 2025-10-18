@@ -115,7 +115,8 @@ On this PCB inside the battery, place 2x Y capacitors 10nF between:
 ![image](https://github.com/user-attachments/assets/3b12dba5-67f9-41e1-bee6-6f6cf88ba79f)
 
 Alternatively, the same capacitors can be installed on the OUTSIDE of the battery, for a much safer install, not requiring dismantling the contactor box
-<img width="1751" height="1197" alt="image" src="https://github.com/user-attachments/assets/2de5b9ac-c922-4189-851f-e40f2d98d163" />
+![capacitors](https://github.com/user-attachments/assets/3874996b-60b6-4db8-8d99-6aee2bdec403)
+
 
 ![image](https://github.com/user-attachments/assets/88fd79af-64b6-4e45-8568-2138d44d6520)
 
