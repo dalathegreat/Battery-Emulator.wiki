@@ -46,3 +46,4 @@ For this inverter type, use the option called "Ferroamp Pylon battery over CAN B
 Experiences with various troubles and solutions.
 1) Ensure ESO(s) and EnergyHub are updated to latest firmware. (Call FerroAmp support and confirm!)
 2) If you are getting "precharge" or "ESO fault 2 - communication" issues - try separating battery and inverter communication channels using MCP add on chip. Read more here: (https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515))
+3) If you bought a second hand ESO and you're having communications issues - it might be the CAN transciever that has taken a beating. (Seems not too uncommon on Ferroamp ESOs!) Read more here: (https://github.com/dalathegreat/Battery-Emulator/wiki/Lightning-strike)
