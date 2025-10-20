@@ -132,7 +132,7 @@ Orange one needs HV cable p/n 91662K4100
 
 <img width="1267" height="380" alt="image" src="https://github.com/user-attachments/assets/52c55356-db0a-4b67-aba7-0debbba0a857" />
 
-The two cables side by side
+The two cables side by side (91662K4000 left, 91662K4100 right)
 
 <img width="1252" height="561" alt="image" src="https://github.com/user-attachments/assets/455b6f77-dc47-4d82-8502-0302e3c0397e" />
 
