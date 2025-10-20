@@ -56,6 +56,7 @@ All the following options use
 - 37501 Q4050 is Kia Niro 64kWh ✅ 
 - 37501 Q4053 is Kia eSoul/Niro 64kWh ✅ 
 - 37501 Q4151 is Kia Niro 64kWh ✅ 
+- 37501 Q4452 is Kia Niro 64kWh
 
 Remark;
 It is possible the BMS in the battery needs a 12v powercycle for 10 ~ 20 sec , after that or at the same time boot the Lilly and contractors are closed and HIGH VOLTAGE !! is active on the battery pins.
