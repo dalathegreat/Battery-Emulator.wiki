@@ -124,7 +124,7 @@ Alternatively, the same capacitors can be installed on the OUTSIDE of the batter
 
 
 #### Step 3, Insulate CAN bus from inverter
-CAN needs to be on separate GND plane compared to inverter. Use a CAN opto isolator, or a board that has isolation between CAN chips like for instance the LilyGo T-2CAN
+CAN needs to be on separate GND plane compared to inverter. Use a CAN opto isolator, or a board that has isolation between CAN chips like for instance the LilyGo T-2CAN. You can also add a CAN Bus isolatior, links in the [Lightning strike wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Lightning-strike)
 
 ### Unlocking the battery
 Under the "More Battery Info" page you can run collision unlock, contactor stuck unlock, and isolation error unlocking procedures. Remember to press the "Open contactors" button via the main page before running these requests, otherwise they wont work.
