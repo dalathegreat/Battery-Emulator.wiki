@@ -119,6 +119,12 @@ Deviations can also grow under heavy load. If you pull tens of kW out of the bat
 
 The system will automatically go into a warning state incase a cellvoltage goes too high or too low. If this happens, an Event will be raised (see the event page), and further charging/discharging will be halted. 
 
+### Balancing status
+On some battery types (Nissan LEAF, Renault Zoe Gen2, more), we visualize the balancing status that the BMS sends in the graph view. You will see cyan colored bars for cells that balance, along with a text saying BALANCING when you hover over the cell.
+
+<img width="954" height="312" alt="image" src="https://github.com/user-attachments/assets/196174c1-c83a-46a0-b52e-88b4b9e2f0a3" />
+
+
 ## Perform OTA Update
 Via this page you can update the software. [See the page OTA Update for more info how](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update)
 
