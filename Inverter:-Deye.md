@@ -25,6 +25,12 @@ For this inverter type, use the option called "BYD Battery-Box Premium HVS over 
 
 <img width="484" height="68" alt="image" src="https://github.com/user-attachments/assets/a85dbc6b-0464-4176-bddd-21a719f9ea15" />
 
+### Manual charge voltage limits
+The Deye inverters can rely on charge voltage instead of only SOC%. To enable this feature, go to the Settings page on BE, and enable manual voltage control and set charge voltage max and min discharge voltage.
+
+<img width="410" height="202" alt="image" src="https://github.com/user-attachments/assets/30f75bf4-ed88-4435-a9f1-561dfe94d7e2" />
+
+
 ## Connecting the low voltage wiring
 
 * Use the BMS1 (or BMS2) port on the Deye
