@@ -42,9 +42,10 @@ There are also two other fuses inside the pack. There is a fuse under the cover 
 ## Part numbers for Renault Zoe 23/41kWh batteries
 |  Product |  Purchase Link |
 | :--------: | :---------: |
-| Battery communication connector, Yazaki 7282-8854-30 |  [AliExpress](https://de.aliexpress.com/item/4000174903780.html)  OR [Aliexpress wired] https://www.aliexpress.com/item/1005006870591288.html - You need the Female plug|
+| Battery communication connector, Yazaki 7282-8854-30 |  [AliExpress](https://de.aliexpress.com/item/4000174903780.html)  OR [Aliexpress wired](https://www.aliexpress.com/item/1005006870591288.html) - You need the Female plug|
 | High voltage connector 80kW 297A6-5SH1A OR 297A22581R |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A65SH1A&_sacat=0)   |
 | Safety switch/fuse OEM Part no. TBC | (please check above info regarding multiple parts)    |
+| Relays | [Aliexpress DIN](https://www.aliexpress.com/item/1005007825084745.html) - get the "DC control DC CN" version (schematic to be added to this page)|
 
 ## Wiring diagrams
 Example of contactor control via SSR relays:
@@ -53,7 +54,7 @@ Example of contactor control via SSR relays:
 
 ![image](https://github.com/user-attachments/assets/02b71582-b97c-4eca-826c-c5f70c9832a9)
 
-Alternate version with one power supply and 2 SSR DD NO relays using StarkCMR v2: 
+Alternate version with one power supply and 2 SSR DD NO relays using StarkCMR v2 (this version does not have BMS reset relay / function): 
 ![Image](https://github.com/user-attachments/assets/df1973f3-6945-4052-92cf-32a65b79c01a)
 
 
