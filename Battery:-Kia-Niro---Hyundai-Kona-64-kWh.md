@@ -68,7 +68,7 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 |  Product |  Purchase Link |
 | :--------: | :---------: |
 | Service disconnect switch E437586000 |  [Ebay](https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2332490.m570.l1313&_nkw=E437586000&_sacat=0)   |
-| HV cable, 91662-K4500 Ioniq 28 only! |  x  |
+| HV cable, 91662-K4500 Ioniq, K4000 or K4100 (see below) |  x  |
 | HV connector, Yura 110WP 2F, 18790 11883 |  KIA dealer, 11€ (Only has interlock, no HV pins)  |
 | Low voltage connector KET MG656922-5 (requires [C025](https://m.alibaba.com/x/AxdkCn?ck=pdp) and [C060](https://m.alibaba.com/x/AxdkCS?ck=pdp) pins) |  [Alibaba](https://m.alibaba.com/x/AxdkBM?ck=pdp)  |
 
