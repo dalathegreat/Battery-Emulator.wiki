@@ -31,7 +31,7 @@ Work in progress, values not valid yet
 ### Battery dimensions
 The battery weighs approximately 350kg
 
-The battery has an operating voltage between 392,2 and 453,6 VDC
+The battery has an operating voltage between 356 and 448 VDC (108 cells x 3.3 - 4.15V)
 
 The eCMP platform comes in three different physical sizes, A, B and C type:
 
