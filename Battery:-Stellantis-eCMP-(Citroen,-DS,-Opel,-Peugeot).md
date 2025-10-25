@@ -132,6 +132,7 @@ Under the "More Battery Info" page you can run collision unlock, contactor stuck
 ![image](https://github.com/user-attachments/assets/bdf607c4-fab9-434d-9556-0f4473c7c886)
 
 How to deal with red screens:
+
 <img width="425" height="484" alt="image" src="https://github.com/user-attachments/assets/40cb6998-f3c7-47d0-ad78-49377551bf76" />
 If you have this red screen, check if you did connect the main contactors box (the second one is not needed, it's only used for DC charging)
 Also you might have stored errors in BMS. When trying to clear the codes you MUST press multiple times the buttons (the commands are not always executed successfully so you need to press them more than once). Then reboot BE and do a hard reset (cut 12V then turn on again)
