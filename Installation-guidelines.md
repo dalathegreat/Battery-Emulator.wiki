@@ -178,3 +178,35 @@ Electrical connections can loosen over time due to thermal cycling (expansion an
 <img width="536" height="523" alt="image" src="https://github.com/user-attachments/assets/cd83e243-e0f9-4c6a-9f25-ba1ec9ebe15f" />
 
 Example of terminal with torque values printed on it
+
+## Coolant (for Liquid-Cooled Systems) :sweat_drops:
+
+Liquid cooling is used in some EV batteries to manage battery temperature. Maintaining the coolant is vital for thermal management and preventing corrosion.
+
+- **Why it's Important:** Low coolant levels can lead to poor heat dissipation, causing the battery to overheat and degrade rapidly. Old coolant loses its anti-corrosive properties, leading to leaks and cooling system blockages.
+- Coolant Level Check:
+   - Frequency: Check every 3-6 months.
+   - Procedure: With the system off and cool, inspect the coolant reservoir. The level should be between the "MIN" and "MAX" marks. Top up only with the manufacturer-recommended coolant type. Never mix different coolants.
+
+- Coolant Replacement:
+   - Frequency: Typically every 3 to 7 years, but follow the manufacturer's strict interval.
+   - Procedure: This is often a very installation specific task. It involves draining the old coolant, flushing the system, and refilling with new, premixed coolant while ensuring all air is bled from the lines to prevent airlocks.
+
+## State of Health (SOH) and efficiency :battery:
+EV batteries provide valuable data that is part of a digital maintenance routine.
+
+- Why it's Important: Tracking SOH and cell balance helps predict system lifespan and identify abnormal performance drops that may indicate a failing cell or module.
+- Procedure:
+  - Monthly: Open the Battery-Emulator Webserver. Check for any active fault codes or warnings. Tip, if the LED on the Battery-Emulator is Green, no Warnings/Errors are active.
+   - Bi-monthly: Record key metrics like:
+      - State of Health (SOH): The battery's capacity relative to its original state.
+      - Cell balance: The better a battery is balanced, the more energy you can safely extract from it. Keep a track of the deviation in mV, by visiting the Cellmonitor page.
+
+## Visual Inspection :eyes: 
+A simple visual check can reveal many early warning signs.
+
+- Frequency: Monthly.
+- What to Look For:
+   - EV battery case: Signs of corrosion, damage, or water ingress.
+   - Cabling: Fraying, cracking, chew marks from pests, or signs of overheating (discoloration).
+   - General Area: Ensure the area around the battery is clean, dry, and free from flammable materials.
