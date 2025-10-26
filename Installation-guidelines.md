@@ -153,3 +153,28 @@ Example, Nissan LEAF battery case connected to PE
 [IP67 1NO1NC Stop Switch](https://vi.aliexpress.com/item/1005008119829541.html)
 
 [Resistor kit](https://vi.aliexpress.com/item/1005006699173023.html)
+
+# Periodic maintenance :wrench: 
+While EV batteries are designed to be low-maintenance, periodic checks are crucial for ensuring long-term reliability, maximizing performance, and guaranteeing safety. A proactive maintenance schedule can prevent costly failures and identify potential issues before they become serious hazards.
+
+The information below is general guidance
+
+> [!CAUTION]
+> De-energize and isolate the system from all power sources (AC and DC) before performing any physical maintenance, and only qualified personnel should perform these tasks.
+
+## Terminal tightness :nut_and_bolt: 
+Electrical connections can loosen over time due to thermal cycling (expansion and contraction from heating and cooling during charge/discharge cycles). This is especially noticeable on high power DC systems. A loose connection increases electrical resistance, leading to localized heating, potential fire hazards, and voltage drops that reduce system efficiency.
+
+- **Why it's Important:** Loose terminals are a leading cause of electrical failures. They can cause arcing, melting, and in severe cases, fires.
+- Materials Matter:
+   - **Copper Lugs/Terminals:** Check torque every 1-2 years.
+   - **Aluminium Lugs/Terminals:** Aluminium is more susceptible to "cold flow" or creep under pressure. Check torque annually.
+- Procedure:
+   - **Safely de-energize the system** and verify there is no voltage present with a known working multimeter
+   - **Use a calibrated torque wrench** and the correct socket.
+   - **Consult your manufacturer's manual for the exact torque specification** (e.g., 4-5 Nm or 35-45 in-lbs). On some terminals the torque value is stamped directly on them. Do not over-tighten, as this can strip threads or damage terminals.
+   -Visually inspect terminals for signs of corrosion, melting, or discoloration.
+
+<img width="340" height="326" alt="image" src="https://github.com/user-attachments/assets/03d8c70a-a9c6-4863-9a54-e5349d002d0d" />
+
+Example of terminal with torque values printed on it
