@@ -175,6 +175,6 @@ Electrical connections can loosen over time due to thermal cycling (expansion an
    - **Consult your manufacturer's manual for the exact torque specification** (e.g., 4-5 Nm or 35-45 in-lbs). On some terminals the torque value is stamped directly on them. Do not over-tighten, as this can strip threads or damage terminals.
    -Visually inspect terminals for signs of corrosion, melting, or discoloration.
 
-<img width="340" height="326" alt="image" src="https://github.com/user-attachments/assets/03d8c70a-a9c6-4863-9a54-e5349d002d0d" />
+<img width="536" height="523" alt="image" src="https://github.com/user-attachments/assets/cd83e243-e0f9-4c6a-9f25-ba1ec9ebe15f" />
 
 Example of terminal with torque values printed on it
