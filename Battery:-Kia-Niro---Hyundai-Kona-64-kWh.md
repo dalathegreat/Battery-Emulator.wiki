@@ -68,7 +68,7 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 |  Product |  Purchase Link |
 | :--------: | :---------: |
 | Service disconnect switch E437586000 |  [Ebay](https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2332490.m570.l1313&_nkw=E437586000&_sacat=0)   |
-| HV cable, 91662-K4500 Ioniq, K4000 or K4100 (see below) |  x  |
+| HV cable, 91662-K4500 CAN-FD, K4000 or K4100 (see below) |  x  |
 | HV connector, Yura 110WP 2F, 18790 11883 |  KIA dealer, 11€ (Only has interlock, no HV pins)  |
 | Low voltage connector KET MG656922-5 (requires [C025](https://m.alibaba.com/x/AxdkCn?ck=pdp) and [C060](https://m.alibaba.com/x/AxdkCS?ck=pdp) pins) |  [Alibaba](https://m.alibaba.com/x/AxdkBM?ck=pdp)  |
 
@@ -94,7 +94,7 @@ Attached below are pictures of the BMS pinouts. Connect the pins to the LilyGo a
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/93bcaec2-ae2d-4070-94a3-f604ddbdc88d)
 
-Pinout as viewed from the outside of the pack (note; photo with wires is taken upside down in regards to the battery pack! )
+Pinout as viewed from the outside of the pack (note; photo/drawing is upside down in regards to the battery pack!)
 
 ![Kona LV Connector](https://github.com/dalathegreat/Battery-Emulator/assets/122843690/7ae0dab1-7a2a-4441-b9c5-fdef65d17c75)
 
