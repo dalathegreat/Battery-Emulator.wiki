@@ -7,29 +7,32 @@ To use the eCMP battery in stationary storage, the BMS needs to be isolated to k
 ### Supported Stellantis e-CMP batteries
 The following eCMP ( Peugeot, Citroën, DS, Opel/Vauxhall ) batteries are currently supported
 
-- Citroen ë-C4 (2020-)
-- DS DS3 (2020-)
-- Opel/Vauxhall Corsa-e/Mokka-e (2019-)
-- Peugeot e-208/e-2008(2020-)
+- Citroen ë-C4 (2020-) ✔️
+- DS DS3 (2020-) ❓ 
+- Opel/Vauxhall Corsa-e/Mokka-e (2019-) ✔️
+- Peugeot e-208/e-2008(2020-) ✔️
 
 ### Supported 50kWh & 75kWh VAN? platform batteries
 The same Stellantis eCMP platform integration can be used for **some** Toyota/Citroen/Fiat/Opel/Peugeot/Vauxhall van batteries. These batteries come in 50 and 75kWh sizes. It is still unclear what packs work, and which require more integration. It is also unclear what specific platform these batteries are.
 
-- Toyota Proace / Proace Verso Electric :question: 
-- Citroën e-Jumpy / e-SpaceTourer :question: 
-- Fiat Scudo / Ulysse Electric :question: 
-- Opel (Vauxhall) Zafira / Vivaro :question: 
-- Peugeot Expert / Traveller :question: 
+- Toyota Proace / Proace Verso Electric ✔️
+- Citroën e-Jumpy / e-SpaceTourer ✔️
+- Fiat Scudo / Ulysse Electric ✔️
+- Opel (Vauxhall) Zafira / Vivaro ✔️
+- Peugeot Expert / Traveller ✔️
 - Maybe more, feel free to add
 
 ### Supported 44kWh & 82kWh "STLA medium" platform batteries
 Work in progress, values not valid yet
-- Peugeot e-3008 III (e-P64, 2024–present)  :question: 
-- Peugeot e-5008 III (e-P67, 2024–present)  :question: 
-- Opel Grandland II (2024–present)  :question: 
+- Peugeot e-3008 III (e-P64, 2024–present)  ❓ 
+- Peugeot e-5008 III (e-P67, 2024–present)  ❓ 
+- Opel Grandland II (2024–present)  ❓ 
 
 ### Battery dimensions
-The battery weighs approximately 350kg
+The 50kWh car battery weighs approximately 350kg
+
+The 50kWh VAN battery weighs approximately 382kg
+The 75kWh VAN battery weighs approximately 534kg
 
 The 50kWh battery (108 2x cells) has an operating voltage between 356 and 448 VDC (108 double cells x 3.3 - 4.15V)
 
