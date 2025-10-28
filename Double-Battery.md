@@ -82,28 +82,7 @@ When battery nr2 voltage matches Battery nr1 the extra relay will engage and com
 
 
 ### Taking Double Battery into use.
-To start with, set up the USER_SETTINGS files. Here are the settings for a typical Nissan LEAF double battery setup using a [CAN MCP2515 add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515)) chip.
+Example configuration, Stark CMR + Fronius Gen24 + 2x Nissan LEAF batteries, controlled via GPIO contactors
 
-In `USER_SETTINGS.h`, enable the following:
-- `#define NISSAN_LEAF_BATTERY`
-- `#define DOUBLE_BATTERY`
-- `#define CAN_ADDON`
-
-In `USER_SETTINGS.cpp`, configure the following:
-- `.battery_double = CAN_ADDON_MCP2515`
-
-Here is another configuration example, this time a Double Tesla Model 3 setup using a [Stark CMR board](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR) with the secondary battery connected to the CANFD port.
-
-In `USER_SETTINGS.h`, enable the following:
-- `#define TESLA_MODEL_3Y_BATTERY`
-- `#define DOUBLE_BATTERY`
-- `#define CANFD_ADDON`
-- `#define USE_CANFD_INTERFACE_AS_CLASSIC_CAN`
-
-In `USER_SETTINGS.cpp`, configure the following:
-- `.battery_double = CANFD_NATIVE`
-
-After the setup, flash the board and verify that you can see both batteries in the [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide)
-
-![image](https://github.com/user-attachments/assets/5a8aea16-239b-4ab6-98c3-733f551f10c0)
+<img width="586" height="563" alt="image" src="https://github.com/user-attachments/assets/460528ee-cb77-40a8-ab34-1d2296dead27" />
 
