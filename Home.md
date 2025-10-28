@@ -93,7 +93,7 @@ If the battery has a :b: symbol, cell balancing has been confirmed working (Impo
 |  (Car) Manufacturer |  Product Name | # kWh | Supported | Voltage range | Notes |
 | :--------: | :---------: | :---------: | :---------: |:---------: | :---------: |
 | BMW | [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) | 18/22/40 | ✅ ( :star::star::star: )  | 270-400V
-| BMW |  [iX & i4-7 Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-iX,-i4%E2%80%90i7-(Gen5-platform)) |68 / 80.7| ✅ ( :star::star: ) | 270-464V | Manual contactors, no balancing yet
+| BMW |  [iX & i4-7 Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-iX,-i4%E2%80%90i7-(Gen5-platform)) |68 / 80.7| ✅ ( :star::star: ) :b: | 270-464V | Manual contactors, no balancing yet
 | BMW |  [PHEV (330e/530e etc)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-PHEV-(Gen-3&4-platform)) | 12/24 | ⚠️ Testing ongoing (2021+ Gen4 CAN logs wanted!) | 270-400V | Manual contactor control
 | BYD | [BYD Atto 3 / Yuan Plus](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3-%E2%80%90-Yuan-Plus) | 50/60 | ✅ ( :star::star: ) | 380-440V
 | BYD | [BYD Seal](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3-%E2%80%90-Yuan-Plus) | 60 | ✅ ( :star::star: ) | 380-440V
@@ -116,8 +116,8 @@ If the battery has a :b: symbol, cell balancing has been confirmed working (Impo
 | Mitsubishi | [i-Miev](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | 16 | ✅ ( :star: )  | 310-370V
 | MG | [HS PHEV](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-MG-HS-PHEV) | 16 | ✅ ( :star: )  | 310-378V
 | Nissan | [Ariya](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-Ariya) | 87/63 | ⚠️ (CAN logs wanted!) | 
-| Nissan | [LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/30/40/62 | ✅ ( :star::star::star: )  | 300-400V
-| Nissan | [e-NV200](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/40 | ✅ ( :star::star::star: )  | 300-400V
+| Nissan | [LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/30/40/62 | ✅ ( :star::star::star: ) :b: | 300-400V
+| Nissan | [e-NV200](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/40 | ✅ ( :star::star::star: ) :b: | 300-400V
 | Opel | [Ampera-e](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | 60/66 | ✅ ( :star: ) | 330-403 |
 | Peugeot | [Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | 16 | ✅ ( :star: )  | 310-370V
 | Polestar | [2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40---Polestar-2) | 78 | ✅ ( :star::star: )  | 290-450V |
