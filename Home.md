@@ -88,6 +88,8 @@ Be sure to checkout the [installation guidelines](https://github.com/dalathegrea
 - :star::star: Integration has minor known issues or missing features. Manual interventions sometimes required.
 - :star::star::star: Very well supported battery. Longterm stability confirmed without user interaction. Many success stories from users.
 
+If the battery has a :b: symbol, cell balancing has been confirmed working (Important for longterm operation)
+
 |  (Car) Manufacturer |  Product Name | # kWh | Supported | Voltage range | Notes |
 | :--------: | :---------: | :---------: | :---------: |:---------: | :---------: |
 | BMW | [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) | 18/22/40 | ✅ ( :star::star::star: )  | 270-400V
