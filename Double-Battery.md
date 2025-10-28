@@ -72,14 +72,13 @@ After battery 1 is started, the system will automatically close the contactors o
 #### Externally controlled contactors
 To control the second battery from the software, install an extra relay in the cabinet.
 
-Wire Battery nr2 pos and neg relay wires (together) to this extra external relay. ( Battery nr2 precharge wire can be ignored)
+Wire second Battery positive and negative contactor control wires (together) to this extra external relay. ( Secondary battery does not use precharge!)
 
 On a Stark_CMR installation use GPIO pin 19, or on a Lilygo installation use GPIO pin 15 as control signal for this extra external relay.
 
-Uncomment //#define CONTACTOR_CONTROL_DOUBLE_BATTERY in the software
+Enable "Double-Battery Contactor control via GPIO:" in the Settings page
 
-When battery nr2 voltage matches Battery nr1 the extra relay will engage and combine the two batterys.
-
+When Battery #2 voltage matches Battery #1 the extra relay will engage and combine the two batteries into one large battery.
 
 ### Taking Double Battery into use.
 Example configuration, Stark CMR + Fronius Gen24 + 2x Nissan LEAF batteries, controlled via GPIO contactors
