@@ -10,7 +10,7 @@ By providing debug logs and reporting a Github issue! This is explained in the s
 You can also try to isolate a specific component in the software, for instance try disabling MQTT, or switch some other functionality off. This can help narrow down the component causing the crash
 
 ### Step 1: Gather logs
-If you are seeing panic resets, connect the USB cable to a PC, and enable serial monitor in the Arduino IDE. Let the log capture all data that the board spits out, and when the Panic reset occurs, store all the text into a .txt file.
+If you are seeing panic resets, connect the USB cable to a PC, and enable serial monitor in the Arduino IDE / Use a terminal program like Putty. Let the log capture all data that the board spits out, and when the Panic reset occurs, store all the text into a .txt file.
 
 :information_source: Remember to set baud rate to 115200 in the right hand side of the monitor, otherwise all text will be garbage =!"=%(=?!
 
@@ -22,13 +22,11 @@ This is what a reboot might look like
 `Rebooting...`
 
 ### Step 2: Store what configuration you are running.
-By saving the `USER_SETTINGS.h` and `USER_SETTINGS.cpp` , you will also help the developers figure out what software combination is active.
-
-:information_source: Be sure to remove any potential Wifi / MQTT credentials from the files before saving them!
+Take screenshots of all active settings pages, so the developer can try to reproduce the issue
 
 ### Step 3: Make a Github issue
 The final step, is to make a descriptive issue on Github. A new issue can be created via this link: [Make new issue](https://github.com/dalathegreat/Battery-Emulator/issues/new)
 
-Remember to post the Debug file, USER settings files, and an overall description on how frequent the panics occur, and if there is any easy way to reproduce it.
+Remember to post the settings screenshots, and an overall description on how frequent the panics occur, and if there is any easy way to reproduce it.
 
 Thank you for helping improve the software!
