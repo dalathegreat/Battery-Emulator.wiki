@@ -10,7 +10,7 @@ By providing debug logs and reporting a Github issue! This is explained in the s
 You can also try to isolate a specific component in the software, for instance try disabling MQTT, or switch some other functionality off. This can help narrow down the component causing the crash
 
 ### Step 1: Gather logs
-If you are seeing panic resets, connect the USB cable to a PC, and enable serial monitor in the Arduino IDE / Use a terminal program like Putty. Let the log capture all data that the board spits out, and when the Panic reset occurs, store all the text into a .txt file.
+If you are seeing panic resets, connect the USB cable to a PC, and enable serial monitor in the Arduino IDE, OR, use a terminal program like Putty. Let the log capture all data that the board spits out, and when the Panic reset occurs, store all the text into a .txt file.
 
 :information_source: Remember to set baud rate to 115200 in the right hand side of the monitor, otherwise all text will be garbage =!"=%(=?!
 
