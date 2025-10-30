@@ -10,7 +10,7 @@
    - 5~10K-T2 Ver.
    - 15~20K-T2 Ver.
 
-SAJ H2-10K-T2 was the first SAJ inverter to be tested with Battery-Emulator
+SAJ H2-10K-T2 was the first SAJ inverter to be successfully used with Battery-Emulator
 
 ## Inverter protocol
 The SAJ inverter uses the Pylon CAN protocol
