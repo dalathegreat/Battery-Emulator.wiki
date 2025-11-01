@@ -8,6 +8,7 @@
 * Wattsonic (rebrand)
 * HD24 Hybrid-Wechselrichter (rebrand)
 * M-TEC Energy-Butler (rebrand)
+* PowMr (rebrand) cheap on AliExpress 
 * Feel free to add more known working inverters to the list!
 
 ## Which protocol to use
@@ -19,6 +20,9 @@ For this inverter type, use the option called "Solxpow compatible battery" under
 The Solxpow inverters use a slightly modified version of the Pylontech HV protocol
 
 [Default HV_1 CANBUS Protocol of High Voltage system V00.01.pdf](https://github.com/user-attachments/files/19342628/Default.HV_1.CANBUS.Protocol.of.High.Voltage.system.V00.01.pdf)
+
+## User manual 
+https://files.fm/u/hzwsdzfkr8 
 
 ## Wiring diagram
 Feel free to add any wiring diagrams here!
