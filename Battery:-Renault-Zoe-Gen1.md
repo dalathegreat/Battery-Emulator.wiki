@@ -57,7 +57,10 @@ Example of contactor control via SSR relays:
 Alternate version with one power supply and 2 SSR DD NO relays using StarkCMR v2 (this version does not have BMS reset relay / function): 
 ![Image](https://github.com/user-attachments/assets/df1973f3-6945-4052-92cf-32a65b79c01a)
 
+## Notes on balancing :b: 
+The Zoe Gen1 batteries appear to start top-balancing at around 93% SOC. Due to this it is recommended to try and fully charge the battery from time to time, to allow it enough time to balance the cells.
 
+You can observe cell-mV-delta at high SOC to confirm when balancing is active, unfortunately the Zoe Gen1 battery does not send which specific cells are being balanced, so there is no visualization in the Cellmonitor page.
 
 ## Troubleshooting
 - If the cell number 48 is low, your internal battery fuse most likely has blown. Then you need to open up the battery and replace the fuse.
