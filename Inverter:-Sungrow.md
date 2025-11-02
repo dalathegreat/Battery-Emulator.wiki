@@ -4,19 +4,17 @@
 
 
 ## Compatible Sungrow Inverters
-The Sungrow inverters commonly uses "BYD Battery-Box Premium HVS over CAN Bus", abbreviated BYD CAN
+The Sungrow inverters commonly uses "BYD Battery-Box Premium HVS over CAN Bus", abbreviated BYD CAN. There is also a specific Sungrow CAN protocol available (Sungrow SBRXXX battery over CAN bus), that can be used on inverters lacking BYD support.
 
 * Sungrow SH5.0/6.0/8.0/10RT: ✅ (BYD CAN) 
 * Sungrow SH3.0/3.6/4.0/5.0/6.0RS: ✅ (BYD CAN)
-* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: **Australia** No BYD support, ("Sungrow SBRXXX battery over CAN bus" protocol is in beta)
+* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: **Australia** No BYD support, use Sungrow CAN
    * SH5.0RS AU on [old inverter software](https://github.com/dalathegreat/Battery-Emulator/issues/670#issuecomment-2546911926) works on BYD CAN
-* Sungrow SH8.0RS/SH10RS, SH15T-25T: **Australia** No BYD support, ("Sungrow SBRXXX battery over CAN bus" protocol is in beta)
+* Sungrow SH8.0RS/SH10RS, SH15T-25T: **Australia** No BYD support, use Sungrow CAN
 * Sungrow SH15/20/25T: ✅ (BYD CAN) 
 
-Note: In some countries support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumoured to even be dropped in the SHxRT models. You can use older firmware for your inverter to get it working, OR if you have a model that cannot use BYD CAN, try to use "Sungrow SBRXXX battery over CAN bus" instead. As of June 2024, Australia has officially dropped all support for batteries other than Sungrow:
+Note: In some countries support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumoured to even be dropped in the SHxRT models. You can use older firmware for your inverter to get it working, OR if you have a model that cannot use BYD CAN, use the "Sungrow SBRXXX battery over CAN bus" instead. As of June 2024, Australia has officially dropped all support for batteries other than Sungrow:
 https://service.sungrowpower.com.au/TI_20210824_Approved%20battery%20declaration%20for%20sungrow%20hybrid%20inverters_V16_EN-1.pdf
-
-**SUNGROW_CAN is currently functional as a beta, as of Oct 2025.**
 
 ## Communication wiring
 > [!NOTE]
