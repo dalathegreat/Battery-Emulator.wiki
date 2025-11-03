@@ -209,6 +209,9 @@ Tesla batteries will balance ~2mV per 24h or balancing.
 
 Once you are done balancing, you can press the "Close Contactors" button to resume operation
 
+<img width="902" height="289" alt="image" src="https://github.com/user-attachments/assets/7150edc6-0a3d-4ba6-b21f-cca4095ebad3" />
+
+
 ## Example integration
 Check out this excellent summary from user "k" on the Discord server 🙌 
 [Tesla battery for solar storage - tips and resources.pdf](https://github.com/user-attachments/files/16316246/Tesla.battery.for.solar.storage.-.tips.and.resources.pdf)
