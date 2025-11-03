@@ -181,4 +181,17 @@ The 2016-2017 30kWh LEAF battery had a software bug in the BMS that causes the a
 
 
 ![image](https://github.com/user-attachments/assets/2fbe8098-7aae-4242-aa07-dd39160f8f02)
+
+### Performing the reset in detail
+To get the SOH to stay reset, perform the reset like this:
+
+- Open contactors
+- Reset battery degradation
+- Disconnect CAN cables (I also disconnected the inverter cable as they share a single CAN bus)
+- Wait 3 minutes
+- Reconnect CAN cables
+- Close contactors
+- Reboot Battery Emulator
+
+After these steps, the SOH reset becomes persistent 
  
