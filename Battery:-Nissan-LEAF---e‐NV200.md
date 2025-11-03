@@ -183,7 +183,7 @@ The 2016-2017 30kWh LEAF battery had a software bug in the BMS that causes the a
 ![image](https://github.com/user-attachments/assets/2fbe8098-7aae-4242-aa07-dd39160f8f02)
 
 ### Performing the reset in detail
-To perform a proper SOH% reset, perform the following steps:
+To perform a proper SOH% reset, [that sticks between reboots](https://github.com/dalathegreat/Battery-Emulator/issues/900#issuecomment-3482162856), perform the following steps:
 
 - Open contactors
 - Reset battery degradation via the More Battery Info page
