@@ -211,6 +211,14 @@ Once you are done balancing, you can press the "Close Contactors" button to resu
 
 <img width="902" height="289" alt="image" src="https://github.com/user-attachments/assets/7150edc6-0a3d-4ba6-b21f-cca4095ebad3" />
 
+### Periodic forced balancing (Can potentially aid to balance LFP)
+
+To help keep LFP batteries balanced outside of a Tesla vehicle, the emulator has a forced balancing mode. The forced balancing mode can be enabled via the Settings page. It is recommended to run this ?once per month? on Tesla LFP batteries. Before enabling, make sure battery is close to full, and you have enough sun or grid power to continue charging and forcing the balance!
+
+When enabling the Manual LFP balancing , the forced top charge runs for the specified amount of time, set in Balancing max time. The balancing parameters, Balancing float power , Max battery voltage , Max cell voltage and Max cell voltage deviation can also be adjusted from here. During this time, the SOC% is faked towards the inverter, and we allow the charge W set by user. This will help the battery reach higher SOC needed to balance?
+
+<img width="414" height="382" alt="image" src="https://github.com/user-attachments/assets/66e289cb-55c6-4fa7-96c2-7c6c892d160f" />
+
 
 ## Example integration
 Check out this excellent summary from user "k" on the Discord server 🙌 
