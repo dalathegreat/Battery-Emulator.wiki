@@ -74,6 +74,7 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 
 ![image](https://github.com/user-attachments/assets/b61ec359-75c5-4edb-b241-133ff86c50be)
 
+(Optional for contactor control inside battery, by adding additional pins to unused positions in battery side low voltage connector (MG646089): 2pcs KET ST741378-3 | 2pcs DJ7019-6.3-21 | 4pcs KET ST741376-3 | 2pcs KET MG651026)
 
 
 ## Wiring info
