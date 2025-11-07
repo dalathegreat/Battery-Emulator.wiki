@@ -43,7 +43,7 @@ Also note that Tesla Model S/X needs to be newer than 2020+ to work with the cur
 If you're looking at an existing pack and are wanting to try and decipher more information about it, you can try looking here for serial number information [Tesla Model 3 2024 service manual](https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-70E58915-D9C5-42E4-BB41-3CA992532667.html).
 Tesla Model 3 Electrical Reference can be found [Here](https://service.tesla.com/docs/Model3/ElectricalReference/).
 Tesla Model Y Electrical Reference can be found [Here](https://service.tesla.com/docs/ModelY/ElectricalReference/).
-Tesla Service Mode User Guild [Here](https://service.tesla.com/docs/Public/ServiceMode/service_mode_user_guide.pdf).
+Tesla Service Mode User Guide [Here](https://service.tesla.com/docs/Public/ServiceMode/service_mode_user_guide.pdf).
 
 ### How do I test a battery before buying ?
 It is possible to test a battery quite easily before purchase. For this you need the X098 connector, some 60/120Ohm resistors, a LilyGo board, and a 12V battery. See [this video for a step by step on how to connect to a Tesla battery](https://youtu.be/Zikb94dxlTM?si=u05h9BuUjtZo3BW2&t=122) , and also check out the wiring instructions below.
