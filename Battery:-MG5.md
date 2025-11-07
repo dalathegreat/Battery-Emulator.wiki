@@ -37,7 +37,7 @@ The 50.3 kWh and 61.1 kWh batteries should fit with HV cable MG part number 1086
 
 <img width="1469" height="707" alt="image" src="https://github.com/user-attachments/assets/b5434ca3-945c-408a-961c-a227726be6d2" />
 
-The low voltage connector(EB212): This connector is the same for all battery versions. It fits the molex conenctor part 643193211. You can either assemble the connector on your own with crimp terminals(64322 and 64323) and plugs(643191201 and 643251010) and a cap(643191201) or you can buy a premade connector from alieexpress.
+The low voltage connector(EB212): This connector is the same for all battery versions. It fits the molex connector part 643193211. You can either assemble the connector on your own with crimp terminals(64322 and 64323) and plugs(643191201 and 643251010) and a cap(643191201) or you can buy a premade connector from alieexpress.
 
 <img width="1064" height="1003" alt="image" src="https://github.com/user-attachments/assets/10684d0f-05b6-4fe4-a745-9780b39205a2" />
 
@@ -57,7 +57,7 @@ PT CAN(power train CAN): this is the main CAN bus of the car that manages the co
 
 Hyrid CAN: This bus communicates between the CCU(the cars internal charger) and battery. We need it to receive the CAN messages to close the contactors. This bus is also 500kb/s. Since we need both PT CAN and Hybrid CAN we both connect them to together to the BE. 
 
-OffboarCAN: this CAN bus  sends data during DC fast charging to the EVC(electronic vehicle controller) which translates it into hardware signals to the fast charging station. This bus is 1Mb/s and uses extended CAN ID's. We dont need it since we are just using the slow chargin pathway.
+Fast charge CAN: this CAN bus  sends data during DC fast charging to the EVC(electronic vehicle controller) which translates it into hardware signals to the fast charging station. This bus is 1Mb/s and uses extended CAN ID's. We dont need it since we are just using the slow charging pathway.
 
 # sofware configuration
 
