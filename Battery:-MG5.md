@@ -31,9 +31,9 @@ The Manual service disconnect(MSD): this is just a plug that inhibits the closin
 
 The auxiliary HV conenctor: It is only present on the 52.5kWh battery. It supplies the PTC battery heater unit. We dont need it. I have potted it with epoxy and put a 3d printed cover over it. This connector has a two HVIL(high voltage interlock pins) that sginal the car when the HV connector is connected. Since the HVIL loop is not check by the BMS in the battery, it is not needed to short the pins in this connector.
 
-The high voltage connector(HV009): This is the main HV connections from the battery to the car. It has three pins, a positive pin, a negative pin and another negative pin specifically for fast charging. Since we dont use the fast charging connection, we only need to connect the normal positive and negative pin. Altough they look very similar,  the type HV connector for the 52.5 kWh battery is different from the other two, they dont fit on each other.
+The high voltage connector(HV009): This is the main HV connections from the battery to the car. It has three pins, a positive pin, a negative pin and another negative pin specifically for fast charging. Since we dont use the fast charging connection, we only need to connect the normal positive and negative pin. Altough they look very similar,  the type of HV connector for the 52.5 kWh battery is different from the other two, they dont fit on each other.
 The 52.5 kWh battery has an amphenol HVC3P80MV108227U19 connector, it should fit with a high voltage cable MG part number 10824432( to be confirmed)
-The 50.3 kWh and 61.1 kWh batteries should fit with HV cable MG part number 10863642
+The 50.3 kWh and 61.1 kWh batteries should fit with HV cable MG part number 10863642(to be confirmed)
 
 <img width="1469" height="707" alt="image" src="https://github.com/user-attachments/assets/b5434ca3-945c-408a-961c-a227726be6d2" />
 
