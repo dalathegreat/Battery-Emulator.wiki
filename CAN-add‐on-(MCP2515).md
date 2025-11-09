@@ -1,3 +1,10 @@
+> [!TIP]
+> If you're considering using a Lilygo T-CAN485, you may find the [Lilygo T-2CAN](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%902CAN) to be a better choice:
+> - It has two CAN interfaces already
+> - The interfaces are galvanically-isolated, so you don't need separate CAN isolators for troublesome inverters (like Solax)
+> - It has a wider input voltage range (up to 24V)
+> - Can add-on RS485 if needed, which is simpler than soldering a MCP2515
+
 # Why add another CAN channel?
 Some Inverters do not like to see automotive CAN frames on the CAN channel meant for stationary storage. When they see these messages, they enter a fault state. To get around this, we can add an additional MCP2515 chip to the LilyGo, to get an isolated secondary CAN bus.
 
