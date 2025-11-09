@@ -14,7 +14,7 @@ There are many hardware kits that can run the Battery-Emulator software. Cheap o
 
 |  Product |  Product Link | Notes | CAN interfaces |
 | :--------: | :---------: | :---------: | :---------: |
-| LilyGo T-CAN485 |  [AliExpress](https://www.aliexpress.com/item/1005003624034092.html)   | Cheap! CAN & Modbus! | 1 (+ 1 soldered add-on)
+| LilyGo T-CAN485 |  [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%90CAN485)   | Cheap! CAN & Modbus! | 1 (+ 1 soldered add-on)
 | Stark CMR Module | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR) | Professional HW, CE certified, Massive I/O | 2
 | LilyGo T-2CAN | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%902CAN) | Cheap! Dual isolated CAN | 2 (+ 1 soldered add-on)
 | 3LB | Coming soon | Open source triple-CAN | 3
