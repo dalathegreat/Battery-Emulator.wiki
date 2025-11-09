@@ -1,6 +1,9 @@
 ## Hardware basics
 The LilyGo T-CAN485 is what the Battery-Emulator originally started development with. It is a very cheap microcontroller, that runs the entire project easily.
 
+> [!TIP]
+> Only get this board if you need Modbus. For CAN components, the new [T-2CAN](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%902CAN) board is easier for beginners
+
 <img width="561" height="204" alt="image" src="https://github.com/user-attachments/assets/2c40dcc5-b2f3-4f32-80e9-8fa4c88c830a" />
 
 ## Purchase link
