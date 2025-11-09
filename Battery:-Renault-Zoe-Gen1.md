@@ -48,6 +48,10 @@ There are also two other fuses inside the pack. There is a fuse under the cover 
 | Relays | [Aliexpress DIN](https://www.aliexpress.com/item/1005007825084745.html) - get the "DC control DC CN" version (schematic to be added to this page)|
 
 ## Wiring diagrams
+
+> [!IMPORTANT]
+> This battery does not have a negative contactor. You only control precharge and positive contactor.
+
 Example of contactor control via SSR relays:
 
 ![image](https://github.com/user-attachments/assets/f664841e-c1fa-44af-af8a-f65001a8f356)
