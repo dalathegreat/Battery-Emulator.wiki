@@ -56,6 +56,8 @@ Example of contactor control via SSR relays, connected to a LilyGo T-CAN485 boar
 
 ![image](https://github.com/user-attachments/assets/f664841e-c1fa-44af-af8a-f65001a8f356)
 
+Example of contactor control via SSR relays, connected to a Stark CMR board:
+
 ![image](https://github.com/user-attachments/assets/02b71582-b97c-4eca-826c-c5f70c9832a9)
 
 Alternate version with one power supply and 2 SSR DD NO relays using StarkCMR v2 (this version does not have BMS reset relay / function): 
