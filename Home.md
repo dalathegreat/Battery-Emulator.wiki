@@ -10,7 +10,7 @@
 - Follow the [installation guidelines](https://github.com/dalathegreat/Battery-Emulator/wiki/Installation-guidelines) section for how to install and commission your battery properly :notebook: 
 
 ## Where do I get the hardware needed?
-There are many hardware kits that can run the Battery-Emulator software. The cheapest and most common board is the "LilyGo T-CAN485". For those that need more reliable and certifiable hardware, the "Stark CMR" is highly recommended. Here are all alternatives:
+There are many hardware kits that can run the Battery-Emulator software. Cheap options are the "LilyGo T-CAN485" (1x CAN, 1x RS485) or the "LilyGo T-2CAN" (2x CAN). For those that need more reliable and certifiable hardware, the "Stark CMR" is highly recommended. Here are all alternatives:
 
 |  Product |  Product Link | Notes | CAN interfaces |
 | :--------: | :---------: | :---------: | :---------: |
