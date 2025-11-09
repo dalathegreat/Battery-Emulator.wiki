@@ -52,7 +52,7 @@ There are also two other fuses inside the pack. There is a fuse under the cover 
 > [!IMPORTANT]
 > This battery does not have a negative contactor. You only control precharge and positive contactor.
 
-Example of contactor control via SSR relays:
+Example of contactor control via SSR relays, connected to a LilyGo T-CAN485 board:
 
 ![image](https://github.com/user-attachments/assets/f664841e-c1fa-44af-af8a-f65001a8f356)
 
