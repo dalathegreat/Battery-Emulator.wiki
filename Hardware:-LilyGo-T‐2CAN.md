@@ -74,13 +74,15 @@ The underside of the board has pads for a 26-pin 2.54mm-pitch pin header.
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/0e2513c9-1ee2-430f-b2a2-e1d0e213ee98" />
 
-You can either solder directly to the pads, or attach a 2x13P header and use a ribbon connector or Duponts.
+You can either solder directly to the pads, or attach a 2x13P header and use Duponts.
 
-<img width="352" height="284" alt="image" src="https://github.com/user-attachments/assets/0277b763-a9c2-40ff-b4a7-ebae4a113276" /> <img width="300" alt="image" src="https://github.com/user-attachments/assets/ed94ef69-827d-44ac-adfb-21ad8d0c3d2f" />
+<img width="273" height="273" alt="image" src="https://github.com/user-attachments/assets/408438e3-619c-4f66-a81d-7837b74e491a" /> <img width="272" height="273" alt="image" src="https://github.com/user-attachments/assets/c4980eea-2914-458e-8fb6-0e3ef3fc1c68" /> <img width="300" alt="image" src="https://github.com/user-attachments/assets/ed94ef69-827d-44ac-adfb-21ad8d0c3d2f" />
 
 #### MCP2518 CAN FD module
 
-A MCP2518 CAN FD module can be connected to the green pins on the diagram above. This can be attached with a 2x5 Dupont connector to the top section of the pin headers. This provides a third non-isolated interface capable of CAN FD (required by some batteries), in addition to the existing two isolated ones.
+<img width="500" alt="MCP2518 module" src="https://github.com/user-attachments/assets/cf47b052-fde3-4c14-85a5-cc3d532e9ccb" />
+
+A MCP2518 CAN FD module can be connected to the green pins on the diagram above. This can be attached with a 2x5 Dupont connector to the top section of the pin headers (you can make up your own cable with a 2x6 Dupont at the other end for the module). This provides a third non-isolated interface capable of CAN FD (required by some batteries), in addition to the existing two isolated ones.
 
 #### LED
 
