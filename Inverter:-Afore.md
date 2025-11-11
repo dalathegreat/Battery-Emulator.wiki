@@ -16,3 +16,8 @@ The Afore inverter works via CAN. The LilyGo board can have both a CAN battery a
 For this inverter type, use the option called "BYD Battery-Box Premium HVS over CAN Bus" under the "Inverter Protocol" setting
 
 <img width="484" height="68" alt="image" src="https://github.com/user-attachments/assets/a85dbc6b-0464-4176-bddd-21a719f9ea15" />
+
+## Note on CAN ID with Nissan LEAF
+> [!IMPORTANT]
+> If you intend on using "Afore CAN" protocol with a 2018+ Nissan LEAF battery, the battery needs to be on a separate CAN bus. The LEAF is using the same CAN IDs as Afore does, so if you try to run them both on the same bus the IDs will collide and values get interpreted wrong
+
