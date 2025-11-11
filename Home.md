@@ -78,6 +78,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH3.0/3.6/4.0/5.0/6.0RS](https://en.sungrowpower.com/productDetail/2444/mv-power-converter-hybrid-inverter-sh3-0-3-6-4-0-5-0-6-0rs) | 1 |✅| Some AU models not supported|80-460V
 | VIESSMANN | Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 | | ⚠️ | Untested, works with HVS / HVM
 | [ZCS Azzurro](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-ZCS-Azzurro) | TODO | 1/3 |✅|
+| [Yingfa] | Hybrid inverter 5kw | 1 |✅| Needs external precharge | 85-400V
 
 
 ## Supported batteries list
