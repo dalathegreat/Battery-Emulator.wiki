@@ -1,13 +1,11 @@
 ## Webserver
-You can interact with the Battery-Emulator via the built in Webserver. Here you can check battery status, change battery settings, update the software over-the-air, check active events, monitor cellvoltages plus much more! It is the preffered way to monitor a newly setup battery system.
+You can interact with the Battery-Emulator via the built in Webserver. Here you can check battery status, change battery settings, update the software over-the-air, check active events, monitor cellvoltages plus much more! It is easy to commission a new system, and the preferred way to monitor a newly setup battery system.
 
 > [!IMPORTANT]  
-> Never expose the Battery-Emulator to the internet. If cybersecurity is a concern, you can remove the entire `#define WEBSERVER`. This disables everything related to Webserver/Wifi/OTA etc.
+> Never expose the Battery-Emulator to the internet without a firewall. If extreme cybersecurity is a concern, you can disable network connectivity entirely in the settings.
 
 ## Prerequisites
-ℹ️ To be able to use the Webserver, make sure that `#define WEBSERVER` is enabled in the `USER_SETTINGS.h` file. This is enabled by default, but incase you made changes to the file it is always good to verify that it is set!
-
-Next up, you need to connect to the Battery-Emulator to either your home Wifi, or connect directly to the access point that the Battery-Emulator itself is broadcasting.
+To be able to use the Webserver, you need to connect to the Battery-Emulator to either your home Wifi, or connect directly to the access point that the Battery-Emulator itself is broadcasting.
 
 ### A: Connect to your home network
 To have the Battery-Emulator accessible in your home network, you need to enter your home wifi credentials into the `USER_SETTINGS.cpp` file. The lines `ssid` and `password` will have placeholders, REPLACE_ME..., this is where you enter your home network credentials. After the file has been modified, flash it onto the hardware via USB.
