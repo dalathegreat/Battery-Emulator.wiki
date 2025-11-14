@@ -26,7 +26,8 @@ Batterie BMU/CMU Info
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/128810834/1b6a7d9c-0701-43fa-82c7-eca76dbdee3a)
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/128810834/b4ef2aeb-7ba8-4979-b46b-0cee2df91a18)
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/128810834/e3ff382f-49c2-4de0-83b6-d6898a939cf4)
-<img width="1624" height="1097" alt="Zrzut_ekranu_2025-07-16_111425-1" src="https://github.com/user-attachments/assets/7de7052d-973a-432d-a1fd-fffabd6ebde0" />
+<img alt="Zrzut_ekranu_2025-07-16_111425-1" src="https://github.com/user-attachments/assets/7de7052d-973a-432d-a1fd-fffabd6ebde0" />
+<img alt="Zrzut_ekranu_2025-07-16_111419" src="https://github.com/user-attachments/assets/a04d09fb-d5f0-4d83-8f1f-5ba11107497a" />
 
 
 Images etc.
