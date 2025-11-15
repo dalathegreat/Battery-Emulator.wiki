@@ -5,7 +5,7 @@ The BECom hardware is an open source hardware design created specifically for th
 The board has IO for 2x CAN batteries, along with contactor control for each battery. It also features a CAN interface for the inverter, and a Modbus RS485 connector. The inverter comms (CAN and RS485) are electrically isolated
 
 
-<img width="1522" height="1295" alt="image" src="https://github.com/user-attachments/assets/b7a9c762-9cdd-45a6-8421-fef5d28dd56a" />
+<img alt="image" src="https://github.com/user-attachments/assets/b7a9c762-9cdd-45a6-8421-fef5d28dd56a" />
 
 ## Hardware info
 The hardware has more details on this Github page** TODO WHERE IS LINK?**
