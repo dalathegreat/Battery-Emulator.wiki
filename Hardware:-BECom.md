@@ -16,7 +16,7 @@ TODO?
 > [!NOTE]
 > This has an included Antenna that needs to be mounted for good Wifi performance. Failure to install this will lead to connectivity issues
 
-<img width="574" height="759" alt="image" src="https://github.com/user-attachments/assets/562b4238-4003-49ac-9356-255d5345f3e0" />
+<img alt="image" src="https://github.com/user-attachments/assets/562b4238-4003-49ac-9356-255d5345f3e0" />
 
 ## Installing the software
 Follow the [quickstart guide](https://github.com/dalathegreat/Battery-Emulator?tab=readme-ov-file#how-to-install-the-software-) to install the Battery-Emulator software onto the board for the initial setup
