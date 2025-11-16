@@ -31,12 +31,11 @@ The PDM has a 36pin Yazaki connector that handles all low voltage signals.
 
 ### 2014 PDM Pinout
 
-<img width="1765" height="1189" alt="PDM_2014_pinout" src="https://github.com/user-attachments/assets/54c1f450-ba51-456e-b0ca-6befcfb33049" />
+<img width="1320" height="898" alt="Screenshot from 2025-11-16 19-21-02" src="https://github.com/user-attachments/assets/5a8f5bbc-5827-457f-9a6f-7c4a881d01c6" />
 
 ### 2013 PDM Pinout
 
-<img width="1743" height="2070" alt="PDM_2013_pinout" src="https://github.com/user-attachments/assets/446dd6b7-b697-495a-bbbc-3687f502550c" />
-
+<img width="870" height="1039" alt="Screenshot from 2025-11-16 19-21-53" src="https://github.com/user-attachments/assets/78e39332-5356-4f21-82d7-c2323057cf18" />
 
 ## Type 2 AC wiring
 ![type_2](https://github.com/user-attachments/assets/cffdf79a-fa16-49c6-a0b4-66cded3ef0c3) ![type2_socket](https://github.com/user-attachments/assets/2e0564f8-53c6-45a7-836e-229fa1ddeac3) ![type2_wires](https://github.com/user-attachments/assets/0c2158db-5ac6-4187-b1c8-d8e1574d1a10)
