@@ -30,7 +30,7 @@ The PDM has a 36pin Yazaki connector that handles all low voltage signals.
 - Pin 30 - Connect to green wire on the Type1 port (For type 2 connect to the white wire - CP)
 
 here the complete pinout
-<img width="1560" height="990" alt="Screenshot from 2025-11-16 19-24-58" src="https://github.com/user-attachments/assets/54b750a5-da13-4382-a1e7-621da493af68" />
+<img width="1681" height="703" alt="Screenshot from 2025-11-16 19-27-15" src="https://github.com/user-attachments/assets/91a9b24d-1369-46bd-9822-aa5060cc3a4d" />
 
 
 ### 2014 PDM Pinout
