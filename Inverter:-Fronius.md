@@ -9,12 +9,12 @@ The code works with the following Fronius inverters
 * Fronius Symo Gen24 Plus (all sizes)
 * Fronius Symo Hybrid 3.0/4.0/5.0-3-S (ℹ️ no longer available for purchase)
 
-Fronius has today (23.04.2025) deployed a new software version today that broke compatibility with Battery-Emulator versions below 8.11.0
+On this date (23.04.2025) Fronius deployed a new software version that momentarily broke compatibility with Battery-Emulator 
 
-Installed: ROW 1.35.8-1 (Working ✅ )
-New: ROW 1.36.5-1 (Breaks ❌ )
+- Installed: ROW 1.35.8-1 (Working ✅ ) Works with BE versions below 8.11.0
+- New: ROW 1.36.5-1 (Breaks ❌ ) Works with BE versions above 8.12.0
 
-This version changes how Modbus behaves, this is listed in the changelog: Inverter does not accept invalid Modbus values anymore (resolved for multiple registers). We deployed a software fix for this in version [8.11.0](https://github.com/dalathegreat/Battery-Emulator/releases/tag/v8.11.0)
+It is recommended to always use latest software version of both the Fronius inverter and the Battery-Emulator
 
 If you are still having issues, you can roll back to the older version. Rollback can be performed from the local web interface under System/Update:
 
