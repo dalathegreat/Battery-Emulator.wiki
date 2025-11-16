@@ -35,7 +35,8 @@ here the complete pinout
 
 ### 2014 PDM Pinout
 
-<img width="1320" height="898" alt="Screenshot from 2025-11-16 19-21-02" src="https://github.com/user-attachments/assets/5a8f5bbc-5827-457f-9a6f-7c4a881d01c6" />
+<img width="2016" height="820" alt="Screenshot from 2025-11-16 19-30-18" src="https://github.com/user-attachments/assets/36ba4c58-4aed-4ce7-bc64-bccd67c780b9" />
+
 
 ### 2013 PDM Pinout
 
