@@ -13,6 +13,10 @@ The following LEAF PDMs are supported:
 ## Low voltage wiring diagram 🗺️ 
 The PDM has a 36pin Yazaki connector that handles all low voltage signals.
 
+!!! BEAWARE !!! pinout mapping change depending on car production year
+
+### >= 2015 PDM pinout (need to verify that pinout is the same for > 2017 ZE1 models)
+
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/4822552d-eee6-48ca-9aa0-55c8af72c3f9)
 
 - Pin 9 - 12V
