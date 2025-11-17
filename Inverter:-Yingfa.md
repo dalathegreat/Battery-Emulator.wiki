@@ -16,10 +16,10 @@ There seem to be no issues as of now.
 The i3 battery cannot handle the precharge because the capacitance of the inverter is larger than it expects, so a switch with a resistor has to be added.
 In my case I have 2 separate circuit breakers one negative and one positive. 
 You need to have one of the breakers closed and one open. 
-Once you close the contactors you can use a switch with a resistor in series to bypass the open circuit breaker. A 25 Ohm 50 Watt resistor will precharge the capacitor in less than a second. You will notice the screen of the inverter turn on, you will need to close the the second breaker before the inverter starts to pull power as it will probably burn the resistor! Alternatively you can also pause the Battery Emulator in the web interface before beforehand.
+Once you close the contactors you can use a switch with a resistor in series to bypass the open circuit breaker. A 25 Ohm 50 Watt resistor will precharge the capacitor in less than a second. You will notice the screen of the inverter turn on, you will need to close the the second breaker before the inverter starts to pull power as it will probably burn the resistor! Alternatively you can also pause the Battery Emulator in the web interface beforehand.
 
 ## Battery
-Confirmed working with a I3 battery and a lilygo T-2Can SOC is properly displayed and voltage limits as well.
+Confirmed working with a I3 battery and a lilygo T-2Can. SOC is properly displayed and voltage limits as well.
 Should work with any battery that is compatible with the battery emulator really
 
 #### Special Notes
