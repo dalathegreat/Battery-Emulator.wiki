@@ -16,6 +16,7 @@ All i3 batteries have the following length/width/height 1660mm x 964mm x 174mm
 
 > [!IMPORTANT] 
 > The BMS (SME) inside the i3 battery will store crash data. If the battery comes from a really hard crash that triggered enough airbags, there is a possibility that the SME has entered a locked state, and will never engage the contactors. The only way to unlock the battery is with an expensive BMW tool called "EoS Tester" that costs 10k€.
+
 According to a user you can swap the SME board with one from eBay or other places online and it will work with battery emulator, though not with a BMW i3 since it will need to be EoS tested.
 You have been warned!
 
@@ -103,7 +104,8 @@ Connect the wiring as follow:
 The GPIO that controls the WUP signal depends on your BE hardware:
 - LilyGo T-CAN485: GPIO 25 (For double bat GPIO 32 is used for secondary BMW i3 battery)
 - Stark CMR: GPIO 25 (For double bat GPIO 32 is used for secondary BMW i3 battery)
-- LilyGo T-2CAN: GPIO 40 (For double bat GPIO 38 is used for secondary BMW i3 battery) since a recent update WUP has been moved to GPIO 1! This requires you to buy qwic wires or jst sh 1.0 can be found on Amazon or AliExpress with a few cm or wire crimped to them.
+- LilyGo T-2CAN: GPIO 40 (For double bat GPIO 38 is used for secondary BMW i3 battery) 
+-Since a recent update WUP has been moved to GPIO 1! This requires you to buy qwic wires or jst sh 1.0. These can be found on Amazon or AliExpress with a few cm or wire crimped to them.
 
 
 The wakeup signal needs to be actuated by the Battery-Emulator, and as soon as messages start to come through from the battery we reply. This ensures a reliable startup. Same goes for rebooting/shutting down the battery. The Battery-Emulator sets WUP to low incase we need to command the BMS off.
