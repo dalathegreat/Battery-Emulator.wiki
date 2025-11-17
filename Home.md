@@ -31,7 +31,7 @@ The following solar inverters have support. Remember to double check that the vo
 - :star::star::star: Very well supported inverter. Multiple success stories. Beginner friendly.
 
 |  Vendor |  Product Name | phases | Supported | Notes | Battery voltage |
-| :--------: | :---------: | :---------: | :---------: | :---------: | :---------: |
+| :--------: | :---------: | :---------: | :---------: | :----------: | :---------: |
 | [Afore](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Afore)  | [Afore AF17K-THA 230V](https://www.aforenergy.com/product/three-phase-hybrid-storage-inverter-3-17-kw-delta-voltage-series/) | 3 | ✅ | Good option for Norway IT | 150–800V
 | Canadian Solar | CSI-TE & CSI-HE & CSI-BHE Series | | ⚠️ | Untested, works with HVS / HVM
 | [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Deye) | [SUN-(5-20)K-SG01HP3-EU-AM2](https://www.deyeinverter.com/product/hybrid-inverter-1/sun5-6-8-10-12-15-20ksg01hp3euam2-520kw-three-phase-2-mppt-hybrid-inverter-high-voltage-battery.html) | 3 |✅ ( :star::star::star: )|| Requires precharge
