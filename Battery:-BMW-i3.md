@@ -15,7 +15,9 @@ All i3 batteries have the following length/width/height 1660mm x 964mm x 174mm
 ## Word of caution when buying i3 batteries ⚠️
 
 > [!IMPORTANT] 
-> The BMS (SME) inside the i3 battery will store crash data. If the battery comes from a really hard crash that triggered enough airbags, there is a possibility that the SME has entered a locked state, and will never engage the contactors. The only way to unlock the battery is with an expensive BMW tool called "EoS Tester" that costs 10k€. You have been warned!
+> The BMS (SME) inside the i3 battery will store crash data. If the battery comes from a really hard crash that triggered enough airbags, there is a possibility that the SME has entered a locked state, and will never engage the contactors. The only way to unlock the battery is with an expensive BMW tool called "EoS Tester" that costs 10k€.
+According to a user you can swap the SME board with one from eBay or other places online and it will work with battery emulator, though not with a BMW i3 since it will need to be EoS tested.
+You have been warned!
 
 <a name="CAUTIONCONTACTORSWELDED"></a>
 > [!CAUTION] 
@@ -38,7 +40,7 @@ For this battery type, use the option called "BMW i3" under the "Battery Protoco
 ## Connection diagram
 
 ### High voltage connector
-The HV connector needs to be plugged in for the battery to be able to turn on (Interlock detection)
+Right beside the HV connector there is a plug with 2 small pins, these need to be bridged either with the original plug, or shorted with a jumper for the battery to be able to turn on (Interlock detection)
 
 [<img src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c2928a1c-2760-4727-9bf5-b3f24eda46cb" width="300">](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c2928a1c-2760-4727-9bf5-b3f24eda46cb)
 
@@ -47,10 +49,12 @@ The HV connector needs to be plugged in for the battery to be able to turn on (I
 ### High voltage connector (E196*1B)
 * Pin 1 = HV+
 * Pin 2 = HV-
+The HV connector has + and - marked on it.
 
 #### HVIL part of high voltage connector (E196*01B)
 * Pin 1 HVIL (loop to 2)
 * Pin 2 HVIL (loop to 1)
+Can also be bridged with jumper wires.
 
 #### <a name="HVCableMod"></a> High voltage cable modification
 
@@ -99,7 +103,8 @@ Connect the wiring as follow:
 The GPIO that controls the WUP signal depends on your BE hardware:
 - LilyGo T-CAN485: GPIO 25 (For double bat GPIO 32 is used for secondary BMW i3 battery)
 - Stark CMR: GPIO 25 (For double bat GPIO 32 is used for secondary BMW i3 battery)
-- LilyGo T-2CAN: GPIO 40 (For double bat GPIO 38 is used for secondary BMW i3 battery)
+- LilyGo T-2CAN: GPIO 40 (For double bat GPIO 38 is used for secondary BMW i3 battery) since a recent update WUP has been moved to GPIO 1! This requires you to buy qwic wires or jst sh 1.0 can be found on Amazon or AliExpress with a few cm or wire crimped to them.
+
 
 The wakeup signal needs to be actuated by the Battery-Emulator, and as soon as messages start to come through from the battery we reply. This ensures a reliable startup. Same goes for rebooting/shutting down the battery. The Battery-Emulator sets WUP to low incase we need to command the BMS off.
 
