@@ -6,6 +6,8 @@ Double Battery means running two battery packs at the same time. This doubles th
 
 Good info on running multiple packs and associated risks: https://www.orionbms.com/manuals/pdf/parallel_strings.pdf
 
+If you need more capacity than Double Battery provides, you can also go [Triple Battery](https://github.com/dalathegreat/Battery-Emulator/wiki/Triple-Battery)
+
 ### How does it work?
 The batteries get connected in parallel. This means the voltage stays the same, but the capacity doubles.
 
