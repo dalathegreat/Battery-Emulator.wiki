@@ -15,10 +15,9 @@ All i3 batteries have the following length/width/height 1660mm x 964mm x 174mm
 ## Word of caution when buying i3 batteries ⚠️
 
 > [!IMPORTANT] 
-> The BMS (SME) inside the i3 battery will store crash data. If the battery comes from a really hard crash that triggered enough airbags, there is a possibility that the SME has entered a locked state, and will never engage the contactors. The only way to unlock the battery is with an expensive BMW tool called "EoS Tester" that costs 10k€.
+> The BMS (SME) inside the i3 battery will store crash data. If the battery comes from a really hard crash that triggered enough airbags, there is a possibility that the SME has entered a locked state, and will never engage the contactors. The only way to unlock the battery is with an expensive BMW tool called "EoS Tester" that costs 10k€. 
+Update: According to a user you can swap the SME board with one from eBay or other places online and it will work with battery emulator, though not with a BMW i3 since it will need to be EoS tested.
 
-According to a user you can swap the SME board with one from eBay or other places online and it will work with battery emulator, though not with a BMW i3 since it will need to be EoS tested.
-You have been warned!
 
 <a name="CAUTIONCONTACTORSWELDED"></a>
 > [!CAUTION] 
