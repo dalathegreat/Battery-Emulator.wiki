@@ -71,8 +71,8 @@ The TX/RX pins are also used by the bootloader when the ESP32 starts up, which s
 ### Expansion header
 
 The underside of the board has pads for a 26-pin 2.54mm-pitch pin header.
+<img width="1130" height="434" alt="image" src="https://github.com/user-attachments/assets/9388db98-4258-48bd-ae82-63c85212fd0d" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/e87858f4-35e8-49cf-a5b9-e9caa77a90aa" />
 
 You can either solder directly to the pads, or attach a 2x13P header and use Duponts.
 
