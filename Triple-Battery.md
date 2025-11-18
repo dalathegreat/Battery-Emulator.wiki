@@ -9,3 +9,8 @@ At the moment the following 3-CAN boards are supported:
 Coming soon hardware:
 - 3LB
 - BECom
+
+## Supported integrations
+The following batteries have support for Triple operation
+
+- Nissan LEAF/eNV200 24/30/40/62kWh ✅
