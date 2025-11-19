@@ -60,14 +60,14 @@ The polarity of the High Voltage outputs can be seen here, Left is **positive**,
 
 
 ## Compiling the software
-Enable the `CMFA_EV_BATTERY` option in USER_SETTINGS.h.
+Enable the `CMFA platform, 27 kWh battery` option in the software
 
-Do **NOT** use PWM_CONTACTOR_CONTROL.
+Do **NOT** use PWM contactor control.
 
 Spring keeps the HV voltage between 218V (0% SOC) and 304V (100% SOC)
 You can adjust SOC min percentage and SOC max percentage from the emulator settings to keep the battery voltage somewhere in the above voltage range. Like -5 / 85 with current build (june 2025)
 
-If you see strange cell imbalance or HV voltages - reset the BMS: Pause charge/discharge, open contactors, cut 12V to the battery for ~30sec, then apply 12V again, close contactors, resume charge/discharge. You might need to reset the emulator.
+This battery also benefits from automated 30s daily resets, like the Nissan LEAF platform. This can be automated with BMS power output
 
 ## Completed builds:
 DIY wooden support, with space for the fuse underneath
