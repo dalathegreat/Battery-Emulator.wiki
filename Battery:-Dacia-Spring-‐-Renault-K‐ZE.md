@@ -21,7 +21,7 @@ These batteries have 72 cells in series, which creates an operating voltage of a
 ## Software configuration
 For this battery type, use the option called "CMFA platform, 27kWh battery" under the "Battery Protocol" setting
 
-<img width="599" height="81" alt="image" src="https://github.com/user-attachments/assets/52629856-b21c-4f67-b90f-0c7f0a14a819" />
+<img alt="image" src="https://github.com/user-attachments/assets/52629856-b21c-4f67-b90f-0c7f0a14a819" />
 
 ## Wiring diagram, Low Voltage
 
