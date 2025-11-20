@@ -1,0 +1,14 @@
+# Adds support for 128x64 SSD1306 I2C OLED displays
+
+showing battery status and events.
+Currently only on Lilygo T-2CAN, using the second QWIIC connector (SDA=GPIO1, SCL=GPIO2).
+
+![image](https://github.com/user-attachments/assets/8067f8d4-d160-4811-b814-44f896e0bcf1)
+
+
+## Part needed 
+Incase your not sure where to get them from
+|  Product |  Purchase Link |
+| :--------: | :---------: |
+| Display |  [I2C SSD1306](https://a.aliexpress.com/_EInVnDS)   |
+| QWIIC 4pin |  [Aliexpress](https://a.aliexpress.com/_EugpEKC)   |
