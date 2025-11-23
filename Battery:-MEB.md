@@ -231,7 +231,7 @@ For the 8s3p module you need to use the JK BMS B2A16S active balancer as it has 
 
 For the 12s2p it doesn’t really matter which one you decide to use as the module voltage is high enough and within range of both of the balancers.
 
-![JK B2A16S](https://github.com/user-attachments/assets/ac29cb7c-15ca-436d-89d1-54f9ddcb14b0)
+<img width="700" height="751" alt="JK_B2A16S" src="https://github.com/user-attachments/assets/39b559fe-46ba-4c40-8636-bc85b281a2c0"/>
 
 ## Making the connectors
 Follow the guide on https://www.evcreate.com/using-volkswagen-meb-battery-modules/#connecting-bms
