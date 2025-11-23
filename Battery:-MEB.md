@@ -216,6 +216,53 @@ Check if error is gone via Lilygo
 
 party time!
 
+# Manually balancing a module
+
+## Important information
+The balancing of the modules is working and is automatically controlled by the BMS when there is a significant imbalance. It seems to only get activated during the charging cycle of the battery, but this needs to be verified by other users. If there is a significant imbalance when first buying the battery, it is easier to manually balance the battery first.
+
+Depending on the type of battery pack you have, you need to make sure to buy the correct balancer as the supply voltage is different.
+
+Module voltages:
+* 8s3p module (82kWh) = ±33V
+* 12s2p module (62kWh, 55kWh & 48kWh) = ±50V (OK for 48V systems)
+
+For the 8s3p module you need to use the JK BMS B2A16S active balancer as it has a lower voltage range of 24V - 70V while the B2A24S (the standard one you find on the JK BMS website) has a voltage range of 40V - 100V. The B2A24S will not start up as the module voltage is out of range. While you can use a DC-DC boost module to make it work according to JK BMS, it becomes unnecessary complex as you don’t need the 24 cell balancer for either MEB module type.
+
+For the 12s2p it doesn’t really matter which one you decide to use as the module voltage is high enough and within range of both of the balancers.
+
+![JK B2A16S](https://github.com/user-attachments/assets/ac29cb7c-15ca-436d-89d1-54f9ddcb14b0)
+
+## Making the connectors
+Follow the guide on https://www.evcreate.com/using-volkswagen-meb-battery-modules/#connecting-bms
+
+The white connector is the module connector for the 8s module, the black connector is the module connector for the 12s module.
+
+Cut the wires of the blue/brown connector and solder them to the corresponding leads of the balancer. The wire of the last positive cell also needs to be connected to the PWR input of the balancer.
+
+
+## Module lay-out
+The battery modules follow the order they are plugged into the CMU modules. You can see the alternating brown, blue, … connectors indicating the module order. 
+
+![MEB module order](https://github.com/user-attachments/assets/20c3c0bb-6b04-4774-914f-4783ee6f745f)
+
+In this case cell 31, 33, 49, 65, 72 and 88 need to be balanced or module 4, 5, 7, 9 and 11.
+
+<img width="2244" height="1400" alt="MEB_Cell_Monitor" src="https://github.com/user-attachments/assets/1312f45e-c785-48e5-b7f3-9ea6c86438ed" />
+
+
+## Steps
+1. Charge the entire pack to 100% or until all of the cells are around 4,15V;
+2. Split the battery pack in two by removing the middle connector in the back;
+3. Remove all of the other orange module connectors. Make sure to follow the correct order as mentioned above;
+4. Remove all the BMS connectors and unplug all of the module connectors (black/white);
+5. Verify that all the modules are approximately the same voltage and connect them in parallel. Now all of the modules will start to equalize their voltage on module level. It is important that all of the modules have the same voltage before connecting them in parallel to prevent high balancing currents! You can used 1,5mm2 wire, the maximum current in this case was ± 5A. Make sure to not let the parallel wire touch anything else than the intended terminals!!! Connecting the modules in parallel is important to prevent the module that is being balanced to have a lower module voltage than the rest of the pack. The active balancer will actively move charge from one cell to another, but it is never a 100% efficient. By connecting the modules in parallel the balancer will balance the individual cells and the parallel connection makes sure all of the modules keep the same voltage.
+6. Plug the balancer in the module that needs to be balanced. When first plugging in the balancer you need to configure the cell number and the maximum balancing current. DO NOT exceed 300mA!!! If the balancing current is too high you risk blowing the fuse inside the module, this cannot be repaired. Even though the B2A16S claims a minimum balancing current of 100mA, the settings don’t allow anything lower than 300mA;
+7. Enable balancing and wait. The 120mV imbalance of cell 31 took about 8 days to fully equalize;
+9. Reassemble the battery when finised.
+
+![PXL_20251115_120208330](https://github.com/user-attachments/assets/80f3a70d-8802-4445-bff2-73a0727d1a29)
+
 
 ### Extra info
 From safety testing, we have concluded that the MEB batteries will automatically open contactors if the temperature sensors inside the battery goes over 70*C. (We automatically write 0W allowed if temperature goes too high, but nice to know there is an extra layer of safety built into the MEB BMS)
