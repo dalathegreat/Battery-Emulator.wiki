@@ -248,8 +248,7 @@ The battery modules follow the order they are plugged into the CMU modules. You 
 
 In this case cell 31, 33, 49, 65, 72 and 88 need to be balanced or module 4, 5, 7, 9 and 11.
 
-<img width="2244" height="1400" alt="MEB_Cell_Monitor" src="https://github.com/user-attachments/assets/1312f45e-c785-48e5-b7f3-9ea6c86438ed" />
-
+<img width="1620" height="1384" alt="MEB_Cell_Monitor" src="https://github.com/user-attachments/assets/10c251b0-a392-459a-ae3a-f8f8bbaa32d7" />
 
 ## Steps
 1. Charge the entire pack to 100% or until all of the cells are around 4,15V;
@@ -259,7 +258,11 @@ In this case cell 31, 33, 49, 65, 72 and 88 need to be balanced or module 4, 5, 
 5. Verify that all the modules are approximately the same voltage and connect them in parallel. Now all of the modules will start to equalize their voltage on module level. It is important that all of the modules have the same voltage before connecting them in parallel to prevent high balancing currents! You can used 1,5mm2 wire, the maximum current in this case was ± 5A. Make sure to not let the parallel wire touch anything else than the intended terminals!!! Connecting the modules in parallel is important to prevent the module that is being balanced to have a lower module voltage than the rest of the pack. The active balancer will actively move charge from one cell to another, but it is never a 100% efficient. By connecting the modules in parallel the balancer will balance the individual cells and the parallel connection makes sure all of the modules keep the same voltage.
 6. Plug the balancer in the module that needs to be balanced. When first plugging in the balancer you need to configure the cell number and the maximum balancing current. DO NOT exceed 300mA!!! If the balancing current is too high you risk blowing the fuse inside the module, this cannot be repaired. Even though the B2A16S claims a minimum balancing current of 100mA, the settings don’t allow anything lower than 300mA;
 7. Enable balancing and wait. The 120mV imbalance of cell 31 took about 8 days to fully equalize;
-9. Reassemble the battery when finised.
+9. Reassemble the battery when finished, make sure the follow the torque specs when tightening the bolts ⬇️ 
+
+<img width="763" height="1087" alt="Torque specificaties MEB" src="https://github.com/user-attachments/assets/d8811fdb-efaf-4861-aa26-3e52fbb1c34e" />
+
+Example of balancing current after connecting the modules in parallel ⬇️ 
 
 ![PXL_20251115_120208330](https://github.com/user-attachments/assets/80f3a70d-8802-4445-bff2-73a0727d1a29)
 
