@@ -248,7 +248,7 @@ The battery modules follow the order they are plugged into the CMU modules. You 
 
 In this case cell 31, 33, 49, 65, 72 and 88 need to be balanced or module 4, 5, 7, 9 and 11.
 
-<img width="1620" height="1384" alt="MEB_Cell_Monitor" src="https://github.com/user-attachments/assets/10c251b0-a392-459a-ae3a-f8f8bbaa32d7" />
+<img width="1620" height="1184" alt="MEB_Cell_Monitor" src="https://github.com/user-attachments/assets/10c251b0-a392-459a-ae3a-f8f8bbaa32d7" />
 
 ## Steps
 1. Charge the entire pack to 100% or until all of the cells are around 4,15V;
