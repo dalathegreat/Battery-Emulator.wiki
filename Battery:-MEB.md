@@ -238,7 +238,10 @@ Follow the guide on https://www.evcreate.com/using-volkswagen-meb-battery-module
 
 The white connector is the module connector for the 8s module, the black connector is the module connector for the 12s module.
 
-Cut the wires of the blue/brown connector and solder them to the corresponding leads of the balancer. The wire of the last positive cell also needs to be connected to the PWR input of the balancer.
+Cut the wires of the blue/brown connector and solder them to the corresponding leads of the balancer. The wire of the last positive cell also needs to be connected to the PWR input of the balancer as well.
+
+![20s-battery-writing-diagram](https://github.com/user-attachments/assets/91e7798b-3908-495a-af84-1c4a15b46b4f)
+
 
 
 ## Module lay-out
