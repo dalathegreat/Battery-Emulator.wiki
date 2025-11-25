@@ -21,7 +21,7 @@ The Sofar inverter works via CAN. The LilyGo board can have both a CAN battery a
 ## Which protocol to use
 For this inverter type, use the option called "Sofar BMS (Extended) via CAN" under the "Inverter Protocol" setting
 
-<img width="505" height="96" alt="image" src="https://github.com/user-attachments/assets/bdf5d609-1927-4191-9f4d-f856fd4ea7d5" />
+<img alt="image" src="https://github.com/user-attachments/assets/bdf5d609-1927-4191-9f4d-f856fd4ea7d5" />
 
 > [!IMPORTANT]  
 > If you try to use Pylon: The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. Pylon options are located in the file `/Battery-Emulator/Software/src/inverter/PYLON-CAN.cpp`
@@ -53,7 +53,7 @@ To run two separate batteries on two different DC terminals first you have to en
 
 On the battery emulator side, have one battery configured as 0, and the next 1, etc.
 
-<img width="505" height="96" alt="image" src="https://github.com/user-attachments/assets/bdf5d609-1927-4191-9f4d-f856fd4ea7d5" />
+<img alt="image" src="https://github.com/user-attachments/assets/bdf5d609-1927-4191-9f4d-f856fd4ea7d5" />
 
 
 See the attached .zip file for more info on this protocol
