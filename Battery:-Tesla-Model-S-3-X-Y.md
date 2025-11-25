@@ -203,6 +203,10 @@ Connections info: https://electrek.co/2017/08/24/tesla-model-3-exclusive-battery
 ![image](https://github.com/user-attachments/assets/aa2efff9-a052-460d-90ff-9c6fbfecc912)
 
 ## Note on balancing :b: 
+
+> [!WARNING]  
+> Not all inverters are OK with contactors opening in operation. One user damaged their Fronius inverter while opening contactors under load. Always ensure 0 current before opening contactors, and if unsure, power off inverter.
+
 Tesla batteries are intended to fully charge, and then enter a balancing phase after charging is completed and contactors open. This means that in order to balance the Tesla batteries, you cannot use them 24/7, and have to periodically charge the batteries full (99%) and press the "Pause" button, wait for current to go to 0A, and then press "Open Contactors" button in the webserver.
 
 Tesla batteries will balance ~2mV per 24h or balancing.
@@ -211,9 +215,9 @@ Once you are done balancing, you can press the "Close Contactors" button, and "U
 
 <img width="902" height="289" alt="image" src="https://github.com/user-attachments/assets/7150edc6-0a3d-4ba6-b21f-cca4095ebad3" />
 
-### Periodic forced balancing (Can potentially aid to balance LFP)
+### Periodic forced charge-balancing (Can potentially aid to balance LFP)
 
-To help keep LFP batteries balanced outside of a Tesla vehicle, the emulator has a forced balancing mode. The forced balancing mode can be enabled via the Settings page. It is recommended to run this ?once per month? on Tesla LFP batteries. Before enabling, make sure battery is close to full, and you have enough sun or grid power to continue charging and forcing the balance!
+To help keep LFP batteries balanced outside of a Tesla vehicle, the emulator has a forced charging mode. The forced charging mode can be enabled via the Settings page. It is recommended to run this ?once per month? on Tesla LFP batteries. Before enabling, make sure battery is close to full, and you have enough sun or grid power to continue charging and forcing the balance!
 
 When enabling the Manual LFP balancing , the forced top charge runs for the specified amount of time, set in Balancing max time. The balancing parameters, Balancing float power , Max battery voltage , Max cell voltage and Max cell voltage deviation can also be adjusted from here. During this time, the SOC% is faked towards the inverter, and we allow the charge W set by user. This will help the battery reach higher SOC needed to balance?
 
