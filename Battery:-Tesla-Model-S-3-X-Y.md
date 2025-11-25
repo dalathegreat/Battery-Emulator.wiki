@@ -203,11 +203,11 @@ Connections info: https://electrek.co/2017/08/24/tesla-model-3-exclusive-battery
 ![image](https://github.com/user-attachments/assets/aa2efff9-a052-460d-90ff-9c6fbfecc912)
 
 ## Note on balancing :b: 
-Tesla batteries are intended to fully charge, and then enter a balancing phase after charging is completed and contactors open. This means that in order to balance the Tesla batteries, you cannot use them 24/7, and have to periodically charge the batteries full (99%) and press the "Open Contactors" button in the webserver.
+Tesla batteries are intended to fully charge, and then enter a balancing phase after charging is completed and contactors open. This means that in order to balance the Tesla batteries, you cannot use them 24/7, and have to periodically charge the batteries full (99%) and press the "Pause" button, wait for current to go to 0A, and then press "Open Contactors" button in the webserver.
 
 Tesla batteries will balance ~2mV per 24h or balancing.
 
-Once you are done balancing, you can press the "Close Contactors" button to resume operation
+Once you are done balancing, you can press the "Close Contactors" button, and "Unpause" to resume operation
 
 <img width="902" height="289" alt="image" src="https://github.com/user-attachments/assets/7150edc6-0a3d-4ba6-b21f-cca4095ebad3" />
 
