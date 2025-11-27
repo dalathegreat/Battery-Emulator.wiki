@@ -100,7 +100,7 @@ Currently only on Lilygo T-2CAN, using the second QWIIC connector (SDA=GPIO1, SC
 <img width="419" height="314" alt="image" src="https://github.com/user-attachments/assets/49c7223d-9697-4668-aa17-b516a4b594ed" />
 
 ## Screen parts needed 
-The screens are available in several sizes. Some are monochrome, others are two-tone (each pixel can only show one color, but different regions are different colors). The same 4-pin SH-1.0mm 'QWIIC' cable from LilyGo can be used, also available from AliExpress.
+The screens are available in several sizes. Some are monochrome, others are two-tone (each pixel can only show one color, but different regions are different colors). The same 4-pin SH-1.0mm 'QWIIC' cable from LilyGo can be used, also available from AliExpress. Pay close attention to the pin connections, since the color code is not consistent between cables.
 
 |  Product |  Purchase Link |
 | :--------: | :---------: |
