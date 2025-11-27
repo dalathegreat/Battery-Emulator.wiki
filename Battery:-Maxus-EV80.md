@@ -21,4 +21,15 @@ The battery has an interlock on Connector B that needs to be shorted
 TODO
 - Connector B: Pin 3 to Pin 2 to satisfy interlock detection
 
+The cables are labelled in Chinese
+
+<img width="1098" height="805" alt="image" src="https://github.com/user-attachments/assets/264b841e-327f-4860-9cc6-543090e032ae" />
+
+<img width="1095" height="588" alt="image" src="https://github.com/user-attachments/assets/f2aff619-b6f5-416b-8e3c-b615fac02015" />
+
+
 ## High voltage wiring
+Cable for heater?
+
+<img width="974" height="372" alt="image" src="https://github.com/user-attachments/assets/8fe3d85f-d52c-457b-9a3f-5adabc5bef55" />
+
