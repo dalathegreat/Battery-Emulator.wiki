@@ -58,7 +58,7 @@ You can connect a 4-pin auto-direction 3.3V-supply TTL-RS485 module to the T-2CA
 <img alt="image" src="https://github.com/user-attachments/assets/acc52eea-165e-44f4-a88c-bf2dc9f02262" /> 
 <img alt="image" src="https://github.com/user-attachments/assets/079effb4-5350-4c1c-b9c3-ba6c6e7f9472" />
 
-The connections should be made like this (the colours match the LilyGo cable):
+The connections should be made like this (the colors match the LilyGo cable):
 
 <img alt="image" src="https://github.com/user-attachments/assets/ca1f9619-5ea8-40ca-811f-482ca10adf04" />
 
@@ -100,7 +100,7 @@ Currently only on Lilygo T-2CAN, using the second QWIIC connector (SDA=GPIO1, SC
 <img width="419" height="314" alt="image" src="https://github.com/user-attachments/assets/49c7223d-9697-4668-aa17-b516a4b594ed" />
 
 ## Screen parts needed 
-The screens are available in several sizes. Some are monochrome, others are two-tone (each pixel can only show one color, but different regions are different colors. The same 4-pin SH-1.0mm 'QWIIC' cable from LilyGo can be used, also available from AliExpress.
+The screens are available in several sizes. Some are monochrome, others are two-tone (each pixel can only show one color, but different regions are different colors). The same 4-pin SH-1.0mm 'QWIIC' cable from LilyGo can be used, also available from AliExpress.
 
 |  Product |  Purchase Link |
 | :--------: | :---------: |
