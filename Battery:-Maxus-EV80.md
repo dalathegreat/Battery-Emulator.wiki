@@ -2,7 +2,9 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Compatible Maxus vehicles
+- Maxus EV80
 
+<img width="795" height="692" alt="image" src="https://github.com/user-attachments/assets/85aae160-206d-4e85-9531-3e557227295b" />
 
 ## Low voltage wiring
 
