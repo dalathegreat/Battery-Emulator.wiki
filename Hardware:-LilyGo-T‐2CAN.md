@@ -93,14 +93,15 @@ You can attach a WS2812B LED to the board, connecting to IO35, 5V and GND. It ma
 The contactor outputs provide a 3.3V logic signal, which is insufficient to drive a contactor directly. You can drive relays via a transistor or optoisolator buffer, or use solid state relays (SSRs) which turn on fully at 3V (the voltage may sag below 3.3V).
 
 ### Screen support
-The T-2CAN board can have a 128x64 SSD1306 I2C OLED display attached to it, that will display battery status and events
+The T-2CAN board can have a 128x64 SSD1306/SSD1309 I2C OLED display attached to it, that will display battery status, events and WiFi info.
 
 Currently only on Lilygo T-2CAN, using the second QWIIC connector (SDA=GPIO1, SCL=GPIO2).
 
-![image](https://github.com/user-attachments/assets/8067f8d4-d160-4811-b814-44f896e0bcf1)
+<img width="419" height="314" alt="image" src="https://github.com/user-attachments/assets/49c7223d-9697-4668-aa17-b516a4b594ed" />
 
 ## Screen parts needed 
-Incase your not sure where to get them from
+The screens are available in several sizes. Some are monochrome, others are two-tone (each pixel can only show one color, but different regions are different colors. The same 4-pin SH-1.0mm 'QWIIC' cable from LilyGo can be used, also available from AliExpress.
+
 |  Product |  Purchase Link |
 | :--------: | :---------: |
 | Display |  [0.96](https://a.aliexpress.com/_EInVnDS)   |
