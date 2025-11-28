@@ -39,9 +39,11 @@ Completed product:
 
 <img width="740" height="372" alt="image" src="https://github.com/user-attachments/assets/2348977a-35b3-4e4f-bdcd-f4e14eabb14d" />
 
-#### Expanding the board further
-A DIN mounting solution with CANFD and contactor drivers
-https://github.com/dalathegreat/Battery-Emulator/wiki/LilyGo-T%E2%80%90CAN485-&-CAN%E2%80%90FD-Motherboard
+### Expanding the board further
+To make the board even more professional (DIN mounting solution with CANFD and contactor drivers built in), you can get the [LilyGo T‐CAN485 & CAN‐FD Motherboard](https://github.com/dalathegreat/Battery-Emulator/wiki/LilyGo-T%E2%80%90CAN485-&-CAN%E2%80%90FD-Motherboard)
+
+<img width="597" height="502" alt="image" src="https://github.com/user-attachments/assets/7c28b695-1856-416e-b193-68efe09de966" />
+
 
 ## Enhancements notes, things to know
 The chip has the tendacy to run quite hot. Some people book good results by adding a RAM or Raspberry Pi heatsinks on the chip, reducint the heat.
