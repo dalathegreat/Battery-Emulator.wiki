@@ -144,6 +144,13 @@ Example, Nissan LEAF battery case connected to PE
 
 ![image](https://github.com/user-attachments/assets/ac1918e2-6e1c-4f60-b4e6-3ba8e7c11392)
 
+### Loss of isolation :zap: 
+If either HV+ or HV- touches protective earth, the solar inverter will detect this and throw an loss of isolation / insulation resistance too low error message, and stop operation. Troubleshooting this can be tricky, and requires extreme caution since high voltage can be present in protective earth.
+
+Example, wire shielding cut too close to copper, making the shield touch HV-. This was causing inverter to stop operation
+
+![Uploading image.png…]()
+
 
 #### Optional stuff!
 
