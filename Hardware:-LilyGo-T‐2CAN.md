@@ -108,3 +108,8 @@ The screens are available in several sizes. Some are monochrome, others are two-
 | QWIIC 4pin |  [Aliexpress](https://a.aliexpress.com/_EugpEKC)   |
 
 ![image](https://github.com/user-attachments/assets/81e2a575-3e7e-4eb6-8b55-5f4b32c618cf)
+
+To set up the display you need to choice I2C, look at the below picture
+
+![image](https://github.com/user-attachments/assets/d6bbc327-0f7e-4901-95bf-e8b14309d329)
+
