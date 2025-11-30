@@ -131,6 +131,18 @@ NOTE: For beginners it is much easier to use the Stark CMR with this battery, co
 
 Alternative option may be to remove 12V from T30C (ignition), which directly results in contactors opening.
 
+#### AUTOMATIC_PRECHARGE_FAILURE
+At startup, the HV init process starts, and the pre charge relay is activated. Incase precharge fails for some reason (cabling issue), the pack can log P0C7800 , and BE logs AUTOMATIC_PRECHARGE_FAILURE, which can be recovered this way:
+
+- Remove power from full system (BE and battery 12V)
+- Open precharging breaker, which disconnects the HIA4V1 from the battery
+- Add power again, system tries to start precharging but fails -> BE gives AUTOMATIC_PRECHARGE_FAILURE
+- Remove power from full system
+- Reconnect precharging
+- Re-apply power
+- The BMS is in error state which required ODIS to reset -> Precharge Time Too Long P0C7800
+- After clearing this via ODIS it works again normal
+
 ### Info for specific inverters
 #### Solax G4
 Set the following Solax settings to get the battery to work
