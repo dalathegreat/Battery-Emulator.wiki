@@ -6,6 +6,12 @@
 
 <img width="795" height="692" alt="image" src="https://github.com/user-attachments/assets/85aae160-206d-4e85-9531-3e557227295b" />
 
+## Battery overview
+
+<img width="1333" height="697" alt="image" src="https://github.com/user-attachments/assets/ed13e82a-ce69-4ed3-8c56-6ba49d4b528f" />
+
+Left to right,  Low voltage connector, service disconnect switch, high voltage connector
+
 ## Low voltage wiring
 
 Apart from the HV plug, the BMS has two plugs "A" and "B", A seems to be responsible for charging, B for everything else.
