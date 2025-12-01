@@ -68,10 +68,43 @@ RS485 needs a 120 ohm termination resistor at each end of the bus, for best perf
 
 The TX/RX pins are also used by the bootloader when the ESP32 starts up, which sends a brief chunk of debugging information onto the bus at 115200. This will hopefully be ignored by attached RS485 devices - if there are problems, it may be possible to burn an efuse on the ESP32S3 to disable this.
 
+### Configurable port
+
+The second 'QWIIC' connector (the one with GND/3V3/IO01/IO02 on the image above) can be configured for several different functions, via the settings page:
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/d6bbc327-0f7e-4901-95bf-e8b14309d329" />
+
+#### WUP1 / WUP2
+
+These signals are used as wake-up signals for some batteries.
+
+|  T-2CAN pin |  Signal |
+| :--------: | :---------: |
+| IO01 | WUP1 |
+| IO02 | WUP2 |
+
+#### E-Stop / BMS Power
+
+|  T-2CAN pin |  Signal | Function |
+| :--------: | :---------: | :---------: | 
+| IO01 | E-Stop | An input which performs an equipment-stop (sets the inverter current to zero). See [Equipment Stop](https://github.com/dalathegreat/Battery-Emulator/wiki/Equipment-Stop) for more information. |
+| IO02 | BMS Power | An active-high output to drive a contactor/relay to power the BMS. Allows BE to power cycle it periodically. |
+
+#### I2C Display
+
+|  T-2CAN pin |  Signal |
+| :--------: | :---------: |
+| IO01 | SDA |
+| IO02 | SCL |
+
+See below for more information.
+
 ### Expansion header
 
 The underside of the board has pads for a 26-pin 2.54mm-pitch pin header.
 <img width="1100" alt="image" src="https://github.com/user-attachments/assets/90373534-41ed-4cfe-8650-01e41db68482" />
+
+Note that the configurable port setting overrides these pin assignments - for example, if you choose WUP1/WUP2 for the configurable port, these pins will be on the top QWIIC connector, and not the underside expansion header.
 
 You can either solder directly to the pads, or attach a 2x13P header and use Duponts.
 
@@ -98,7 +131,7 @@ Currently only on Lilygo T-2CAN, using the second QWIIC connector (SDA=GPIO1, SC
 
 <img width="419" height="314" alt="image" src="https://github.com/user-attachments/assets/49c7223d-9697-4668-aa17-b516a4b594ed" />
 
-## Screen parts needed 
+#### Screen parts needed 
 The screens are available in several sizes. Some are monochrome, others are two-tone (each pixel can only show one color, but different regions are different colors). The same 4-pin SH-1.0mm 'QWIIC' cable from LilyGo can be used, also available from AliExpress. Pay close attention to the pin connections, since the color code is not consistent between cables.
 
 |  Product |  Purchase Link |
@@ -108,8 +141,4 @@ The screens are available in several sizes. Some are monochrome, others are two-
 | QWIIC 4pin |  [Aliexpress](https://a.aliexpress.com/_EugpEKC)   |
 
 ![image](https://github.com/user-attachments/assets/81e2a575-3e7e-4eb6-8b55-5f4b32c618cf)
-
-To set up the display you need to choice I2C, look at the below picture
-
-![image](https://github.com/user-attachments/assets/d6bbc327-0f7e-4901-95bf-e8b14309d329)
 
