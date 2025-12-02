@@ -2,7 +2,7 @@
 Some batteries use CAN-FD insteaf of just CAN. Batteries like Kia EV6 are moving towards the faster and more flexible CAN-FD. The LilyGo hardware does not support CAN-FD protocol, but this can be added with an extra MCP2518FD chip via the GPIO pins, similar to the CAN add-on setup.
 
 > [!TIP]
-> The CAN-FD chip can also be used for normal CAN. Just enable the USE_CANFD_INTERFACE_AS_CLASSIC_CAN , and you can use the add-on chip with classic CAN batteries.
+> The CAN-FD chip can also be used for normal CAN. Just enable the "Use CanFD as classic CAN" , and you can use the add-on chip with classic CAN batteries.
 
 ### Hardware
 The hardware used is an inexpensive chip, "MCP2518FD Pro", which can be purchased [HERE](https://www.aliexpress.com/item/1005006433378885.html)
@@ -54,13 +54,17 @@ The labelling on this board is slightly different:
 NB: Only one GND connector is technically required if the same ground is being used for the LilyGo
 
 ### Software setup
-Start by enabling the `CANFD_ADDON` flag in the `USER_SETTINGS.h` file. Then configure the battery to use this CAN interface in the `USER_SETTINGS.cpp` file. Select `CAN_ADDON_FD_MCP2518` on the component that you intend to connect to the chip.
+Then configure the component you want to use CANFD on, by selecting "CAN FD (MCP2518 add-on)" on the component that you intend to connect to the chip.
+
+<img width="494" height="150" alt="image" src="https://github.com/user-attachments/assets/eb5eec51-ce6d-410c-9e07-6b89db208d42" />
 
 
 > [!NOTE]
 > Remember to configure crystal according to your PCB!
 
-Depending on your add-on board, there may be different oscillator crystals. On the "MCP2518FD Pro" board, it is 40MHz, while on some others, it is 20MHz. If you don’t have a 40MHz oscillator, you need to update `CANFD_ADDON_CRYSTAL_FREQUENCY_MHZ` from `OSC_40MHz` to `OSC_20MHz` in the `USER_SETTINGS.h` file.
+Depending on your add-on board, there may be different oscillator crystals. On the "MCP2518FD Pro" board, it is 40MHz, while on some others, it is 20MHz. If you don’t have a 40MHz oscillator, you need to update `CAN-FD-addon crystal (Mhz):` from `40` to `20` in the settings page
+
+<img width="548" height="112" alt="image" src="https://github.com/user-attachments/assets/27d86751-2c23-422a-869f-68195b2a2538" />
 
 Example picture, board with 40.0Mhz crystal:
 
@@ -70,7 +74,7 @@ Example picture, board with 40.0Mhz crystal:
 The default settings are 500kbit/s arbitration bit rate, and 2 Mbit/s data bit rate. Incase you have a battery that needs some other bit rate settings, this can be changed in the Software.ino file.
 
 ## Testing that the interface works
-If you are unsure if the newly added add-on chip works, you can perform the following loopback test. Connect CAN-H and CAN-L to the native CAN channel with two wires, and set up the code to transmit messages via for instance the SCHNEIDER_CAN protocol. Remember to enable USE_CANFD_INTERFACE_AS_CLASSIC_CAN , and also to configure the .inverter CAN channel to CANFD_ADDON_MCP2518. Once it is all set up, use the [CAN logging page](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging) to verify that you get incoming RX messages that match the TX.
+If you are unsure if the newly added add-on chip works, you can perform the following loopback test. Connect CAN-H and CAN-L to the native CAN channel with two wires, and set up the code to transmit messages via for instance the Schneider V2 protocol. Remember to enable Use CanFD as classic CAN , and also to configure the interfaces as shown below. Once it is all set up, use the [CAN logging page](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging) to verify that you get incoming RX messages that match the TX.
 
 Test settings, for looping back CAN with Schneider CAN to battery CAN
 
