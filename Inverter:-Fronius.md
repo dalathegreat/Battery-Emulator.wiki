@@ -128,3 +128,8 @@ Also note, that Fronius officially supports 2000h offgrid per yer on the Gen24. 
 
 To get around this offgrid limitation, you can create a microgrid using a 48V battery that powers a small inverter, and then connect the Gen24 to this microgrid. Then it will be essentially offgrid, without incrementing the 2000h max counter. Example of this running successfully has been done with a Victron a 7.2kwh(LV) , and FroniusGen24 with a 75Kwh battery(HV)
 
+## Notes on capacity reporting
+Fronius supports 22kWh BYD batteries, and the protocol has a max value of 65536 (unsigned 16bit value) for reporting Wh towards inverter. That means we have to restrict reported Wh number towards the inverter, for example when using a 75kWh Tesla battery, it will show up as max 60kWh in Fronius portal.
+
+Note that this is just a REPORTED value, you can still use the full capacity of the battery. For instance, a 400kWh battery will show up as  60kWh, but the inverter will still use the full 400kWh
+
