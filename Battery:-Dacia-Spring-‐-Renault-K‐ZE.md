@@ -78,5 +78,4 @@ DIY wooden support, with space for the fuse underneath
 ## Note on missing cellvoltages
 If you are not seeing all 72 cells in the cellmonitor page, the fuses on the celltaps might be damaged. Telltale sign is that some values get corrupted and charge current goes to 0. This can be repaired by opening the battery, and repairing the damaged traces.
 
-<img width="1484" height="639" alt="image" src="https://github.com/user-attachments/assets/ee3eded2-1dcf-4497-a2fd-6d199d5997ae" />
-
+![image](https://github.com/user-attachments/assets/ee3eded2-1dcf-4497-a2fd-6d199d5997ae)
