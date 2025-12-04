@@ -168,6 +168,11 @@ The information below is general guidance
 > [!CAUTION]
 > De-energize and isolate the system from all power sources (AC and DC) before performing any physical maintenance, and only qualified personnel should perform these tasks.
 
+## Software update :cd: 
+Perform periodic [over the air software updates](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update) to the Battery-Emulator board. Pay extra attention to the [release notes](https://github.com/dalathegreat/Battery-Emulator/releases), and if you see an improvement concerning the components you are using, update the system. If you see changes concerning Safety, also update the system right away.
+
+- Frequency: Check every 2-3 months if updates are available
+
 ## Terminal tightness :nut_and_bolt: 
 Electrical connections can loosen over time due to thermal cycling (expansion and contraction from heating and cooling during charge/discharge cycles). This is especially noticeable on high power DC systems. A loose connection increases electrical resistance, leading to localized heating, potential fire hazards, and voltage drops that reduce system efficiency.
 
