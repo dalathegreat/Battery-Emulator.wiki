@@ -1,4 +1,4 @@
-### Stark CMR v2
+### What is this?
 The Stark CMR (SCMR) is the only commercially available and CE certified product specifically designed for the Battery Emulator project. It aims to make installs clean, easy, expandable and electrician friendly.<br>Get the SCMR and other related hardware via the official [web shop](https://shop.redispo.se/).
 
 <img src="https://redispose.se/image/catalog/SCMR02.jpg" width="400px" alt="SCMR02"><img src="https://redispose.se/image/catalog/scmr01_5.jpg" width="400px" alt="SCMR01"><br>
