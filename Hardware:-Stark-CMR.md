@@ -1,5 +1,6 @@
 ### Stark CMR v2
 The only commercially available CE certified product specifically designed for the Battery Emulator project.
+[Web shop](https://shop.redispo.se/)
 
 <img src="https://redispose.se/image/catalog/SCMR02.jpg" width="400px" alt="SCMR02"><img src="https://redispose.se/image/catalog/scmr01_5.jpg" width="400px" alt="SCMR01"><br>
 
@@ -41,7 +42,7 @@ Maximum current per GPIO must not exceed 20mA<br/>
 * 1 x JTAG header<br/>
 
 ### Where can I get one?
-Additional information on the Stark CMR and upcoming related products is available at [redispose.se](https://redispose.se) where you also have the option to buy the unit<br/>
+Additional information on the Stark CMR and upcoming related products is available at [shop.redispo.se](https://shop.redispo.se/) where you also have the option to buy the unit<br/>
 On the [project discord](https://www.patreon.com/c/dala) you'll find a thread called "Stark Hardware" where you can chat to Stark CMR users.<br/>
 You're also welcome to contact [Johan](mailto:info@redispose.se) directly if you have any questions regarding the hardware.
 
