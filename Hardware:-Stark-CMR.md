@@ -2,7 +2,7 @@
 
 <img src="https://redispose.se/image/catalog/SCMR02.jpg" width="400px" alt="SCMR02"><img src="https://redispose.se/image/catalog/scmr01_5.jpg" width="400px" alt="SCMR01"><br>
 
-## The Stark CMR v2 is the only commercially available CE certified product specifically designed for the Battery Emulator project.
+### The Stark CMR v2 is the only commercially available CE certified product specifically designed for the Battery Emulator project.
 
 ## Overview of features
 ### Power
