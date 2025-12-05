@@ -28,7 +28,10 @@ Refresh the page to get an updated list of incoming (RX) and sent (TX) CAN messa
 Press the "Export to .txt" button to save the CAN log into a SavvyCAN compatible CANdump format, for further analysis
 
 ## USB CAN logging
-To access the CAN-logging, enable the `DEBUG_CAN_DATA` feature. When this is enabled, all the incoming/outgoing CAN&CAN-FD messages will get timestamp, direction, ID, DLC, and data fields printed out via the Arduino IDE serial monitor. This can then be exported to a .txt file for later analysis.
+
+<img width="482" height="186" alt="image" src="https://github.com/user-attachments/assets/43685eea-1a0f-432a-b45a-cb97c4df423b" />
+
+To access the CAN-logging, enable the `Enable CAN message logging via USB serial:` feature. When this is enabled, all the incoming/outgoing CAN&CAN-FD messages will get timestamp, direction, ID, DLC, and data fields printed out via the Arduino IDE serial monitor. This can then be exported to a .txt file for later analysis.
 
 Alternatively, a much better way to log the data is via Putty. Connect to the COM port and set baud rate, and configure Putty to save the output to a file https://www.putty.org/
 
@@ -64,7 +67,9 @@ Example format, CAN-FD log:
 
 ## SD card CAN logging
 
-To enable logging of CAN messages to an SD card enable the `LOG_CAN_TO_SD` feature. To maximise performance you should not enable the `DEBUG_CAN_DATA` or `LOG_TO_SD` features at the same time as it could lead to CAN messages not being logged. The format of the log file is the same as the `USB CAN logging` feature and can be read by tools like Savvy CAN directly.
+To enable logging of CAN messages to an SD card enable the `Enable CAN message logging via SD card: ` feature. To maximize performance you should not enable other debug features at the same time as it could lead to CAN messages not being logged. The format of the log file is the same as the USB can log feature and can be read by tools like Savvy CAN directly.
+
+<img width="471" height="87" alt="image" src="https://github.com/user-attachments/assets/0f3b1313-dceb-40f1-a2d4-1959e1164d5b" />
 
 If you have debug logging enabled and there are too many messages on the CAN bus to write to the SD card the error `Failed to send message to can ring buffer!` will be logged.
 
