@@ -25,6 +25,7 @@ For this battery type, use the option called "CMFA platform, 27kWh battery" unde
 
 ## Battery module - BMS pin diagram. 
 BMW reads from each module the cells voltage + one GND and 2 temp sensors (one for each module). should be ~17Kohm range
+
 <img width="720" height="785" alt="image" src="https://github.com/user-attachments/assets/346c3f88-9e72-490e-a249-1a20138a5aee" />
 
 <img width="706" height="765" alt="image" src="https://github.com/user-attachments/assets/7639b88e-3ea7-43c2-bec8-10ebed1ed18f" />
