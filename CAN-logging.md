@@ -4,7 +4,7 @@ The board can operate as a CAN logger, skipping the need for purchasing an expen
 ### Logging a live vehicle
 If you intend to log CAN messages from a functional vehicle, remember to:
 
-* Use TEST_FAKE_BATTERY to avoid any CAN messages being sent from the Battery-Emulator and messing up the log
+* Use Battery/Inverter protocol: "None" to avoid any CAN messages being sent from the Battery-Emulator and messing up the log
 * Remove any termination resistors from the board (Either remove jumper on Stark, or desolder on LilyGo)
 
 ## CAN logging via Webserver
