@@ -25,3 +25,5 @@ For batteries that require externally controlled contactors, you can automate th
 <img width="580" height="155" alt="image" src="https://github.com/user-attachments/assets/07319292-1602-45b7-b256-f3b9bd33d3d8" />
 
 This will start with connecting battery1, then once voltages match, battery2 and battery3 joins the DC link when voltages are close enough to first battery
+
+See the HAL pin defitions for your hardware, to see which pin actuates the extra contactor set
