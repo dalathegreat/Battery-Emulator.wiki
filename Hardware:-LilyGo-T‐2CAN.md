@@ -72,7 +72,7 @@ The TX/RX pins are also used by the bootloader when the ESP32 starts up, which s
 
 The second 'QWIIC' connector (the one with GND/3V3/IO01/IO02 on the image above) can be configured for several different functions, via the settings page:
 
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/d6bbc327-0f7e-4901-95bf-e8b14309d329" />
+<img alt="image" src="https://github.com/user-attachments/assets/d6bbc327-0f7e-4901-95bf-e8b14309d329" />
 
 #### WUP1 / WUP2
 
@@ -102,7 +102,7 @@ See below for more information.
 ### Expansion header
 
 The underside of the board has pads for a 26-pin 2.54mm-pitch pin header.
-<img width="1100" alt="image" src="https://github.com/user-attachments/assets/90373534-41ed-4cfe-8650-01e41db68482" />
+<img alt="image" src="https://github.com/user-attachments/assets/90373534-41ed-4cfe-8650-01e41db68482" />
 
 Note that the configurable port setting overrides these pin assignments - for example, if you choose WUP1/WUP2 for the configurable port, these pins will be on the top QWIIC connector, and not the underside expansion header.
 
@@ -129,7 +129,7 @@ The T-2CAN board can have a 128x64 SSD1306/SSD1309 I2C OLED display attached to 
 
 Currently only on Lilygo T-2CAN, using the second QWIIC connector (SDA=GPIO1, SCL=GPIO2).
 
-<img width="419" height="314" alt="image" src="https://github.com/user-attachments/assets/49c7223d-9697-4668-aa17-b516a4b594ed" />
+<img alt="image" src="https://github.com/user-attachments/assets/49c7223d-9697-4668-aa17-b516a4b594ed" />
 
 #### Screen parts needed 
 The screens are available in several sizes. Some are monochrome, others are two-tone (each pixel can only show one color, but different regions are different colors). The same 4-pin SH-1.0mm 'QWIIC' cable from LilyGo can be used, also available from AliExpress. Pay close attention to the pin connections, since the color code is not consistent between cables.
