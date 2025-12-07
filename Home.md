@@ -158,7 +158,7 @@ Emergency charging batteries via a generator, supported via the following standa
 
 ## How do I configure the software for my battery/inverter?
 
-<img width="500" height="317" alt="image" src="https://github.com/user-attachments/assets/41ca33b3-5eb7-4847-9de5-3a5b2b74147c" />
+<img alt="image" src="https://github.com/user-attachments/assets/41ca33b3-5eb7-4847-9de5-3a5b2b74147c" />
 
 All the changes to the software are done on the _Change Settings_ page, which can be accessed thru the Webserver. At the top of this webpage, you can select which battery, inverter protocol and what interface they are connected to. If you are unsure which protocol you need, check the specific page for the battery/inverter you are using linked here in the Wiki
 
