@@ -12,7 +12,7 @@ The battery will sometimes detect an isolation failure during inverter startup a
 
 Battery voltage and current, min/max cell temperatures, and individual cell voltages are reported to BE. The battery appears to be balancing automatically (when the contactors are used, at least).
 
-The latest working BE code is available on this branch: https://github.com/jonny5532/Battery-Emulator/tree/feature/mg-hs-phev-updates-testing (the main branch has yet to be made fully compatible).
+Currently, if using a [T-CAN485](T-CAN485) you will be unable to use both the BMS Reset and an add-on MCP2515 with the stock firmware, since the BMS Reset pin conflicts with one of the MCP2515 pins. To avoid this you will either need to compile your own firmware with the BMS Reset pin reassigned, or use a [T-2CAN](T-2CAN) instead.
 
 ## Software configuration
 For this battery type, use the option called "MG HS PHEV 16.6kWh battery" under the "Battery Protocol" setting
@@ -82,11 +82,7 @@ The battery has (at least) three CAN buses:
 
 **CANHV** seems to be the raw data from the HV-side controller in the BMS, and contains raw cell voltages and temperatures, and the current sensor output. This is useful for battery diagnostics, but has high rate of messages (1000 msgs/s).
 
-A connection to CAN1 should be sufficient to use the battery (pending a Battery Emulator update). It is also possible to bridge CAN1 and CAN2 together (connecting the high/low pins in parallel). This results in incorrect termination impedance, and the BMS receiving messages it was not expecting, but seems to work, and gives control over the contactors and vital statistics whilst still being able to query over OBD for extra detail.
-
-Battery-Emulator currently works with CAN1/CAN2 bridged, or a connection to CAN2 only and the contactors bypassed.
-
-Bridging all three buses does partially work, but the volume of messages seems to overload the BMS, with some OBD queries then going missing and not being responded to. The additional diagnostic messages that CANHV provides are not necessary for regular operation.
+A connection to CAN1 is sufficient to use the battery, but bridging CAN1 and CAN2 together (connecting the high/low pins in parallel) works (despite resulting in the incorrect CAN termination impedance), and allows you get additional data such as SoH.
 
 > Previous reverse engineering notes:
 >
