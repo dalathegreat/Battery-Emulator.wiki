@@ -12,7 +12,7 @@ The battery will sometimes detect an isolation failure during inverter startup a
 
 Battery voltage and current, min/max cell temperatures, and individual cell voltages are reported to BE. The battery appears to be balancing automatically (when the contactors are used, at least).
 
-Currently, if using a [T-CAN485](T-CAN485) you will be unable to use both the BMS Reset and an add-on MCP2515 with the stock firmware, since the BMS Reset pin conflicts with one of the MCP2515 pins. To avoid this you will either need to compile your own firmware with the BMS Reset pin reassigned, or use a [T-2CAN](T-2CAN) instead.
+Currently, if using a [T-CAN485](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%90CAN485) you will be unable to use both the BMS Reset and an add-on MCP2515 with the stock firmware, since the BMS Reset pin conflicts with one of the MCP2515 pins. To avoid this you will either need to compile your own firmware with the BMS Reset pin reassigned, or use a [T-2CAN](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%902CAN) instead.
 
 ## Software configuration
 For this battery type, use the option called "MG HS PHEV 16.6kWh battery" under the "Battery Protocol" setting
