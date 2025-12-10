@@ -57,7 +57,7 @@ There are High Voltage Interlock (HVIL) connections that need to be seated on th
 Example of jumpered HVIL on unused HV connector
 ![image](https://github.com/user-attachments/assets/3664687f-5375-4a1d-a7e2-6d728fef3afa)
 
-To disable completely the HVIL, just short the 2 wires from the BMS connector:
+<a name="HVIL"></a> To disable completely the HVIL, just short the 2 wires from the BMS connector:
 
 ![image](https://github.com/user-attachments/assets/93296fba-66ec-4333-962a-19dfa3e37b24)
 
@@ -65,16 +65,16 @@ To disable completely the HVIL, just short the 2 wires from the BMS connector:
 ### Wiring pinout
 The following pinout has been reverse engineered on an ë-C4
 
-| --- | --- | --- | --- |
+|  |  |  |  |
 | --- | --- | --- | --- |
 | 1 | green | CAN H | (Connect to Battery Emulator CAN H)
 | 2 | white | CAN L | (Connect to Battery Emulator CAN L)
-| 5 | yellow | 12v WAKE UP | (Connect to permanent 12V)
+| 5 | yellow | 12V WAKE UP | (Connect to permanent 12V)
 | 6 | green | Crash signal | (Connect to permanent 12V)
-| 7 | red | 12v permanent | (Connect to permanent 12V)
-| 10 | grey | 12v permanent | (Connect to permanent 12V)
-| 11 | yellow | HVIL | (Connect to pin 12)
-| 12 | pink | HVIL | (Connect to pin 11)
+| 7 | red | 12V permanent | (Connect to permanent 12V)
+| 10 | grey | 12V permanent | (Connect to permanent 12V)
+| 11 | yellow | HVIL | (Connect to pin 12) [*](#HVIL)
+| 12 | pink | HVIL | (Connect to pin 11) [*](#HVIL)
 | 14 | light grey | GND | (Connect to GND for the 12V feed)
 
 ![image](https://github.com/user-attachments/assets/ef0daa40-60b6-499a-aadb-470a494c0de9)
