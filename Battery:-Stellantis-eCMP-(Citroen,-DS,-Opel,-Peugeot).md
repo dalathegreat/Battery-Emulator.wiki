@@ -66,6 +66,7 @@ To disable completely the HVIL, just short the 2 wires from the BMS connector:
 The following pinout has been reverse engineered on an ë-C4
 
 | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | 1 | green | CAN H | (Connect to Battery Emulator CAN H)
 | 2 | white | CAN L | (Connect to Battery Emulator CAN L)
 | 5 | yellow | 12v WAKE UP | (Connect to permanent 12V)
