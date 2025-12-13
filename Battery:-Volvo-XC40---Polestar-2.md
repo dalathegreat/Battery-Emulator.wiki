@@ -49,7 +49,7 @@ Attached below are pictures of the BMS pinout. Connect the pins to the LilyGo an
 * Pin 42 to LilyGo CAN - H
 * Pin 43 to LilyGo CAN - L
 * Pin 24 & 33 to +12V 
-* Pin 47 This wire needs to be connected to the battery casing
+* Pin 47 or 48 This wire needs to be connected to the battery casing
 * Pin 48 GND 
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/117033960/e4ac7515-86fe-482c-b216-d205493f90d8)
