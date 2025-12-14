@@ -15,7 +15,6 @@ The minimum battery CAN communication logs needed to integrate a new battery are
   - Vehicle charging
   - Vehicle completing charge
 - CAN logs from a standalone battery
-- (optional) CAN logs from a vehicle while driving
 
 This data is typically matched to noted values "offline", such as reading the SOC in the instrument cluster to match it with the CAN data.
 
