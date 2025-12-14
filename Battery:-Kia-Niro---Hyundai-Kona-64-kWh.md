@@ -127,7 +127,7 @@ see picture for positive ( red ) and negative ( black ).
 [Battery specs.pdf](https://github.com/dalathegreat/Battery-Emulator/files/15015806/Battery.specs.pdf)
 
 #### Notes on type of HV cable
-39kwh (2022) was with metal silver HV socket, 64kwh pack was 2020 with orange plastic HV socket. And these HV sockets looks same but they are mechanically different. For easiest way, try to get the HV cable from the same vehicle that you are getting the battery from!
+39kwh (2022) was with metal silver HV socket (looks like early 39/64 packs), 64kwh pack was 2020 with orange plastic HV socket. And these HV sockets looks same but they are mechanically different. For easiest way, try to get the HV cable from the same vehicle that you are getting the battery from!
 
 Silver one needs HV cable p/n 91662K4000 (Picture below)
 Orange one needs HV cable p/n 91662K4100
