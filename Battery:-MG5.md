@@ -8,10 +8,10 @@ The charging/discharging of the battery is yet to be tested with an inverter con
 There are three types of batteries found in the MG5, a 52.5 kWh NMC, a 61.1 kWh NMC and a 50.3 kWh LFP pack, see details below.
 <img width="1059" height="311" alt="image" src="https://github.com/user-attachments/assets/c6d1ebad-0595-4eaf-8d86-4e48fa996611" />
 
-You can recognize the battery by the checking the label of the battery, the max current and kWh is given, see photo below.
+You can recognize the battery by the checking the label of the battery, the cell capacity and kWh is given, see photo below.
 ![thumbnail_PXL_20251107_214138973 MP1](https://github.com/user-attachments/assets/0b094141-5b2d-4c70-831c-e14ff050df7a)
 
-You can also recognize the different types by the cooling in/outlets. For the 50.3kWh and 61.1 kWh battery they are located right next to the conectors on the EDM(the connector extension coming out of the battery), see below:
+You can also recognize the different types by the cooling in/outlets. For the 50.3kWh and 61.1 kWh battery they are located right next to the connectors on the EDM(the connector extension coming out of the battery), see below:
 
 <img width="791" height="460" alt="image" src="https://github.com/user-attachments/assets/810c689f-2c39-4e01-a9b6-92c907a785c8" />
 
@@ -29,10 +29,10 @@ There are four connectors on the battery:
 
 The Manual service disconnect(MSD): this is just a plug that inhibits the closing of the relays when not present. It needs to be removed when doing maintenance, always remove it when you are working on the battery yourself.
 
-The auxiliary HV conenctor: It is only present on the 52.5kWh battery. It supplies the PTC battery heater unit. We dont need it. I have potted it with epoxy and put a 3d printed cover over it. This connector has a two HVIL(high voltage interlock pins) that sginal the car when the HV connector is connected. Since the HVIL loop is not check by the BMS in the battery, it is not needed to short the pins in this connector.
+The auxiliary HV connector: It is only present on the 52.5kWh battery. It supplies the PTC battery heater unit. We dont need it. I have potted it with epoxy and put a 3d printed cover over it. This connector has a two HVIL(high voltage interlock pins) that signal the car when the HV connector is connected. Since the HVIL loop is not check by the BMS in the battery, it is not needed to short the pins in this connector.
 
-The high voltage connector(HV009): This is the main HV connections from the battery to the car. It has three pins, a positive pin, a negative pin and another negative pin specifically for fast charging. Since we dont use the fast charging connection, we only need to connect the normal positive and negative pin. Altough they look very similar,  the type of HV connector for the 52.5 kWh battery is different from the other two, they dont fit on each other.
-The 52.5 kWh battery has an amphenol HVC3P80MV108227U19 connector, it should fit with a high voltage cable MG part number 10824432( to be confirmed)
+The high voltage connector(HV009): This is the main HV connector from the battery to the car. It has three pins, a positive pin, a negative pin and another negative pin specifically for fast charging. Since we don't use the fast charging connection, we only need to connect the normal positive and negative pin. Although they look very similar,  the type of HV connector for the 52.5 kWh battery is different from the other two, they don't fit on each other.
+The 52.5 kWh battery has an amphenol HVC3P80MV108227U19 connector, it fits with a high voltage cable MG part number 10824432.
 The 50.3 kWh and 61.1 kWh batteries should fit with HV cable MG part number 10863642(to be confirmed)
 
 <img width="1469" height="707" alt="image" src="https://github.com/user-attachments/assets/b5434ca3-945c-408a-961c-a227726be6d2" />
@@ -49,7 +49,7 @@ ground to the ground pins H1 and H4
 CANH to the PT CAN H and Hybrid CAN H pins C1 and A1
 CANL to the PT CAN L and Hybrid CAN L pins D1 and B1
 
-The battery draws approx 250mA when only the BMS is active and about 500mA when the relay are closed, to close the relays you need approx 3A.
+The battery draws approx 250mA when only the BMS is active and about 500mA when the relay are closed, to close the relays you need approx 3A inrush current.
 
 There are three CAN buses on the battery:
 
