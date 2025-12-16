@@ -11,10 +11,10 @@ This platform is used across the brands of the Volkswagen Group (VW/ŠKODA/CUPRA
 It is composed of cell modules, cell management controllers, battery management system and some auxiliary components (pyrofuse, fuse, current measuring, contactors, etc.).
 
 The capacity of the battery is determined by the number of modules. Each module has a capacity of 6.85 kWh. The chemistry is NCM712
-* 7 modules – 48kWh - 84cells in series
-* 8 modules – 55kWh - 96cells in series
-* 9 modules – 61kWh - 108cells in series
-* 12 modules – 82kWh - 96cells in series
+* 7 modules (2p12s) – 48kWh - 84cells in series
+* 8 modules (2p12s) – 55kWh - 96cells in series
+* 9 modules (2p12s) – 61kWh - 108cells in series
+* 12 modules (3p8s) – 82kWh - 96cells in series
 
 The MEB platform includes the following vehicles:
 
