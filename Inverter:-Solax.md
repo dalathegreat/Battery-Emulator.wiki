@@ -60,6 +60,10 @@ Note, if you are using a custom DIY battery, make sure to define the max voltage
 
 Feel free to experiment, and post what settings worked for your voltage range. The default values are OK for a 300-400V 96S battery.
 
+Also note, if you are using Custom batteries, remember to configure the max/min design voltage marked in red here. Solax will listen to these limits on Pylon/RJXZS/Orion/DIY packs
+
+<img width="551" height="289" alt="image" src="https://github.com/user-attachments/assets/dce6cf7e-086e-4da9-aa72-4e2a864d983d" />
+
 ## Notes on CAN controlled contactors
 
 > [!IMPORTANT]  
