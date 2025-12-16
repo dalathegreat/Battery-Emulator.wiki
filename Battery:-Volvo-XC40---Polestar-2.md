@@ -94,7 +94,7 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 ## Handy tips :bulb: 
 
 ### Contactor closing with Deye
-There is a known issue with Deye inverters, The Deye will give a voltage always at the battery connection point, and if the battery fails to start at this point, it will recognize as isolation error.
+There is a known issue with Deye inverters, that when starting it up with a Volvo battery that requires DC/DC power present, there is a risk that the Deye will cause an isolation issue that prevents contactor closing.
 
 To solve this, Power off inverter by switching off the grid and PV. After the inverter has shut down, you can power on the battery. After it powers on, and the invertor starts, than power one the grid and PV connection. So basically the battery needs to be the thing that starts the Deye first.
 
