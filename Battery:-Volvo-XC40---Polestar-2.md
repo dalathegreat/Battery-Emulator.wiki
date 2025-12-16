@@ -91,9 +91,17 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 | Low voltage 48pin connector with cable (take black one) |  [Aliexpress](https://www.aliexpress.com/item/1005004818455812.html?srcSns=sns_Copy&spreadType=socialShare&bizType=ProductDetail&social_params=61005201509&aff_fcid=852b913266dc4024815ddb438eb8b7d6-1740411633747-06052-_EzfBvMG&tt=MG&aff_fsk=_EzfBvMG&aff_platform=default&sk=_EzfBvMG&aff_trace_key=852b913266dc4024815ddb438eb8b7d6-1740411633747-06052-_EzfBvMG&shareId=61005201509&businessType=ProductDetail&platform=AE&terminal_id=84fbcc707632424bb0d05791812b9bdb&afSmartRedirect=y)   |
 | DC-DC converter |  [Aliexpress](https://a.aliexpress.com/_EvAwmxw)   |
 
-## Handy tips
+## Handy tips :bulb: 
 
-### opening the contactor assembly
+### Contactor closing with Deye
+There is a known issue with Deye inverters, The Deye will give a voltage always at the battery connection point, and if the battery fails to start at this point, it will recognize as isolation error.
+
+To solve this, Power off inverter by switching off the grid and PV. After the inverter has shut down, you can power on the battery. After it powers on, and the invertor starts, than power one the grid and PV connection. So basically the battery needs to be the thing that starts the Deye first.
+
+Also you must have a good power supply for 12v, as contactors will consume around 30-40w
+
+
+### Opening the contactor assembly
 
 Use a heat gun to warm up the glued seal between the cover and the bay. Use a lever to open the cover then.
  
