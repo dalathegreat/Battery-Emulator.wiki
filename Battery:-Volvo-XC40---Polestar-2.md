@@ -98,8 +98,7 @@ There is a known issue with Deye inverters, that when starting it up with a Volv
 
 To solve this, Power off inverter by switching off the grid and PV. After the inverter has shut down, you can power on the battery. After it powers on, and the invertor starts, than power one the grid and PV connection. So basically the battery needs to be the thing that starts the Deye, Solis first.
 
-Also you must have a good power supply for 12v, as contactors will consume around 30-40w on battery after 2024
-
+You will also need a robust 12V power supply, as contactors (models from 2024 onward) draw approximately 30–40W from the battery.
 
 ### Opening the contactor assembly
 
