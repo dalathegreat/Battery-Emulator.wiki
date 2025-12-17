@@ -93,10 +93,10 @@ Incase your battery is missing some wires/disconnect switches, here are the OEM 
 
 ## Handy tips :bulb: 
 
-### Contactor closing with Deye
+### Contactor closing with Deye 30kW - 50kW, Solis
 There is a known issue with Deye inverters, that when starting it up with a Volvo battery that requires DC/DC power present, there is a risk that the Deye will cause an isolation issue that prevents contactor closing.
 
-To solve this, Power off inverter by switching off the grid and PV. After the inverter has shut down, you can power on the battery. After it powers on, and the invertor starts, than power one the grid and PV connection. So basically the battery needs to be the thing that starts the Deye first.
+To solve this, Power off inverter by switching off the grid and PV. After the inverter has shut down, you can power on the battery. After it powers on, and the invertor starts, than power one the grid and PV connection. So basically the battery needs to be the thing that starts the Deye, Solis first.
 
 Also you must have a good power supply for 12v, as contactors will consume around 30-40w
 
