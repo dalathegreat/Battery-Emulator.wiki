@@ -103,7 +103,7 @@ If CAN communication is lost, contactors open right away (Nice safety feature!)
 
 The Pilotline circuit needs to be closed, without this connection, the control unit will not allow the contactors to be closed. It is therefore necessary to connect pins **16** and **22**.
 If this Pilotline circuit is broken, the Battery-Emulator raises an event.
-The KL30C message on the "More battery info" page shows the status of the +12VDC ignition input (pin C5). This needs to be high (12VDC) to allow the battery to operate.
+The KL30C message on the "More battery info" page shows the status of the ~~+12VDC ignition~~ service disconnect input (pin C5). This needs to be high (12VDC) to allow the battery to operate.
 
 Another requirement from the BMS, it evaluates the presence of voltage on the external terminals of the battery before closing the contactors. Under normal circumstances in the car, the main inverter starts generating the actual voltage (depending on battery model and SOC, 300-450V) from the 12V battery. The battery controller detects this external voltage, if it is close enough (within a few volts), and if everything else is OK, the battery is switched on. This is to prevent arcing of the contactors, an alternative to precharge resistor. The same approach is required when the battery is outside the car and you want to turn it on. You need an external voltage source that connects to the battery terminals (output to the motor inverter) and puts the same voltage of the battery on those terminals to within a few volts. Then it is only possible to switch on the battery by command via the CAN bus. For info on high voltage sources, see [this page](https://github.com/dalathegreat/Battery-Emulator/wiki/High-Voltage-source).
 
@@ -129,7 +129,7 @@ NOTE: For beginners it is much easier to use the Stark CMR with this battery, co
 - Disconnecting the pilot line when contactors are closed, only results in 'HVIL status: Open!' but contactors stay closed  (pilotline alone is therefore not suitable for emergency shutdown)
 - In all cases the pilotline bit in 0x5A2 does not change.
 
-Alternative option may be to remove 12V from T30C (ignition), which directly results in contactors opening.
+Alternative option may be to remove 12V from T30C (service-disconnect), which directly results in contactors opening.
 
 #### AUTOMATIC_PRECHARGE_FAILURE
 At startup, the HV init process starts, and the pre charge relay is activated. Incase precharge fails for some reason (cabling issue), the pack can log P0C7800 , and BE logs AUTOMATIC_PRECHARGE_FAILURE, which can be recovered this way:
