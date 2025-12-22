@@ -8,7 +8,7 @@ The code supports two sizes of BYD batteries, with varying voltage range dependi
 |  Product Type |  Byd Model  | Energy | Capacity | Nominal voltage | Status |
 | :-----------: | :---------: | :----: | :------: | :-------------: | :----: |
 | PE4 | Seal | 61.66kWh | 150Ah | 409.6V | ✅
-| ??? | Atto 3 | 50kWh | ? | ? | ✅ (Note on contactors below)
+| ??? | Atto 3 | 50kWh | ? | ? | ✅ 
 | P48 | Atto 3 | 60.48kWh | 150Ah | 403.2V | ✅ 
 
 Other BYD batteries (untested)
