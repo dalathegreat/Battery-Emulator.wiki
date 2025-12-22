@@ -20,7 +20,7 @@ Other BYD batteries (untested)
 | PE6 | ??   | 82.56kWh | 150Ah | 550.4V | -
 | PK3 | Dolphin | 49.92kWh | 150Ah | 332.8V | -
 | P07 | T3     | 50.37kWh | 115Ah | 438V | -
-| P94 | Dolphin | 44.928kWh | 135Ah | 332.8V | -
+| P94 | Dolphin | 44.928kWh | 135Ah | 332.8V | Contactor closing working ✅ 
 |  | Song Plus   | 82.56kWh | 150Ah | 550.4V | Contactor closing working ✅ 
 
 Confirmed working BYD Seal 60kWh battery example sticker:
