@@ -99,6 +99,8 @@ Previously known Kinds:
 - 0x81 (TP200) 6 works 4/5 and 7>9 do not
 - 0x82 (TP201) 6 works 4/5 and 7-9 do not
 - 0x83 (TP202), 7 packs works fine and even changing it to 8 works despite being out of range (should be min 348.5v) but going lower to 6 causes battvoltfault. So it seems to prefer higher voltages than lower ones.
+- Type 129(dec) = REP TP58
+- Yype 97(dec) is TP013
 
 New Kinds Tested:
 - 0x00 NA - 6 works, 0/5/7 does not
