@@ -4,7 +4,7 @@ The LilyGo T-CAN485 is what the Battery-Emulator originally started development 
 > [!TIP]
 > Only get this board if you need Modbus/RS485. For CAN components, the new [T-2CAN](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%902CAN) board is easier for beginners
 
-<img width="561" height="204" alt="image" src="https://github.com/user-attachments/assets/2c40dcc5-b2f3-4f32-80e9-8fa4c88c830a" />
+<img alt="image" src="https://github.com/user-attachments/assets/2c40dcc5-b2f3-4f32-80e9-8fa4c88c830a" />
 
 ## Purchase link
 The hardware can be bought via sites like [AliExpress](https://www.aliexpress.com/item/1005003624034092.html)
@@ -21,12 +21,12 @@ The board comes with 1x CAN channel, and 1x RS485 channel. Some integrations nee
 
 Example, LilyGo + MCP2515 board
 
-<img width="800" height="540" alt="image" src="https://github.com/user-attachments/assets/ef588bf5-1317-4ce5-bbad-8a204b7565c7" />
+<img alt="image" src="https://github.com/user-attachments/assets/ef588bf5-1317-4ce5-bbad-8a204b7565c7" />
 
 ### Expanding the board with more IO pins
 The SD card slot can be used to gain more pins. This can be useful on setups that need lots of inputs/outputs, for instance add-on CAN + contactor control and/or enable line inputs. To use the SD card slot, you will need a "SD Card breakout board"
 
-<img width="435" height="234" alt="image" src="https://github.com/user-attachments/assets/37a66543-d2c4-496e-bb81-4c2de2bb13af" />
+<img alt="image" src="https://github.com/user-attachments/assets/37a66543-d2c4-496e-bb81-4c2de2bb13af" />
 
 By installing one of these breakout boards, you can then remap the src/devboard/hal/hw_lilygo.h file to suit your newfound pins
 
@@ -37,12 +37,12 @@ By installing one of these breakout boards, you can then remap the src/devboard/
 
 Completed product:
 
-<img width="740" height="372" alt="image" src="https://github.com/user-attachments/assets/2348977a-35b3-4e4f-bdcd-f4e14eabb14d" />
+<img alt="image" src="https://github.com/user-attachments/assets/2348977a-35b3-4e4f-bdcd-f4e14eabb14d" />
 
 ### Expanding the board further
 To make the board even more professional (DIN mounting solution with CANFD and contactor drivers built in), you can get the [LilyGo T‐CAN485 & CAN‐FD Motherboard](https://github.com/dalathegreat/Battery-Emulator/wiki/LilyGo-T%E2%80%90CAN485-&-CAN%E2%80%90FD-Motherboard)
 
-<img width="597" height="502" alt="image" src="https://github.com/user-attachments/assets/7c28b695-1856-416e-b193-68efe09de966" />
+<img alt="image" src="https://github.com/user-attachments/assets/7c28b695-1856-416e-b193-68efe09de966" />
 
 
 ## Enhancements notes, things to know
