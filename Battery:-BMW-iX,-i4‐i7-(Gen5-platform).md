@@ -7,21 +7,21 @@ BMW uses a shared modular platform across various vehicles with a common BMS (SM
 
 Unlike i3, Gen5 now uses CAN-FD on the external side, and ISO-SPI between SME > Cell modules.
 
-| Technical data | SE10 | SE11 | SE12 | SE16 | SE26 | SE27 | SE30 |
-|---|---|---|---|---|---|---|---|
-| Vehicles | iX | iX | iX1 | iX3 | i4 | i4, i5 | i7 |
-| Number of battery cells (lithium-ion battery)       | 500 | 180 | 156 | 188 | 288 | 324 | 408 |
-| Chemistry.                                          | NCA | | NMC | NMC | NMC | NCA | NCA |
-| Configuration                                       | 100s5p | 90s2p | 78s2p | 94s2p | 96s3p | 108s3p | 102s4p | 
-| Number of cell modules                              | 5 cell modules (8s5p) <br> 6 cell modules (10s5p) | 10 cell modules (9s2p) | | 8 cell modules with 18 battery cells <br> 2 cell modules with 22 battery cells | 4 dual-cell modules (two 12s3p) | 3 cell modules (4s3p) <br> 4 dual-cell modules (two 12s3p) | |
-| Nominal Voltage                                     | 391 V | 360 V | 286.3 V | 345 V | 354 V | 398.5 V | |
-| Voltage range                                       | Min. 280 V - max. 430 V | Min. 252 V - max. 378 V | Min. 218.4 V - max 327.6 V | Min. 263.8 V - max. 394.8 V | Min. 268.8 V - max. 408 V | Min. 302 V - max. 464 V | Min. 285.6 V |
-| Battery capacity                                    | 285 Ah | 213 Ah | 232.0 Ah | 232.0 Ah | 198.6 Ah | 210.6 Ah |
-| Max. storable energy quantity                       | 111.5 kWh | 76.6 kWh | 66.45 kWh | 80 kWh | 70.27 kWh | 83.9 kWh | 105.7 kWh |
-| Max. useful energy quantity                         | 106.3 kWh | 70.6 kWh | | 73.8 kWh | 68 kWh | 80.7 kWh | 101.7 kWh |
-| Dimensions of the housing (length x width x height) | 2410 mm x 1742 mm x 141 (303) mm | 2410 mm x 1742 mm x 141 (303) mm | | 2228 mm x 1586 mm x 311 mm | 2261 mm x 1708 mm x 285 mm | 2261 mm x 1708 mm x 285 mm | |
-| Total weight                                        | 649 kg | 521 kg | 436 kg | 518 kg | 500.9 kg | 564.5 kg | |
-| Cooling system                                      | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant |
+| Technical data | SE10 | SE11 | SE12 | SE13 | SE16 | SE26 | SE27 | SE30 | SE50 |
+|---|---|---|---|---|---|---|---|---|---|
+| Vehicles | iX | iX | iX1 | iX1, iX2 | iX3 | i4 | i4, i5 | i7 | iX |
+| Number of battery cells (lithium-ion battery)       | 500 | 180 | 156 | | 188 | 288 | 324 | 408 | 450 |
+| Chemistry.                                          | NCA | | NMC | NMC | | NMC | NCA | NCA | NCA |
+| Configuration                                       | 100s5p | 90s2p | 78s2p | | 94s2p | 96s3p | 108s3p | 102s4p | 90s5p | 
+| Number of cell modules                              | 5 cell modules (8s5p) <br> 6 cell modules (10s5p) | 10 cell modules (9s2p) | | | 8 cell modules with 18 battery cells <br> 2 cell modules with 22 battery cells | 4 dual-cell modules (two 12s3p) | 3 cell modules (4s3p) <br> 4 dual-cell modules (two 12s3p) | | |
+| Nominal Voltage                                     | 368 V |  | 286.3 V | | 345 V | 354 V | 398.5 V | | |
+| Voltage range                                       | Min. 280 V - max. 430 V | Min. 252 V - max. 378 V | Min. 218.4 V - max 327.6 V | | Min. 263.8 V - max. 394.8 V | Min. 268.8 V - max. 408 V | Min. 302 V - max. 464 V | Min. 285.6 V | Min. 252.0 V |
+| Battery capacity                                    | 303.0 Ah | | 232.0 Ah | | 232.0 Ah | 198.6 Ah | 210.6 Ah | 280.8 | 303.0 |
+| Max. storable energy quantity                       | 111.5 kWh | 76.6 kWh | 66.45 kWh | | 80 kWh | 70.27 kWh | 83.9 kWh | 105.7 kWh | 100.35 kWh |
+| Max. useful energy quantity                         | 106.3 kWh | 70.6 kWh | | | 73.8 kWh | 68 kWh | 80.7 kWh | 101.7 kWh | |
+| Dimensions of the housing (length x width x height) | 2410 mm x 1742 mm x 141 (303) mm | 2410 mm x 1742 mm x 141 (303) mm | | | 2228 mm x 1586 mm x 311 mm | 2261 mm x 1708 mm x 285 mm | 2261 mm x 1708 mm x 285 mm | | |
+| Total weight                                        | 649 kg | 521 kg | 436 kg | | 518 kg | 500.9 kg | 564.5 kg | | |
+| Cooling system                                      | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant |
 
 ## Software configuration
 For this battery type, use the option called "BMW iX and i4-7 platform" under the "Battery Protocol" setting
