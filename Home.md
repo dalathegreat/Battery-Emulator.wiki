@@ -98,7 +98,7 @@ If the battery has a :b: symbol, cell balancing has been confirmed working (Impo
 | BMW |  [iX & i4-7 Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-iX,-i4%E2%80%90i7-(Gen5-platform)) |68 / 80.7| ✅ ( :star::star: ) :b: | 270-464V | Manual contactor control
 | BMW |  [PHEV (330e/530e etc)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-PHEV-(Gen-3&4-platform)) | 12/24 | ⚠️ Testing ongoing (2021+ Gen4 CAN logs wanted!) | 270-400V | Manual contactor control
 | BYD | [BYD Atto 3 / Yuan Plus](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3-%E2%80%90-Yuan-Plus) | 50/60 | ✅ ( :star::star: ) | 380-440V
-| BYD | [BYD Dolphin mini](https://github.com/dalathegreat/Battery-Emulator/wiki/BYD-dolphin-mini-HV-battery) | 30.7/44.9 | ✅ ( :star: ) | 307/332V | ⚠️ Testing ongoing
+| BYD | [BYD Dolphin mini/E3](https://github.com/dalathegreat/Battery-Emulator/wiki/BYD-dolphin-mini-HV-battery) | 30.7/38/44.9 | ✅ ( :star: ) | 307/332V | ⚠️ Testing ongoing
 | BYD | [BYD Seal](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3-%E2%80%90-Yuan-Plus) | 60 | ✅ ( :star::star: ) | 380-440V
 | Chevrolet | [Bolt](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | 60/66 | ✅ ( :star: ) | 330-403 |
 | Citroen | [C-Zero](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | 16 | ✅ ( :star: ) | 310-370V
