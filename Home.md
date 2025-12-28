@@ -75,7 +75,8 @@ The following solar inverters have support. Remember to double check that the vo
 | [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solis) | [RHI-3P(5-10)K-HVES-5G](https://www.solisinverters.com/uk/energy_storage_inverters10/5_10k_s6_H_PRO_en.html) | 3 | ✅ ( :star::star::star: ) / S6-EH3P-(5-10.0K)-H-EU | | 300-950V | 
 | [Sol-Ark](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sol%E2%80%90Ark-LV) | LV 48V | ? | ⚠️ Testers wanted  | | 48V | 
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH5.0/6.0/8.0/10RT](https://en.sungrowpower.com/productDetail/905/mv-power-converter-hybrid-inverter-sh5-0-6-0-8-0-10rt) | 3 |✅ ( :star::star: )| Some AU models not supported|150-600V
-| [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH3.0/3.6/4.0/5.0/6.0RS](https://en.sungrowpower.com/productDetail/2444/mv-power-converter-hybrid-inverter-sh3-0-3-6-4-0-5-0-6-0rs) | 1 |✅| Some AU models not supported|80-460V
+| [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH3.0/3.6/4.0/5.0/6.0RS](https://en.sungrowpower.com/productDetail/2444/mv-power-converter-hybrid-inverter-sh3-0-3-6-4-0-5-0-6-0rs) | 1 |✅ ( :star::star: )| BYD protocol | 80-460V
+| [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH8.0/10.0RS](https://en.sungrowpower.com/productDetail/2444/mv-power-converter-hybrid-inverter-sh3-0-3-6-4-0-5-0-6-0rs) | 1 |✅ ( :star::star: )| Sungrow SBR Protocol only | 80-460V
 | VIESSMANN | Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 | | ⚠️ | Untested, works with HVS / HVM
 | [ZCS Azzurro](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-ZCS-Azzurro) | TODO | 1/3 |✅|
 | [Yingfa](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Yingfa) | Hybrid inverter 5kw | 1 |✅ ( :star::star: ) | Needs external precharge | 85-400V
@@ -97,6 +98,7 @@ If the battery has a :b: symbol, cell balancing has been confirmed working (Impo
 | BMW |  [iX & i4-7 Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-iX,-i4%E2%80%90i7-(Gen5-platform)) |68 / 80.7| ✅ ( :star::star: ) :b: | 270-464V | Manual contactor control
 | BMW |  [PHEV (330e/530e etc)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-PHEV-(Gen-3&4-platform)) | 12/24 | ⚠️ Testing ongoing (2021+ Gen4 CAN logs wanted!) | 270-400V | Manual contactor control
 | BYD | [BYD Atto 3 / Yuan Plus](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3-%E2%80%90-Yuan-Plus) | 50/60 | ✅ ( :star::star: ) | 380-440V
+| BYD | [BYD Dolphin mini](https://github.com/dalathegreat/Battery-Emulator/wiki/BYD-dolphin-mini-HV-battery) | 30.7/44.9 | ✅ ( :star: ) | 307/332V | ⚠️ Testing ongoing
 | BYD | [BYD Seal](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3-%E2%80%90-Yuan-Plus) | 60 | ✅ ( :star::star: ) | 380-440V
 | Chevrolet | [Bolt](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | 60/66 | ✅ ( :star: ) | 330-403 |
 | Citroen | [C-Zero](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | 16 | ✅ ( :star: ) | 310-370V
