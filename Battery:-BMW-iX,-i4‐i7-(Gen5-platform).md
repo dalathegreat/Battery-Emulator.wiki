@@ -9,16 +9,17 @@ Unlike i3, Gen5 now uses CAN-FD on the external side, and ISO-SPI between SME > 
 
 | Technical data                                      | SE12                                         | SE16                                         | SE26                                         | SE27                                         |
 |-----------------------------------------------------|-----------------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|
+| Vehicles | iX1 | iX3 | i4 | i4 |
 | Number of battery cells (lithium-ion battery)       | 156                                         | 188                                          | 288                                          | 324                                          |
 | Configuration | 78s2p | 94s2p | 96s3p | 108s3p |
 | Number of cell modules                              | | 8 cell modules with 18 battery cells <br> 2 cell modules with 22 battery cells | 4 dual-cell modules (two 12s3p) | 3 cell modules (4s3p) <br> 4 dual-cell modules (two 12s3p) |
 | Nominal Voltage                                     | 286.3 V | 345 V | 354 V | 398 V |
 | Voltage range                                       | Min. 218.4 V - max 327.6 V | Min. 263.8 V - max. 394.8 V                  | Min. 268.8 V - max. 408 V                    | Min. 302 V - max. 464 V                      |
-| Battery capacity                                    | 232.0 Ah | 232 Ah                                       | 198.6 Ah                                     | 210.6 Ah                                       |
+| Battery capacity                                    | 232.0 Ah | 232.0 Ah                                       | 198.6 Ah                                     | 210.6 Ah                                       |
 | Max. storable energy quantity                       | 66.45 kWh | 80 kWh                                       | 70.27 kWh                                     | 83.9 kWh                                     |
 | Max. useful energy quantity                         |  | 73.8 kWh                                     | 68 kWh                                       | 80.7 kWh                                     |
 | Dimensions of the housing (length x width x height) | | 2228 mm x 1586 mm x 311 mm                   | 2261 mm x 1708 mm x 285 mm                   | 2261 mm x 1708 mm x 285 mm                   |
-| Total weight                                        | | 518 kg                                       | 500.9 kg                                     | 561 kg                                       |
+| Total weight                                        | 436 kg | 518 kg                                       | 500.9 kg                                     | 561 kg                                       |
 | Cooling system                                      | Coolant | Coolant                                      | Coolant                                      | Coolant                                      |
 
 ## Software configuration
