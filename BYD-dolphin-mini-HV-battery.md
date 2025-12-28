@@ -30,3 +30,5 @@ Pack capacity: 30,7 kWh
 Pack nominal voltage: 307,2 V
 Pack weight: 238,89 kg
 Gravimetric energy density: 129 Wh/kg
+
+<img width="1080" height="492" alt="byd dolphin 20220518063509459" src="https://github.com/user-attachments/assets/d8579bea-0be6-4a7b-815e-273f3cfe9cf3" />
