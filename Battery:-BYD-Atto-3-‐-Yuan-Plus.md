@@ -40,7 +40,7 @@ Confirmed working BYD Seal 60kWh battery example sticker:
 ### 60kWh Extended range
 * Weight approx. 402kg
 * 1.2m wide x 2,1m long, 120mm high
-* 125S LFP
+* 126S LFP
 * Max pack voltage 125*3.5 = 445 V
 * Min pack voltage 125*3.0 = 375 V
 
