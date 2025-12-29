@@ -214,6 +214,9 @@ Tesla batteries will balance ~2mV per 24h or balancing.
 
 Once you are done balancing, you can press the "Close Contactors" button, and "Unpause" to resume operation
 
+> [!WARNING]  
+> During balancing with contactors open, 12V lead acid battery will NOT be charged. Make sure the lead acid battery has an external charger available while in this state
+
 <img width="902" height="289" alt="image" src="https://github.com/user-attachments/assets/7150edc6-0a3d-4ba6-b21f-cca4095ebad3" />
 
 ### Periodic forced charge-balancing (Can potentially aid to balance LFP)
