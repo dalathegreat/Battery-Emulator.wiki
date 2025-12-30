@@ -153,6 +153,7 @@ It is recommended to turn on `Enable general logging via USB serial` OR `Enable 
 | "Solar inverter does not allow for contactor closing. Check communication connection to the inverter OR disable the inverter protocol to proceed with contactor closing" | Some inverter protocols (Solax) require approval from inverter before contactors can close. You can remove the inveter protocol while testing if the battery works. |
 | "Check high voltage connectors and interlock circuit! Closing contactor not allowed!" | Verify that all HVIL jumpers are satisfied. Verify that 60 / 120 Ohm resistor is seated |
 | All HVIL connectors are ok, but battery stuck in Pyro test ("Please wait for Pyro Connection check to finish, HV cables successfully seated!") | Pyro fuse control pins not ok. Should have 1.8-2 Ohm when the fuse is OK |
+| HVIL status is CURRENT_SOURCE_FAULT | HVIL has been incorrectly cut and crimped together |
 | HVIL connectors are OK but battery still does not pass “Check high voltage connectors and interlock circuit!” | Penthouse lid open? Pyro fuse defect. Replace pyro fuse |
 | "STATUS: Contactor: CLOSING" and low 12V "Low Voltage: 9V" | You dont get past the precharge state. Check that 12V cables to PCS are thick enough (2.5mm2), and that the 12V power supply is strong enough to close the contactors. Lead acid battery recommended. |
 | “pyro squib is not connected!” | Pyro fuse defective, replace pyro fuse OR reseat pyro fuse (I had a good pyro fuse but reseating it cleared the error) |
