@@ -1,7 +1,8 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-# Volvo EX30 battery wiki
+# SEA Platform (Volvo EX30 + others) battery wiki
+The SEA platform is [used on the following vehicles](https://en.wikipedia.org/wiki/Sustainable_Experience_Architecture)
 
 ## Under construction :construction: 
 
