@@ -52,9 +52,9 @@ For this inverter type, use the option called "SolaX Triple Power LFP over CAN b
 Change the settings to suit your voltage range
 
 |  139S [400-584V] |  108S [325-455V] |  98S [295-412V] |  96S (default) [290-404V] | 75S [225-315V] | 56S [170-235V] |
-| :--------: | :--------: | :--------: | :---------: | :---------: |
-| Reported module count 10 | Reported module count 7 | Reported module count 0 |  Reported module count 4 | Reported module count 6 |
-| Reported battery type 131 | Reported battery type 131 | Reported battery type 80 | Reported battery type 84 | Reported battery type 91 |
+| :--------: | :--------: | :--------: | :--------: | :---------: | :---------: |
+| Reported module count 10 | Reported module count 8 | Reported module count 7 | Reported module count 0 |  Reported module count 4 | Reported module count 6 |
+| Reported battery type 131 | Reported battery type 131 | Reported battery type 131 | Reported battery type 80 | Reported battery type 84 | Reported battery type 91 |
 
 Note, if you are using a custom DIY battery, make sure to define the max voltages accordingly!
 
