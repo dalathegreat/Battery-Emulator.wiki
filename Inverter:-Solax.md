@@ -115,6 +115,8 @@ Other battery Kind ranges I checked just to see if they showed in the about menu
 130>139: TP201>TP210
 140>160 NA
 
+- BTW, according to SOLAX documentation the RP-T58-P1 modules (these are the older, first generation modules) can be UP TO 4pcs! That's why the setting Battery type 129 can be only up to 4 MODULE COUNT.
+
 - It doesn't seem to matter too much what voltage min/max you send on frame 1872 - if the real voltage or even voltage sent on 1873 is outside of these ranges it does not impact operation worryingly. Clearly the limits on battery kind are overriding this.
 
 - With battery at actual voltage at 342v inverter senses this at 336v (6v lower I dont know why). Min/Max set to 300v/399v:
