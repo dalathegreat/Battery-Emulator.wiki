@@ -191,7 +191,7 @@ The SMA inverter is sensitive when you try to install the battery to the inverte
   Steps:
   1. Power on the SMA, and wait for the blue light to stay on continuously.
   1. Connect to the SMA web interface. The IP address of webserver is `192.168.12.3` when connecting directly to the SMA WiFi network (access point). This web interface will list the IP address of the SMA on your local network on the bottom of the page. On your local network, you can also reach the webpage via its hostname `smaxxxxxxxxxx.home` (where `xxxxxxxxxx` shall be replaced with the serial number of your device).
-  1. Log in to the SMA web interface as installer. To perform the battery configuration process you'll need the installer password (or buy PUK from SMA).
+  1. Log in to the SMA web interface as installer. To perform the battery configuration process you'll need the installer password (or generate PUK from SMA website).
   1. Start the installation assistant (https://smaxxxxxxxxxx.home/#/formwizard).
   1. Proceed with the SMA instalation assistant till step 6 (do not go to battery config yet).
   1. Go to step 7 in the installation assistant. Wait for the pairing to start. During pairing, make sure the `Inverter allows contactor closing` checkbox on the battery emulator webserver goes :heavy_check_mark: <br>
