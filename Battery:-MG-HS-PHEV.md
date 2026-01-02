@@ -6,6 +6,9 @@ Initial focus has been on getting the 16.6kWh battery working with Battery-Emula
 
 ## Current status
 
+> [!IMPORTANT]
+> A new update removes the need for an external BMS reset relay (by doing a UDS reset instead) - this is currently under testing.
+
 The battery is under testing but seems to be fully usable, either by bypassing the contactors, or adding a relay that can reset the BMS when it occasionally locks out.
 
 The battery will sometimes detect an isolation failure during inverter startup and open its contactors, requiring a 12V power cycle to reset. BE can detect this and cycle the BMS using the relay within two seconds.
