@@ -71,7 +71,7 @@ The inverter needs to be able to control the closing of the contactors. This is 
   The Enable line is connected to GPIO 5 on the LilyGo board. Due to the signal being 12V, we need to step it down to 3.3V that the Battery-Emulator uses on its GPIO pins.
 
   > [!NOTE]
-  > In some cases GPIO5 is already occupied by the battery (for example with a BMW i3 battery). An error will be thrown while compiling the battery emulator. GPIO5 pin has to be assigned to e.g. GPIO33
+  > In some cases GPIO5 is already occupied by the battery (for example with a BMW i3 battery or using an MCP2515 CAN addon board). An error will be thrown while compiling the battery emulator. SMA enable pin has to be re-assigned in the Battery Emulator code from GPIO5 to e.g. GPIO33
 
   A small PCB with resistors and JST Connectors is a great way to stop down from 12v to ~3.3V. Parts list:
   * 2x 2.2K Ω resistor
