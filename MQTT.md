@@ -141,6 +141,11 @@ The currently supported commands are
 - STOP - Triggers the stop feature of the battery emulator
 - SET_LIMITS - Sets a temporary charge and/or discharge limit
 
+- OPEN_CONTACTORS - Tesla specific CAN command 
+- START_LFP_BALANCING - Tesla specific force charge above 99%
+- STOP_LFP_BALANCING - Tesla specific STOP force charge above 99%
+- TESLA_BMS_RESET - Tesla specific to reset the BMS via CAN. Useful to close contactors remotely
+
 e.g. BE/command/BMSRESET
 
 ## SET_LIMITS
