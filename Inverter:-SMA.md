@@ -190,14 +190,14 @@ The SMA inverter is sensitive when you try to install the battery to the inverte
 
   Steps:
   1. Power on the SMA, and wait for the blue light to stay on continuously.
-  1. Connect to the SMA web interface. The IP address of webserver is `192.168.12.3` when connecting directly to the SMA WiFi network (access point). This web interface will list the IP address of the SMA on your local network on the bottom of the page. On your local network, you can also reach the webpage via its hostname `smaxxxxxxxxxx.home` (where `xxxxxxxxxx` shall be replaced with the serial number of your device).
+  1. Connect to the SMA web interface. The IP address of webserver is `192.168.12.3` when connecting directly to the SMA WiFi network (access point). This web interface will list the IP address of the SMA on your local network on the bottom of the page. Some inverters were delivered without onboard WIFI/WLAN so you can only access these via your LAN network address. On your local network, you can also reach the webpage via its hostname `smaxxxxxxxxxx.home` (where `xxxxxxxxxx` shall be replaced with the serial number of your device) or look up the IP address with an app like 'Net Analyzer'.
   1. Log in to the SMA web interface as installer. To perform the battery configuration process you'll need the installer password (or generate PUK from SMA website).
-  1. Start the installation assistant (https://smaxxxxxxxxxx.home/#/formwizard).
-  1. Proceed with the SMA instalation assistant till step 6 (do not go to battery config yet).
-  1. Go to step 7 in the installation assistant. Wait for the pairing to start. During pairing, make sure the `Inverter allows contactor closing` checkbox on the battery emulator webserver goes :heavy_check_mark: <br>
+  1. Start the installation assistant (https://smaxxxxxxxxxx.home/#/formwizard) or via top-right dropdown menu.
+  1. Proceed with the SMA installation assistant till the 'battery configuration' step, but do not complete the battery config yet.
+  1. Go to the battery config step in the installation assistant. Wait for the pairing to start. During pairing, make sure the `Inverter allows contactor closing` checkbox on the battery emulator webserver goes :heavy_check_mark: <br>
   ![image](https://github.com/user-attachments/assets/ee3bb60e-e72f-400e-92d6-490c0502314c)
   1. Let the pairing run until it completes. The assistant showing 100% may not mean that the pairing is completed. The battery should be recognised by the SMA. It can take up to 30 minutes for the pairing to complete.
-  1. Once done, `BYD Battery-Box (4-8)` and a serial number are seen in the configuration assistant, like in the image below. The capacity is always 10200 Wh, as that is the capacity of the battery type being emulated. <br>
+  1. Once done, `BYD Battery-Box (4-8)` or 'Battery-Box Premium HVS' and a serial number are seen in the configuration assistant, like in the image below. The capacity is always 10200 Wh, as that is the capacity of the battery type being emulated. <br>
   ![image](https://github.com/user-attachments/assets/8210128f-dc30-4bf3-a40d-603064c0a16b)
   1. Sometimes the battery is recognized as `Other`. If the pairing fails, and the red light of the inverter turns on, it may be necessary to power down the SMA, and power it back on again, to complete the pairing.
   1. Once `BYD Battery-Box (4-8)` is seen, complete the battery functional test: charge/discharge the battery using the buttons in the installation assistant.
