@@ -145,7 +145,7 @@ The inverter needs to be able to control the closing of the contactors. This is 
 <details>
   <summary>Details for Sunny Boy Storage</summary>
 
-  For this inverter type, use the option called `BYD Battery-Box HVS over SMA CAN` as "Inverter Protocol" setting
+  For this inverter type, use the option called `BYD Battery-Box HVS over SMA CAN` or alternatively the `BYD Battery-Box H over SMA CAN` as "Inverter Protocol" setting
 
   <img width="490" height="73" alt="image" src="https://github.com/user-attachments/assets/3d6dfb3d-6fef-4bec-9d87-b61ede4d45be"/>
 
@@ -163,7 +163,7 @@ The inverter needs to be able to control the closing of the contactors. This is 
 <details>
   <summary>Details for Sunny Tripower Smart Energy</summary>
   
-  For this inverter type, use the option called `SMA Tripower CAN` as "Inverter Protocol"
+  For this inverter type, use the option called `BYD Battery-Box HVS over SMA CAN` as "Inverter Protocol"
 
   <img width="486" height="63" alt="image" src="https://github.com/user-attachments/assets/b8085682-5d39-4235-9fdd-46d49920d395"/>
   
