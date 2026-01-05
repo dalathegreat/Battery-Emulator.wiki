@@ -8,6 +8,7 @@
 * EHB :heavy_check_mark: 
 * A-ES :heavy_check_mark: 
 * A-BP :heavy_check_mark: 
+
 There are probably more compatible GoodWe inverters, feel free to add confirmed working ones to the list!
 
 > [!WARNING]
