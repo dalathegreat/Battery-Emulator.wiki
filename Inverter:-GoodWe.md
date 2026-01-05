@@ -3,10 +3,12 @@
 
 ## Compatible Goodwe inverters
 * ET/BT :heavy_check_mark: 
+* ET G2  :heavy_check_mark: 
 * EH/BH :heavy_check_mark: 
 * EHB :heavy_check_mark: 
 * A-ES :heavy_check_mark: 
 * A-BP :heavy_check_mark: 
+There are probably more compatible GoodWe inverters, feel free to add confirmed working ones to the list!
 
 > [!WARNING]
 > An important point is to be prepared for potential issues if you have an RCD (residual current device) on the inverter's AC side while also using solar panels. In this case, you may need to replace the RCD with the 300mA version recommended in the manual, as a 30mA version might trip during the inverter's self-check process
