@@ -7,9 +7,9 @@
 
 ⚠️ CAN LOGS WANTED FOR THIS BATTERY! ⚠️ 
 
-The Nissan Ariya battery comes in two variants
-- 63kWh - 96S 400V Architecture - 572kg 1456x384x2099mm
-- 87kWh - 96S 400V Architecture - 451kg 1456x384x2099mm
+The Nissan Ariya [battery](https://www.batterydesign.net/2022-nissan-ariya/) comes in two variants
+- 63kWh - 96S 400V Architecture - 451kg 1456x384x2099mm
+- 87kWh - 96S 400V Architecture - 578kg 1456x384x2099mm
 
 ![image](https://github.com/user-attachments/assets/4deb0393-bf63-4599-b5b4-bc1035b99d7d)
 
