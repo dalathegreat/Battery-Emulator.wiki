@@ -22,13 +22,16 @@ Here is the best way to ensure that there are no paths for spikes in CAN voltage
 
 <img width="461" height="149" alt="image" src="https://github.com/user-attachments/assets/76d561dc-78cc-443d-b21f-dbce9abe433d" />
 
+> [!IMPORTANT]  
+> CAN wires need to be twisted pair to ensure signal integrity!
+
 Every CAN bus must be terminated with a 120 Ohm resistor at each end of the bus. For quick testing, the exact value of the termination resistors is not always critical. Sometimes a single terminator is sufficient. For final installs, proper termination is essential. If you see strange errors, you should check the termination.
 
 > [!IMPORTANT]  
 > To save yourself a lot of trouble, always terminate the CAN bus properly.
 
 If you get events like  BATTERY_MISSING or INVERTER_MISSING, you need to check the CAN wiring. Here are some basic tips:
-* Make sure the USER_SETTINGS.cpp is configured correctly, with the right can_config
+* Make sure the Webserver settings is configured correctly, with the right CAN configuration
 * Make sure all CAN devices are turned ON
 * Make sure the polarity of High/Low is correct. High goes to High, Low to Low
 * Make sure the terminating resistors are correct. CAN networks should have two 120 Ohm resistors in each end of the network. With everything OFF, you can measure resistance between CAN-H and CAN-L. The result should be 60 Ohm. If it shows 120 Ohm, one resistor is missing at an end. If it shows 40 Ohm, you have too many terminating resistors.
