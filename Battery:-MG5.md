@@ -60,7 +60,7 @@ Hybrid CAN: This bus communicates between the CCU(the cars internal charger) and
 Fast charge CAN: this CAN bus  sends data during DC fast charging to the EVC(electronic vehicle controller) which translates it into hardware signals to the fast charging station. This bus is 1Mb/s and uses extended CAN ID's. We dont need it since we are just using the slow charging pathway.
 
 Here below an example connection diagram. It uses an external HV DC/DC that converts the 400V to 12V to charge a lead acid car battery.
-<img width="2066" height="1010" alt="Screenshot From 2026-01-08 22-54-52" src="https://github.com/user-attachments/assets/c319e1dc-d190-49a7-b8ce-b4ed7e8b2fe3" />
+<img width="2066" height="600" alt="Screenshot From 2026-01-08 22-54-52" src="https://github.com/user-attachments/assets/c319e1dc-d190-49a7-b8ce-b4ed7e8b2fe3" />
 
 # sofware configuration
 
