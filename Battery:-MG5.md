@@ -35,7 +35,7 @@ The high voltage connector(HV009): This is the main HV connector from the batter
 The 52.5 kWh battery has an amphenol HVC3P80MV108227U19 connector, it fits with a high voltage cable MG part number 10824432.
 The 50.3 kWh and 61.1 kWh batteries should fit with HV cable MG part number 10863642(to be confirmed)
 
-<img width="1469" height="707" alt="image" src="https://github.com/user-attachments/assets/b5434ca3-945c-408a-961c-a227726be6d2" />
+<img width="1469" height="600" alt="image" src="https://github.com/user-attachments/assets/b5434ca3-945c-408a-961c-a227726be6d2" />
 
 The low voltage connector(EB212): This connector is the same for all battery versions. It fits the molex connector part 643193211. You can either assemble the connector on your own with crimp terminals(64322 and 64323) and plugs(643191201 and 643251010) and a cap(643191201) or you can buy a premade connector from alieexpress.
 
@@ -60,7 +60,8 @@ Hybrid CAN: This bus communicates between the CCU(the cars internal charger) and
 Fast charge CAN: this CAN bus  sends data during DC fast charging to the EVC(electronic vehicle controller) which translates it into hardware signals to the fast charging station. This bus is 1Mb/s and uses extended CAN ID's. We dont need it since we are just using the slow charging pathway.
 
 Here below an example connection diagram. It uses an external HV DC/DC that converts the 400V to 12V to charge a lead acid car battery.
-<img width="2066" height="600" alt="Screenshot From 2026-01-08 22-54-52" src="https://github.com/user-attachments/assets/c319e1dc-d190-49a7-b8ce-b4ed7e8b2fe3" />
+<img width="2066" height="600" alt="Screenshot From 2026-01-08 23-02-56" src="https://github.com/user-attachments/assets/043a6f54-27b4-4640-a505-479bffd74fd8" />
+
 
 # sofware configuration
 
