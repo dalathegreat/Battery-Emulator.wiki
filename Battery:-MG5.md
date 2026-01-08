@@ -43,11 +43,11 @@ The low voltage connector(EB212): This connector is the same for all battery ver
 
 To make the battery work, you need to connect:
 
-+12V to the KL30 power pins G1 and G4, this provides power to the BMS and the EDM(relay control)
-ground to the ground pins H1 and H4
-+12V with a 1k resistor to wakeup enable pin D3, this will wake up the BMS
-CANH to the PT CAN H and Hybrid CAN H pins C1 and A1
-CANL to the PT CAN L and Hybrid CAN L pins D1 and B1
++12V to the KL30 power pins G1 and G4, this provides power to the BMS and the EDM(relay control).
+Ground to the ground pins H1 and H4. 
++12V with a 1k resistor to wakeup enable pin D3, this will wake up the BMS.
+CANH to the PT CAN H and Hybrid CAN H pins C1 and A1. 
+CANL to the PT CAN L and Hybrid CAN L pins D1 and B1. 
 
 The battery draws approx 250mA when only the BMS is active and about 500mA when the relay are closed, to close the relays you need approx 3A inrush current.
 
