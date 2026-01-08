@@ -1,4 +1,6 @@
-## CAN wiring troubleshooting
+### CAN wiring troubleshooting
+
+## CAN grounding practices
 
 CAN networks are vulnerable to lightning strikes. [See the dedicated wiki page for this for more info](https://github.com/dalathegreat/Battery-Emulator/wiki/Lightning-strike) :cloud_with_lightning: 
 
@@ -15,6 +17,10 @@ Here is the best way to ensure that there are no paths for spikes in CAN voltage
 
 > [!CAUTION]  
 > Never connect the signal wire shields in both sides. This creates a ground loop. One side of the shield should be freefloating, like shown in the above pictures.
+
+## CAN termination practices
+
+<img width="461" height="149" alt="image" src="https://github.com/user-attachments/assets/76d561dc-78cc-443d-b21f-dbce9abe433d" />
 
 Every CAN bus must be terminated with a 120 Ohm resistor at each end of the bus. For quick testing, the exact value of the termination resistors is not always critical. Sometimes a single terminator is sufficient. For final installs, proper termination is essential. If you see strange errors, you should check the termination.
 
