@@ -47,7 +47,7 @@ Tesla Model Y Electrical Reference can be found [Here](https://service.tesla.com
 Tesla Service Mode User Guide [Here](https://service.tesla.com/docs/Public/ServiceMode/service_mode_user_guide.pdf).
 
 ### How do I test a battery before buying ?
-It is possible to test a battery quite easily before purchase. For this you need the X098 connector, some 60/120Ohm resistors, a LilyGo board, and a 12V battery. See [this video for a step by step on how to connect to a Tesla battery](https://youtu.be/Zikb94dxlTM?si=u05h9BuUjtZo3BW2&t=122) , and also check out the wiring instructions below.
+It is possible to test a battery quite easily before purchase. For this you need the X098 connector, some 60/120Ohm resistors, a LilyGo board, and a 12V battery. See [this video for a step by step on how to connect to a Tesla battery](https://youtu.be/Zikb94dxlTM?si=u05h9BuUjtZo3BW2&t=122) , and also check out the wiring instructions below. Note, you do not need to connect anything else than the X098 connector, and contactor closing is not required to get a readout.
 
 ![I’m the first person in the world to do this! 2](https://github.com/user-attachments/assets/0ce14c63-3f7e-4604-bffb-de3b5d00237b)
 
