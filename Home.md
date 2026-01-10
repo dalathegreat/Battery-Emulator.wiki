@@ -104,6 +104,7 @@ If the battery has a :b: symbol, cell balancing has been confirmed working (Impo
 | BYD | [BYD Seal](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3-%E2%80%90-Yuan-Plus) | 60 | ✅ ( :star::star: ) | 380-440V
 | Chevrolet | [Bolt](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | 60/66 | ✅ ( :star: ) | 330-403 |
 | Citroen | [C-Zero](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | 16 | ✅ ( :star: ) | 310-370V
+| Citroen | [ë-C3 / Aircross (Stellantis CMP Smart Car)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-CMP-Smart-Car-platform) | 29/44 | ✅ ( :star::star: ) :b:  | 300-350V
 | Citroen | [ë-C4 2020+ (Stellantis eCMP)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-eCMP-(Citroen,-DS,-Opel,-Peugeot)) | 50 | ✅ ( :star::star: ) :b:  | 320-450V
 | Citroen | [Spacetourer (Stellantis eCMP)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-eCMP-(Citroen,-DS,-Opel,-Peugeot)) | 50/75 | ✅ ( :star::star: ) :b: | 320-450V
 | Dacia | [Spring](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Dacia-Spring-%E2%80%90-Renault-K%E2%80%90ZE) | 27 | ✅ ( :star::star: ) | 216-302V
