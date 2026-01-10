@@ -10,12 +10,12 @@ The Smart Car platform comes with:
 > If the battery is crashed hard, or detects a massive isolation leak, it will lock itself and display Battery Fault Level 5. Currently we have no way to reset this!
 
 44kWh battery
-<img width="809" height="838" alt="image" src="https://github.com/user-attachments/assets/542b259e-b44d-45f4-acea-5b68303efcc0" />
+<img alt="image" src="https://github.com/user-attachments/assets/542b259e-b44d-45f4-acea-5b68303efcc0" />
 
 Inside is 2x 50S modules , total 100S
-<img width="729" height="918" alt="image" src="https://github.com/user-attachments/assets/4870aa45-2c53-4ce4-8b18-4e5cec230286" />
+<img alt="image" src="https://github.com/user-attachments/assets/4870aa45-2c53-4ce4-8b18-4e5cec230286" />
 
-<img width="532" height="375" alt="image" src="https://github.com/user-attachments/assets/29763035-0068-489b-a50c-6588e2829e17" />
+<img alt="image" src="https://github.com/user-attachments/assets/29763035-0068-489b-a50c-6588e2829e17" />
 
 The following vehicles are part of the CMP Smart Car platform according to Wikipedia
 - Citroën C3 (CC21) (2022–present, Asia, South Africa, Latin America)[21]
@@ -36,16 +36,16 @@ From left to right, liquid cooling ports, HV connector, LV connector
 ## HV connector
 The main HV connector is an APTIV 35561611 RCS1200 SW F0T7-144-23 connector
 
-<img width="756" height="630" alt="image" src="https://github.com/user-attachments/assets/6a179f32-5777-4a49-913f-614371220e1d" />
+<img alt="image" src="https://github.com/user-attachments/assets/6a179f32-5777-4a49-913f-614371220e1d" />
 
 There is also another HV connector on the back used for the DC fastcharging port. It has a separate HVIL loop.
 
-<img width="676" height="435" alt="image" src="https://github.com/user-attachments/assets/d76b5190-a8de-4ee8-9347-64d4ecd1ddc6" />
+<img alt="image" src="https://github.com/user-attachments/assets/d76b5190-a8de-4ee8-9347-64d4ecd1ddc6" />
 
 ## LV connector
 LFP low voltage connector: JST 27ZRO-B-1A + pins SZRO-A021T-M0.64, in stock on Mouser incase you are not able to get the harness with connector when you buy the battery. The connector has the pin numbering stamped on it.
 
-<img width="515" height="393" alt="image" src="https://github.com/user-attachments/assets/6158042c-ae88-4330-b61c-3fab20b6d1d7" />
+<img alt="image" src="https://github.com/user-attachments/assets/6158042c-ae88-4330-b61c-3fab20b6d1d7" />
 
 Pinout: 
 1. CAN H (Connect to Battery-Emulator CAN-H)
@@ -65,4 +65,4 @@ Pinout:
 ## Software configuration
 To use this battery, select the "Stellantis CMP Smart Car Battery" battery option
 
-<img width="499" height="149" alt="image" src="https://github.com/user-attachments/assets/ccbc908f-b36e-4829-bcc2-9eec5fd2aaec" />
+<img alt="image" src="https://github.com/user-attachments/assets/ccbc908f-b36e-4829-bcc2-9eec5fd2aaec" />
