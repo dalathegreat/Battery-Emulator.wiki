@@ -42,6 +42,25 @@ There is also another HV connector on the back used for the DC fastcharging port
 
 <img width="676" height="435" alt="image" src="https://github.com/user-attachments/assets/d76b5190-a8de-4ee8-9347-64d4ecd1ddc6" />
 
+## LV connector
+LFP low voltage connector: JST 27ZRO-B-1A + pins SZRO-A021T-M0.64, in stock on Mouser incase you are not able to get the harness with connector when you buy the battery. The connector has the pin numbering stamped on it.
+
+<img width="515" height="393" alt="image" src="https://github.com/user-attachments/assets/6158042c-ae88-4330-b61c-3fab20b6d1d7" />
+
+Pinout: 
+1. CAN H (Connect to Battery-Emulator CAN-H)
+2. CAN L (Connect to Battery-Emulator CAN-L)
+5. 12+ 
+6. 12+
+9. 12+
+10. 12+
+11. HVIL, Short to pin 12
+12. HVIL Short to pin 11
+13. GND
+14. GND
+21. NTC 10k resistor to pin 22
+22. NTC to pin 21 
+
 
 ## Software configuration
 To use this battery, select the "Stellantis CMP Smart Car Battery" battery option
