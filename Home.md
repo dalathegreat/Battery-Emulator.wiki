@@ -79,6 +79,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH5.0/6.0/8.0/10RT](https://en.sungrowpower.com/productDetail/905/mv-power-converter-hybrid-inverter-sh5-0-6-0-8-0-10rt) | 3 |✅ ( :star::star: )| Some AU models not supported|150-600V
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH3.0/3.6/4.0/5.0/6.0RS](https://en.sungrowpower.com/productDetail/2444/mv-power-converter-hybrid-inverter-sh3-0-3-6-4-0-5-0-6-0rs) | 1 |✅ ( :star::star: )| BYD protocol | 80-460V
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH8.0/10.0RS](https://en.sungrowpower.com/productDetail/2444/mv-power-converter-hybrid-inverter-sh3-0-3-6-4-0-5-0-6-0rs) | 1 |✅ ( :star::star: )| Sungrow SBR Protocol only | 80-460V
+| [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH15/20/25T](https://www.sungrowpower.com/en/products/residential-energy-storage-system/sht-15-20-25) | 3 |✅ ( :star::star: )| BYD protocol|100-700V
 | VIESSMANN | Hybrid Inverter 5.0/6.5/8.0/10.0 A-3 | | ⚠️ | Untested, works with HVS / HVM
 | [ZCS Azzurro](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-ZCS-Azzurro) | TODO | 1/3 |✅|
 | [Yingfa](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Yingfa) | Hybrid inverter 5kw | 1 |✅ ( :star::star: ) | Needs external precharge | 85-400V
