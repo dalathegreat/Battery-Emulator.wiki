@@ -17,6 +17,12 @@ The following batteries are available for the EX30
    * Nominal voltage 380V, Max voltage 465V
    * 390kg , 1837.6(L) × 1450(W) × 150(H)
 
+## Note on recall
+If you are planning to use a 69kWh NMC pack from an EX30, be aware that there is a recall on ~3000 vehicles related to risk of battery fires at high SOC. Try to avoid using one of these affected batteries.
+
+Affected VINs seem to all be:
+EK = E400V14 '25- EX30 AWD, '26- EX30 Cross Country AWD
+EL = E400V18 '25- EX30 RWD
 
 ## Pictures
 
