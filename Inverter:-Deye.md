@@ -9,6 +9,13 @@
 
 Most likely way more Deye inverters work, since they are all BYD / Pylon compatible!
 
+## Notes on dual battery input :battery: :battery: 
+Most Deye inverters have two ports for adding batteries. The smaller 25k and lower units have non-isolated ports, which means there are two ports that behind the scenes are merged as one. The larger 30k-50-etc. have totally independent battery ports. This means you can easily connect two batteries, they can even differ in size and type.
+
+When using the larger >30k inverters with two batteries, you will need one BE for each BMS port. This means you will have two totally independent BE systems, and the inverter treats them as separate batteries.
+
+When using the smaller <25k inverters with two batteries, you will need to join them together in parallel using the [Double-Battery support](https://github.com/dalathegreat/Battery-Emulator/wiki/Double-Battery). You will need one single BE unit with Double-CAN for this, and the Deye will see 1 single battery (even though you have 2 in parallel!)
+
 > [!WARNING]
 > Sol-Ark manufacturer has turned on location validation in recent firmwares. This in turn disabled the inverters if they are used in the UK, US, Canada and Pakistan. Be careful with connecting your Deye inverter to the internet!
 
