@@ -16,6 +16,8 @@ When using the larger >30k inverters with two batteries, you will need one BE fo
 
 When using the smaller <25k inverters with two batteries, you will need to join them together in parallel using the [Double-Battery support](https://github.com/dalathegreat/Battery-Emulator/wiki/Double-Battery). You will need one single BE unit with Double-CAN for this, and the Deye will see 1 single battery (even though you have 2 in parallel!)
 
+## Notes on geo-lock :world_map: 
+
 > [!WARNING]
 > Sol-Ark manufacturer has turned on location validation in recent firmwares. This in turn disabled the inverters if they are used in the UK, US, Canada and Pakistan. Be careful with connecting your Deye inverter to the internet!
 
