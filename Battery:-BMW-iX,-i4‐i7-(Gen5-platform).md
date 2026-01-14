@@ -14,10 +14,10 @@ Unlike i3, Gen5 now uses CAN-FD on the external side, and ISO-SPI between SME > 
 | Chemistry                                           | NCA | | NMC | | NMC | NMC | NCA | NCA | NCA |
 | Configuration                                       | 100s5p | 90s2p | 78s2p | | 94s2p | 96s3p | 108s3p | 102s4p | 90s5p | 
 | Number of cell modules                              | 5 cell modules (8s5p) <br> 6 cell modules (10s5p) | 10 cell modules (9s2p) | | | 8 cell modules with 18 battery cells <br> 2 cell modules with 22 battery cells | 4 dual-cell modules (two 12s3p) | 3 cell modules (4s3p) <br> 4 dual-cell modules (two 12s3p) | | |
-| Nominal Voltage                                     | 368 V |  | 286.3 V | | 345 V | 354 V | 398.5 V | | |
+| Nominal Voltage                                     | 368 V | 330.3 V | 286.3 V | | 345 V | 354 V | 398.5 V | | |
 | Voltage range                                       | Min. 280 V - max. 430 V | Min. 252 V - max. 378 V | Min. 218.4 V - max 327.6 V | | Min. 263.8 V - max. 394.8 V | Min. 268.8 V - max. 408 V | Min. 302 V - max. 464 V | Min. 285.6 V | Min. 252.0 V |
-| Battery capacity                                    | 303.0 Ah | | 232.0 Ah | | 232.0 Ah | 198.6 Ah | 210.6 Ah | 280.8 Ah | 303.0 Ah |
-| Capacity per cell                                   | 60.6 Ah | | 116.0 Ah | | 116.0 Ah | 66.2 Ah | 70.2 Ah | 70.2 Ah | 60.6 Ah |
+| Battery capacity                                    | 303.0 Ah | 232.0 Ah | 232.0 Ah | | 232.0 Ah | 198.6 Ah | 210.6 Ah | 280.8 Ah | 303.0 Ah |
+| Capacity per cell                                   | 60.6 Ah | 116.0 Ah | 116.0 Ah | | 116.0 Ah | 66.2 Ah | 70.2 Ah | 70.2 Ah | 60.6 Ah |
 | Max. storable energy quantity                       | 111.5 kWh | 76.6 kWh | 66.45 kWh | | 80 kWh | 70.27 kWh | 83.9 kWh | 105.7 kWh | 100.35 kWh |
 | Max. useful energy quantity                         | 106.3 kWh | 70.6 kWh | | | 73.8 kWh | 68 kWh | 80.7 kWh | 101.7 kWh | |
 | Dimensions of the housing (length x width x height) | 2410 mm x 1742 mm x 141 (303) mm | 2410 mm x 1742 mm x 141 (303) mm | | | 2228 mm x 1586 mm x 311 mm | 2261 mm x 1708 mm x 285 mm | 2261 mm x 1708 mm x 285 mm | | |
