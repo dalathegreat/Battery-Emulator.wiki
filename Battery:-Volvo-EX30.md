@@ -51,13 +51,18 @@ LV connector:
 
 
 ## DTC explanation
-
-- 0CEE - EV Electronics Coolant Temperature Sensor Circuit
-- C110 - Lost Communication With Drive Motor Control Module A
-- C292 - Lost Communication With Drive Motor Control Module B
-- C299 - Lost Communication With On Board Charger
-- 0EEA - Battery Charger Coupler Temperature Sensor B Circuit High
-- C100 - Lost Communication With Engine Control Module
-- 0D9C - Battery Charger Coupler Temperature Sensor A Circuit High
-- 0D9A - Battery Charger Coupler Temperature Sensor A Circuit Range/Performance
-- 1068 - EV Battery Pack Coolant Level Low
+- 065868 - Actuator Supply Voltage A Circuit Low
+- 0A0A00 - High Voltage System Interlock Circuit
+- 0A9500 - High Voltage Fuse A
+- 0CEE00 - EV Electronics Coolant Temperature Sensor Circuit
+- 0D1500 - Battery Charging System High Voltage Interlock Circuit/Open
+- 0D9A00 - Battery Charger Coupler Temperature Sensor A Circuit Range/Performance
+- 0D9C00 - Battery Charger Coupler Temperature Sensor A Circuit High
+- 0E0F00 - Generator Inverter Power Supply Circuit/Open
+- 0EEA00 - Battery Charger Coupler Temperature Sensor B Circuit High
+- 106800 - EV Battery Pack Coolant Level Low
+- 920600 - Crash Occurred
+- C10000 - Lost Communication With Engine Control Module
+- C11000 - Lost Communication With Drive Motor Control Module A
+- C29200 - Lost Communication With Drive Motor Control Module B
+- C29900 - Lost Communication With On Board Charger
