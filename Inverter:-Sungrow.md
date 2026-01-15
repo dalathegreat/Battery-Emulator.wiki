@@ -8,7 +8,6 @@
   - [BYD CAN Protocol](#byd-can-protocol)
   - [Sungrow SBRXXX Protocol](#sungrow-sbrxxx-protocol)
 - [Communication wiring](#communication-wiring)
-- [Which protocol to use](#which-protocol-to-use)
 - [Setting up the Sungrow inverter for self-consumption mode](#setting-up-the-sungrow-inverter-for-self-consumption-mode)
 - [Starting and stopping the system (Leaf specific)](#starting-and-stopping-the-system-leaf-specific)
   - [Startup](#startup)
@@ -92,12 +91,6 @@ Sungrow Inverters have the wiring diagram on the side of the Inverter, check thi
 Note: Sungrow inverters also have an inbuilt FUSE on the battery terminals. Check the data Spec sheet:
 [SH3.0_3.6_4.0_5.0_6.0RS](https://aus.sungrowpower.com/upload/file/20210816/SH3.0_3.6_4.0_5.0_6.0RS-UEN-Ver11-20210629.pdf)
 ![image](https://github.com/user-attachments/assets/57f27e41-27ce-480f-aafe-d7e82b6dcb61)
-
-
-## Which protocol to use
-For this inverter type, use the option called "BYD Battery-Box Premium HVS over CAN Bus" under the "Inverter Protocol" setting
-
-<img width="484" height="68" alt="image" src="https://github.com/user-attachments/assets/a85dbc6b-0464-4176-bddd-21a719f9ea15" />
 
 ## Setting up the Sungrow inverter for self-consumption mode2
 ℹ️ If you want to limit export power into the grid (feed-in) you will need to use Sungrow Smartmeter.
