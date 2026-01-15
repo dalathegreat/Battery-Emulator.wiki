@@ -2,6 +2,20 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 >**DC ARC is a REAL THING - ENSURE NO LOAD** is on any DC wires before working on the system.
 
+## Contents
+- [Compatible Inverters](#compatible-inverters)
+- [Protocol Selection](#protocol-selection)
+  - [BYD CAN Protocol](#byd-can-protocol)
+  - [Sungrow SBRXXX Protocol](#sungrow-sbrxxx-protocol)
+- [Communication wiring](#communication-wiring)
+- [Which protocol to use](#which-protocol-to-use)
+- [Setting up the Sungrow inverter for self-consumption mode](#setting-up-the-sungrow-inverter-for-self-consumption-mode)
+- [Starting and stopping the system (Leaf specific)](#starting-and-stopping-the-system-leaf-specific)
+  - [Startup](#startup)
+  - [Shutdown](#shutdown)
+- [Notes on startup](#notes-on-startup)
+- [Troubleshooting](#troubleshooting)
+
 ## Compatible Inverters
 
 | Model | BYD CAN | Sungrow SBRXXX CAN | Notes |
