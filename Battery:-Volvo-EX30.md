@@ -55,6 +55,12 @@ LV connector:
 3. Press "More battery info" in the other tab and press read DTC.
 4. Refresh the CAN-log and you should have the readout there. (BE performs a bunch of diag requests once a minute that also will end up in the log with that filter, but that is normal)
 
+DTCs are presented with 4 bytes, last byte of each code is status. (Permanent, Intermittent)
+Codes might be divided between consecutive CAN frames, but just add them together like marked in the image below.
+
+![DTCs_2](https://github.com/user-attachments/assets/de469558-d555-48d2-8180-07c45466aace)
+
+
 ## DTC explanation
 - 065868 - Actuator Supply Voltage A Circuit Low
 - 0A0A00 - High Voltage System Interlock Circuit
