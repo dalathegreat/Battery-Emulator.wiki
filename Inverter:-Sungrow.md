@@ -7,13 +7,20 @@
 - [Protocol Selection](#protocol-selection)
   - [BYD CAN Protocol](#byd-can-protocol)
   - [Sungrow SBRXXX Protocol](#sungrow-sbrxxx-protocol)
-- [Communication wiring](#communication-wiring)
-- [Setting up the Sungrow inverter for self-consumption mode](#setting-up-the-sungrow-inverter-for-self-consumption-mode)
-- [Starting and stopping the system (Leaf specific)](#starting-and-stopping-the-system-leaf-specific)
-  - [Startup](#startup)
-  - [Shutdown](#shutdown)
-- [Notes on startup](#notes-on-startup)
+- [Hardware Setup](#hardware-setup)
+  - [CAN Wiring](#can-wiring)
+  - [Grounding](#grounding)
+  - [CAN Termination](#can-termination)
+  - [Dedicated CAN Channel (Recommended)](#dedicated-can-channel-recommended)
+- [Inverter Configuration](#inverter-configuration)
+  - [Self-Consumption Mode](#self-consumption-mode)
+- [Operation](#operation)
+  - [Startup Timing](#startup-timing)
+  - [Nissan Leaf Battery Procedure](#nissan-leaf-battery-procedure)
 - [Troubleshooting](#troubleshooting)
+  - [Firmware Compatibility](#firmware-compatibility)
+  - [Error Codes 714, 703, "Inverter_missing"](#error-codes-714-703-inverter_missing)
+  - [Tested Configurations](#tested-configurations)
 
 ## Compatible Inverters
 
@@ -61,102 +68,121 @@ See the [SBR battery datasheet](https://info-support.sungrowpower.com/applicatio
 > [!IMPORTANT]
 > The emulator sends your actual battery's minimum and maximum voltage limits to the inverter. Before connecting, verify that your battery's voltage range is compatible with your Sungrow inverter's supported battery voltage range (check your inverter's datasheet).
 
-## Communication wiring
+## Hardware Setup
+
+### CAN Wiring
+
+Sungrow inverters have the wiring diagram on the side of the unit. Check your specific model. Example for SHxxRS inverters:
+
+![SHxxRS wiring diagram](https://github.com/user-attachments/assets/10559cad-8eda-4e8e-a661-1f467bddc2ac)
+
 > [!NOTE]
-> It is required to have the Sungrow on a dedicated CAN channel for maximum safety and stability. Sungrow SBRXXX uses a bitrate of 250k which is also likely different to the battery you will be using.
+> Sungrow inverters have an inbuilt fuse on the battery terminals. Check the [data spec sheet](https://aus.sungrowpower.com/upload/file/20210816/SH3.0_3.6_4.0_5.0_6.0RS-UEN-Ver11-20210629.pdf) for details.
 
-The Sungrow inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time that have termination resistors in all ends, the terminating resistor needs to be removed from the board. Please measure CAN termination if you have issues. This is explained in [CAN-troubleshooting](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting)
+![Fuse location](https://github.com/user-attachments/assets/57f27e41-27ce-480f-aafe-d7e82b6dcb61)
 
-ℹ️ Always check the termination resistance of the system! That way you know if resistor needs to be removed or not.
+### Grounding
 
-ℹ️ Grounding is extremely important. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
+⚠️ Grounding is critical. Ensure:
+- Battery case is connected to protective earth (PE)
+- CAN twisted pair shield is connected to PE
 
-If the inverter CAN wiring is correct and with the inverter on, you should see a voltage of over 1V (eg 1.38V) - wires plugged into the inverter only.
+Failing to ground properly will result in CAN errors.
 
-Some Sungrow inverters seem to have CAN communication issues when the battery and inverter are on the same LilyGo (known issue with SH5.0RS and Leaf battery). To resolve this, you can do either of the following:
+### CAN Termination
 
-* You can [add an isolated MCP2515 CAN channel](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515))
-* You can [add an isolated MCP2518 CANFD channel, and run it in classic CAN mode](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD))
-* You can use the [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR) hardware
-* You can use a [CAN filter](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-filter-hardware) between inverter and the rest of the system 
+When the LilyGo board connects to both a CAN battery and CAN inverter on the same pins, and both ends have termination resistors, remove the terminating resistor from the board. See [CAN troubleshooting](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting) for details.
+
+ℹ️ To verify wiring: With inverter powered on and CAN wires connected only to the inverter, you should measure over 1V (e.g., 1.38V).
+
+### Dedicated CAN Channel (Recommended)
 
 > [!CAUTION]
-> If you are using only a single CAN channel, Sungrow has a nasty software bug. Incase the LilyGo board is disconnected while the system is running (wire break or hardware failure), the inverter will still charge/discharge the battery! This is because the Sungrow inverter sees the automotive CAN messages as the system still being alive. This can lead to a dangerous situation where the battery is over/under-charged. This can be avoided by using a dedicated CAN channel for the inverter.
+> **Safety Warning:** If using a single CAN channel and the LilyGo board disconnects while the system is running (wire break or hardware failure), the inverter will continue charging/discharging the battery. The Sungrow inverter interprets automotive CAN messages as the system being alive, which can lead to dangerous over/under-charge conditions.
 
-Sungrow Inverters have the wiring diagram on the side of the Inverter, check this, some are different. As at 2024, the inverter wiring diagram for an 'SHxxRS' Inverter is:
+For maximum safety and stability, use a dedicated CAN channel for the inverter. Options:
 
-![image](https://github.com/user-attachments/assets/10559cad-8eda-4e8e-a661-1f467bddc2ac)
+- [Add an isolated MCP2515 CAN channel](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-add%E2%80%90on-(MCP2515))
+- [Add an isolated MCP2518 CAN-FD channel in classic CAN mode](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD))
+- Use [Stark CMR hardware](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR)
+- Use a [CAN filter](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-filter-hardware) between inverter and the rest of the system
 
+> [!NOTE]
+> Some Sungrow inverters (e.g., SH5.0RS with Leaf battery) have CAN communication issues when battery and inverter share the same LilyGo channel. A dedicated channel resolves this.
 
-Note: Sungrow inverters also have an inbuilt FUSE on the battery terminals. Check the data Spec sheet:
-[SH3.0_3.6_4.0_5.0_6.0RS](https://aus.sungrowpower.com/upload/file/20210816/SH3.0_3.6_4.0_5.0_6.0RS-UEN-Ver11-20210629.pdf)
-![image](https://github.com/user-attachments/assets/57f27e41-27ce-480f-aafe-d7e82b6dcb61)
+## Inverter Configuration
 
-## Setting up the Sungrow inverter for self-consumption mode2
-ℹ️ If you want to limit export power into the grid (feed-in) you will need to use Sungrow Smartmeter.
+### Self-Consumption Mode
 
-It is needed so that the system can measure consumption and generation.
- 
-Sungrow Smart Meter model "DTSU666" that comes with the SH10RT is compatible.
+To limit grid export (feed-in), you need a Sungrow Smart Meter (e.g., DTSU666 included with SH10RT) to measure consumption and generation.
 
-Adjust the parameters in Winet-S local web interface through web browser, iSolarCloud app or isolarcloud.com
+Configure via Winet-S local web interface, iSolarCloud app, or isolarcloud.com:
 
-Settings at Winet-S local web interface
-<img width="1717" alt="sungrow_winets_energy_management_parameters" src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5539972/c067d9cf-bfa0-4b42-8e67-1f65db3fdac5">
+**Winet-S local web interface:**
+<img width="1717" alt="Winet-S energy management parameters" src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5539972/c067d9cf-bfa0-4b42-8e67-1f65db3fdac5">
 
-Settings at isolarcloud.com
-<img width="1724" alt="isolarcloud_energy_management_parameters" src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5539972/84b4265e-d53f-4357-b793-32b2b2a7d762">
+**iSolarCloud.com:**
+<img width="1724" alt="iSolarCloud energy management parameters" src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/5539972/84b4265e-d53f-4357-b793-32b2b2a7d762">
 
-Note, it takes 10-15minutes for the iSolarCloud software to update the details for the Inverter.
+> [!NOTE]
+> iSolarCloud takes 10-15 minutes to update inverter settings.
 
-## Starting and stopping the system (Leaf specific)
-When turning the system on, follow this startup procedure. Work quick, to avoid the inverter getting stuck in battery not detected mode.
-### Startup
-1. First start the Sungrow inverter via AC switch
+## Operation
+
+### Startup Timing
+
+The Sungrow inverter is sensitive to startup timing. If the inverter shows "battery not detected":
+
+1. Start the complete system (inverter → battery emulator → battery) in quick succession
+2. If the emulator complains about missing inverter, reboot the emulator
+3. Repeat 2-3 times until inverter and emulator sync up
+
+Once synchronized, they will communicate reliably.
+
+### Nissan Leaf Battery Procedure
+
+#### Startup
+1. Start the Sungrow inverter via AC switch
 2. Turn on the Solar DC switch
 3. Turn on the Battery DC switch
-4. Start the LEAF battery BMS with 12V
+4. Start the Leaf battery BMS with 12V
 5. Start the LilyGo hardware with 5V
-6. Then either handle precharge/contactor closing manually or let the LilyGo hardware handle it automatically
+6. Handle precharge/contactor closing (manually or automatically via LilyGo)
 
-### Shutdown
-1. Turn off the LEAF BMS, cut the 12V supply to it. Wait 60seconds
-2. LilyGo status LED will turn red. The Sungrow inverter will within 30seconds stop using the battery.
-3. After 30s has passed, turn off the contactors incase the LilyGo isn't setup to automatically handle them
-5. Turn off the Sungrow inverter via AC switch
-4. Turn off the Battery DC switch
-2. Turn off the Solar DC switch
-
-## Notes on startup
-Also, the sungrow is a bit finnicky with startup timing, For me the following works everytime 100% : From everything down, startup the complete system, inverter, then battery emulator and then battery (in short order). As soon as the emulator complains about missing inverter, reboot the emulator. Do this 2 or 3 times,  and eventually the inverter checks and emulator checks will run in sync and they will happily talk to eachother and continue to do so
+#### Shutdown
+1. Turn off the Leaf BMS (cut 12V supply). Wait 60 seconds.
+2. LilyGo status LED will turn red. Inverter will stop using the battery within 30 seconds.
+3. After 30 seconds, turn off contactors (if not handled automatically)
+4. Turn off the Sungrow inverter via AC switch
+5. Turn off the Battery DC switch
+6. Turn off the Solar DC switch
 
 ## Troubleshooting
 
-User note on Firmware: Just updated my SH10RT from SAPPHIRE-H 03011.95.01 to .95.07 and had no data. After a downgrade to 95.01 all data came back. 
+### Firmware Compatibility
 
-**Important Note for SH10RT(AU) Inverter Users:**
+User report: SH10RT firmware upgrade from SAPPHIRE-H 03011.95.01 to .95.07 caused data loss. Downgrading to 95.01 restored functionality.
 
-You may experience unusual behavior even if all connections are correctly made. 
-_Common issues include:_
-* Error codes 714 and 703 appearing in the iSolarCloud app
-* An "Inverter_missing" message on the LilyGO BMS interface
+### Error Codes 714, 703, "Inverter_missing"
 
-If you encounter these errors, clear any faults, error codes, and battery emulator events, then wait a short while for the system to complete the automatic handshake. This should restore normal communication and operation.
+If you experience these errors (common on SH10RT(AU)):
 
-_Successfully tested with:_
-* BYD CAN protocol
-* Battery Emulator firmware version 8.0
-* LCD firmware:
-* MDSP firmware:
+1. Clear all faults, error codes, and battery emulator events
+2. Wait for the system to complete automatic handshake
+3. Communication should restore automatically
 
-_Sungrow SBRXXX emulation over CAN bus_
-* Battery Emulator firmware version 9.1.4
-* SH10RS (AU)
-* LCD (ARM) firmware: SUNSTONE-H_01011.02.55
-* MDSP firmware: SUNSTONE-H_03021.01.09
-* SDSP firmware: SUNSTONE-H_04011.02.03
-* AFCI firmware: AFCI_06002.10.11
+### Tested Configurations
 
+**BYD CAN Protocol:**
+- Battery Emulator firmware: 8.0
 
-_Hardware configuration:_
-* RJXZS BMS → CAN NATIVE (LilyGO) → Battery Emulator → MCP2515 CAN module (with J1 header jumped) → inverter using PIN5 and PIN7
+**Sungrow SBRXXX Protocol:**
+- Battery Emulator firmware: 9.1.4
+- Inverter: SH10RS (AU)
+- LCD (ARM) firmware: SUNSTONE-H_01011.02.55
+- MDSP firmware: SUNSTONE-H_03021.01.09
+- SDSP firmware: SUNSTONE-H_04011.02.03
+- AFCI firmware: AFCI_06002.10.11
+
+**Hardware configuration example:**
+RJXZS BMS → CAN NATIVE (LilyGo) → Battery Emulator → MCP2515 CAN module (J1 header jumped) → Inverter PIN5 and PIN7
