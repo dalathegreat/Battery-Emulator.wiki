@@ -2,19 +2,51 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 >**DC ARC is a REAL THING - ENSURE NO LOAD** is on any DC wires before working on the system.
 
+## Compatible Inverters
 
-## Compatible Sungrow Inverters
-The Sungrow inverters commonly uses "BYD Battery-Box Premium HVS over CAN Bus", abbreviated BYD CAN. There is also a specific Sungrow CAN protocol available (Sungrow SBRXXX battery over CAN bus), that can be used on inverters lacking BYD support.
+| Model | BYD CAN | Sungrow SBRXXX CAN | Notes |
+|-------|---------|--------------------|-------|
+| SH5.0/6.0/8.0/10RT | ✅ | ✅ | |
+| SH3.0/3.6/4.0/5.0/6.0RS | ✅ | ✅ | |
+| SH3.0/3.6/4.0/5.0/6.0RS (Australia) | ❌ | ✅ | No BYD support. [Old firmware](https://github.com/dalathegreat/Battery-Emulator/issues/670#issuecomment-2546911926) may work with BYD |
+| SH8.0RS/SH10RS (Australia) | ❌ | ✅ | No BYD support |
+| SH15T/SH20T/SH25T | ✅ | ✅ | Some regions dropping BYD support |
+| SH15T/SH20T/SH25T (Australia) | ❌ | ✅ | No BYD support |
 
-* Sungrow SH5.0/6.0/8.0/10RT: ✅ (BYD CAN) 
-* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: ✅ (BYD CAN)
-* Sungrow SH3.0/3.6/4.0/5.0/6.0RS: **Australia** No BYD support, use Sungrow CAN
-   * SH5.0RS AU on [old inverter software](https://github.com/dalathegreat/Battery-Emulator/issues/670#issuecomment-2546911926) works on BYD CAN
-* Sungrow SH8.0RS/SH10RS, SH15T-25T: **Australia** No BYD support, use Sungrow CAN
-* Sungrow SH15/20/25T: ✅ (BYD CAN) 
+> [!NOTE]
+> Sungrow is promoting their own battery systems and dropping third-party battery support in some regions. As of June 2024, [Australia has officially dropped all support for non-Sungrow batteries](https://service.sungrowpower.com.au/TI_20210824_Approved%20battery%20declaration%20for%20sungrow%20hybrid%20inverters_V16_EN-1.pdf). If your inverter lacks BYD support, use the Sungrow SBRXXX protocol instead.
 
-Note: In some countries support for BYD is officially dropped, for instance in the new SH15T, SH20T and SH25T. Sungrow wants to promote their own battery system. In some countries it's rumoured to even be dropped in the SHxRT models. You can use older firmware for your inverter to get it working, OR if you have a model that cannot use BYD CAN, use the "Sungrow SBRXXX battery over CAN bus" instead. As of June 2024, Australia has officially dropped all support for batteries other than Sungrow:
-https://service.sungrowpower.com.au/TI_20210824_Approved%20battery%20declaration%20for%20sungrow%20hybrid%20inverters_V16_EN-1.pdf
+## Protocol Selection
+
+### BYD CAN Protocol
+
+Use **"BYD Battery-Box Premium HVS over CAN Bus"** for inverters with BYD support.
+
+<img width="484" alt="BYD CAN protocol selection" src="https://github.com/user-attachments/assets/a85dbc6b-0464-4176-bddd-21a719f9ea15" />
+
+### Sungrow SBRXXX Protocol
+
+Use **"Sungrow SBRXXX battery over CAN bus"** for inverters without BYD support (e.g., Australian models).
+
+When using this protocol, select the battery model that best matches your actual battery capacity:
+
+| Model | Capacity  | Modules | Min V | Max V |
+|-------|-----------|---------|-------|-------|
+| SBR064 | 6.4 kWh  | 2       | 108 V | 146 V |
+| SBR096 | 9.6 kWh  | 3       | 162 V | 219 V |
+| SBR128 | 12.8 kWh | 4       | 216 V | 292 V |
+| SBR160 | 16.0 kWh | 5       | 270 V | 365 V |
+| SBR192 | 19.2 kWh | 6       | 324 V | 438 V |
+| SBR224 | 22.4 kWh | 7       | 378 V | 511 V |
+| SBR256 | 25.6 kWh | 8       | 432 V | 584 V |
+
+See the [SBR battery datasheet](https://info-support.sungrowpower.com/application/pdf/2024/09/13/DS_20240907_SBR064_096_128_160_192_224_256_Datasheet_V5_EN.pdf) for full specifications.
+
+> [!NOTE]
+> The Sungrow SBRXXX protocol uses 250 kbps CAN bitrate, which differs from most battery protocols.
+
+> [!IMPORTANT]
+> The emulator sends your actual battery's minimum and maximum voltage limits to the inverter. Before connecting, verify that your battery's voltage range is compatible with your Sungrow inverter's supported battery voltage range (check your inverter's datasheet).
 
 ## Communication wiring
 > [!NOTE]
