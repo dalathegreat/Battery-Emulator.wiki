@@ -51,12 +51,13 @@ LV connector:
 
 
 ## DTC explanation
-0CEE - Hybrid/EV Electronics Coolant Temperature Sensor Circuit..
-C110 - Lost Communication With Drive Motor Control Module A..
-C292 - Lost Communication With Drive Motor Control Module "B"..
-C299 - Lost Communication With On Board Charger (OBC)..
-0EEA - Battery Charger Coupler Temperature Sensor "B" Circuit High..
-C100 - Lost Communication With Engine Control Module (ECM)..
-0D9C - Battery Charger Coupler Temperature Sensor "A" Circuit High..
-0D9A - Battery Charger Coupler Temperature Sensor "A" Circuit Range/Performance..
-1068 - Hybrid/EV Battery Pack Coolant Level Low..
+
+- 0CEE - Hybrid/EV Electronics Coolant Temperature Sensor Circuit..
+- C110 - Lost Communication With Drive Motor Control Module A..
+- C292 - Lost Communication With Drive Motor Control Module "B"..
+- C299 - Lost Communication With On Board Charger (OBC)..
+- 0EEA - Battery Charger Coupler Temperature Sensor "B" Circuit High..
+- C100 - Lost Communication With Engine Control Module (ECM)..
+- 0D9C - Battery Charger Coupler Temperature Sensor "A" Circuit High..
+- 0D9A - Battery Charger Coupler Temperature Sensor "A" Circuit Range/Performance..
+- 1068 - Hybrid/EV Battery Pack Coolant Level Low..
