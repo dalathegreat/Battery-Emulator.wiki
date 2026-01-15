@@ -49,6 +49,11 @@ LV connector:
 | 32pin battery connector |  [AliExpress](https://www.aliexpress.com/item/1005006903919964.html?spm=a2g0s.imconversation.0.0.22843e5fievrj6&algo_pvid=0d3a6b52-d689-48f3-8fee-d9399a21c4b9&algo_exp_id=0d3a6b52-d689-48f3-8fee-d9399a21c4b9-12&pdp_ext_f=%7B%22order%22%3A%22-1%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21SEK%2178.74%2178.74%21%21%2152.50%2152.50%21%40%2112000038668960607%21sea%21SE%21719678987%21X&curPageLogUid=a9Nu2brAcpj0&utparam-url=scene%3Asearch%7Cquery_from%3A&_gl=1*4ksojr*_gcl_aw*R0NMLjE3NDA0MjI0MjYuQ2p3S0NBaUE1ZUM5QmhBdUVpd0EzQ0t3UXFERmxwZmpGQ1lvczV2R3Bndi1QcDAtOXhlS0FaTFNZcm1JOGZvZk0xTjkxa0ZvWWdoMklCb0NtUDRRQXZEX0J3RQ..*_gcl_dc*R0NMLjE3NDA0MjI0MjYuQ2p3S0NBaUE1ZUM5QmhBdUVpd0EzQ0t3UXFERmxwZmpGQ1lvczV2R3Bndi1QcDAtOXhlS0FaTFNZcm1JOGZvZk0xTjkxa0ZvWWdoMklCb0NtUDRRQXZEX0J3RQ..*_gcl_au*OTk0ODQ4NTg2LjE3MzgxODgwMTE.*_ga*NTU2OTE1NDk0LjE3MzgxODgwMDc.*_ga_VED1YSGNC7*MTc0MDQ3OTIzNy42LjEuMTc0MDQ3OTczNy4xOS4wLjA.)   |
 | High voltage connector |  ???   |
 
+## Reading DTCs
+1. To read the DTCs you have to open another browser tab with the CAN-logger view.
+2. Enter filter 1588. Then you can close it and reopen it to get it cleared. (the filter setting will persist)
+3. Press "More battery info" in the other tab and press read DTC.
+4. Refresh the CAN-log and you should have the readout there. (BE performs a bunch of diag requests once a minute that also will end up in the log with that filter, but that is normal)
 
 ## DTC explanation
 - 065868 - Actuator Supply Voltage A Circuit Low
