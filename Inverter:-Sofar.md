@@ -26,9 +26,7 @@ For this inverter type, use the option called "Sofar BMS (Extended) via CAN" und
 > [!IMPORTANT]  
 > If you try to use Pylon: The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed. Pylon options are located in the file `/Battery-Emulator/Software/src/inverter/PYLON-CAN.cpp`
 
-Note also that Sofar inverters need to have some special flags set in the PYLON-CAN.cpp file. Uncomment both #define SEND_1 and #define INVERT_LOW_HIGH_BYTES and #define SET_30K_OFFSET
-
-![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/d62e2b82-de76-44dc-805d-167e61d4f6ae)
+Note also that Sofar inverters need to have some special flags set in the Pylon. SEND_1 , INVERT_LOW_HIGH_BYTES and SET_30K_OFFSET
 
 Due to this, it is better to use Sofar CAN instead!
 
