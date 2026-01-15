@@ -1,21 +1,19 @@
 ## Specifications
-- The 2018–present MG HS PHEV comes with a 16.6kWh battery. :heavy_check_mark: 
-- The 2024-present 2nd Generation MG HS PHEV comes with a 24.7kWh (Same as [Roewe RX5](https://en.wikipedia.org/wiki/Roewe_RX5)
+
+| Year |  Model | Battery capacity | Supported? | Notes |
+| :--------: | :---------: | :---------: | :----------: | :----------: |
+| 2018- | MG HS PHEV | 16.6kWh | ✅ | 
+| 2022- | MG HS PHEV (2nd Gen) | 24.7kWh | Untested | Same as [Roewe RX5](https://en.wikipedia.org/wiki/Roewe_RX5)
 
 Initial focus has been on getting the 16.6kWh battery working with Battery-Emulator (BE).
 
 ## Current status
 
-> [!IMPORTANT]
-> A new update removes the need for an external BMS reset relay (by doing a UDS reset instead) - this is currently under testing.
+The battery is fully usable, although a modification may be necessary (depending on your inverter/RCD) that requires opening up the battery.
 
-The battery is under testing but seems to be fully usable, either by bypassing the contactors, or adding a relay that can reset the BMS when it occasionally locks out.
+In some situations the battery may detect an isolation failure and open its contactors, which BE will detect, resetting the battery and closing contactors again. This doesn't seem to occur when under load, but sometimes happens during inverter startup.
 
-The battery will sometimes detect an isolation failure during inverter startup and open its contactors, requiring a 12V power cycle to reset. BE can detect this and cycle the BMS using the relay within two seconds.
-
-Battery voltage and current, min/max cell temperatures, and individual cell voltages are reported to BE. The battery appears to be balancing automatically (when the contactors are used, at least).
-
-Currently, if using a [T-CAN485](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%90CAN485) you will be unable to use both the BMS Reset and an add-on MCP2515 with the stock firmware, since the BMS Reset pin conflicts with one of the MCP2515 pins. To avoid this you will either need to compile your own firmware with the BMS Reset pin reassigned, or use a [T-2CAN](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%902CAN) instead.
+Battery voltage and current, min/max cell temperatures, and individual cell voltages are reported to BE. The battery appears to be balancing automatically.
 
 ## Software configuration
 For this battery type, use the option called "MG HS PHEV 16.6kWh battery" under the "Battery Protocol" setting
@@ -24,7 +22,7 @@ For this battery type, use the option called "MG HS PHEV 16.6kWh battery" under 
 
 ## Connectors
 
-The MG HS PHEV battery has 3 separate HV connectors that require interlock to be seated (Orange), and a Low Voltage signal connector (Green). There are also two coolant ports that can be used for thermal management, left is inlet, right is outlet (optional)
+The MG HS PHEV battery has 3 separate HV connectors (Orange), and a Low Voltage signal connector (Green). There are also two coolant ports that can be used for thermal management, left is inlet, right is outlet (optional)
 
 ![image](https://github.com/user-attachments/assets/cd617625-00ae-407e-b454-3f0df73e0a9a)
 
@@ -44,30 +42,13 @@ This is how Molex and MG label the terminals in the connector:
 
 <img width="897" height="691" alt="32 Pin Molex MG" src="https://github.com/user-attachments/assets/c861d665-c3be-4730-85f8-0cb66423f792" />
 
-Here is a list of functions for those pins on the 2022 on model:
+### Second generation (2022-?) LV pinout
+
+Here is a list of functions for those pins on the second generation model:
 
 <img width="433" height="731" alt="32 Pin Molex pins" src="https://github.com/user-attachments/assets/614483c8-d20d-4561-af03-816e2e74fbb5" />
 
 Lots of useful information here: https://cardiagn.com/2022-2024-mg-ehs-hybrid-service-and-repair-manual-incl-wiring/
-
-### Wiring diagram
-
-<img width="735" height="793" alt="Screenshot_20250723_092641" src="https://github.com/user-attachments/assets/77a43edf-323f-42f8-8774-ab5cfcb604e7" />
-
-Since the relay is driven directly by a 3V logic output, it should either be an SSR or have an optocoupler driver (for example, something like https://www.aliexpress.com/item/1005006579751839.html (12V version)). The NO terminals shown are the normally-open ones (connected together when the relay is energised).
-
-<img width="957" height="309" alt="image" src="https://github.com/user-attachments/assets/8bda5222-3b29-4ca0-8758-6d81a1fb494c" />
-
-For the above relay board:
-- remove the jumper
-- connect the LilyGo IO32 to IN
-- connect the LilyGo GND to CT (the center of the jumper pins)
-- connect DC- to the supply GND
-- connect NO to the 12V supply
-- connect CM to the battery 12V connections
-- connect NO to DC+ with a loop wire
-
-If you are using a FOTEK style SSR, beware that they often won't trigger as low as 3V, despite claiming to.
 
 ### Power connections
 
@@ -85,7 +66,7 @@ The battery has (at least) three CAN buses:
 
 **CANHV** seems to be the raw data from the HV-side controller in the BMS, and contains raw cell voltages and temperatures, and the current sensor output. This is useful for battery diagnostics, but has high rate of messages (1000 msgs/s).
 
-A connection to CAN1 is sufficient to use the battery, but bridging CAN1 and CAN2 together (connecting the high/low pins in parallel) works (despite resulting in the incorrect CAN termination impedance), and allows you get additional data such as SoH.
+The CAN1 and CAN2 buses should be bridged together (connecting the high/low pins in parallel) which provides the necessary information as well as allowing OBD/UDS communication (necessary to reset the battery if isolation failure detection occurs).
 
 > Previous reverse engineering notes:
 >
@@ -107,17 +88,15 @@ The battery has two 90nF Y capacitors inside the contactor module between each H
 
 Depending on your inverter and/or RCD, this current may be too high and trip the earth leakage detection, in which case you will need to modify the capacitor circuit to reduce the leakage. Check whether this is necessary by testing with your inverter/RCD first.
 
-The BMS seems to rely on these capacitors when checking the isolation resistance between the HV connections and the battery case - when closing the contactors, and every few seconds whilst the contactors are closed. If it decides that there is a problem, the contactors will open, and the BMS will go into error state 15. To reset it, the 12V must be removed and reapplied. 
+The BMS seems to rely on these capacitors when checking the isolation resistance between the HV connections and the battery case - when closing the contactors, and every few seconds whilst the contactors are closed. If it decides that there is a problem, the contactors will open, and the BMS will go into error state 15. Battery Emulator will detect this state and reset the BMS over CAN.
 
 Isolation failure errors may be triggered by your inverter's own isolation tests (which are usually performed whilst it is connecting). The extent and inconvenience of this will depend on your exact inverter - a Solax X1-AC seems to only perform these tests before connecting, so as long as the inverter runs continuously without dropping out (or going into standby), it does not seem to trigger isolation failures in the BMS.
-
-These modifications are only necessary if you are using the battery contactors (and have not bypassed them). If the contactors are never closed, then this capacitance is never switched in, and the battery never performs isolation resistance testing either.
 
 **Obligatory warning - taking the cover off a high voltage battery is dangerous. Remove the MSD first, wear insulating gloves, and check the voltage on all terminals before touching them.**
 
 **The high voltages within the pack are reasonably well contained once the MSD is removed, but be careful around the orange-wrapped wires and connectors which may have ~175V between them.**
 
-### Option 1: Disconnecting the capacitors from ground
+### Step 1: Disconnecting the capacitors from ground
 
 The isolation resistance measuring circuit does not have a DC connection to the case - it seems to rely on these Y capacitors to conduct the AC isolation resistance measuring waveforms. It is therefore possible to disconnect the centerpoint of the capacitors from the chassis ground, leaving them as an effective 45nF capacitance between the HV terminals, and simulating an infinite isolation resistance.
 
@@ -129,9 +108,7 @@ and reinstalling the screw without the wire, and then insulating the dangling wi
 
 <img width="1078" height="757" alt="Screenshot_20250712_120242" src="https://github.com/user-attachments/assets/b84a76d4-11cc-436a-ad3d-2a8735b451c2" />
 
-The battery should now pass its isolation resistance tests, with the battery case still grounded, and a much lower earth leakage current. However you may still have occasional isolation resistance failures (1-2/day), requiring a power cycle to reset. This is currently under investigation.
-
-### Option 2: Floating the BMS ground above the case ground
+### Step 2: Floating the BMS ground above the case ground
 
 There are two connections between the battery case and the electronics within:
 
@@ -141,19 +118,3 @@ There are two connections between the battery case and the electronics within:
 If you disconnect both, then the BMS ground will no longer be referenced to the battery case. You can then run an extra wire between the GND screw in the contactor module (shown in the image above), and the case of the BMS, which will bypass the battery case, and keep the isolation measurement completely separate. The wire will not carry much current, but should be well insulated as it will pass close to the main battery terminals.
 
 You will also need to use an isolated 12V power supply (a 2-pin power supply with no earth pin) to power the BMS as well as the Battery Emulator hardware (unless you are using isolated CAN), to ensure that there is no current path between the BMS case and the inverter's ground.
-
-This has proven more reliable than Option 1 alone, with fewer isolation measurement failure trips.
-
-### Option 3: Changing the capacitors for lower values (not recommended)
-
-You can leave the internal grounds connected and remove the capacitors instead, but they will need to be replaced with smaller value (eg, 4.7nF capacitors) to keep the isolation measurement tests from regularly failing.
-
-This is the contactor module with the cover removed. The two problem capacitors are blue:
-
-![image](https://github.com/user-attachments/assets/db659c0a-f1c0-499b-b807-9e7a39aa8175)
-
-They can be removed by carefully snapping them off with pliers (they have very thin leads):
-
-![image](https://github.com/user-attachments/assets/febf6f8c-a299-4e72-952d-52f6969bf8aa)
-
-The battery is unstable without any Y capacitors - the contactors may drop out after 1-2 hours with an insulation resistance error. Replacing the two 90nF capacitors with two 4.7nF Y-rated capacitors seems to reduce (but not completely eliminate) these errors. This can either be done by soldering them to the wire stubs left behind after removing the old capacitors, or adding them elsewhere (eg, on the plug side of the HV connection).
