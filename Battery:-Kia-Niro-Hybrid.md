@@ -33,7 +33,7 @@ Accu capaciteit : 1.56 kWh
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/aae915ca-7ed8-4174-9c26-f0c17183311e)
 
-## Wiring diagram ( confirmed for 1.56 Kwh version )
+## Wiring diagram HEV ( confirmed for 1.56 Kwh version )
 
 On the 32-pin BMS connector we have the following pin out.
 
@@ -66,13 +66,14 @@ overall some manual handling is needed at this point.
 need for CANlogs to complete the full potential...
   
 
-
+## Wiring diagram PHEV
 
 (2016) PHEV 8.9kWh battery:
 
 
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/feeb7e80-f806-431d-8abe-dad279a0915f)
+
 
 
 
