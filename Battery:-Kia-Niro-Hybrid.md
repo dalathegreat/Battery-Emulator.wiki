@@ -21,7 +21,7 @@ Here is a list of Kia / Hyundai stickers. The Number G is used for Kia Niro HEV.
 
 - 37501 G5000, 37501 G2000 is Kia Niro HEV 1.56kWh ✅
 
-- 37504 G5620 is Kia Niro PHEV 8.9Kwh
+- 37504 G5620 is Kia Niro PHEV 8.9Kwh ✅
 
 
 ## Pictures
