@@ -53,7 +53,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [EHB hybrid inverter (South Africa only)](https://en.goodwe.com/ehb-series-single-phase-hybrid-solar-inverter) | 1 |✅ ( :star::star::star: )||
 | [GoodWe](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Goodwe) | [A-ES hybrid inverter (America Split Phase)](https://en.goodwe.com/a-es-series-split-phase-hybrid-solar-inverter-for-north-america) | 1 |✅ ( :star::star::star: )||
 | [Growatt HV](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt-HV) | Growatt SPH | | ✅ | 
-| [Growatt WIT](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt-HV) | WIT 50-100K-HU/AU | | ⚠️ :zap: | Testing ongoing!
+| [Growatt WIT](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt-HV) | WIT 50-100K-HU/AU | | ✅ |
 | [Growatt LV](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt-LV) | N/A | | ⚠️ :zap: | Testing ongoing!
 | Hoymiles | [HAT-5-10.0HV-EUG1](https://www.hoymiles.com/uploadfile/1/202512/70d6319639.pdf) | 3 | ⚠️ | Untested, works with BYD/Pylontech
 | [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Huawei-SUN2000) | SUN2000 | | ❌ Requires DC/DC converter, NOT supported
