@@ -2,9 +2,13 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Compatible Growatt inverters
-The current implementation emulates a "HVC 60050-A1 BMS". This means the following inverters might work
+The current implementation "Growatt High Voltage protocol via CAN Bus" emulates a "HVC 60050-A1 BMS". This means the following inverters work:
 * Growatt SPH 10 10000TL3 BH-UP ✅
 * Growatt SPA 4000-10000TL3 BH-UP :question:
+
+We can also emulate a WIT battery when selecting the "Growatt WIT compatible battery via CAN" option. This enables support for the following inverters
+* Growatt WIT 50XHU ✅
+* Growatt WIT 100HU ✅
 
 ### Word of caution, isolated CAN requirement
 These inverters does not handle a CAN connected EV battery on the same channel. If the inverter sees standard automotive CAN frames, the inverter will enter a fault state.
@@ -30,5 +34,7 @@ The Growatt HV inverter works via CAN. The LilyGo board can have both a CAN batt
 For this inverter type, use the option called "Growatt High Voltage protocol via CAN Bus" under the "Inverter Protocol" setting
 
 <img width="491" height="66" alt="image" src="https://github.com/user-attachments/assets/fb698e38-2087-4247-88c4-5eaf024fc8d7" />
+
+**If you have the Growatt WIT inverter, instead use the "Growatt WIT compatible battery via CAN" option!**
 
 ## Connecting the low voltage wiring
