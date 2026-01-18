@@ -1,6 +1,4 @@
-Recovering an undercharged battery
-
-Recovering an undercharged battery used to be hard and dangerous. It required compiling source code manually, with a lower allowed voltage value for the specific battery you are working with. It required help from developers to recover batteries, which make it very inconvenient if you run into a scenario where your battery dipped too low and is no longer possible to charge.
+## Recovering an undercharged battery
 
 > [!CAUTION]
 > Recovering a too low cell can result in fire :fire: Always limit charging power to a single digit value, and pay close attention to temperatures. Charging too fast can result in cell rupture and fire. Recovering a 2.7V cell is generally safe, 2.5V needs caution, below 2.0V is usually not possible and will always result in a permanently damaged battery that is no longer safe for stationary use. You have been warned!
