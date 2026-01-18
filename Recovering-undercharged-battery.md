@@ -6,15 +6,15 @@
 ### How
 A scary looking option is added to the Settings page
 
-<img width="425" height="179" alt="image" src="https://github.com/user-attachments/assets/74037c23-6f20-46ce-b450-fdc34d6f92f7" />
+<img alt="image" src="https://github.com/user-attachments/assets/74037c23-6f20-46ce-b450-fdc34d6f92f7" />
 
 If user presses Start, they have to enter "1" to confirm going into the emergency recovery mode
 
-<img width="353" height="265" alt="image" src="https://github.com/user-attachments/assets/395bb1de-b9e3-46c7-b93c-5a862bdeda26" />
+<img alt="image" src="https://github.com/user-attachments/assets/395bb1de-b9e3-46c7-b93c-5a862bdeda26" />
 
 User gets notified also via Events that this mode started
 
-<img width="444" height="314" alt="image" src="https://github.com/user-attachments/assets/e0b73832-c1e1-4045-b24a-51425f747dd3" />
+<img alt="image" src="https://github.com/user-attachments/assets/e0b73832-c1e1-4045-b24a-51425f747dd3" />
 
 In this mode, charging up to 5.0A is allowed. Current can be lowered manually via the max charge A setting. After 30 minutes, the mode is exited.
 
