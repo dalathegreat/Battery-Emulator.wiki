@@ -19,4 +19,4 @@ User gets notified also via Events that this mode started
 In this mode, charging up to 5.0A is allowed. Current can be lowered manually via the max charge A setting. After 30 minutes, the mode is exited.
 
 > [!IMPORTANT]
-> If one cell is below 2000mV, the function disables instantly. It is not safe to recover such an overcharged cell.
+> If one cell is below 2000mV, the function disables instantly. It is not safe to recover such an undercharged cell.
