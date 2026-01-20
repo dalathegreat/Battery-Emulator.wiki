@@ -58,7 +58,7 @@ This method can also be used with the Lilygo HW if a seperate FET board is used,
 ToDO add link, for now google for: 15A 400W MOS FET Trigger Switch Drive Module PWM Regulator
 
 Wiring diagram:
-![image](https://github.com/user-attachments/assets/064f2aa2-7245-4f0c-81d4-f516adc01483)
+<img width="1262" height="709" alt="image" src="https://github.com/user-attachments/assets/5c32be5c-9cee-48e7-8e07-537b7a7d9523" />
 
 
 ## Decoupling inverter from battery during precharge
