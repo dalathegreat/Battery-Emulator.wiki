@@ -47,19 +47,22 @@ LFP low voltage connector: JST 27ZRO-B-1A + pins SZRO-A021T-M0.64, in stock on M
 
 <img alt="image" src="https://github.com/user-attachments/assets/6158042c-ae88-4330-b61c-3fab20b6d1d7" />
 
-Pinout: 
-1. CAN H (Connect to Battery-Emulator CAN-H)
-2. CAN L (Connect to Battery-Emulator CAN-L)
-5. 12+ 
-6. 12+
-9. 12+
-10. 12+
-11. HVIL, Short to pin 12
-12. HVIL Short to pin 11
-13. GND
-14. GND
-21. NTC 10k resistor to pin 22
-22. NTC to pin 21 
+### Wiring pinout
+
+|  |  |  |
+| --- | --- | --- |
+| 1 | CAN H | (Connect to Battery Emulator CAN H)
+| 2 | CAN L | (Connect to Battery Emulator CAN L)
+| 5 | 12V | (Connect to permanent 12V)
+| 6 | 12V | (Connect to permanent 12V)
+| 9 | 12V | (Connect to permanent 12V)
+| 10 | 12V | (Connect to permanent 12V)
+| 11 | HVIL | (Connect to pin 12)
+| 12 | HVIL | (Connect to pin 11)
+| 13 | GND | (Connect to GND for the 12V feed)
+| 14 | GND | (Connect to GND for the 12V feed)
+| 21 | NTC | (Connect 10k resistor to pin 22) | 
+| 22 | NTC | (Connect to resistor on pin 21) |
 
 
 ## Software configuration
