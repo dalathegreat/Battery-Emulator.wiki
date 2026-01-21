@@ -74,6 +74,7 @@ Codes might be divided between consecutive CAN frames, but just add them togethe
 - 0EEA00 - Battery Charger Coupler Temperature Sensor B Circuit High
 - 106800 - EV Battery Pack Coolant Level Low
 - 920600 - Crash Occurred
+- C06488 - CAN Bus Message Failures BECM going Bus off
 - C10000 - Lost Communication With Engine Control Module
 - C11000 - Lost Communication With Drive Motor Control Module A
 - C29200 - Lost Communication With Drive Motor Control Module B
