@@ -41,7 +41,27 @@ BMS inside:
 LV connector:
 
 ![image](https://github.com/user-attachments/assets/b1b6149c-d179-4814-b37b-7c210b90b8c5)
+|  Pin |   Function   |  Connect |
+| :--------: | :---------: | :---------: |
+| 1 | KL30 | +12v |
+| 4 | Coolant level sensor | 1 kOhm resistor between pin 4 and pin 5 |
+| 5 | Coolant level sensor | 1 kOhm resistor between pin 4 and pin 5 |
+| 7 | Ground | 12v ground |
+| 8 | HVIL 3 In | Connect direct to pin 12 |
+| 9 | HVIL 2 In | Connect direct to pin 10 |
+| 10 | HVIL 2 Out | Connect direct to pin 9 |
+| 12 | HVIL 3 Out | Connect direct to pin 8 |
+| 19 | Ground | 12v ground |
+| 22 | Fast charge temp sensor | 12 kOhm resistor between pin 22 and pin 29 |
+| 24 | Propulsion CAN L | CAN-L |
+| 25 | Fast charge temp sensor | 12 kOhm resistor between pin 31 and pin 25 |
+| 26 | CPSR | +12v |
+| 27 | Propulsion CAN H | CAN-H |
+| 29 | Fast charge temp sensor | 12 kOhm resistor between pin 22 and pin 29 |
+| 31 | Fast charge temp sensor | 12 kOhm resistor between pin 31 and pin 25 |
+| 32 | KL30 | +12v |
 
+Make sure that the correct (60ohm) termination resistance is present between CAN-H and CAN-L, there is no built in resistor in the battery.
 
 
 |  Product |  Purchase Link |
