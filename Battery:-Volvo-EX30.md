@@ -62,7 +62,7 @@ LV connector:
 | 32 | KL30 | +12v |
 
 * Connect 12v ground to the battery chassis.
-* Make sure that the correct (60ohm) termination resistance is present between CAN-H and CAN-L, there is no built in resistor in the battery.
+* Make sure that the correct (60ohm) termination resistance is present between CAN-H and CAN-L, there is no built in resistor in the battery. (you should most likely add a 120ohm resistor at the battery connector)
 * Also make sure to jumper the HVIL loop in the unused high voltage connectors. (make sure to isolate/block the access to the connectors as they will/could have over 400v accessible when the system is running)
 
 <img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/7854190a-9502-494f-b674-1ce6d76e1093" />
