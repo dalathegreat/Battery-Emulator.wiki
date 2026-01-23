@@ -61,8 +61,11 @@ LV connector:
 | 31 | Fast charge temp sensor | 12 kOhm resistor between pin 31 and pin 25 |
 | 32 | KL30 | +12v |
 
-Make sure that the correct (60ohm) termination resistance is present between CAN-H and CAN-L, there is no built in resistor in the battery.
+* Make sure that the correct (60ohm) termination resistance is present between CAN-H and CAN-L, there is no built in resistor in the battery.
+* Also make sure to jumper the HVIL loop in the unused high voltage connectors.
 
+<img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/7854190a-9502-494f-b674-1ce6d76e1093" />
+<img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/ed7a1026-2af5-42c0-a69f-7daebbbcc2ee" />
 
 |  Product |  Purchase Link |
 | :--------: | :---------: |
