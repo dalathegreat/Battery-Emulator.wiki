@@ -143,3 +143,7 @@ The screens are available in several sizes. Some are monochrome, others are two-
 
 ![image](https://github.com/user-attachments/assets/81e2a575-3e7e-4eb6-8b55-5f4b32c618cf)
 
+#### DIN Rail Holder
+
+STL for 3D printing 
+[Open Frame DIN] (https://www.thingiverse.com/thing:7278747)
