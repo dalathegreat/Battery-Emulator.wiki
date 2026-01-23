@@ -66,13 +66,17 @@ Codes might be divided between consecutive CAN frames, but just add them togethe
 - 065868 - Actuator Supply Voltage A Circuit Low
 - 0A0A00 - High Voltage System Interlock Circuit
 - 0A9500 - High Voltage Fuse A
+- 0AA800 - EV Battery Voltage Isolation Sensor Circuit Range/Performance
 - 0CEE00 - EV Electronics Coolant Temperature Sensor Circuit
 - 0D1500 - Battery Charging System High Voltage Interlock Circuit/Open
 - 0D9A00 - Battery Charger Coupler Temperature Sensor A Circuit Range/Performance
+- 0D9B00 - Battery Charger Coupler Temperature Sensor A Circuit Low
 - 0D9C00 - Battery Charger Coupler Temperature Sensor A Circuit High
 - 0E0F00 - Generator Inverter Power Supply Circuit/Open
+- 0EE900 - Battery Charger Coupler Temperature Sensor B Circuit Low
 - 0EEA00 - Battery Charger Coupler Temperature Sensor B Circuit High
 - 106800 - EV Battery Pack Coolant Level Low
+- 127800 - EV Battery Voltage System Isolation Internal
 - 920600 - Crash Occurred
 - C06488 - CAN Bus Message Failures BECM going Bus off
 - C10000 - Lost Communication With Engine Control Module
