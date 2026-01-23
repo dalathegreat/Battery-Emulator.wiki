@@ -5,9 +5,10 @@
 
 ## Types of compatible Fronius inverters
 The code works with the following Fronius inverters
-* Fronius Primo Gen24 Plus (all sizes) 
-* Fronius Symo Gen24 Plus (all sizes)
-* Fronius Symo Hybrid 3.0/4.0/5.0-3-S (ℹ️ no longer available for purchase)
+* Fronius Primo Gen24 Plus (all sizes) ✅
+* Fronius Symo Gen24 Plus (all sizes) ✅
+* Fronius Symo Gen24 Plus SC 12.0 ✅ (ℹ️capped to 6kW power, investigation ongoing)
+* Fronius Symo Hybrid 3.0/4.0/5.0-3-S ✅ (ℹ️ Legacy product, no longer available for purchase)
 
 On this date (23.04.2025) Fronius deployed a new software version that momentarily broke compatibility with Battery-Emulator 
 
@@ -15,10 +16,6 @@ On this date (23.04.2025) Fronius deployed a new software version that momentari
 - New: ROW 1.36.5-1 (Breaks ❌ ) Works with BE versions above 8.12.0
 
 It is recommended to always use latest software version of both the Fronius inverter and the Battery-Emulator
-
-If you are still having issues, you can roll back to the older version. Rollback can be performed from the local web interface under System/Update:
-
-![image](https://github.com/user-attachments/assets/ca5e60fe-14ab-4f32-8de0-0f1a82a07409)
 
 ## Software limitation
 ℹ️ There is a NON-Plus variant of Gen24 available, for this you have to purchase a battery license before you can add a battery to the configuration. Contact your installer incase "Battery Operation" feature is missing!
