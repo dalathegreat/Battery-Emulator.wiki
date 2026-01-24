@@ -138,7 +138,8 @@ Below an example wiring diagram
 * BMW Connector
    * 61139165781 (also known as 9165781).
    * Note: equivalent part from Kostal is # 9411204.
-   * [Link to Alibaba, You can order a sample instead of multiple connectors](https://www.alibaba.com/product-detail/12-Pin-9165781-01-76616-9_1601400196256.html)
+   * [Pigtail, easy: Link to Aliexpress](https://a.aliexpress.com/_EIWvMyk)
+   * [Pin your own: Link to Alibaba, You can order a sample instead of multiple connectors](https://www.alibaba.com/product-detail/12-Pin-9165781-01-76616-9_1601400196256.html)
        * This includes MQS bushing contacts, no wires attached
    * Search suggestion "12 Pin 9165781-01/76616-9"
 * 8x BMW Bushing contact MQS with cable
