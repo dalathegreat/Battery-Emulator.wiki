@@ -85,5 +85,5 @@ When Battery #2 voltage matches Battery #1 the extra relay will engage and combi
 ### Taking Double Battery into use.
 Example configuration, Stark CMR + Fronius Gen24 + 2x Nissan LEAF batteries, controlled via GPIO contactors
 
-<img width="586" height="563" alt="image" src="https://github.com/user-attachments/assets/460528ee-cb77-40a8-ab34-1d2296dead27" />
+<img alt="image" src="https://github.com/user-attachments/assets/460528ee-cb77-40a8-ab34-1d2296dead27" />
 
