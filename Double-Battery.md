@@ -8,7 +8,7 @@ Good info on running multiple packs and associated risks: https://www.orionbms.c
 
 If you need more capacity than Double Battery provides, you can also go [Triple Battery](https://github.com/dalathegreat/Battery-Emulator/wiki/Triple-Battery)
 
-### How does it work?
+### How does parallel operation work?
 The batteries get connected in parallel. This means the voltage stays the same, but the capacity doubles.
 
 > [!IMPORTANT]  
