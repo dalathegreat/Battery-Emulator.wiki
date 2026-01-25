@@ -95,7 +95,7 @@ Be sure to checkout the [installation guidelines](https://github.com/dalathegrea
 - ⭐⭐⭐ Very well supported battery. Longterm stability confirmed without user interaction. Many success stories from users.
 
 If the battery has a 🅱️ symbol, cell balancing has been confirmed working (Important for longterm operation)
-If the battery has a or symbol, double- or triple battery is supported
+If the battery has a 2️⃣ or 3️⃣ symbol, double- or triple battery is supported
 
 
 |  (Car) Manufacturer |  Product Name | # kWh | Supported | Voltage range | Notes |
