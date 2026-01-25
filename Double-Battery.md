@@ -33,7 +33,8 @@ Double battery support is only available for highly stable battery types. The on
 - [Renault Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1) ✅ (GPIO contactors)
 - [Renault Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen2) ✅ (GPIO contactors)
 - [Kia-Hyundai 64/40 kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh)
-- Tesla support was removed, integration not stable enough :x: 
+- Tesla :x:
+Support was removed, integration not stable enough 
 
 If your batteries are not on this list, get in touch with a developer.
 
