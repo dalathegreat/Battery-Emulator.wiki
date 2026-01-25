@@ -32,7 +32,7 @@ Double battery support is only available for highly stable battery types. The on
 - [CMFA Platform (Dacia Spring, Renault KZE](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Dacia-Spring-%E2%80%90-Renault-K%E2%80%90ZE) ✅ (GPIO contactors)
 - [Renault Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1) ✅ (GPIO contactors)
 - [Renault Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen2) ✅ (GPIO contactors)
-- [Kia-Hyundai 64/40 kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh)
+- [Kia-Hyundai 39/64 kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh)
 - Tesla :x:
 Support was removed, integration not stable enough 
 
