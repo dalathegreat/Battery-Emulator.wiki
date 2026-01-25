@@ -18,7 +18,7 @@ On this date (23.04.2025) Fronius deployed a new software version that momentari
 It is recommended to always use latest software version of both the Fronius inverter and the Battery-Emulator
 
 ## Hardware limitation :zap:
-All Fronius inverters are capped to max 22A on the battery port. This means that if you have a high voltage battery (450V), you will see much higher charge/discharge speed (22A x 450V = 10kW), compared to a low voltage battery (22A x 250V = 5,5kW)
+All Fronius GEN24 inverters are capped to max 22A on the battery port. This means that if you have a high voltage battery (450V), you will see much higher charge/discharge speed (22A x 450V = 10kW), compared to a low voltage battery (22A x 250V = 5,5kW)
 
 Keep this amperage limit of 22A in mind when designing a battery system for the fronius
 
