@@ -4,10 +4,10 @@
 # Welcome to the Battery-Emulator wiki!
 
 ## How do I get started?
-- Pick a [supported solar inverter](https://github.com/dalathegreat/Battery-Emulator/wiki#supported-inverters-list) (solar panels optional) :sun_with_face: 
-- Pick a [supported battery](https://github.com/dalathegreat/Battery-Emulator/wiki#supported-batteries-list) :battery: 
-- Order the Battery-Emulator [compatible hardware](https://github.com/dalathegreat/Battery-Emulator/wiki#where-do-i-get-the-hardware-needed) :robot: 
-- Follow the [installation guidelines](https://github.com/dalathegreat/Battery-Emulator/wiki/Installation-guidelines) section for how to install and commission your battery properly :notebook: 
+- Pick a [supported solar inverter](https://github.com/dalathegreat/Battery-Emulator/wiki#supported-inverters-list) (solar panels optional) 🌞 
+- Pick a [supported battery](https://github.com/dalathegreat/Battery-Emulator/wiki#supported-batteries-list) 🔋 
+- Order the Battery-Emulator [compatible hardware](https://github.com/dalathegreat/Battery-Emulator/wiki#where-do-i-get-the-hardware-needed) 🤖 
+- Follow the [installation guidelines](https://github.com/dalathegreat/Battery-Emulator/wiki/Installation-guidelines) section for how to install and commission your battery properly 📓 
 
 ## Where do I get the hardware needed?
 There are many hardware kits that can run the Battery-Emulator software. Cheap options are the "LilyGo T-CAN485" (1x CAN, 1x RS485) or the "LilyGo T-2CAN" (2x CAN). For those that need more reliable and certifiable hardware, the "Stark CMR" is highly recommended. Here are all alternatives:
@@ -94,7 +94,7 @@ Be sure to checkout the [installation guidelines](https://github.com/dalathegrea
 - :star::star: Integration has minor known issues or missing features. Manual interventions sometimes required.
 - :star::star::star: Very well supported battery. Longterm stability confirmed without user interaction. Many success stories from users.
 
-If the battery has a :b: symbol, cell balancing has been confirmed working (Important for longterm operation)
+If the battery has a 🅱️ symbol, cell balancing has been confirmed working (Important for longterm operation)
 
 |  (Car) Manufacturer |  Product Name | # kWh | Supported | Voltage range | Notes |
 | :--------: | :---------: | :---------: | :---------: |:---------: | :---------: |
