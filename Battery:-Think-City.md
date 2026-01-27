@@ -1,6 +1,12 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
+## Software setup
+
+<img width="512" height="156" alt="image" src="https://github.com/user-attachments/assets/6bf9ce4d-02e8-4d38-9c13-a7c98cb11348" />
+
+Set the software to use the Think city battery, and either use Molten salt or NCM depending on what battery you have
+
 ## Notes on isolation monitoring
 The isolation monitoring circuit inside the Think battery is very sensitive. When connecting it to a solar inverter, the inverters own isolation detection might interfere with the Think's, and cause contactor opening. One user reported the following:
 
