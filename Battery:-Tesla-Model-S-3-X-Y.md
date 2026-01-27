@@ -65,7 +65,7 @@ For this battery type, use the option called "Tesla Model 3/Y", or "Tesla Model 
 
 Configure all the options correctly, according to what pack size and from which country the donor car came from. This is very important to get right, otherwise fault codes will be active on the battery side.
 
-Manual charging/discharge power also needs to be set, due to not being able to use the values sent by the BMS yet. It is important to set these values to the same Power size as your inverter, for instance 6000 W if you have a 6kW invertes. 
+Manual charging/discharge power also needs to be set, due to not being able to use the values sent by the BMS yet. It is important to set these values to the same Power size as your inverter, for instance 6000 W if you have a 6kW inverter. 
 
 ### Note on LFP chemistry
 All Model S/X packs are NCM/A chemistry
