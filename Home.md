@@ -145,6 +145,7 @@ If the battery has a 2️⃣ or 3️⃣ symbol, double- or triple battery is sup
 | Rivian | [R1T](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Rivian-R1T) | 135 | ✅ ( ⭐⭐ )  |  300-400V
 | Tesla | [Model 3 & Y (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-3-X-Y) | All | ✅ ( ⭐ )  | 280-400V | Note, balancing only when contactors are opened!
 | Tesla |  [Model S & X (2021+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-X) | All | ✅ ( ⭐ )  | 310-460V | Note, balancing only when contactors are opened!
+| Tesla | [Model S & X (2012-2020)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-X-2012%E2%80%902020) | All | ✅ ( ⭐ )  | 280-400V |
 | Toyota | [Proace (Stellantis eCMP)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-eCMP-(Citroen,-DS,-Opel,-Peugeot)) | 50/75 | ✅ ( ⭐⭐ ) 🅱️  | 320-450V
 | Volkswagen, Audi, Škoda, Cupra and Ford | [MEB Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-MEB) | 48/55/61/82 | ✅ ( ⭐⭐ ) 🅱️  | 252-450V* | Requires [precharge circuit](https://github.com/dalathegreat/Battery-Emulator/wiki/High-Voltage-source)
 | Volvo | [EX30](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-EX30) | 55/69 | ⚠️ (CAN logs wanted!) | 300-460V | 
