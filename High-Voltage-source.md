@@ -72,14 +72,20 @@ Type used: SEV100ADXL (1NC contact and controlled via 12V)
 The connection is added to the schematic above
 
 ## Software configuration (Lilygo or Stark CMR)
+Below the newest SW settings, details depend on your setup, but this is basis.
+
+![1000068581](https://github.com/user-attachments/assets/bcee2a3c-eb80-4f7e-86e2-0a53513d25e4)
+
+For the previous/older SW version:
 Make sure to enable the #define PRECHARGE_CONTROL option in the USER_SETTINGS.h file
 https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/USER_SETTINGS.h
 
+Generic:
 The precharge code itself is located in the folder Software/src/communication/precharge_control/precharge_control.cpp
 
 https://github.com/dalathegreat/Battery-Emulator/blob/main/Software/src/communication/precharge_control/precharge_control.cpp
 
-At the time of writing (release 8.13.0) both Lilygo and Stark CMR are support out of the box.
+At the time of writing (release 8.13.0) both Lilygo and Stark CMR are tested and supported out of the box.
 
 The mapping of the pins towards the physical hardware can be found in the corresponding file linked to the hardware you use, located in the directory Software/src/devboard/hal. Make sure to double check the connection is as expected.
 
