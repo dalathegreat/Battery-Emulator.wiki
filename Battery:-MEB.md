@@ -123,6 +123,13 @@ You can check if your battery fulfils the required preconditions, by opening the
 
 NOTE: For beginners it is much easier to use the Stark CMR with this battery, compared to the LilyGo boards.
 
+### SW settings example
+
+Stark CMR based, automatic precharge enabled.
+<img width="1080" height="677" alt="file1" src="https://github.com/user-attachments/assets/2ade5acd-064a-4ef9-bd4f-243b2f7b8195" />
+<img width="1080" height="1759" alt="2" src="https://github.com/user-attachments/assets/938e5d79-0e55-4443-b090-cfd0108ecc8d" />
+
+
 ### Strange behaviors
 #### Pilotline does not function as expected:
 - Disconnecting the pilot line before turning the battery on results in contactors not closing
