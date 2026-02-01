@@ -9,3 +9,8 @@ Preface, the entire Battery-Emulator project sets out to achieve safe re-use of 
 > If you are unsure of your technical knowhow, avoid building a battery from scratch
 
 ## Custom DIY battery with EMUS G1 BMS
+
+## Software setup
+Enable "Pylon Compatible Battery", and set baud rate to 250kbps
+
+<img width="519" height="155" alt="image" src="https://github.com/user-attachments/assets/70cea2d8-abee-4ff7-afce-5dfa264df747" />
