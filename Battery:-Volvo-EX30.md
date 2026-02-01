@@ -94,6 +94,7 @@ Codes might be divided between consecutive CAN frames, but just add them togethe
 - 0A9500 - High Voltage Fuse A
 - 0AA700 - EV Battery Voltage Isolation Sensor Circuit
 - 0AA800 - EV Battery Voltage Isolation Sensor Circuit Range/Performance
+- 0C7663 - EV Battery System Discharge Time Too Long
 - 0CEE00 - EV Electronics Coolant Temperature Sensor Circuit
 - 0D1500 - Battery Charging System High Voltage Interlock Circuit/Open
 - 0D9A00 - Battery Charger Coupler Temperature Sensor A Circuit Range/Performance
