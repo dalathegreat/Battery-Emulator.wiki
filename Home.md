@@ -158,6 +158,7 @@ If the battery has a 2️⃣ or 3️⃣ symbol, double- or triple battery is sup
    * [Simp BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-SimpBMS) ✅
 * DIY LV battery:
    * [DALY BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Daly-SmartBMS) ✅
+   * [EMUS G1 BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-EMUS-G1-BMS) ✅
 * [FoxESS HV2600 batteries](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-FoxESS-HV2600) ✅
 * [Pylon HV batteries](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Pylon-HV) ✅
 * [CHAdeMO vehicles](https://github.com/dalathegreat/Battery-Emulator/wiki/Chademo-vehicle) ⚠️ (Experimental support for emergencies)
