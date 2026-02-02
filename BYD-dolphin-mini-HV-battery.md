@@ -12,23 +12,15 @@ Gravimetric energy density: 145 Wh/kg
 2. international long range version
 Platform: QH125Ah (regular blade)
 Cell model: C102F
-Cell capacity: 125 Ah
+Cell capacity: 135 Ah
 Cell nominal voltage: 3,2 V
-Number of cells: 96
-Pack capacity: 38,4 kWh
-Pack nominal voltage: 307,2 V
+Number of cells: 90
+Pack capacity: 38,8 kWh
+Pack nominal voltage: 288 V
 Pack weight: 308,6 kg
 Gravimetric energy density: 145 Wh/kg
 
-3. Standard range version battery pack (china)
-Platform: QH100Ah (short blade)
-Cell model: C103F
-Cell capacity: 100 Ah
-Cell nominal voltage: 3,2 V
-Number of cells: 96
-Pack capacity: 30,7 kWh
-Pack nominal voltage: 307,2 V
-Pack weight: 238,89 kg
-Gravimetric energy density: 129 Wh/kg
+![i-have-a-dolphin-mini-seagull-or-dolphin-surf-with-the-v0-fdtsaeebayfg1](https://github.com/user-attachments/assets/323b8fb9-b9d9-4eae-a581-3aab81e0d103)
+
 
 <img width="1080" height="492" alt="byd dolphin 20220518063509459" src="https://github.com/user-attachments/assets/d8579bea-0be6-4a7b-815e-273f3cfe9cf3" />
