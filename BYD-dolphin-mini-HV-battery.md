@@ -10,7 +10,7 @@ Pack weight: 308,6 kg
 Gravimetric energy density: 145 Wh/kg
 
 2. international long range version
-Platform: QH125Ah (regular blade)
+Platform: QH135Ah (regular blade)
 Cell model: C102F
 Cell capacity: 135 Ah
 Cell nominal voltage: 3,2 V
