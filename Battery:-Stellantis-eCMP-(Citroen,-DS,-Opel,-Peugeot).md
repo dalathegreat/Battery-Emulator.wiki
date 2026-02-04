@@ -86,11 +86,31 @@ This platform shares its low voltage connector with the [Stellantis SMP platform
 ### Part numbers and purchase links
 Did your battery not come with all the required cables/plugs? No worries, here are the part numbers and purchase links!
 
-High voltage connectors: https://a.aliexpress.com/_EImj7ZG
+#### High voltage connectors
+- https://a.aliexpress.com/_EImj7ZG
 
-Class-Y Capacitors 10NF 400V: https://a.aliexpress.com/_EH7Rw0k
+- J9D3-14N236
 
-- Low voltage connector: 27ZRO-B-1A (unverified)
+![J9D3-14N236](https://github.com/user-attachments/assets/bdde386e-7bbd-4c8b-8b68-f66426d6cfae)
+
+- J9D3-14N238
+
+![J9D3-14N238](https://github.com/user-attachments/assets/39d38cb7-a4fa-4a9b-9d98-796912fd1b1a)
+
+- 5QE971015
+
+![5QE971015B](https://github.com/user-attachments/assets/4641b579-7144-454b-b589-e2e3e7a1b37b)
+
+- 5Q0971015
+
+![5Q0971015](https://github.com/user-attachments/assets/f51c237d-6776-431f-8e77-7a15cfb05e27)
+
+
+#### Class-Y Capacitors 10NF 400V:
+- Aliexpress: https://a.aliexpress.com/_EH7Rw0k
+
+#### Low voltage connector
+- Connector: 27ZRO-B-1A
 - Pins 0.3 to 0.5 mm$`^2`$: SZRO-A021T-M0.64 
 - Pins 0.75 to 0.85 mm$`^2`$: SZRO-A031T-M0.64 
 - Dummy Plug: WPHDP-H-1A-H
