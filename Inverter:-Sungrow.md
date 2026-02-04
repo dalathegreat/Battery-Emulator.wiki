@@ -19,8 +19,10 @@
   - [Nissan Leaf Battery Procedure](#nissan-leaf-battery-procedure)
 - [Troubleshooting](#troubleshooting)
   - [Firmware Compatibility](#firmware-compatibility)
+  - [Factory Reset WiNet-S Modul](#factory-reset-winet-s-modul)
   - [Error Codes 714, 703, "Inverter_missing"](#error-codes-714-703-inverter_missing)
   - [Tested Configurations](#tested-configurations)
+
 
 ## Compatible Inverters
 
@@ -162,6 +164,10 @@ Once synchronized, they will communicate reliably.
 ### Firmware Compatibility
 
 User report: SH10RT firmware upgrade from SAPPHIRE-H 03011.95.01 to .95.07 caused data loss. Downgrading to 95.01 restored functionality.
+
+### Factory Reset WiNet-S Modul
+
+To factory reset a Sungrow WiNet-S module, press and hold the small button on the dongle for over 30 seconds until the RUN indicator blinks fast. This restores default settings, resets the password to the default ("pw8888"), and clears Wi-Fi configurations.
 
 ### Error Codes 714, 703, "Inverter_missing"
 
