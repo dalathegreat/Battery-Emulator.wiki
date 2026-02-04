@@ -42,10 +42,16 @@ There is also another HV connector on the back used for the DC fastcharging port
 
 <img alt="image" src="https://github.com/user-attachments/assets/d76b5190-a8de-4ee8-9347-64d4ecd1ddc6" />
 
-## LV connector
-LFP low voltage connector: JST 27ZRO-B-1A + pins SZRO-A021T-M0.64, in stock on Mouser incase you are not able to get the harness with connector when you buy the battery. The connector has the pin numbering stamped on it.
+## Low voltage connector
+
+LFP low voltage connector in stock on Mouser incase you are not able to get the harness with connector when you buy the battery. The connector has the pin numbering stamped on it.
 
 <img alt="image" src="https://github.com/user-attachments/assets/6158042c-ae88-4330-b61c-3fab20b6d1d7" />
+
+- Connector: 27ZRO-B-1A
+- Pins 0.3 to 0.5 mm$`^2`$: SZRO-A021T-M0.64 
+- Pins 0.75 to 0.85 mm$`^2`$: SZRO-A031T-M0.64 
+- Dummy Plug: WPHDP-H-1A-H
 
 ### Wiring pinout
 
