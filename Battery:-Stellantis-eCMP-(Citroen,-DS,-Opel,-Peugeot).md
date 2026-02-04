@@ -110,6 +110,11 @@ Did your battery not come with all the required cables/plugs? No worries, here a
 - Aliexpress: https://a.aliexpress.com/_EH7Rw0k
 
 #### Low voltage connector
+
+LFP low voltage connector in stock on Mouser incase you are not able to get the harness with connector when you buy the battery. The connector has the pin numbering stamped on it.
+
+<img alt="image" src="https://github.com/user-attachments/assets/6158042c-ae88-4330-b61c-3fab20b6d1d7" />
+
 - Connector: 27ZRO-B-1A
 - Pins 0.3 to 0.5 mm$`^2`$: SZRO-A021T-M0.64 
 - Pins 0.75 to 0.85 mm$`^2`$: SZRO-A031T-M0.64 
