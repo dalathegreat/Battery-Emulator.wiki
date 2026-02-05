@@ -2,11 +2,11 @@
 
 ## Specifications
 
-| Year |  Model | Battery capacity | Supported? | Notes |
-| :--------: | :---------: | :---------: | :----------: | :----------: |
-| 2022- | MG4 EH32 | 51kWh LFP |   ✅ | |
-| 2022- | MG4 EH32 | 64kWh NMC |   ✅ | |
-| 2022- | MG4 EH32 | 77kWh NMC |   ✅ | |
+| Year |  Model | Battery capacity | Supported? | Rated Voltage | Voltage Range |
+| :--------: | :---------: | :---------: | :----------: | :----------: |  :----------: |
+| 2022- | MG4 EH32 | 51kWh LFP |   ✅⚠️ Testing ongoing | 327V | 260-379.6V   |
+| 2022- | MG4 EH32 | 64kWh NMC |   ✅⚠️ Testing ongoing| 380V | 291.2-452.4V |
+| 2022- | MG4 EH32 | 77kWh NMC |   ✅⚠️ Testing ongoing| 380V | 302.4-469.8V |
 
 ## Current status
 
