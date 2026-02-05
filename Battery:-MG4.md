@@ -55,9 +55,9 @@ To reduce potential issues with the isolation measurement, it is preferable to h
 
 The battery has three CAN buses:
 
-**CAN PT** is the powertrain bus, which connects the main powertrain components. The battery outputs its vital statistics (voltages, SoC and temperatures) on this bus. It is an FD interface which requires a 50000kbit CAN  2Mb CANFD connection.  OBD requests (0x7e5 & 0x7DF) work over this bus
+**CAN PT** is the powertrain bus, which connects the main powertrain components. The battery outputs its vital statistics (voltages, SoC and temperatures) on this bus. OBD requests (0x7e5 & 0x7DF) work over this bus. It is an FD interface which requires a 50000kbit CAN  2Mb CANFD connection.  
 
-**CAN PT EXT** is the powertrain extension bus and it listens for the messages which control the contactors.  This has fewer messages (80 msgs/s), and some messages are abridged (eg, it includes a scaled SoC but not real SoC, voltage or current). , and can be used to query for detailed statistics such as SoH.  It's a regular CAN interface at 50000kbit.
+**CAN PT EXT** is the powertrain extension bus and it listens for the messages which control the contactors. It's a regular CAN interface at 50000kbit.
 
 **CAN BMS** seems to be the raw data from the BMS, we're not currently sure what information it contains.  It's a regular CAN interface at 25000kbit.
 
