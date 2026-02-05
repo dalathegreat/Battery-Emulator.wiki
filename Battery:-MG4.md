@@ -10,9 +10,13 @@
 
 ## Current status
 
-The battery is fully usable, 
+There are two current challenges:
 
-Battery voltage and current, min/max cell temperatures, and individual cell voltages are reported to BE. The battery appears to be balancing automatically.
+- Some packs will close contactors when requested, and report the state-of-charge over CAN, but others do not. It is not clear why not, perhaps they are crash-locked and need resetting.
+
+- Currently it is necessary to use the PT EXT (non-FD) bus for closing the contactors, but the PT (FD) bus for reading extended information (including temperatures). It is not clear how best to do this with BE, which normally only uses one bus per battery.
+
+Both locked and non-locked packs are currently being tested.
 
 ## Software configuration
 For this battery type, use the option called "MG4 battery" under the "Battery config" setting
