@@ -15,7 +15,7 @@ The battery is fully usable,
 Battery voltage and current, min/max cell temperatures, and individual cell voltages are reported to BE. The battery appears to be balancing automatically.
 
 ## Software configuration
-For this battery type, use the option called "MG4 battery" under the "Battery Setting" heading
+For this battery type, use the option called "MG4 battery" under the "Battery config" setting
 
 ![be](https://github.com/user-attachments/assets/8fb9bcd5-d6ef-4244-a7e1-85e20a467dc5)
 
