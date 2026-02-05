@@ -1,4 +1,4 @@
-![alt](url)** UNDER CONSTRUCTION **
+** UNDER CONSTRUCTION **
 
 ## Specifications
 
@@ -23,17 +23,22 @@ For this battery type, use the option called "MG4 battery" under the "Battery Pr
 
 The MG4 battery has an HV connector (Orange), and a 12 pin Low Voltage signal connector (Black/Red). There are also two coolant ports that can be used for thermal management, left is inlet, right is outlet (optional)
 
-![image](https://github.com/user-attachments/assets/cd617625-00ae-407e-b454-3f0df73e0a9a)
-
 ## Low voltage connector
 
-![image](https://github.com/user-attachments/assets/2de82d5f-213d-452a-8158-8dc6ca4b2257)
+![ESS_connector_pinout](https://github.com/user-attachments/assets/0795c45d-6387-440e-825d-8842876f9160)
 
-![mg_lv_diagram](https://github.com/user-attachments/assets/03649def-0438-4281-b37f-5543aec52934)
+## Low voltage socket
 
-This is the Low voltage connector plug: https://www.aliexpress.com/item/1005004815715620.html
-The one you need is the one with the black face.
-There's a non-wired version too for doing your own crimping but this looks easier to implement.
+![39d3687d-7d61-4841-a597-aa59d4bf7a2a](https://github.com/user-attachments/assets/72f9c20d-9ba6-4e33-b265-d71948dd2923)
+
+<img width="545" height="382" alt="mg4LV" src="https://github.com/user-attachments/assets/463132c8-eb78-44ee-9545-a2c2bff80c80" />
+
+
+This is the Low voltage connector plug: https://www.aliexpress.com/item/1005004677986133.html
+
+The one you need is the female.
+
+There's are non-wired versions avaialable too for doing your own crimping but this looks easier to implement.
 
 ![20250617_192645](https://github.com/user-attachments/assets/d4e6418f-37b9-4782-bdd7-2fc8629ef299)
 
@@ -41,11 +46,6 @@ This is how Molex and MG label the terminals in the connector:
 
 <img width="897" height="691" alt="32 Pin Molex MG" src="https://github.com/user-attachments/assets/c861d665-c3be-4730-85f8-0cb66423f792" />
 
-### Second generation (2022-?) LV pinout
-
-Here is a list of functions for those pins on the second generation model:
-
-<img width="433" height="731" alt="32 Pin Molex pins" src="https://github.com/user-attachments/assets/614483c8-d20d-4561-af03-816e2e74fbb5" />
 
 Lots of useful information here: https://cardiagn.com/2022-2024-mg-ehs-hybrid-service-and-repair-manual-incl-wiring/
 
