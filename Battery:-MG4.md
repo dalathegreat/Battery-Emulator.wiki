@@ -15,9 +15,9 @@ The battery is fully usable,
 Battery voltage and current, min/max cell temperatures, and individual cell voltages are reported to BE. The battery appears to be balancing automatically.
 
 ## Software configuration
-For this battery type, use the option called "MG4 battery" under the "Battery Protocol" setting
+For this battery type, use the option called "MG4 battery" under the "Battery Setting" heading
 
-<img width="590" height="75" alt="image" src="https://github.com/user-attachments/assets/44fd103c-55ff-4b2e-b0c6-bd4a6d11bdd0" />
+![be](https://github.com/user-attachments/assets/8fb9bcd5-d6ef-4244-a7e1-85e20a467dc5)
 
 ## Connectors
 
@@ -51,7 +51,7 @@ Lots of useful information here: https://cardiagn.com/2022-2024-mg-ehs-hybrid-se
 
 ### Power connections
 
-The battery needs a 12V-14V supply, and draws 600mA continuous with the contactors closed, and ~3A briefly when closing the contactors. It also needs a 12V signal to wake it up (via a 1kR resistor, or connected directly) as shown.
+The battery needs a 12V-14V supply, and draws 600mA continuous with the contactors closed, and ~3A briefly when closing the contactors. 
 
 To reduce potential issues with the isolation measurement, it is preferable to have a 12V supply that is isolated from the grid (eg, powered from a 2-pin double-insulated adapter).
 
@@ -71,11 +71,6 @@ The PT and PT EXT buses may be able to be bridged together (connecting the high/
 ## High Voltage Interlock (HVIL)
 
 The HVIL connections don't seem to be an issue.
-
-
-**Obligatory warning - taking the cover off a high voltage battery is dangerous. Remove the MSD first, wear insulating gloves, and check the voltage on all terminals before touching them.**
-
-**The high voltages within the pack are reasonably well contained once the MSD is removed, but be careful around the orange-wrapped wires and connectors which may have ~175V between them.**
 
 
 You will also need to use an isolated 12V power supply (a 2-pin power supply with no earth pin) to power the BMS as well as the Battery Emulator hardware (unless you are using isolated CAN), to ensure that there is no current path between the BMS case and the inverter's ground.
