@@ -40,14 +40,10 @@ The one you need is the female.
 
 There's are non-wired versions avaialable too for doing your own crimping but this looks easier to implement.
 
-![20250617_192645](https://github.com/user-attachments/assets/d4e6418f-37b9-4782-bdd7-2fc8629ef299)
-
-This is how Molex and MG label the terminals in the connector:
-
-<img width="897" height="691" alt="32 Pin Molex MG" src="https://github.com/user-attachments/assets/c861d665-c3be-4730-85f8-0cb66423f792" />
+<img width="344" height="348" alt="alilvplug" src="https://github.com/user-attachments/assets/6871d48c-dd5d-4b36-8415-9cb62751c30a" />
 
 
-Lots of useful information here: https://cardiagn.com/2022-2024-mg-ehs-hybrid-service-and-repair-manual-incl-wiring/
+Lots of useful information here: [MG4 ESS SM.pdf](https://github.com/user-attachments/files/25114213/MG4.ESS.SM.pdf)
 
 ### Power connections
 
