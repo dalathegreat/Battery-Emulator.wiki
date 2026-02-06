@@ -75,7 +75,7 @@ The HVIL connections don't seem to be an issue.
 
 ## Physical Size
 
-The 51kWh packs are 1880mm x 1440mm x 110mm and the 64/77kWh are 1880mm x 1440mm x 125mm (including the mounting rails).  At the top of the pack is an Energy Distribution Module (EDM) which mounts the contactors, High and Low Voltage connections and the Battery Management Unit (BMU). If getting from a wrecker/breaker try to get the Power Distribution Box (PDU) as it has a number of useful connectors that can be reused.
+The 51kWh packs are 1880mm x 1440mm x 110mm and 400kg, the 64/77kWh are 1880mm x 1440mm x 125mm and 410/450kg (including the mounting rails).  At the top of the pack is an Energy Distribution Module (EDM) which mounts the contactors, High and Low Voltage connections and the Battery Management Unit (BMU). If getting from a wrecker/breaker try to get the Power Distribution Box (PDU) as it has a number of useful connectors that can be reused.
 
 ![image](https://github.com/user-attachments/assets/01da2eeb-488b-49a0-aeec-a0c0877a49bf)
 
