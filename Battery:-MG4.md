@@ -8,6 +8,7 @@
 | 2022- | MG4 EH32 | 64kWh NMC |   ✅⚠️ Testing ongoing| 380V | 291.2-452.4V |
 | 2022- | MG4 EH32 | 77kWh NMC |   ✅⚠️ Testing ongoing| 380V | 302.4-469.8V |
 
+
 ## Current status
 
 There are two current challenges:
@@ -71,6 +72,19 @@ The PT and PT EXT buses may be able to be bridged together (connecting the high/
 ## High Voltage Interlock (HVIL)
 
 The HVIL connections don't seem to be an issue.
+
+## Physical Size
+
+The 51kWh packs are 1880mm x 1440mm x 110mm and the 64/77kWh are 1880mm x 1440mm x 125mm (including the mounting rails).  At the top of the pack is an Energy Distribution Module (EDM) which mounts the contactors, High and Low Voltage connections and the Battery Management Unit (BMU). If getting from a wrecker/breaker try to get the Power Distribution Box (PDU) as it has a number of useful connectors that can be reused.
+
+![image](https://github.com/user-attachments/assets/01da2eeb-488b-49a0-aeec-a0c0877a49bf)
+
+![PXL_20251119_080901770 MP](https://github.com/user-attachments/assets/8e91c263-8cf2-43be-854f-78798528c3d2)
+
+![565167202_24727149553573186_4603669578284620967_n](https://github.com/user-attachments/assets/30d5c69e-8828-436a-92e8-b6a98ac62792)
+
+![goes-here](https://github.com/user-attachments/assets/aa4dad13-8870-4695-b182-521248e2ca03)
+
 
 
 You will also need to use an isolated 12V power supply (a 2-pin power supply with no earth pin) to power the BMS as well as the Battery Emulator hardware (unless you are using isolated CAN), to ensure that there is no current path between the BMS case and the inverter's ground.
