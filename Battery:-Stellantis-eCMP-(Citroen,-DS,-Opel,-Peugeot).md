@@ -97,11 +97,11 @@ Did your battery not come with all the required cables/plugs? No worries, here a
 
 ![J9D3-14N238](https://github.com/user-attachments/assets/39d38cb7-a4fa-4a9b-9d98-796912fd1b1a)
 
-- 5QE971015
+- 5QE971015 (~110cm long)
 
 ![5QE971015B](https://github.com/user-attachments/assets/4641b579-7144-454b-b589-e2e3e7a1b37b)
 
-- 5Q0971015
+- 5Q0971015 (~310cm long)
 
 ![5Q0971015](https://github.com/user-attachments/assets/f51c237d-6776-431f-8e77-7a15cfb05e27)
 
