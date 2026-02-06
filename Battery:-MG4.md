@@ -35,7 +35,7 @@ The MG4 battery has an HV connector (Orange), and a 12 pin Low Voltage signal co
 
 ![39d3687d-7d61-4841-a597-aa59d4bf7a2a](https://github.com/user-attachments/assets/72f9c20d-9ba6-4e33-b265-d71948dd2923)
 
-<img width="545" height="382" alt="mg4LV" src="https://github.com/user-attachments/assets/463132c8-eb78-44ee-9545-a2c2bff80c80" />
+<img width="545" height="382" alt="mg4LV" src="https://github.com/user-attachments/assets/9e5c4138-e508-4b6b-939f-37065e6e7f13" />
 
 
 This is the Low voltage connector plug: https://www.aliexpress.com/item/1005004677986133.html
