@@ -56,8 +56,5 @@ On the battery emulator side, have one battery configured as 0, and the next 1, 
 <img width="933" height="697" alt="image" src="https://github.com/user-attachments/assets/8d27f20d-f4a3-4235-8214-a9cddbe46093" />
 
 
-<img alt="image" src="https://github.com/user-attachments/assets/bdf5d609-1927-4191-9f4d-f856fd4ea7d5" />
-
-
 See the attached .zip file for more info on this protocol
 [SofarDocuments.zip](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/files/13260240/SofarDocuments.zip)
