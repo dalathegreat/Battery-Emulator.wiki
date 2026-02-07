@@ -51,6 +51,8 @@ To run two separate batteries on two different DC terminals first you have to en
 
 On the battery emulator side, have one battery configured as 0, and the next 1, etc. **You will need multiple Battery-Emulator hardwares with 2 CAN ports** to use this feature, one per battery.
 
+<img width="933" height="697" alt="image" src="https://github.com/user-attachments/assets/8d27f20d-f4a3-4235-8214-a9cddbe46093" />
+
 
 <img alt="image" src="https://github.com/user-attachments/assets/bdf5d609-1927-4191-9f4d-f856fd4ea7d5" />
 
