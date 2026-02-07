@@ -21,7 +21,7 @@ The batteries get connected in parallel. This means the voltage stays the same, 
 Double-Battery can be run on all inverters. The inverter will think that there is just one large battery attached.
 
 > [!Note]  
-> Double-Battery should not be confused with Dual Input inverters. Dual input can have 2 separate batteries operating at the same time (Foxess for instance).  
+> Double-Battery should not be confused with Dual Input inverters. Dual input can have 2 separate batteries operating at the same time (Foxess or Sofar for instance).  lookup how to in your inverter type/brand Wiki for more information about Dual input.
 
 ### Which batteries are supported?
 Double battery support is only available for highly stable battery types. The ones with checkmark have been confirmed working well.
