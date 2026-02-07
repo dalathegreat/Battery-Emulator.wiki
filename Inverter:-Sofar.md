@@ -49,7 +49,8 @@ This inverter can also use the dedicated "Sofar BMS (Extended) via CAN" protocol
 In "Advanced Settings/Battery Parameters" choose `Sofar` as battery type and set address accordingly to address set in Battery Emulator.
 To run two separate batteries on two different DC terminals first you have to enable `BAT 1` and `BAT 2` in Input channel setting. Then, when setting parameters for each batteries use two different address for `BAT 1` and `BAT 2`. 
 
-On the battery emulator side, have one battery configured as 0, and the next 1, etc. You will need multiple Battery-Emulator hardwares to use this feature, one per battery.
+On the battery emulator side, have one battery configured as 0, and the next 1, etc. **You will need multiple Battery-Emulator hardwares with 2 CAN ports** to use this feature, one per battery.
+
 
 <img alt="image" src="https://github.com/user-attachments/assets/bdf5d609-1927-4191-9f4d-f856fd4ea7d5" />
 
