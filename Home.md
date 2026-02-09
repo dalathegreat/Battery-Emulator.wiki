@@ -132,7 +132,7 @@ If the battery has a 2️⃣ or 3️⃣ symbol, double- or triple battery is sup
 | MG | [MG4](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-MG4) | 51/64/77 | ⚠️ Testing ongoing   | 260-470 V
 | Nissan | [Ariya](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-Ariya) | 87/63 | ⚠️ (CAN logs wanted!) | 
 | Nissan | [LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/30/40/62 | ✅ ( ⭐⭐⭐ ) 🅱️3️⃣  | 300-400V
-| Nissan | [e-NV200](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/40 | ✅ ( ⭐⭐⭐ ) 🅱️  | 300-400V
+| Nissan | [e-NV200](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) | 24/40 | ✅ ( ⭐⭐⭐ ) 🅱️3️⃣  | 300-400V
 | Opel | [Frontera (Stellantis CMP Smart Car)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-CMP-Smart-Car-platform) | 44 | ✅ ( ⭐⭐ ) 🅱️   | 300-350V
 | Opel | [Ampera-e](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | 60/66 | ✅ ( ⭐  ) | 330-403 |
 | Peugeot | [Ion](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | 16 | ✅ ( ⭐  )  | 310-370V
