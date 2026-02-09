@@ -1,7 +1,9 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
-## Compatible Maxus vehicles
+## Battery general info
+Note! The EV80 battery does not contain any contactors or shunt. This means there is no way to control the battery, and the battery does not keep track of SOC% in any way. This is handled externally on the EV80 vehicle. Due to this, you will need to fit an aftermarket BMS onto the battery to use it, for instance the RJXZS BMS.
+
 - Maxus EV80
 
 <img width="795" height="692" alt="image" src="https://github.com/user-attachments/assets/85aae160-206d-4e85-9531-3e557227295b" />
