@@ -70,6 +70,9 @@ LFP low voltage connector in stock on Mouser incase you are not able to get the 
 | 21 | NTC | (Connect 10k resistor to pin 22) | 
 | 22 | NTC | (Connect to resistor on pin 21) |
 
+### Note on WUP
+WakeUpPin (WUP) can be used to make the battery survive a reset/reboot in the software. If you connect all 4x 12V pins to WUP pin via a relay/SSR, you can perform graceful reboots, without needing to cycle 12V to the battery to get it to work after a reboot/OTA.
+
 
 ## Software configuration
 To use this battery, select the "Stellantis CMP Smart Car Battery" battery option
