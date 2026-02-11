@@ -34,7 +34,7 @@ The following solar inverters have support. Remember to double check that the vo
 | :--------: | :---------: | :---------: | :---------: | :----------: | :---------: |
 | [Afore](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Afore)  | [Afore AF17K-THA 230V](https://www.aforenergy.com/product/three-phase-hybrid-storage-inverter-3-17-kw-delta-voltage-series/) | 3 | ✅ ( ⭐⭐ )  | Good option for Norway IT | 150–800V
 | Canadian Solar | CSI-TE & CSI-HE & CSI-BHE Series | | ⚠️ | Untested, works with HVS / HVM
-| [Bluesun](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Bluesun)  | [BSE8KH3/10KH3/12KH3/15KH3](https://ensun.sk/storage/bse8_10_12_15kh3_en_v220413.pdf) | 3 | ✅ ( ⭐ )  |  | 125–600V
+| [Bluesun](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Bluesun)  | [BSE8KH3/10KH3/12KH3/15KH3](https://ensun.sk/storage/bse8_10_12_15kh3_en_v220413.pdf) | 3 | ✅ ( ⭐⭐ )  |  | 125–600V
 | Canadian Solar | CSI-TE & CSI-HE & CSI-BHE Series | | ⚠️ | Untested, works with HVS / HVM
 | [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Deye) | [SUN-(5-20)K-SG01HP3-EU-AM2](https://www.deyeinverter.com/product/hybrid-inverter-1/sun5-6-8-10-12-15-20ksg01hp3euam2-520kw-three-phase-2-mppt-hybrid-inverter-high-voltage-battery.html) | 3 |✅ ( ⭐⭐⭐ )|| Requires precharge
 | [Deye](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Deye) | [SUN-(29.9-50)K-SG01HP3-EU-BM3](https://www.deyeinverter.com/product/hybrid-inverter-1/sun29-9-30-35-40-50ksg01hp3eubm3-4-29-950kw-three-phase-2-3-4-mppt-hybrid-inverter-hv-battery-supported-339.html) | 3 | ✅ ( ⭐⭐⭐ ) |Both BYD_CAN and PYLON_CAN work | Requires precharge
