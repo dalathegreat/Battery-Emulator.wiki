@@ -22,4 +22,7 @@ _(instead of make a "floating BMS" I made a "floating Battery"). Since then, my 
 
 > [!CAUTION]
 > The battery box is not grounded! For battery function testing only! Or for complete and safe isolation of the battery box to prevent contact by people and animals.
+![Data_ENER1-A306_Think-Battery](https://github.com/user-attachments/assets/1e012f9c-c407-4eec-9195-7cf2f696f496)
+![ENER1-A306_Batt](https://github.com/user-attachments/assets/258fef6e-6548-48d4-8cfe-80058b58c99e)
+
 
