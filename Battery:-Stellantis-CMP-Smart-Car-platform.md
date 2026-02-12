@@ -61,6 +61,7 @@ LFP low voltage connector in stock on Mouser incase you are not able to get the 
 | 2 | CAN L | (Connect to Battery Emulator CAN L)
 | 5 | 12V | (Connect to permanent 12V)
 | 6 | 12V | (Connect to permanent 12V)
+| 7 | 12V | (Connect to permanent 12V) Only required on some batteries
 | 9 | 12V | (Connect to permanent 12V)
 | 10 | 12V | (Connect to permanent 12V)
 | 11 | HVIL | (Connect to pin 12)
