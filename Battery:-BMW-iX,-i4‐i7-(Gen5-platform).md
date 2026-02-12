@@ -38,6 +38,12 @@ The Gen5 BMW battery architecture uses CAN-FD, so if you plan on integrating thi
 
 A332*1B is the external low voltage connection. Connector is a Hirschmann 805-587-545 16way 1.2 SealStar FA Connector. Some packs have the LV connection at the front of the pack and appear to use a back to back connector instead.
 
+If you are having trouble sourcing the Hirschmann connector, a cheap alternative can be found on Aliexpress. [Purchase Link](https://nl.aliexpress.com/item/1005005722083920.html) . IMPORTANT SIDE NOTE: its available in 2 different types. The difference is the locating pin. Be sure to order the one with the locating pin on the 8-16 side, and not on the 1-9 side.
+
+<img width="588" height="395" alt="image" src="https://github.com/user-attachments/assets/86b6118d-5d22-4e34-bec4-0d5ff918a76f" />
+
+
+
 | Pin | Type | Description / Signal Type               | Connection / Measuring Information               |
 |-----|------|----------------------------------------|-------------------------------------------------|
 | 1   | E    | Supply, terminal 30                    | Fuse F242 Power distribution box, rear           |
