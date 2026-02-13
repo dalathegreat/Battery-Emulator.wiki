@@ -79,3 +79,11 @@ WakeUpPin (WUP) can be used to make the battery survive a reset/reboot in the so
 To use this battery, select the "Stellantis CMP Smart Car Battery" battery option
 
 <img alt="image" src="https://github.com/user-attachments/assets/ccbc908f-b36e-4829-bcc2-9eec5fd2aaec" />
+
+## Troubleshooting
+- If the battery is crashed hard, or detects a massive isolation leak, it will lock itself and display Battery Fault Level 5. Currently we have no way to reset this!
+
+- Here is internal layout of contactors. We engage Main Pos and Main Neg.
+
+<img alt="image" src="https://github.com/user-attachments/assets/e4e05ce8-cc3e-4986-95ec-1bea8aa7f687" />
+
