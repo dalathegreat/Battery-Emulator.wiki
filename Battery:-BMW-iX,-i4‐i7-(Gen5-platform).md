@@ -1,6 +1,9 @@
 > [!CAUTION]
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
+> [!WARNING]  
+> Re-using the iX batteries require opening the battery to change internal wiring for contactors. To do this safely, the correct personal protective equipment (PPE) is required. When handling the inside of a BMW iX battery, please make sure you check your local electrical legislation requirements.
+
 # BMW Gen5 BEV Platform - (iX, i4, i5, i7)
 
 BMW uses a shared modular platform across various vehicles with a common BMS (SME). BMW i4 for example has the SE26 or SE27 configuration.
