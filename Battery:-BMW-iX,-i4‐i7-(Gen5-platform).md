@@ -24,6 +24,11 @@ Unlike i3, Gen5 now uses CAN-FD on the external side, and ISO-SPI between SME > 
 | Total weight                                        | 649 kg | 521 kg | 436 kg | | 518 kg | 500.9 kg | 564.5 kg | | |
 | Cooling system                                      | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant |
 
+SE11 battery being transported on a trailer
+
+<img alt="image" src="https://github.com/user-attachments/assets/a5e87534-044c-489e-a761-210db6ac2065" />
+
+
 ## Software configuration
 For this battery type, use the option called "BMW iX and i4-7 platform" under the "Battery Protocol" setting
 
