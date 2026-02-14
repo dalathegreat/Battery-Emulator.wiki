@@ -32,7 +32,9 @@ For this battery type, use the option called "BMW iX and i4-7 platform" under th
 Also remember to configure the allowed charging power, since we do not read this value via CAN.
 
 ## Note on CAN-FD
-The Gen5 BMW battery architecture uses CAN-FD, so if you plan on integrating this battery, you will need to get the [CAN-FD chip add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD)) , or even easier is to just get the Stark CMR hardware
+The Gen5 BMW battery architecture uses CAN-FD, so if you plan on integrating this battery, you will need to get the LilyGo T-2CAN, plus a [CAN-FD chip add-on](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN%E2%80%90FD-add%E2%80%90on-(MCP2518FD)).
+
+Alternatively, if you want to make it even easier, get the [Stark CMR](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR) hardware which has built in support for CAN-FD. This is the recommended path!
 
 # Pin Assignments at Plug Connector A332*1B
 
