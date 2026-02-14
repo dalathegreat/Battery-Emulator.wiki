@@ -10,6 +10,8 @@ BMW uses a shared modular platform across various vehicles with a common BMS (SM
 
 Unlike i3, Gen5 now uses CAN-FD on the external side, and ISO-SPI between SME > Cell modules.
 
+Here is a list of all different BMW iX batteries, and their specifications / voltage ranges
+
 | Technical data | SE10 | SE11 | SE12 | SE13 | SE16 | SE26 | SE27 | SE30 | SE50 |
 |---|---|---|---|---|---|---|---|---|---|
 | Vehicles | iX | iX | iX1 | iX1, iX2 | iX3 | i4 | i4, i5 | i7 | iX |
