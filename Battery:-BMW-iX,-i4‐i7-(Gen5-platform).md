@@ -88,31 +88,8 @@ https://www.thingiverse.com/thing:6845382/files
 ![image](https://github.com/user-attachments/assets/766296e9-1509-488d-abde-d4a849110c91)
 
 # Example Wiring Diagram
+Since the integration has not figured out how to close contactors,we let the Battery-Emulator take control over the contactors instead.
 
 This diagram assumes using manual contactor control (you will have to make up a 4 pin passthrough inside the battery from the SME/BMU to the spare pins on the external case). Pinout for the contactor connector is above. You can combine all 3 negative contactor connections, leaving the other 3 spare pins for the individual positives. 2WD and 4WD can vary for CANFD pinout - so check!
 
 ![example wiring](https://github.com/user-attachments/assets/341cbda5-2fc5-46bf-a674-2aa203236b29)
-
-
-# CANbus Map
-
-Expected Vehicle Messages:
-
-| ID | Rate | Sender | Length | Description / Signal Type               | Comments               |  Sample |
-|-----|------|------|----|----------------------------------------|-------------------------------------------------|-------------------------|
-| 0x125   | 10ms    | CCU  | 20 |   CombinedChargerUnit10msNo2                  | CAD450           | B1 04 7A D5 FE 7F FE 7F 0E 7E DE 9C 08 FF FF FF FF F0 FF FF     |
-| 0x16E   | 20ms    | CCU  | 8 |  CombinedChargerUnit20msNo1                  | CAD454           |  85 A3 C9 FF 60 C9 22 F7     |
-| 0x340   | 100ms    | CCU  | 12  |  CombinedChargerUnit100msNo1                   | CAD448           |  AB 4E 6A FF 01 31 00 00 90 87 FF FF    |
-| 0x4F8   | ?    | CCU  | 24 |                     | CAD454           |  FF FD FF FF FF 80 31 C8 00 00 F0 40 FE FF FD FF 48 5A FF FF FF FF FF FF    |
-| 0x91   | 10ms   | EME  | 48 |    TractionEMachineElectronic1Time10msNo1                 | CAD6D8           |   8D A3 58 B0 36 90 43 07 0C 06 87 80 FF FF 00 80 FE E7 7F FE E7 7F FE 17 FE 57 FF FF 00 11 01 FF 00 F0 01 10 00 E0 DF FF 02 20 00 FF 00 00 00 00   |
-| 0xAA   | 10ms    | EME2  |  |  TractionEMachineElectronic2Time10msNo1                   | CAD6E4           |     |
-| 0x188   | 5000ms    | CCU  | 8 |                     | CAD4B8           |   FD 03 21 00 3C FF FF FF   |
-| 0x1EA   | ?    | KOMBI  | 8 | Kilometers - Odometer                    | CAD7A5  - byte0-4LSB multiplier 0.001         |  E8 AC 00 00 00 FF DF 48    |
-| 0x2ED   | ?    | ?  | 2 |    Ambient Temp                 | CAD434           |   75 7F   |
-| 0x1FC   | ?    | ? | 8  |   Heat management control               | CAD720           |   FF FF FF FC 00 00 C0 00   |
-| 0x442   | ?    | ?  | 6 |       Relative Time              | CAD5F8  - byte 0-1 lsb time since starting car - seconds          |  59 2F A9 00 E0 23     |
-| 0x21D   | ?    | ?|  8|    Request - HVAC                 | CAD856           |  0A 03 7E FF FF FF FF C0    |
-| 0x4EB   | ?    | ?  |8  |    Status of RSU Condition                 | CAD808           |  3F A1 E5 FF FF FF FF FF    |
-| 0x276   | ?    | BDC  | 8 | Vehicle Condition                    | CAD498           |  FF FF F0 FF FF FF FF FC    |
-| 0x1A1   | 200ms    | DSC  | ? | Vehicle speed HighVoltagePowerManagement200msNo1                   | CAD4B0           |     |
-| 0x380   | ?    | KOMBI?  | 7 | VIN Last 7 Chars                  |          |     |
