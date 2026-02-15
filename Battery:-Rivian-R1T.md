@@ -25,7 +25,7 @@ For this battery type, use the option called "Rivian R1T large 135kWh battery" u
 
 The battery LV connector part number is **PT00051975** , and can be sourced via Ebay. 
 
-- All red wires go to 12V, **which needs to be >13.8V minimum**, so using a lead acid battery that is being charged is recommended, alternatively a lab PSU providing enough amperage and voltage. The battery consumers 1.5A when operating
+- All red wires go to 12V, **which needs to be >13.8V minimum**, so using a lead acid battery that is being charged is recommended, alternatively a lab PSU providing enough amperage and voltage. The battery consumes 1.5A when operating
 - All black wires go to GND
 - All green/blue twisted pairs are CAN.
    - Battery CAN is unstriped green wire CAN-H, and blue wire CAN-L
