@@ -52,6 +52,12 @@ Example Wiring Diagram: Stark CMR + Zoe Gen2
 > This Zoe battery contains GND switched precharge relay and positive contactor. There is no negative contactor to control
 
 
+> [!WARNING]
+> It is very important to not mix up the wiring between precharge/positive-contactor. Running all the power thru the precharge will result in it blowing up 
+
+<img alt="image" src="https://github.com/user-attachments/assets/5cf336f2-baeb-4acf-a227-158504104e61" />
+
+
 ## Part list
 Incase your battery is missing parts, here is a list of the spare part numbers along with purchase links
 
