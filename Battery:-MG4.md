@@ -7,6 +7,7 @@
 | 2022- | MG4 EH32 | 51kWh LFP |   ✅⚠️ Testing ongoing | 327V | 260-379.6V   |
 | 2022- | MG4 EH32 | 64kWh NMC |   ✅⚠️ Testing ongoing| 380V | 291.2-452.4V |
 | 2022- | MG4 EH32 | 77kWh NMC |   ✅⚠️ Testing ongoing| 380V | 302.4-469.8V |
+| 2026- | MG4 EH?? | 64kWh LFP |    TBC                 |  ??? | ???          |
 
 
 ## Current status
