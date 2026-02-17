@@ -17,6 +17,9 @@ The following batteries are available for the EX30
    * Nominal voltage 380V, Max voltage 465V
    * 390kg , 1837.6(L) × 1450(W) × 150(H)
 
+## Note on crash lock :boom:
+Batteries that have been involved in a severe collision will be crash locked. Currently these packs can only be unlocked with Autocom diagnostic tools that can handshake the security algorithm. So beware of this when buying a battery!
+
 ## Note on recall :fire: 
 If you are planning to use a 69kWh NMC pack from an EX30, be aware that there is a recall on ~3000 vehicles related to risk of battery fires at high SOC. Try to avoid using one of these affected batteries.
 
