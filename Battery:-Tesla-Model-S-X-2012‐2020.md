@@ -1,6 +1,14 @@
-WIP
+> [!CAUTION]
+> Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
+
+## Legacy Tesla Model S/X (2012-2020)
+The earlier Tesla batteres use a radically different CAN structure compared to the 2020+ S/3/X/Y platform, so we have separate integrations for each platform.
+
+## High voltage connectors
 
 The BMS expects a capacitance of 940 µF (1000 µF will also work) at the DC bus, otherwise it won't successfully precharge. The HVIL in and out need to be connected with a 180 Ohm resistor in series. The Tesla BMS does isolation measurements, these could interfere with an inverter.
+
+## Low voltage connectors
 
 Connector X035:
 
