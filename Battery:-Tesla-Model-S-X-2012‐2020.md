@@ -51,3 +51,8 @@ across the brick. The HVBMS will order Batman to put that bleed resistor across 
 Note that Batman can also do balancing when the HVBMS is asleep :).
 
 The best way to balance the Model 3 pack is to set charge limit to 90% or higher and let the vehicle sit idle for hours (plugged in or not). 24 hours of balancing can reduce imbalance by 1mV
+
+## Examples
+The first testing of a 85kWh battery with a Deye inverter
+
+<img src="https://github.com/user-attachments/assets/d0dfecb9-afae-40c6-b5c7-01f8d27ad5c0" />
