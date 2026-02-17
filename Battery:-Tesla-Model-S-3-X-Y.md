@@ -33,6 +33,7 @@ The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it 
 * Model 3/Y: 2022 AWD - China manufactured pack - Part number 1700012-00-B ✅ 
 * Model : 2024 RWD - China manufactured pack - Part number 1666969-55-F ✅ (NOTE: Requires DIGITAL_HVIL)
 * Model 3/Y 2023 AWD - USA manufactured pack - part number 1234422-00-A ✅ NCA Chemistry 82Kwh
+* Model ? 2025 Structural battery - (P)2620021-99-F ✅ 92s9p
 * ? (feel free to add specs of your known working packs) 
 
 Note that 2024 and onwards might require setting the "Digital HVIL (2024+)" option in the Settings page to get contactor closing to work
