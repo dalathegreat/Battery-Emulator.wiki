@@ -57,6 +57,10 @@ There are High Voltage Interlock (HVIL) connections that need to be seated on th
 Example of jumpered HVIL on unused HV connector
 ![image](https://github.com/user-attachments/assets/3664687f-5375-4a1d-a7e2-6d728fef3afa)
 
+Polarity on cable side
+<img alt="image" src="https://github.com/user-attachments/assets/9c578303-187b-44d3-b066-734042d8fe07" />
+
+
 <a name="HVIL"></a> To disable completely the HVIL, just short the 2 wires from the BMS connector:
 
 ![image](https://github.com/user-attachments/assets/93296fba-66ec-4333-962a-19dfa3e37b24)
