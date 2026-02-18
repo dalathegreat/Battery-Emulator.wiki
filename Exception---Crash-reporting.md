@@ -30,3 +30,26 @@ The final step, is to make a descriptive issue on Github. A new issue can be cre
 Remember to post the settings screenshots, and an overall description on how frequent the panics occur, and if there is any easy way to reproduce it.
 
 Thank you for helping improve the software!
+
+## Advanced users, manually checking backtrace location
+First, extract just the addresses (the hex values before the colons):
+
+- 0x40117056
+- 0x4037dff1
+- 0x40375df2
+- 0x420771de
+- 0x420772f0
+- 0x4207730e
+- 0x4037ecc5
+
+Then run each address through addr2line in the terminal:
+`~/.platformio/packages/toolchain-xtensa-esp32/bin/xtensa-esp32-elf-addr2line -pfiaC -e "firmware.elf" 0x40117056`
+
+This will output where the issue occured:
+
+`****0x40117056: transmit_can_frame_to_interface(CAN_frame const*, CAN_Interface) at /home/dala/Git/Battery-Emulator/Software/src/communication/can/comm_can.cpp:279****`
+
+This info can be used to debug from where the crash originated
+
+
+
