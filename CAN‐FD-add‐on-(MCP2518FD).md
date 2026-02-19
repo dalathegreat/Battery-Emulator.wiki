@@ -10,7 +10,10 @@ The hardware used is an inexpensive chip, "MCP2518FD Pro", which can be purchase
 > [!NOTE]
 > While the code techincally works with MCP2517FD chips, these chips have nasty hardware bugs and should be avoided. Please source MCP2518FD chips instead to ensure proper CAN-FD operation.
 
-### Connecting it
+### Connecting it to LilyGo T-2CAN
+See https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%902CAN#expansion-header
+
+### Connecting it to LilyGo T-CAN485
 
 ![lilygo-and-canfd](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/26c54d4e-2558-4dbf-b2ab-3f1112f54264)
 
