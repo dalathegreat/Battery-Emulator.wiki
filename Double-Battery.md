@@ -78,7 +78,7 @@ To control the second battery from the software, install an extra relay in the c
 
 Wire second Battery positive and negative contactor control wires (together) to this extra external relay. ( Secondary battery does not use precharge!)
 
-On a Stark_CMR installation use GPIO pin 19, or on a Lilygo installation use GPIO pin 15 as control signal for this extra external relay.
+On a Stark_CMR installation use GPIO pin 19, or on a Lilygo T-CAN485 installation use GPIO pin 15, and on Lilygo T-2CAN use IO5 as control signal for this extra external relay.
 
 Enable "Double-Battery Contactor control via GPIO:" in the Settings page
 
