@@ -2,11 +2,27 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 # SEA Platform (Volvo EX30 + others) battery wiki
-The SEA platform is [used on the following vehicles](https://en.wikipedia.org/wiki/Sustainable_Experience_Architecture)
+The SEA platform is [used on the following vehicles](https://en.wikipedia.org/wiki/Sustainable_Experience_Architecture) , batteries that have been successfully tested with Battery-Emulator are marked with a ✅ , feel free to expand this list!
 
-## Under construction :construction: 
+SEA1/PMA1
 
-## Battery specifications / Serial numbers
+- Ji Yue 01 (2023–2024)
+- Ji Yue 07 (2024)
+- Lynk & Co Z10 (E371) (2024–present)
+- Polestar 4 (P417) (2023–present)
+- Volvo EM90 (2024–present)
+- Zeekr 001 (DC1E) (2021–present) ✅
+- Zeekr 009 (EF1E) (2022–present)[16]
+
+SEA2/PMA2
+
+- Lynk & Co Z20/02 (E335) (2024–present)
+- Smart #1 (2022–present) ✅
+- Smart #3 (HC11) (2023–present)
+- Volvo EX30 (2023–present) ✅
+- Zeekr X (BX1E) (2023–present)
+
+## Volvo EX30 Battery specifications / Serial numbers
 The following batteries are available for the EX30
 * 55kWh LFP
    * 51kWh net, 120S
