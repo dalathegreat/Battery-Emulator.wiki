@@ -2,7 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 # SEA Platform (Volvo EX30 + others) battery wiki
-The SEA platform is [used on the following vehicles](https://en.wikipedia.org/wiki/Sustainable_Experience_Architecture) , batteries that have been successfully tested with Battery-Emulator are marked with a ✅ , feel free to expand this list!
+The Geely SEA platform is [used on the following vehicles](https://en.wikipedia.org/wiki/Sustainable_Experience_Architecture) , batteries that have been successfully tested with Battery-Emulator are marked with a ✅ , feel free to expand this list!
 
 SEA1/PMA1
 
