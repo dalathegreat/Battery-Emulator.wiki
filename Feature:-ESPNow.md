@@ -386,4 +386,28 @@ void loop() {
 }
 
 ```
-
+Example of output:
+```
+Bytes received (INFO): 28
+Bytes received (STATUS): 84
+Bytes received (CELL): 197
+Bytes received (BALANCE): 197
+========BATTERY DATA=========
+Battery SOC          = 50 %
+Max Charge           = 5000 W
+Load                 = 0 W
+Cell Max Voltage     = 3596 mV
+Max Discharge        = 5000 W
+Remaining Cap        = 15000 Wh
+Cell Min Voltage     = 3500 mV
+Max Charge Current   = 13 A
+Total Charged        = 0 kWh
+Max Cell Temperature = 60 dC
+Max Discharge Curent = 13 A
+Total Discharged     = 0 kWh
+Min Cell Temperature = 50 dC
+Battery SOH          = 99.00 %
+Battery Voltage      = 370 V
+Current              = 0 A
+=============================
+```
