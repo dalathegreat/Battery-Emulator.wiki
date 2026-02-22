@@ -22,6 +22,10 @@ If the system is modbus based, the difficulty grows a bit more. Here is a list o
 - TODO: Add more options
 - LilyGo board, see example here https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Kostal#traces-for-reverse-engineering
 
+The following sniffer is recommended: https://github.com/alerighi/modbus-sniffer
+
+This provides an output possibility as Wireshark PCAP file which improves the analysis and filtering capability.
+
 ## I have the logger, and a working system, what's next?
 Once the hardware is ready, take logs of each of these events.
 
