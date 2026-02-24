@@ -121,6 +121,26 @@ Example, high voltage cable # 1364774600
 
 ![](https://github.com/juancruz1953/Images/blob/main/HVcableAtto3.jpg)
 
+### Note on reusing HV cable :zap: 
+If you are using the HV cable that came with the battery, and plan to cut off the ends to crimp on new terminals, be aware that the cables contain an outer shield layer. It is very important to properly insulate this, so you do not short high voltage to protective earth accidentally.
+
+When preparing the cable, special attention must be taken the cable's shielding:
+
+<img alt="image" src="https://github.com/user-attachments/assets/5f55011d-134c-48d1-844f-3eccf25d0584" />
+
+First make sure to leave at least 8mm space:
+
+<img alt="image" src="https://github.com/user-attachments/assets/3b3b730d-98ae-48ce-8fcc-9d3f7d275621" />
+
+Then apply hot glue or other insulation adhesive:
+
+<img alt="image" src="https://github.com/user-attachments/assets/ccdad47a-dd1b-49cb-9f07-ae8e924b1fde" />
+
+Final insulation layer applied:
+
+<img alt="image" src="https://github.com/user-attachments/assets/2685cb2f-e7bc-4750-a062-63f954c5b5f1" />
+
+
 ## How do I know if I have a crashed&locked battery?
 If the contactors do not engage when sending CAN towards the battery, the pack is most likely locked.
 
