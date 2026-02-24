@@ -103,7 +103,7 @@ If the battery has a 2️⃣ or 3️⃣ symbol, double- or triple battery is sup
 
 |  (Car) Manufacturer |  Product Name | # kWh | Supported | Voltage range | Notes |
 | :--------: | :---------: | :---------: | :---------: |:---------: | :---------: |
-| BMW | [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) | 18/22/40 | ✅ ( ⭐⭐⭐ ) 2️⃣  | 270-400V
+| BMW | [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) | 18/22/40 | ✅ ( ⭐⭐⭐ ) 🅱️ 2️⃣  | 270-400V | Balancing only when powered off |
 | BMW |  [iX & i4-7 Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-iX,-i4%E2%80%90i7-(Gen5-platform)) |68 / 80.7| ✅ ( ⭐⭐ ) 🅱️  | 270-464V | Manual contactor control
 | BMW |  [PHEV (330e/530e etc)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-PHEV-(Gen-3&4-platform)) | 12/24 | ⚠️ Testing ongoing (2021+ Gen4 CAN logs wanted!) | 270-400V | Manual contactor control
 | BYD | [BYD Atto 3 / Yuan Plus](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3-%E2%80%90-Yuan-Plus) | 50/60 | ✅ ( ⭐⭐ ) 2️⃣ | 380-440V
