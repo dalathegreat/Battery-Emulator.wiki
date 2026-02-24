@@ -140,6 +140,9 @@ Final insulation layer applied:
 
 <img alt="image" src="https://github.com/user-attachments/assets/2685cb2f-e7bc-4750-a062-63f954c5b5f1" />
 
+It is recommended to check your handiwork, by performing an insulation test on the cable after completing the work
+
+<img alt="image" src="https://github.com/user-attachments/assets/57804548-9f0c-4d06-8801-f77ab69ccc09" />
 
 ## How do I know if I have a crashed&locked battery?
 If the contactors do not engage when sending CAN towards the battery, the pack is most likely locked.
