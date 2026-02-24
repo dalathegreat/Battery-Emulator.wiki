@@ -159,6 +159,11 @@ Example of capacitor integrated at point where wire gauge is reduced, inside exc
 
 [<img src="https://github.com/user-attachments/assets/c1b0c422-e0db-43bb-825e-ee71174ca28f" width="300">](https://github.com/user-attachments/assets/c1b0c422-e0db-43bb-825e-ee71174ca28f)
 
+### Note on Balancing :b: 
+The BMW i3 battery needs periodic cell-balancing to be able to operate at full capacity. To start this balancing procedure, charge the battery to 100%, and go to the "More Battery Info" page on the Webserver. There there is a button called "Start balancing". When balancing is started via this page, the battery will power off the wakeup(WUP) pin towards the battery, stop CAN communication, and the battery can then start to balance, just as it would in a car.
+
+Perform this balancing as often as necessary to keep cell mV delta low. Failure to balance will longterm lead to much capacity being unavailable due to voltage diff, along with wildly incorrect SOC% readings.
+
 ## Important info when used with BYD CAN inverter
 > [!NOTE] 
 > If you intend on using BYD-CAN with the BMW i3, the battery needs to be on a separate CAN bus. The BMW i3 is using the same CAN IDs as BYD do, so if you try to run them both on the same bus the IDs will collide and values get interpreted wrong
