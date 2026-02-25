@@ -2,7 +2,12 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Legacy Tesla Model S/X (2012-2020)
-The earlier Tesla batteres use a radically different CAN structure compared to the 2020+ S/3/X/Y platform, so we have separate integrations for each platform.
+The earlier Tesla batteries use a radically different CAN structure compared to the 2020+ S/3/X/Y platform, so we have separate integrations for each platform.
+
+When using a Legacy battery, make sure to select the "Tesla Model S/X 2012-2020" option
+
+<img width="517" height="118" alt="image" src="https://github.com/user-attachments/assets/5caed9ca-0415-483d-84b7-63019348c20d" />
+
 
 ## High voltage connectors
 
