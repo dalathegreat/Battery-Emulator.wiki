@@ -35,7 +35,7 @@ Crashed BMW i3 battery being reset with an EoS tester:
 ## Software configuration
 For this battery type, use the option called "BMW i3" under the "Battery Protocol" setting
 
-<img width="611" height="81" alt="image" src="https://github.com/user-attachments/assets/61968afa-4839-49fc-ae89-14f3dd82879f" />
+<img width="487" height="90" alt="image" src="https://github.com/user-attachments/assets/682d4deb-03f6-4123-832a-cc110b61363c" />
 
 ## Connection diagram
 
