@@ -1,23 +1,5 @@
 ### CAN wiring troubleshooting
 
-## CAN grounding practices
-
-CAN networks are vulnerable to lightning strikes. [See the dedicated wiki page for this for more info](https://github.com/dalathegreat/Battery-Emulator/wiki/Lightning-strike) :cloud_with_lightning: 
-
-> [!CAUTION]  
-> Grounding everything is especially important for certain inverters. If you fail to ground inverter or battery casing to protective earth (PE), there might be a voltage difference between the two components, which can fry the CAN communication chips on the Battery-Emulator. Always connect every component, and the communication shield wire to protective earth before turning the system on!
-
-See this image for grounding: 
-
-![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/9e2324ae-c134-4244-88c5-ff3d60aafb6e)
-
-Here is the best way to ensure that there are no paths for spikes in CAN voltage to fry chips on the boards (Important for [Solax](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax) and [Foxess](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-FoxESS-H1-H3-AC1-KH), other inverters are more lenient on what power supply you use)
-
-![image](https://github.com/user-attachments/assets/5aa86774-d227-44f9-b223-3604f2ddb006)
-
-> [!CAUTION]  
-> Never connect the signal wire shields in both sides. This creates a ground loop. One side of the shield should be freefloating, like shown in the above pictures.
-
 ## CAN termination practices
 
 <img width="461" height="149" alt="image" src="https://github.com/user-attachments/assets/76d561dc-78cc-443d-b21f-dbce9abe433d" />
@@ -43,3 +25,21 @@ If you get events like  BATTERY_MISSING or INVERTER_MISSING, you need to check t
 * Make sure the cable you are using is shielded. One side of the shield should be connected to a pin labelled SHIELD (or PE if no dedicated shield exists). This improves signal quality
 * Try a different powersupply for the board. Powering it via USB from a computer can cause noise on the signal output. Powerbank or phone charger might have cleaner voltage output. If you see CAN_TX_FAILURE occasionally your powersupply might be noisy
 * If you are using a board like T-2CAN, it requires 12V to activate the CAN chips, simply powering it via USB is not enough!
+
+## CAN grounding practices
+
+CAN networks are vulnerable to lightning strikes. [See the dedicated wiki page for this for more info](https://github.com/dalathegreat/Battery-Emulator/wiki/Lightning-strike) :cloud_with_lightning: 
+
+> [!CAUTION]  
+> Grounding everything is especially important for certain inverters. If you fail to ground inverter or battery casing to protective earth (PE), there might be a voltage difference between the two components, which can fry the CAN communication chips on the Battery-Emulator. Always connect every component, and the communication shield wire to protective earth before turning the system on!
+
+See this image for grounding: 
+
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/9e2324ae-c134-4244-88c5-ff3d60aafb6e)
+
+Here is the best way to ensure that there are no paths for spikes in CAN voltage to fry chips on the boards (Important for [Solax](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax) and [Foxess](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-FoxESS-H1-H3-AC1-KH), other inverters are more lenient on what power supply you use)
+
+![image](https://github.com/user-attachments/assets/5aa86774-d227-44f9-b223-3604f2ddb006)
+
+> [!CAUTION]  
+> Never connect the signal wire shields in both sides. This creates a ground loop. One side of the shield should be freefloating, like shown in the above pictures.
