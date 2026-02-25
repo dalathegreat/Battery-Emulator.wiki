@@ -42,3 +42,4 @@ If you get events like  BATTERY_MISSING or INVERTER_MISSING, you need to check t
 * Make sure the cable you are using is a twisted pair cable. This is important for signal quality.
 * Make sure the cable you are using is shielded. One side of the shield should be connected to a pin labelled SHIELD (or PE if no dedicated shield exists). This improves signal quality
 * Try a different powersupply for the board. Powering it via USB from a computer can cause noise on the signal output. Powerbank or phone charger might have cleaner voltage output. If you see CAN_TX_FAILURE occasionally your powersupply might be noisy
+* If you are using a board like T-2CAN, it requires 12V to activate the CAN chips, simply powering it via USB is not enough!
