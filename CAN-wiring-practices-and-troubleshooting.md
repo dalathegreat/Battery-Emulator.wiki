@@ -13,7 +13,7 @@ Every CAN bus must be terminated with a 120 Ohm resistor at each end of the bus.
 > To save yourself a lot of trouble, always terminate the CAN bus properly.
 
 If you get events like  BATTERY_MISSING or INVERTER_MISSING, you need to check the CAN wiring. Here are some basic tips:
-* Make sure the Webserver settings is configured correctly, with the right CAN configuration
+* Make sure the Webserver settings is configured correctly, with the right CAN configuration. Example, make sure the Battery is configured to use the correct CAN interface if you see BATTERY_MISSING, for instance if you use LilyGo T-2CAN and connect the battery to CAN-A, configure that port under the Battery Interface.
 * Make sure all CAN devices are turned ON
 * Make sure the polarity of High/Low is correct. High goes to High, Low to Low
 * Make sure the terminating resistors are correct. CAN networks should have two 120 Ohm resistors in each end of the network. With everything OFF, you can measure resistance between CAN-H and CAN-L. The result should be 60 Ohm. If it shows 120 Ohm, one resistor is missing at an end. If it shows 40 Ohm, you have too many terminating resistors.
