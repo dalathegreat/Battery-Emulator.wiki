@@ -179,13 +179,15 @@ To setup manual contactor control, open the battery lid, and locate the contacto
 
 <img alt="image" src="https://github.com/user-attachments/assets/d0c65aa0-4589-466e-b94d-2bbfd16a9cf5" />
 
-You can connect your own contactor control wiring directly to the white plug
+You can connect your own contactor control wiring directly to the white plug.
 
 <img alt="image" src="https://github.com/user-attachments/assets/263549a8-1869-4c75-ab1f-535902cbd063" />
 
 To get the contactor control wires out of the battery (and into the Battery-Emulator GPIO), you can use the unused pins on the low voltage connector:
 
 <img alt="image" src="https://github.com/user-attachments/assets/edd6e0c5-ff15-41a8-9429-40443769e940" />
+
+For controlling the contactors, it is enough to take out 3 wires outside the battery (precharge+, contPos+, contNeg+), the negative side is common with the BMS power supply.
 
 ## Troubleshooting 
 
