@@ -14,7 +14,7 @@ All solar inverters perform isolation monitoring. The inverter keeps track of PV
 ## Issues when both are active at the same time
 When re-using an EV battery for stationary storage, both the EV battery and solar inverter might attempt to monitor isolation at the same time. Most of the times this works just fine, and you get a quite overkill isolation monitoring setup.
 
-Sometimes this does not work so good, and depending on the type of inverter hardware topology you are using, often the EV battery will incorrectly interpret the inverter leakage test as an actual leakage! This is really bad, since it will lead to contactor opening.
+Sometimes this does not work so good, and depending on the type of inverter hardware topology you are using, often the EV battery will incorrectly interpret the inverter leakage test as an actual leakage! To further complicate things, the EV battery may work perfectly with one type of inverter, but exhibit this problem with another inverter. This is really bad, since it will lead to contactor opening.
 
 ### Contactor opening
 Telltale signs of an issue might be that the battery runs fine for a few seconds/minutes, but then instantly opens contactors. This has been noticed on many EV platforms, for instance the Stellantis ECMP is notorious for opening contactors if battery detects leakage.
