@@ -174,6 +174,19 @@ This battery has the part number 37501-AO050, and this battery requires a CAN-FD
 
 ![image](https://github.com/user-attachments/assets/5e20fa9b-7586-4032-9b2d-74c1ffafcb0a)
 
+### Manual contactor control on the 37501-AO050 FD battery
+To setup manual contactor control, open the battery lid, and locate the contactor assembly box
+
+<img alt="image" src="https://github.com/user-attachments/assets/d0c65aa0-4589-466e-b94d-2bbfd16a9cf5" />
+
+You can connect your own contactor control wiring directly to the white plug
+
+<img alt="image" src="https://github.com/user-attachments/assets/263549a8-1869-4c75-ab1f-535902cbd063" />
+
+To get the contactor control wires out of the battery (and into the Battery-Emulator GPIO), you can use the unused pins on the low voltage connector:
+
+<img alt="image" src="https://github.com/user-attachments/assets/edd6e0c5-ff15-41a8-9429-40443769e940" />
+
 ## Troubleshooting 
 
 If you see Battery Voltage being reported as 6553.5V, it means that the battery is having internal issues.
