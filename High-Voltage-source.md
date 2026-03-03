@@ -5,7 +5,7 @@ The MEB battery, but also CCS charge ports require an external high (precharge) 
 One of the options is the HIA4V1 board original or modified for Lilygo or Stark CMR.
 
 > [!CAUTION]
-> The default precharge code will use the PRECHARGE contact to generate the PWM signal, Stark CMR has relay connected to the output, which will fail early when exposed to this PWM for a longer time.
+> There are various HIA4V1 board version avaiable that have different output polarization! Make sure to test seperately (testmode described below) before connecting to the battery.
 
 ## HIA4V1
 The HIA4V1 has been used successfully to precharge the MEB battery's inverter port. It can be found on aliexpress. Without modification it requires manually tuning the resistor (marked 104 in the picture below) to match the external voltage to the internal battery voltage. Given the thin traces on the board, it is probably a good idea to put a circuit breaker between the battery and this board.
@@ -90,4 +90,20 @@ At the time of writing (release 8.13.0) both Lilygo and Stark CMR are tested and
 The mapping of the pins towards the physical hardware can be found in the corresponding file linked to the hardware you use, located in the directory Software/src/devboard/hal. Make sure to double check the connection is as expected.
 
 https://github.com/dalathegreat/Battery-Emulator/tree/main/Software/src/devboard/hal
+
+## PWM testmode (Lilygo or Stark CMR)
+As of release 10.2.0 and above there is a testmode to drive the HIA4V1. This allows you generate a voltage and check polarity.
+
+To activate the testmode configure to software:
+- Ensure **NO** battery is configured
+- Select the option "External precharge via HIA4V1"
+- "Precharge, maximum ms before fault" defines the time this testmode will run
+
+After startup/reboot this will enable the PWM for the duration set and allow you to check the polarity is as expected and measure the voltage.
+I measured the following:
+- With bias resistors installed powered with 12V **without** battery connected: 247V DC
+- With bias resistors installed powered with 12V **with** battery connected: 287V DC
+
+(The voltage indeed went up when the battery was connected, BMS powered, but not configured in BE.)
+
 
