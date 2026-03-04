@@ -189,6 +189,12 @@ To get the contactor control wires out of the battery (and into the Battery-Emul
 
 For controlling the contactors, it is enough to take out 3 wires outside the battery (precharge+, contPos+, contNeg+), the negative side is common with the BMS power supply.
 
+- white for contactor control positive
+- brown/orange for contactor control negative
+- yellow/orange for pre-charging
+
+Connect these three wires to the GPIO via relay/SSR.
+
 ## Troubleshooting 
 
 If you see Battery Voltage being reported as 6553.5V, it means that the battery is having internal issues.
