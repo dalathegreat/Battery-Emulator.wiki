@@ -11,7 +11,7 @@ A checkmark (✅) indicates that an user has reported back successfully using th
 * PLENTICORE plus G2 4.2 / 5.5 / 7.0 / 8.5 / 10
 * PLENTICORE G3 S / M / L ✅
 * PLENTICORE BI 5.5-13/ 5.5-26 ✅
-* PLENTICORE BI 10.0-26
+* PLENTICORE BI 10.0-26 ✅
 * PIKO MP Plus 1.5-1/2.0-1/ 2.5-1
 * PIKO MP Plus 3.0-1, 3.0-2, 3.5-1, 3.5-2, 4.6-2, 5.0-2
 * PIKO 6.0 BA / 8.0 BA / 10 BA
