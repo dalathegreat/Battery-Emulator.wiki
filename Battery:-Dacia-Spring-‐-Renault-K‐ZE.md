@@ -15,6 +15,12 @@ There are also a fewChinese EVs that also share the same CMFA-EV battery platfor
 ### Note on model year
 Some 2024+ batteries seem to not respond to CAN. Investigation ongoing!
 
+2024+ can be identified with an additional "Pressure Sensor" near the HV/LV connector
+
+<img alt="image" src="https://github.com/user-attachments/assets/65afac89-cdec-4e20-b285-b094224a9ff8" />
+
+### General info
+
 These batteries have 72 cells in series, which creates an operating voltage of approximately 216 to 302VDC. Make sure the inverter you are planning to use is compatible with this voltage range!
 
 ![image](https://github.com/user-attachments/assets/78f6bc04-5deb-4018-a675-4b6f7e8a1144)
