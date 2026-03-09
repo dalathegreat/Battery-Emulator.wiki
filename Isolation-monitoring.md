@@ -16,16 +16,16 @@ Hybrid inverters usually have two different types of isolation monitoring:
 
 1. Active pre-check isolation monitoring
 
-Before the inverter connects the battery to the grid, it checks for leakage between the HV terminals and the grounded battery case, by creating a known-impedance current path from one terminal to ground and measuring the effect on the other, and repeating for the other terminal. If no leakage is detected, the inverter will allow the startup to continue.
+   Before the inverter connects the battery to the grid, it checks for leakage between the HV terminals and the grounded battery case, by creating a known-impedance current path from one terminal to ground and measuring the effect on the other, and repeating for the other terminal. If no leakage is detected, the inverter will allow the startup to continue.
 
 2. Passive residual-current monitoring
 
-Once the inverter is in use, the inverter checks for leakage by measuring the 'residual current' (the difference between the currents in both battery terminals), to detect if any current is leaking to ground.
+   Once the inverter is in use, the inverter checks for leakage by measuring the 'residual current' (the difference between the currents in both battery terminals), to detect if any current is leaking to ground.
 
-## Inverters affecting the battery isolation monitoring
+## How inverters affect the battery isolation monitoring
 Most hybrid inverters are 'transformerless', meaning they do not have galvanic isolation between the battery HV connections and the grid live/neutral. When an EV battery is connected and in use, a current path is created from the HV connections, through the inverter to grid neutral, through the neutral-PE tie, and back through PE to the battery case. This appears to the battery as a low (and very noisy) isolation resistance.
 
-Despite this, most EV batteries will still allow the contactors to remain closed:
+This is readily detected by the battery as an isolation failure. Despite this, most EV batteries will still allow the contactors to remain closed:
 
 - Some batteries only perform isolation measurement at start up, before the inverter has connected, and don't check again.
 
@@ -33,9 +33,9 @@ Despite this, most EV batteries will still allow the contactors to remain closed
 
 - Some batteries have more sophisticated isolation monitoring using DSP that can distinguish between the transformerless inverter leakage and a real isolation fault.
 
-## Batteries affecting the inverter isolation monitoring
+## How batteries affect the inverter isolation monitoring
 
-EV batteries do not normally cause issues with the inverter's isolation monitoring. The battery's test currents are usually low enough to not be detected as leakage by the inverter, although an exceptionally sensitive inverter might still detect them.
+EV batteries do not normally cause problems with the inverter's isolation monitoring. The battery's test currents are usually low enough to not be detected as leakage by the inverter, although an exceptionally sensitive inverter might still detect them.
 
 Some batteries do have Y-capacitors between the HV terminals and ground, for interference suppression (and sometimes also as part of the isolation measurement circuit). These will leak some AC to ground, which may cause a leakage current high enough for the inverter to detect (or even to trip an RCD, if the capacitors are large enough).
 
