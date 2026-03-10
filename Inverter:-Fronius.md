@@ -115,6 +115,9 @@ It means that the Modbus connection is down. Verify that:
    - If you see "ModbusServerRTU.cpp  [ 252] serve: RTU receive: E5 - Packet length error" in the USB output on the LilyGo, it is an indication that wiring is not perfect and occasionally get corrupted
 
 ### Invalid battery size detected
+
+<img width="445" height="233" alt="image" src="https://github.com/user-attachments/assets/0d342dcd-7829-4959-a0fd-3c7d8d6ed205" />
+
 If you see this error, it might be because the battery you are using is having higher allowed maxvoltage than the Fronius inverter accepts. A good example is using BYD Atto3 battery (Max 460V), with a Fronius Primo single phase inverter, that only can take 450.
 
 A quick solution is to enable the "450V maxvoltage cap" setting. This fakes it so that all batteries appear as 450V max. 
