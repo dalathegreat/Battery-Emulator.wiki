@@ -90,6 +90,8 @@ img
 ![SolarApp](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/3d310bf9-1da5-40b1-aa08-de30d7fc8af0)
 
 ## Troubleshooting
+
+### Battery not detected
 If you see "Battery not detected" in the Fronius apps;
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/ac6efc54-96fc-4345-948b-7cf0565bae5d)
@@ -111,6 +113,15 @@ It means that the Modbus connection is down. Verify that:
 - Make sure the Battery-Emulator has a good modbus connection to the Inverter
    - Use shielded wires for a stable connection
    - If you see "ModbusServerRTU.cpp  [ 252] serve: RTU receive: E5 - Packet length error" in the USB output on the LilyGo, it is an indication that wiring is not perfect and occasionally get corrupted
+
+### Invalid battery size detected
+If you see this error, it might be because the battery you are using is having higher allowed maxvoltage than the Fronius inverter accepts. A good example is using BYD Atto3 battery (Max 460V), with a Fronius Primo single phase inverter, that only can take 450.
+
+A quick solution is to enable the "450V maxvoltage cap" setting. This fakes it so that all batteries appear as 450V max. 
+
+<img width="675" height="172" alt="image" src="https://github.com/user-attachments/assets/913139cf-527c-48c8-a1fc-e601f9d96d0b" />
+
+NOTE: This setting should not be used with Fronius Symo 3-phase inverters. These inverters are OK with battery voltages up to 700VDC
 
 ## Advanced control of energy (Spot price, scheduled charge/discharge etc.)
 Once you have your battery connected to the Fronius, it is possible to add additional hardware into the mix for advanced control of how energy should flow in the system. This is useful for those with spot-price electricity, or a nightly tarriff. Below are some examples you can utilize to control the Fronius Gen24 directly via Modbus TCP
