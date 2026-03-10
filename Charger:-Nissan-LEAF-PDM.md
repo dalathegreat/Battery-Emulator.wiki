@@ -88,3 +88,10 @@ The Type 2 charging standard requires a minimum of 6A for charging.
 
 If you have a generator larger than the maximum PDM power rating (e.g., more than 7 kW), set the charger to 32 A.
 Schuko outlets support a max of 16A (3.1 kW).
+
+#### Notes from testing:
+
+- After connecting the EVSE connector, you need to go to the BE settings and manually set the final battery voltage and charging current. Then manually start the HV charger. In automatic mode, simply inserting the gun doesn't work.
+- BUG: It's impossible to set the current higher than 6A - neither before nor during charging.
+- The pause before the contactors activate and charging begins is about 10 seconds - you have to wait.
+- The displayed HV voltage - 370V - doesn't correspond to reality. The actual voltage is not displayed.
