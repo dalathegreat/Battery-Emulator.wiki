@@ -1,7 +1,13 @@
 # Current status
 
-Contactors of 52.5 kWh battery can be closed and all data of the battery can be read.
-Charging and discharging working, contactors can be opened and closed, DTC erros can be read.
+
+| Car | kWh | Chemistry | Battery type  | Part number | Status |
+|----------|----------|----------|--------|----------|---------|
+| MG5  | 52.5  | NMC  |    EU150A52S  | 10847655 | Tested and working |
+| MG5  | 61    | NMC  |    EU174A61S  | 11163326 | Not tested |
+| MG5  | 50.3  | LFP  |    X  | x | Not tested |
+| MG Marvel R  | 69.9  | NMC  |  EU199A70S | 11377114  | Tested and working |
+
 
 # MG5 Batteries
 
@@ -21,7 +27,11 @@ While for the 52.5 kWh battery they are farther way, not on the EDM:
 
 <img width="1054" height="595" alt="image" src="https://github.com/user-attachments/assets/d4eb6ff4-0dbf-4cb6-968f-9ae6bac74ac7" />
 
-Currently only the 52.5 kWh battery is tested
+# MG Marvel R Batteries
+
+<img width="1428" height="398" alt="image" src="https://github.com/user-attachments/assets/1ed1f68e-69d6-41dc-b7b3-549a731b0dce" />
+
+
 
 # Hardware setup
 
@@ -65,12 +75,19 @@ Here below an example connection diagram. It uses an external HV DC/DC that conv
 
 # sofware configuration
 
-You need to select the MG5 battery and select the correct battery chemistry NMC or LFP and battery interface. Then configure all the other options as you want.
+The MG5 code only runs on hardware that has more than 4Mb.
+
+You need to select the MG5 battery and select the correct battery chemistry NMC or LFP and battery interface. Then configure the capacity and all the other options as you want. In order to use the DTC commands you need to enable logging via webserver.
 
 The pause button works, although only if the current is bigger than 1.8A. The open and close contactor button also work. 
 In the battery specific options the contactors can also be controlled. This will however not update the contactor state in the  main webserver screen, it is best to verify the contactor state in the logging tab. When logging is enabled, it should always send a message when the state changes, connected=contactors closed, disconnected or something else=contactors open. But be sure to also verify by measuring before connecting/disconnecting any cables.
 
 There is also an option to request the DTC errors and clear the error codes, this is interesting for debugging purposes. When the button is pressed, the BE will request the DTC error codes of the battery, you can see them in the logging screen. It will show the status of each error code, to get the explanation of each DTC code you check the battery diagnostics manual. Whenever a request is made to close the contactors, the BE will also automatically clear all the error codes.
+
+<img width="1666" height="348" alt="image" src="https://github.com/user-attachments/assets/5bfccdaf-ea07-465e-b917-fc05d7b92d20" />
+
+<img width="1362" height="1528" alt="image" src="https://github.com/user-attachments/assets/cd863cc6-469e-4be0-9e00-b03c03c206ef" />
+
 
 
 
