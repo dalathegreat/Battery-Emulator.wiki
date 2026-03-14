@@ -14,9 +14,9 @@
 
 There are two current challenges:
 
-- Some packs will close contactors when requested, and report the state-of-charge over CAN, but others do not. It is not clear why not, perhaps they are crash-locked and need resetting.
+- Most packs will close contactors when requested, and report the state-of-charge over the PT EXT CAN, but others do not. It is not clear why not, perhaps they are crash-locked and need resetting.
 
-- Currently it is necessary to use the PT EXT (non-FD) bus for closing the contactors, but the PT (FD) bus for reading extended information (including temperatures). It is not clear how best to do this with BE, which normally only uses one bus per battery.
+- Currently it is necessary to use the PT EXT (non-FD) bus for closing the contactors, but the PT (FD) bus for reading extended information (including temperatures). The buses can be linked together and it work, but getting the diagnostic information is slow as the interface is very contended.  The better option would be to have the PT EXT on the T2-CAN's 2515 interface with the PT (FD) bus connected to the 2518 add on board, but it is not clear how best to do this with BE, which normally only uses one bus per battery.
 
 Both locked and non-locked packs are currently being tested.
 
