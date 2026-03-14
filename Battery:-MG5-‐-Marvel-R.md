@@ -6,7 +6,7 @@
 | MG5  | 52.5  | NMC  |    EU150A52S  | 10847655 | Tested and working |
 | MG5  | 61    | NMC  |    EU174A61S  | 11163326 | Not tested |
 | MG5  | 50.3  | LFP  |    X  | x | Not tested |
-| MG Marvel R  | 69.9  | NMC  |  EU199A70S | 11377114  | Tested and working |
+| MG Marvel R  | 69.9  | NMC  |  EU199A70S | 11377114  | Tested and working, SOH to be verified |
 
 
 # MG5 Batteries
