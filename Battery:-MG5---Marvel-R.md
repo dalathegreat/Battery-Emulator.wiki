@@ -75,7 +75,7 @@ Here below an example connection diagram. It uses an external HV DC/DC that conv
 
 # sofware configuration
 
-The MG5 code only runs on hardware that has more than 4Mb.
+The MG5 code only runs on hardware that has more than 4Mb of flash memory.
 
 You need to select the MG5 battery and select the correct battery chemistry NMC or LFP and battery interface. Then configure the capacity and all the other options as you want. In order to use the DTC commands you need to enable logging via webserver.
 
