@@ -21,7 +21,7 @@ Generally: CHAdeMO vehicles v1.0 and forward are OK for V2X.
 
 | Make and Model   | Supported | Tested | Note |
 | -------- | ------- | -------  | ------- |
-| Nissan LEAF 2011-2012 | No | No | These use CHAdeMO v0.9 and **do not** support V2X. |
+| Nissan LEAF 2011-2012 | No | No | These use CHAdeMO v0.9 which **does not** support V2X. However, testing shows that V2X is possible if the reported current back to the car is faked.  |
 | Nissan LEAF 2013-2017 | Yes | Testing | These use CHAdeMO v1.0-1.1 V2X, albeit with some unique idiosyncrasies |
 | Nissan LEAF 2018-2024 | Yes | Testing | These use CHAdeMO v1.2+ |
 | Mitsubishi i-MiEV | Maybe | No | |
@@ -55,10 +55,33 @@ The 12V supply used needs to be able to handle 2A continuous load to engage the 
 * Connect pin 1 (Protective conductor) to Protection Ground and Ground (for 12V supply)
 * Connect pin 7 (Connector proximity detection) to Ground (for 12V supply)
 * Connect Start/Stop switch to LilyGo GPIO - CHADEMO_PIN_7 (not connect to CHAdeMO connector)
-* Pin 2/10/4 should follow activation sequence for CHAdeMO (TODO add this info here)
+* Pin 2/10/4 should follow activation/deactivation sequence for CHAdeMO
 
 ![image](https://github.com/user-attachments/assets/bdb729a0-ed2d-47ea-972a-d6f5037c9d2d)
 
+### Activation sequence (pre-charge in inverter)
+* Start is pressed, if the plug is connected, relay d1 is activated
+* With d1 activated, the EV starts sending messages on can
+* EV will send "vehicle charging enable" in can, and indicate the same with signal "k"
+* BE detects the above and sends "vehicle connector lock" (mechanical lock not implemented at the moment) in can to the EV
+* BE activates d2, which will lead to the EV closing its contactors
+* BE measures the "high voltage", and activates its own contactor(s) towards the inverter
+* BE sends "charger stop control"=0 and "station status"=1 in can
+
+### Deactivation sequence, stop from BE
+* Stop is pressed
+* BE signals "charger stop control" in can
+* BE waits until current is low, then signals "station status" as disabled in can
+* BE deactivates its own contactor(s) towards the inverter
+* BE waits until the car opens its contactors, detecting this by measuring the voltage, and then disables d2
+* BE waits until the "high voltage" is low
+* BE sends "vehicle connector lock" as deactivated (mechanical lock not implemented at the moment) in can to the EV
+* BE waits a few seconds and then disables d1
+
+### Deactivation sequence, stop from EV
+* EV signals that session should stop, by using "vehicle charging enable" in can, and with signal "k"
+* When BE detects the signals, it signals "charger stop control" in can
+* See "Deactivation sequence, stop from BE", step 3 and forward
 
 ## Current sensor
 Even though the vehicle will contain a measuring circuit that checks how much current is going in/out of the battery, this information is unfortunately not available on the Chademo-CAN bus. Most solar inverters require the actual current/power to be sent on the communication bus towards the inverter, so to solve this issue we need to add a current sensor.
