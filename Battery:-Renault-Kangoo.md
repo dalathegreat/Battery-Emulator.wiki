@@ -8,6 +8,7 @@ Renault Zoe support is still being developed. The Kangoo shares a fair share of 
 There are 2x batteries available for the Kangoo:
 * 22kWh 2011-2016
    * Can be used with the `Renault Kangoo` setting
+   * NOTE: Sometimes SOC does not update on these packs, this can be solved by switching to the "Use Estimated SOC" option
 * 33kWh 2017-2021
    * Can be used with Zoe Gen1 software setting: `Renault Zoe Gen1 22/40kWh`
 
