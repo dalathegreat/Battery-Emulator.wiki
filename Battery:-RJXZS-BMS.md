@@ -12,17 +12,7 @@ Preface, the entire Battery-Emulator project sets out to achieve safe re-use of 
 The Battery-Emulator has support for the 4-192S RJXZS BMS. With this BMS you can construct your own high voltage battery, and connect the BMS via CAN to the Battery-Emulator. This allows you to use a DIY battery (instead of an EV battery) with any normal Battery-Emulator supported inverter.
 
 ### Where do I get the hardware?
-- [RJXZS 192S - Aliexpress](https://www.aliexpress.com/item/1005005974343736.html?)
-
-Alternative purchase links, goes under the name TOPBMS / CLEVERBMS
-
-* https://www.aliexpress.com/item/4001138179223.html
-* https://www.aliexpress.com/item/1005006624811993.html
-* https://www.aliexpress.com/item/1005008412534717.html
-* https://www.aliexpress.com/item/1005007491715620.html
-
-### Where do I get technical support?
-- [RJXZS 192S - Supplier Manuals & Downloads](https://www.topbms.com/picture/)
+- contact [sales@rjxzstech.com](mailto:sales@rjxzstech.com)
 
 ### Where do I get the User Manual?
 User Manual can be found here: 
