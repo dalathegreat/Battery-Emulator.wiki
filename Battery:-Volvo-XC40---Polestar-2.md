@@ -113,3 +113,23 @@ Another thing to test if issue with comm is to leave pin 24 (+12V) disconnected 
 
 ![image](https://github.com/user-attachments/assets/46eba26b-c432-41c0-af01-3185dfbec21d)
 
+## Reading DTCs
+1. To read the DTCs you have to open another browser tab with the CAN-logger view.
+2. Enter filter 1588. Then you can close it and reopen it to get it cleared. (the filter setting will persist)
+3. Press "More battery info" in the other tab and press read DTC.
+4. Refresh the CAN-log and you should have the readout there. (BE performs a bunch of diag requests once a minute that also will end up in the log with that filter, but that is normal)
+
+DTCs are presented with 4 bytes, last byte of each code is status. (Permanent, Intermittent)
+
+Codes might be divided between consecutive CAN frames, but just add them together like marked in the image below.
+
+![DTCs_2](https://github.com/user-attachments/assets/de469558-d555-48d2-8180-07c45466aace)
+
+## DTC explanation
+- 058D00 - Battery Monitor Module Voltage Monitoring Performance
+- 0B5900 - Actuator Supply Voltage A Circuit Low
+- 0B5900 - EV Battery Voltage Sense "G" Circuit
+- 0B5E00 - EV Battery Voltage Sense "H" Circuit
+- 0B6300 - EV Battery Voltage Sense "I" Circuit
+- 0D079A - Battery Charging System Positive Contactor Circuit
+- C29A00 - Lost Communication with EV Battery Pack Sensor Module
