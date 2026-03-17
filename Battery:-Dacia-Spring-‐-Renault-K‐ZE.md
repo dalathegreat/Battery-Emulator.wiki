@@ -28,9 +28,9 @@ These batteries have 72 cells in series, which creates an operating voltage of a
 ![image](https://github.com/user-attachments/assets/cf68784d-266a-4ab8-acb1-72950a5e64ea)
 
 ## Software configuration
-For this battery type, use the option called "CMFA platform, 27kWh battery" under the "Battery Protocol" setting, NMC chemistry.
+For this battery type, use the option called "CMFA platform, 27kWh battery" under the "Battery Protocol" section, NMC chemistry.
 
-<img alt="image" src="https://github.com/user-attachments/assets/52629856-b21c-4f67-b90f-0c7f0a14a819" />
+![setari](https://github.com/user-attachments/assets/d0e5612f-e54a-46d5-bbbf-29782649ee41)
 
 ## Battery module - BMS pin diagram. 
 BMW reads from each module the cells voltage + one GND and 2 temp sensors (one for each module). should be ~17Kohm range
