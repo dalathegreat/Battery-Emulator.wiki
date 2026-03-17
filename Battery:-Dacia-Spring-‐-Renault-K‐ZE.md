@@ -55,11 +55,15 @@ Get the HV connector too. Makes things look nicer. Search for HV cable and conne
 
 Connect the battery to the Battery-Emulator according to this diagram:
 
-![image](https://github.com/user-attachments/assets/aac860e3-4583-4f1b-b907-661e7918715c)
+![conexiuni](https://github.com/user-attachments/assets/82696d72-7d77-44a5-bb6f-f0c8437992d6)
+
+<img width="1647" height="837" alt="schema_principala" src="https://github.com/user-attachments/assets/6e504ab9-d3b9-4b7f-af97-1ac10fa39a01" />
 
 12V power info: The preacharge+contactors consume 1.5A. The BMS itself uses 0.1A
 
 Use a relay board (NO) (5V or 12V) to apply GND to the pins (pin 2AE / 2AD / 2AC all accept a **GND signal** to be toggled on).
+
+See  [4ch SSR on DIN rail **(DC-CN)**](https://s.click.aliexpress.com/e/_olDgyMC)
 
 ## Wiring, High voltage
 The battery has a service disconnect switch:
