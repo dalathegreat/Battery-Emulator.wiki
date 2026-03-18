@@ -33,7 +33,7 @@ The Deye inverter works via CAN. The LilyGo board can have both a CAN battery an
 ℹ️ Grounding is extremely important. Make sure the battery case is connected to protective earth, and the shield part of the twisted pair CAN is connected to PE also! Failing to do this will result in CAN errors.
 
 ## Which protocol to use
-For this inverter type, use the option called "BYD Battery-Box Premium HVS over CAN Bus" under the "Inverter Protocol" setting. Also be sure to enable the "Deye avoid over/undercharge fix:" checkbox, otherwise the Deye inverter can over/undercharge the battery.
+For this inverter type, the recommended option is the "BYD Battery-Box Premium HVS over CAN Bus" m which is found under the "Inverter Protocol" setting. Also be sure to enable the "Deye avoid over/undercharge fix:" checkbox, otherwise the Deye inverter can over/undercharge the battery.
 
 <img alt="image" src="https://github.com/user-attachments/assets/b8c597c4-6e61-402a-945e-87dd77740155" />
 
@@ -42,6 +42,10 @@ The Deye inverters can rely on charge voltage instead of only SOC%. To enable th
 
 <img width="410" height="202" alt="image" src="https://github.com/user-attachments/assets/30f75bf4-ed88-4435-a9f1-561dfe94d7e2" />
 
+#### Note on Pylon
+Not recommended, but it is also possible to use the Pylon HV protocol. For this to work, 30k offset and inverterd byteorder is required. Set manufacturer to "Deye". Most users should go for the BYD protocol instead, since it is simpler to setup.
+
+<img width="795" height="472" alt="image" src="https://github.com/user-attachments/assets/32725756-7834-4ef9-908e-4a050692e93c" />
 
 ## Connecting the low voltage wiring
 
