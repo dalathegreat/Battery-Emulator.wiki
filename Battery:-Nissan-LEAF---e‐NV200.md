@@ -191,8 +191,10 @@ To perform a proper SOH% reset, [that sticks between reboots](https://github.com
 - Open contactors
 - Reset battery degradation via the More Battery Info page
 - Disconnect CAN cables (I also disconnected the inverter cable as they share a single CAN bus)
+- Keep BMS power ON, but remove CHG/IGN 12V signal
 - Wait 3 minutes
 - Reconnect CAN cables
+- Restore 12V to GHG/IGN
 - Close contactors
 - Reboot Battery Emulator
 
