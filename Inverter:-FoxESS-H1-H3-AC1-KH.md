@@ -36,7 +36,10 @@ This can be solved in a few ways:
 * FoxESS KP
    * Uses `FoxESS compatible HV2600/ECS4100` protocol
 ## Communication wiring
-The FoxESS inverter works via CAN. Connect the Inverter side Pin 4 & 5 to the Battery-Emulator
+The FoxESS inverter works via CAN. Connect the Inverter side CAN-H & CAN-L to the Battery-Emulator
+
+> [!IMPORTANT]  
+> Different versions of the Foxess have different pinouts. Check user manual to see which pins are CAN-H / CAN-L
 
 ![image](https://github.com/user-attachments/assets/60c3b180-035d-4ebe-820c-83edeae1625e)
 
