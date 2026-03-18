@@ -33,6 +33,8 @@ This can be solved in a few ways:
    * Uses `SolaX Triple Power LFP over CAN bus` protocol
 * FoxESS KH
    * Works with both `SolaX Triple Power LFP over CAN bus` and `FoxESS compatible HV2600/ECS4100` protocols
+* FoxESS KP
+   * Uses `FoxESS compatible HV2600/ECS4100` protocol
 ## Communication wiring
 The FoxESS inverter works via CAN. Connect the Inverter side Pin 4 & 5 to the Battery-Emulator
 
