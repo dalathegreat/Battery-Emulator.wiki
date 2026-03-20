@@ -99,10 +99,6 @@ Confirmed for PE4, PE6 and P48 battery
 <img width="489" height="257" alt="BYD_Atto_BK51_wiring" src="https://github.com/user-attachments/assets/d7a6202b-e222-40bd-8775-baa04a1be094"/>
 
 <img width="489" height="373" alt="BYD_Atto_connector" src="https://github.com/user-attachments/assets/f07df045-60cb-4f0a-9e0f-fe589f58e362"/>
- 
-19-pins (connector pre-wired)
-
-https://a.aliexpress.com/_EHMKS3i
 
 ## Contactor Block Modification
 In the event of the battery being locked, the pre-charge and two contactors can be wired to manually switch on, or preferably to automatically activate via 3 SSRs with the GPIO pins on the Lilygo board (see https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins).
@@ -114,6 +110,7 @@ Here are some of the part numbers and purchase links, incase your battery came w
 |  Part |  Product Link | Notes |
 | :--------: | :---------: | :---------: |
 | LV connector |  [AliExpress](https://a.aliexpress.com/_EugRLIo)   | 19pin 1192800MB 1192800FB BYD
+LV connecor Pre-wired  | https://a.aliexpress.com/_EHMKS3i
 | HV cable | ---- | OEM numbers: 1364774600 & SC2EM215300A or SC2EM-2105300
 
 Example, high voltage cable # 1364774600
