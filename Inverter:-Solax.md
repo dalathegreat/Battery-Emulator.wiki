@@ -68,12 +68,14 @@ Also note, if you are using Custom batteries, remember to configure the max/min 
 
 ## Battery type information (2026)
 
-The latest (ARM 1.57) firmware no longer allows the battery type 80 recommendation given above. Instead, choose one of the following battery types.
+The latest (ARM 1.57) firmware no longer allows the battery type 80 recommendation given above (and will result in the IE102 error). Instead, choose one of the following battery types.
 
-A good choice would be the HS51, which supports a wide range of voltages via number_of_modules:
+A good choice with a G4 inverter would be the HS51, which supports a wide range of voltages via number_of_modules:
 
 <img width="928" height="570" alt="image" src="https://github.com/user-attachments/assets/7861861d-325a-40cf-a25a-3b1936f0c7bb" />
 
+
+List of battery names and type codes (decimal):
 ```
 BAK: 81
 T58 V1: 82
