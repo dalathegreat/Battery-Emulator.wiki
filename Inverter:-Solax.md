@@ -149,6 +149,9 @@ To get around this issue for instance on Tesla batteries, enable the "Inverter s
 
 This will make Battery Emulator ignore requests from the inverter to open contactors, and always report to the inverter that the contactors are closed (regardless of their actual state), preventing the inverter from waiting for the contactors to open.
 
+> [!WARNING]
+> This contactor-opening-suppression seems to cause issues with double-input inverters, since the inverter insists on waiting for both batteries to open their contactors before starting. There is a pending change to allow stubborn integrations to suspend their initial closing (but then not to reopen once closed), but this needs further testing.
+
 ## Reverse engineering information
 
 Some interesting findings based on dynamically changing some of the CAN values for testing:
