@@ -68,12 +68,26 @@ Also note, if you are using Custom batteries, remember to configure the max/min 
 
 ## Battery type information (2026)
 
-The latest (ARM 1.57) firmware no longer allows the battery type 80 recommendation given above (and will result in the IE102 error). Instead, choose one of the following battery types.
+The latest (ARM 1.57) firmware no longer allows the battery type 80 recommendation given above (and will result in the IE102 error). Instead, choose a different battery type from the list below.
 
-A good choice with a G4 inverter would be the HS51, which supports a wide range of voltages via number_of_modules:
+A good choice is type 131, which is the T-BAT-SYS-HV-R2.5, a 16S LFP pack:
 
-<img width="928" height="570" alt="image" src="https://github.com/user-attachments/assets/7861861d-325a-40cf-a25a-3b1936f0c7bb" />
+Battery type | Num modules | Min voltage | Nom voltage | Max voltage
+-- | -- | -- | -- | --
+131 | 2 | 89.6 | 102.4 | 116.8
+131 | 3 | 134.4 | 153.6 | 175.2
+131 | 4 | 179.2 | 204.8 | 233.6
+131 | 5 | 224 | 256 | 292
+131 | 6 | 268.8 | 307.2 | 350.4
+131 | 7 | 313.6 | 358.4 | 408.8
+131 | 8 | 358.4 | 409.6 | 467.2
+131 | 9 | 403.2 | 460.8 | 525.6
+131 | 10 | 448 | 512 | 584
+131 | 11 | 492.8 | 563.2 | 642.4
+131 | 12 | 537.6 | 614.4 | 700.8
+131 | 13 | 582.4 | 665.6 | 759.2
 
+(note that the enforced min/max limits will be wider than the range shown here)
 
 List of battery names and type codes (decimal):
 ```
