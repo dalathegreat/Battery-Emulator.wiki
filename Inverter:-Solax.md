@@ -64,6 +64,62 @@ Also note, if you are using Custom batteries, remember to configure the max/min 
 
 <img width="551" height="289" alt="image" src="https://github.com/user-attachments/assets/dce6cf7e-086e-4da9-aa72-4e2a864d983d" />
 
+## Battery type information (2026)
+
+The latest (ARM 1.57) firmware no longer allows the battery type 80 recommendation given above. Instead, choose one of the following battery types.
+
+A good choice would be the HS51, which supports a wide range of voltages via number_of_modules:
+
+<img width="928" height="570" alt="image" src="https://github.com/user-attachments/assets/7861861d-325a-40cf-a25a-3b1936f0c7bb" />
+
+```
+BAK: 81
+T58 V1: 82
+Sinowatt: 83
+T30: 84
+T50: 85
+TR25: 86
+TR36: 87
+THS50E: 88
+HS25: 89
+HS36: 90
+T58 V2: 91
+LR25/36: 92
+LD53: 93
+LD150: 94
+LD51: 95
+TP012: 96
+TP013: 97
+TP014: 98
+LD117: 99
+T58V3: 100
+LD160: 101
+LD143: 102
+X-BP 2700: 103
+TP020(LD321): 104
+TP021(LD51E): 105
+TP022(LD160E): 106
+BMS-Parallel BOX-II: 129
+T50_P: 130
+TR25_P: 131
+BMS-Parallel BOX-II V2: 132
+TCBox-70: 140
+BMS-Parallel BOX-II G2: 141
+HS51: 145
+HS50A: 146
+TPCU001_R140: 161
+TPCU002_R460: 162
+TR-HR140: 163
+TPCU004_R522_DC: 164
+TPCU005_HR1044_FOREGIN: 165
+TPCU006_HR1044_CHINA: 166
+TPCU007_HR76: 167
+TPCU008_1044KWH: 168
+TPCU009_HR522_CHINA: 169
+TPCU010(B57): 170
+TPCU011(HR522): 171
+```
+
 ## Notes on CAN controlled contactors
 
 > [!IMPORTANT]  
