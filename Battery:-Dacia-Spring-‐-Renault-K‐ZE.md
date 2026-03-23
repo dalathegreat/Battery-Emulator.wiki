@@ -27,6 +27,12 @@ These batteries have 72 cells in series, which creates an operating voltage of a
 
 ![image](https://github.com/user-attachments/assets/cf68784d-266a-4ab8-acb1-72950a5e64ea)
 
+### Testing the battery
+In order to read the informations from the BMS, you need:
+- [LiLyGo T-CAN485](https://s.click.aliexpress.com/e/_oDPdyMg) with Battery Emulator installed and configured for this battery and NO inverter.
+- 12V source
+- Low Voltage Connector with those wires connected: 12V, GND, CAN-L and CAN-H
+
 ## Software configuration
 For this battery type, use the option called "CMFA platform, 27kWh battery" under the "Battery Protocol" section, NMC chemistry.
 
