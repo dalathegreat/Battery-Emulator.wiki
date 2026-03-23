@@ -98,7 +98,8 @@ Confirmed for PE4, PE6 and P48 battery
 <img width="489" height="205" alt="BYD_Atto_BK51_pinout" src="https://github.com/user-attachments/assets/47efe4ca-eff8-4fc8-8b03-2c1cb02ddfe6"/>
 <img width="489" height="257" alt="BYD_Atto_BK51_wiring" src="https://github.com/user-attachments/assets/d7a6202b-e222-40bd-8775-baa04a1be094"/>
 
-<img width="489" height="373" alt="BYD_Atto_connector" src="https://github.com/user-attachments/assets/f07df045-60cb-4f0a-9e0f-fe589f58e362"/>
+<img alt="image" src="https://github.com/user-attachments/assets/7ec4c2c3-e985-4ef6-9ad6-307e1721f642" />
+
 
 ## Contactor Block Modification
 In the event of the battery being locked, the pre-charge and two contactors can be wired to manually switch on, or preferably to automatically activate via 3 SSRs with the GPIO pins on the Lilygo board (see https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins).
