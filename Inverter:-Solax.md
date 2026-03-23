@@ -49,6 +49,8 @@ For this inverter type, use the option called "SolaX Triple Power LFP over CAN b
 
 <img width="556" height="69" alt="image" src="https://github.com/user-attachments/assets/668d9452-4933-4232-915c-50605571f7a9" />
 
+## Battery type information (pre-2026)
+
 Change the settings to suit your voltage range
 
 |  139S [400-584V] |  108S [325-455V] |  98S [295-412V] |  96S (default) [290-404V] | 75S [225-315V] | 56S [170-235V] |
