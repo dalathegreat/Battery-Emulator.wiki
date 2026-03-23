@@ -87,7 +87,7 @@ Battery type | Num modules | Min voltage | Nom voltage | Max voltage
 131 | 12 | 537.6 | 614.4 | 700.8
 131 | 13 | 582.4 | 665.6 | 759.2
 
-(note that the enforced min/max limits will be wider than the range shown here)
+(note that the enforced min/max limits will be wider than the range shown here - it is unclear whether the minimum is enforced at all).
 
 List of battery names and type codes (decimal):
 ```
