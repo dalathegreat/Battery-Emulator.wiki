@@ -38,17 +38,18 @@ The main HV connector is an APTIV 35561611 RCS1200 SW F0T7-144-23 connector
 
 <img alt="image" src="https://github.com/user-attachments/assets/6a179f32-5777-4a49-913f-614371220e1d" />
 
-There is also another HV connector on the back used for the DC fastcharging port. It has a separate HVIL loop.
+There is also another HV connector on the back used for the DC fast charging port. It has a separate HVIL loop.
 
 <img alt="image" src="https://github.com/user-attachments/assets/d76b5190-a8de-4ee8-9347-64d4ecd1ddc6" />
 
 ## Low voltage connector
 
-LFP low voltage connector in stock on Mouser incase you are not able to get the harness with connector when you buy the battery. The connector has the pin numbering stamped on it.
+LFP low voltage connector - in stock on [Mouser](https://eu.mouser.com/ProductDetail/JST-Automotive/27ZRO-B-1A?qs=Li%252BoUPsLEnuUscRf1zwznw%3D%3D), in case you are not able to get the harness with the connector when you buy the battery.
+The connector has the pin numbering stamped on it.
 
 <img alt="image" src="https://github.com/user-attachments/assets/6158042c-ae88-4330-b61c-3fab20b6d1d7" />
 
-- Connector: 27ZRO-B-1A
+- Connector: **27ZRO-B-1A**
 - Pins 0.3 to 0.5 mm$`^2`$: SZRO-A021T-M0.64 
 - Pins 0.75 to 0.85 mm$`^2`$: SZRO-A031T-M0.64 
 - Dummy Plug: WPHDP-H-1A-H
@@ -72,8 +73,7 @@ LFP low voltage connector in stock on Mouser incase you are not able to get the 
 | 22 | NTC | (Connect to resistor on pin 21) |
 
 ### Note on WUP
-WakeUpPin (WUP) can be used to make the battery survive a reset/reboot in the software. If you connect all 4x 12V pins to WUP pin via a relay/SSR, you can perform graceful reboots, without needing to cycle 12V to the battery to get it to work after a reboot/OTA.
-
+WakeUpPin (WUP) can be used to make the battery survive a reset/reboot in the software. If you connect all 4x 12V pins to the WUP pin via a relay/SSR, you can perform graceful reboots without needing to cycle 12V to the battery to get it to work after a reboot/OTA.
 
 ## Software configuration
 To use this battery, select the "Stellantis CMP Smart Car Battery" battery option
@@ -81,9 +81,10 @@ To use this battery, select the "Stellantis CMP Smart Car Battery" battery optio
 <img alt="image" src="https://github.com/user-attachments/assets/ccbc908f-b36e-4829-bcc2-9eec5fd2aaec" />
 
 ## Troubleshooting
-- If the battery is crashed hard, or detects a massive isolation leak, it will lock itself and display Battery Fault Level 5. Currently we have no way to reset this!
+- If the battery is crashed hard or detects a massive isolation leak, it will lock itself and display Battery Fault Level 5. Currently, we have no way to reset this!
 
-- Here is internal layout of contactors. We engage Main Pos and Main Neg.
+- Here is the internal layout of contactors. 
+We engage Main Pos and Main Neg.
 
 <img alt="image" src="https://github.com/user-attachments/assets/e4e05ce8-cc3e-4986-95ec-1bea8aa7f687" />
 
