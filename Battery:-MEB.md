@@ -109,7 +109,7 @@ Another requirement from the BMS, it evaluates the presence of voltage on the ex
 
 You can check if your battery fulfils the required preconditions, by opening the "More Battery Info" page. This is what a functional battery looks like, with the contactors ON
 
-<img src="https://github.com/user-attachments/assets/6f33fab1-0b2c-47cf-935d-17e0c3ef423b" alt="Status" width="250"/>
+<img src="https://github.com/user-attachments/assets/6f33fab1-0b2c-47cf-935d-17e0c3ef423b" alt="Status">
 
 ### Hardware list
 - Lilygo TCAN / Stark CMR module, see main wiki page
@@ -126,8 +126,8 @@ NOTE: For beginners it is much easier to use the Stark CMR with this battery, co
 ### SW settings example
 
 Stark CMR based, automatic precharge enabled.
-<img width="1080" height="677" alt="file1" src="https://github.com/user-attachments/assets/2ade5acd-064a-4ef9-bd4f-243b2f7b8195" />
-<img width="1080" height="1759" alt="2" src="https://github.com/user-attachments/assets/938e5d79-0e55-4443-b090-cfd0108ecc8d" />
+<img src="https://github.com/user-attachments/assets/2ade5acd-064a-4ef9-bd4f-243b2f7b8195" />
+<img src="https://github.com/user-attachments/assets/938e5d79-0e55-4443-b090-cfd0108ecc8d" />
 
 
 ### Strange behaviors
@@ -250,7 +250,7 @@ For the 8s3p module you need to use the JK BMS B2A16S active balancer as it has 
 
 For the 12s2p it doesn’t really matter which one you decide to use as the module voltage is high enough and within range of both of the balancers.
 
-<img width="700" height="751" alt="JK_B2A16S" src="https://github.com/user-attachments/assets/39b559fe-46ba-4c40-8636-bc85b281a2c0"/>
+<img alt="JK_B2A16S" src="https://github.com/user-attachments/assets/39b559fe-46ba-4c40-8636-bc85b281a2c0"/>
 
 ## Making the connectors
 Follow the guide on https://www.evcreate.com/using-volkswagen-meb-battery-modules/#connecting-bms
@@ -270,7 +270,7 @@ The battery modules follow the order they are plugged into the CMU modules. You 
 
 In this case cell 31, 33, 49, 65, 72 and 88 need to be balanced or module 4, 5, 7, 9 and 11.
 
-<img width="1620" height="1184" alt="MEB_Cell_Monitor" src="https://github.com/user-attachments/assets/10c251b0-a392-459a-ae3a-f8f8bbaa32d7" />
+<img alt="MEB_Cell_Monitor" src="https://github.com/user-attachments/assets/10c251b0-a392-459a-ae3a-f8f8bbaa32d7" />
 
 ## Steps
 1. Charge the entire pack to 100% or until all of the cells are around 4,15V;
@@ -282,7 +282,7 @@ In this case cell 31, 33, 49, 65, 72 and 88 need to be balanced or module 4, 5, 
 7. Enable balancing and wait. The 120mV imbalance of cell 31 took about 8 days to fully equalize;
 9. Reassemble the battery when finished, make sure the follow the torque specs when tightening the bolts ⬇️ 
 
-<img width="763" height="1087" alt="Torque specificaties MEB" src="https://github.com/user-attachments/assets/d8811fdb-efaf-4861-aa26-3e52fbb1c34e" />
+<img alt="Torque specificaties MEB" src="https://github.com/user-attachments/assets/d8811fdb-efaf-4861-aa26-3e52fbb1c34e" />
 
 Example of balancing current after connecting the modules in parallel ⬇️ 
 
