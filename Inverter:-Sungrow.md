@@ -161,6 +161,15 @@ Once synchronized, they will communicate reliably.
 
 ## Troubleshooting
 
+### Inverter not using battery in all modes
+
+User report: The battery would only charge in Self-Consumption mode.
+It refused to discharge normally. To get it to discharge, I had to manually switch the inverter into Forced Discharge mode.
+
+I remembered reading something in an Australian Facebook group about how certain “schemas” can block charging or discharging. The new firmware apparently resets the discharge setting. 
+So I checked it — and sure enough, that was the issue!
+Once I corrected the schema setting, everything started working perfectly.So now it’s finally up and running — YES! 
+
 ### Firmware Compatibility
 
 User report: SH10RT firmware upgrade from SAPPHIRE-H 03011.95.01 to .95.07 caused data loss. Downgrading to 95.01 restored functionality.
