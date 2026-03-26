@@ -50,7 +50,7 @@ Use **"BYD Battery-Box Premium HVS over CAN Bus"** for inverters with BYD suppor
 
 Use **"Sungrow SBRXXX battery over CAN bus"** for inverters without BYD support (e.g., Australian models).
 
-When using this protocol, select the battery model that best matches your actual battery voltage range best:
+When using this protocol, select the battery model that best matches your actual battery voltage range best. Note that the capacity you can use is not impacted by this selection, you can use the full 100kWh from an EV battery even though you select a smaller SBR model.
 
 | Model | Capacity  | Modules | Min V | Max V |
 |-------|-----------|---------|-------|-------|
