@@ -1,6 +1,6 @@
 ## Battery overview
 
-<img alt="image" src="https://github.com/user-attachments/assets/b04d38ac-0f23-4b62-ae61-c67203104548" />
+<img alt="image" src="https://github.com/user-attachments/assets/a3db266a-c4d4-4078-8219-7a988bc66b09" />
 
 
 ## Low voltage connector
