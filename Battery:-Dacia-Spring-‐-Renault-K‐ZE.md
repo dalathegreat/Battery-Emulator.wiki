@@ -84,7 +84,7 @@ The polarity of the High Voltage outputs can be seen here, Left is **positive**,
 
 ![Polarity](https://github.com/user-attachments/assets/fc754f5f-2c00-4e67-a97e-3e2f75aa1935)
 
-## Compiling the software
+## Configurring the software
 Enable the `CMFA platform, 27 kWh battery` option in the software
 
 Do **NOT** use PWM contactor control.
@@ -92,7 +92,10 @@ Do **NOT** use PWM contactor control.
 Spring keeps the HV voltage between 218V (0% SOC) and 304V (100% SOC)
 You can adjust SOC min percentage and SOC max percentage from the emulator settings to keep the battery voltage somewhere in the above voltage range. Like -5 / 85 with current build (june 2025)
 
-This battery also benefits from automated 30s daily resets, like the Nissan LEAF platform. This can be automated with BMS power output
+This battery also benefits from automated 30s daily resets, like the Nissan LEAF platform. This can be automated with BMS power output.
+
+For fuse sizing, we use the max inverter power / 218V = max fuse size.
+ex: for a 5kW inverter 5000W / 218V = 23A => use a [**25A fuse**](https://s.click.aliexpress.com/e/_onOPNy8)
 
 ## Completed builds:
 DIY wooden support, with space for the fuse underneath
