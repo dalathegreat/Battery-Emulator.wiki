@@ -62,7 +62,7 @@ Connect the battery to the Battery-Emulator according to this diagram:
 
 ![conexiuni](https://github.com/user-attachments/assets/82696d72-7d77-44a5-bb6f-f0c8437992d6)
 
-![schema_principala](https://github.com/user-attachments/assets/3becb9f0-1312-42b9-b92b-58cb1e4c329a)
+<img width="1200" height="610" alt="schema_conectare" src="https://github.com/user-attachments/assets/d26e3b46-573e-42f3-80d2-f24f4cf91722" />
 
 12V power info: The preacharge+contactors consume 1.5A. The BMS itself uses 0.1A
 
