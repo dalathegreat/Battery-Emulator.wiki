@@ -30,7 +30,7 @@ These batteries have 72 cells in series, which creates an operating voltage of a
 ### Testing the battery
 In order to read the informations from the BMS, you need:
 - [LiLyGo T-CAN485](https://s.click.aliexpress.com/e/_oDPdyMg) with Battery Emulator installed and configured for this battery and NO inverter.
-- 12V source
+- 12V source for LilyGo and battery (it can be a Gel battery, UPS, 12V adapter etc)
 - Low Voltage Connector with those wires connected: 12V, GND, CAN-L and CAN-H
 
 ## Software configuration
@@ -44,7 +44,6 @@ BMW reads from each module the cells voltage + one GND and 2 temp sensors (one f
 <img alt="image" src="https://github.com/user-attachments/assets/346c3f88-9e72-490e-a249-1a20138a5aee" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/7639b88e-3ea7-43c2-bec8-10ebed1ed18f" />
-
 
 ## Wiring diagram, Low Voltage
 
