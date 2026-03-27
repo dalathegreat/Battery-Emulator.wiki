@@ -82,8 +82,7 @@ Note that there are two versions of the service disconnect switch. The 2021 mode
 
 The polarity of the High Voltage outputs can be seen here, Left is **positive**, Right is **negative**.
 
-![image](https://github.com/user-attachments/assets/f36c31a2-b476-4668-ba5e-5c57924bff90)
-
+![Polarity](https://github.com/user-attachments/assets/fc754f5f-2c00-4e67-a97e-3e2f75aa1935)
 
 ## Compiling the software
 Enable the `CMFA platform, 27 kWh battery` option in the software
