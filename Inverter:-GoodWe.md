@@ -80,6 +80,7 @@ For this inverter type, use the option called "BYD Battery-Box Premium HVS over 
 | :--------: | :---------: |
 | Inverter app showing "Battery Communication Failure" | Check that high voltage is present on inverter terminals, and that polarity is right way. Check that CAN communication is up via the CAN logging webserver page. |
 | Battery not detected in SolarGo App | Update inverter firmware to latest version |
+| Inverter not using battery | Make sure the Maximum Charging Current and Maximum Discharging Current is set under the Goodwe App, Parameter Setting page. Sometimes these can be cleared incorrectly after a firmware update |
 
 ## Reading values from the inverter
 There is an excellent repository [available here](https://github.com/marcelblijleven/goodwe) for sniffing data from Goodwe inverters on the network
