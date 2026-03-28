@@ -155,17 +155,19 @@ The "More battery info" page also now shows what is used. It will either show Es
 ![image](https://github.com/user-attachments/assets/44e9f944-8d1e-4641-b4c2-707cc47250a1)
 
 ## SOC Drift overtime
-Some users experience a phenomenon where the battery’s SOC appears to drift when using SOC measured by BMS, causing the charging process to stop before the SOC reaches 100%. This drift may gradually increase over time, reducing the available capacity of the battery.
+Some users experience a phenomenon where the battery’s SOC appears to drift when using SOC measured by BMS, causing the charging process to stop before the SOC reaches 100%. This drift may gradually increase over time, reducing the available capacity of the battery. Typical value is 1-2% SOC underreported drift per day
 
 > [!NOTE]
 > There is no permanent fix yet, but the following workaround can help recover some capacity.
-> Perform this procedure only when the drift noticeably affects available capacity. Frequent deep discharging can reduce battery lifespan.
+> Perform this procedure only when the drift noticeably affects available capacity.
 
-- Change the SOC method from BMS measured to voltage-based estimation. From version 8.14.0 this can be done from the "More Battery info" page.
-- Discharge the battery to a low but safe level. The deeper the discharge, the more capacity can be regained. However, this is a balancing act: going lower increases recovery potential but also risking battery health. Use your best judgment. Reduce discharge current near the end to avoid false low voltage readings. BMS SOC on the More info page will at some point show 0% while discharging, this is expected.
-- Revert to BMS measured SOC and charge the battery.
+- Go to the "Calibrate SOC" option. From version 10.3.0 this can be done from the "More Battery info" page.
+- Observe what the current "Capacity current: xx AH" is
+- Set the "Calibration target capacity:" to the same setting as the current capacity (We do not want to calibrate AH, so it is important to set these to the same)
+- Set the "Calibration target SOC:" option to the desired SOC% you want.
+- Finally, press the "Calibrate SOC" button
 
-SOC may still not reach 100%, but charging should stop at a higher SOC than before.
+<img width="493" height="199" alt="image" src="https://github.com/user-attachments/assets/c37f7670-e43c-4f14-b4da-a1c7199b947f" />
 
 Repeat this procedure when necessary.
 
