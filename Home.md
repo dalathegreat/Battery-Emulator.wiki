@@ -106,9 +106,11 @@ If the battery has a 2️⃣ or 3️⃣ symbol, double- or triple battery is sup
 | BMW | [BMW i3 (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) | 18/22/40 | ✅ ( ⭐⭐⭐ ) 🅱️ 2️⃣  | 270-400V | Balancing only when powered off |
 | BMW |  [iX & i4-7 Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-iX,-i4%E2%80%90i7-(Gen5-platform)) |68 / 80.7| ✅ ( ⭐⭐ ) 🅱️  | 270-464V | Manual contactor control
 | BMW |  [PHEV (330e/530e etc)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-PHEV-(Gen-3&4-platform)) | 12/24 | ⚠️ Testing ongoing (2021+ Gen4 CAN logs wanted!) | 270-400V | Manual contactor control
-| BYD | [BYD Atto 3 / Yuan Plus](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3-%E2%80%90-Yuan-Plus) | 50/60 | ✅ ( ⭐⭐ ) 2️⃣ | 380-440V
-| BYD | [BYD Dolphin mini/E3](https://github.com/dalathegreat/Battery-Emulator/wiki/BYD-dolphin-mini-HV-battery) | 30.7/38/44.9 | ✅ ( ⭐ ) | 307/332V | ⚠️ Testing ongoing
-| BYD | [BYD Seal](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3-%E2%80%90-Yuan-Plus) | 60 | ✅ ( ⭐⭐ ) | 380-440V
+| BYD | [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-vehicle-(Atto-3-%E2%80%90-Seal-%E2%80%90-Tang-%E2%80%90-Dolphin-%E2%80%90-Song-%E2%80%90-and-more!)) | 50/60 | ✅ ( ⭐⭐ ) 2️⃣ | 380-440V
+| BYD | [BYD Yuan Plus](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-vehicle-(Atto-3-%E2%80%90-Seal-%E2%80%90-Tang-%E2%80%90-Dolphin-%E2%80%90-Song-%E2%80%90-and-more!)) | 50/60 | ✅ ( ⭐⭐ ) 2️⃣ | 380-440V
+| BYD | [BYD Dolphin mini/E3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-vehicle-(Atto-3-%E2%80%90-Seal-%E2%80%90-Tang-%E2%80%90-Dolphin-%E2%80%90-Song-%E2%80%90-and-more!)) | Multiple | ✅ ( ⭐⭐ ) 2️⃣ | 307/332V
+| BYD | [BYD Seal](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-vehicle-(Atto-3-%E2%80%90-Seal-%E2%80%90-Tang-%E2%80%90-Dolphin-%E2%80%90-Song-%E2%80%90-and-more!)) | Multiple | ✅ ( ⭐⭐ ) 2️⃣ | 380-440V
+| BYD | [BYD Song](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-vehicle-(Atto-3-%E2%80%90-Seal-%E2%80%90-Tang-%E2%80%90-Dolphin-%E2%80%90-Song-%E2%80%90-and-more!)) | Multiple | ✅ ( ⭐⭐ ) 2️⃣ | 380-440V
 | Chevrolet | [Bolt](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ampera%E2%80%90e-64-kWh) | 60/66 | ✅ ( ⭐ ) | 330-403 |
 | Citroen | [Basalt (Stellantis CMP Smart Car)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-CMP-Smart-Car-platform) | 44 | ✅ ( ⭐⭐ ) 🅱️   | 300-350V
 | Citroen | [C-Zero](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-i%E2%80%90Miev-CZero-Ion) | 16 | ✅ ( ⭐ ) | 310-370V
