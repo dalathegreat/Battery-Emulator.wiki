@@ -7,6 +7,7 @@ The code supports a variety of BYD vehicle batteries. Check the product code sti
 
 |  Product Type |  Byd Model  | Energy | Capacity | Nominal voltage | Status |
 | :-----------: | :---------: | :----: | :------: | :-------------: | :----: |
+| PV2 | ? | 40 kWh | 150Ah | 300.8V | ✅ 
 | PE4 | Seal | 61.66kWh | 150Ah | 409.6V | ✅
 | ??? | Atto 3 | 50kWh | ? | ? | ✅ 
 | P48 | Atto 3 | 60.48kWh | 150Ah | 403.2V | ✅ 
@@ -16,7 +17,7 @@ The code supports a variety of BYD vehicle batteries. Check the product code sti
 | PK3 | Dolphin | 49.92kWh | 150Ah | 332.8V | -
 | P07 | T3     | 50.37kWh | 115Ah | 438V | -
 | P94 | Dolphin | 44.928kWh | 135Ah | 332.8V | ✅ 
-|  | Song Plus | 82.56kWh | 150Ah | 550.4V | ✅ 
+| ? | Song Plus | 82.56kWh | 150Ah | 550.4V | ✅ 
 | PM6B | Song Plus | x kWh | 170Ah | 512.0V | ✅ 
 
 Confirmed working BYD Seal 60kWh battery example sticker:
