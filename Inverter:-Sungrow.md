@@ -170,6 +170,8 @@ I remembered reading something in an Australian Facebook group about how certain
 So I checked it — and sure enough, that was the issue!
 Once I corrected the schema setting, everything started working perfectly.So now it’s finally up and running — YES! 
 
+<img alt="image" src="https://github.com/user-attachments/assets/981bd48c-7377-419f-8ab4-31dcf7fbe414" />
+
 ### Firmware Compatibility
 
 User report: SH10RT firmware upgrade from SAPPHIRE-H 03011.95.01 to .95.07 caused data loss. Downgrading to 95.01 restored functionality.
