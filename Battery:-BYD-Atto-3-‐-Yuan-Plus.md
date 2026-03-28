@@ -3,25 +3,21 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 # Compatible BYD batteries
-The code supports two sizes of BYD batteries, with varying voltage range depending on cell count. Make sure the pack you are intending to use, matches the voltage range required by your inverter! Also the Atto 3 is called Yuan Plus in some regions.
+The code supports a variety of BYD vehicle batteries. Check the product code sticker, and verify that the battery has already been tested with the Battery-Emulator, indicated by the ✅-mark that contactor closing works.
 
 |  Product Type |  Byd Model  | Energy | Capacity | Nominal voltage | Status |
 | :-----------: | :---------: | :----: | :------: | :-------------: | :----: |
 | PE4 | Seal | 61.66kWh | 150Ah | 409.6V | ✅
 | ??? | Atto 3 | 50kWh | ? | ? | ✅ 
 | P48 | Atto 3 | 60.48kWh | 150Ah | 403.2V | ✅ 
-
-Other BYD batteries (untested)
-
-|  Product Type |  Byd Model  | Energy | Capacity | Nominal voltage | Status |
-| :-----------: | :---------: | :----: | :------: | :-------------: | :----: |
 | PA4 | Tang | 86.4kWh  | 135Ah | 640V | -
 | PE5 | Seal   | 82.56kWh | 150Ah | 550.4V | -
-| PE6 | Seal   | 82.56kWh | 150Ah | 550.4V | BE V10.4.0 Contactor closing working ✅ (To get contactor to close,power up the battery (12V), wait 5 seconds and reset BE)
+| PE6 | Seal   | 82.56kWh | 150Ah | 550.4V | ✅ (To get contactor to close,power up the battery (12V), wait 5 seconds and reset BE)
 | PK3 | Dolphin | 49.92kWh | 150Ah | 332.8V | -
 | P07 | T3     | 50.37kWh | 115Ah | 438V | -
-| P94 | Dolphin | 44.928kWh | 135Ah | 332.8V | Contactor closing working ✅ 
-|  | Song Plus   | 82.56kWh | 150Ah | 550.4V | Contactor closing working ✅ 
+| P94 | Dolphin | 44.928kWh | 135Ah | 332.8V | ✅ 
+|  | Song Plus | 82.56kWh | 150Ah | 550.4V | ✅ 
+| PM6B | Song Plus | x kWh | 170Ah | 512.0V | ✅ 
 
 Confirmed working BYD Seal 60kWh battery example sticker:
 
