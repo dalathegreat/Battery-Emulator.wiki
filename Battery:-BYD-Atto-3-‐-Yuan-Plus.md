@@ -59,9 +59,10 @@ The front connectors end of the battery also includes the contactor block. There
 ![](https://github.com/juancruz1953/Images/blob/main/FrontContactorBlock.png) 
 
 ## Software configuration
-For this battery type, use the option called "BYD Atto 3" under the "Battery Protocol" setting
+For this battery type, use the option called "BYD Atto 3/Seal/Dolphin" under the "Battery Protocol" setting
 
-<img width="598" height="107" alt="image" src="https://github.com/user-attachments/assets/287f548e-f1c1-4095-8ca0-528d427fda83" />
+<img width="599" height="115" alt="image" src="https://github.com/user-attachments/assets/020f6bd9-7f4e-4d51-8b58-198bc2e4376c" />
+
 
 ## Video example
 Here is a great video made by "Flying Tools" showcasing how to connect the BYD Atto 3 battery
