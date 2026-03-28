@@ -143,17 +143,6 @@ If the contactors do not engage when sending CAN towards the battery, the pack i
 
 Another way to check is to inspect the "More battery info" on the webserver. This page contains the SOC% value sent by battery (SOC Highprec). If this value stays the same when charging, discharging, the battery is locked.
 
-## Estimated SOC or measured SOC?
-When Atto 3 packs are crashed hard, they lock themselves and stop updating SOC%. Our initial implementation instead estimates SOC% via battery voltage. This solution is bad, since putting load on the battery will make the reading swing, this making it impossible to use the whole battery.
-
-This has now been improved, we added a configurable option to the BYD-ATTO-3-BATTERY.h file. If you are certain that your battery is not crashed hard, you can remove the line USE_ESTIMATED_SOC, and the code will then instead use the periodically transmitted SOC value. ℹ️ If your battery IS locked and you remove this line, SOC% will stay stuck at the value it had when the battery was crashed and airbags popped.
-
-![image](https://github.com/user-attachments/assets/1f448adc-fb8a-4a5a-993b-f3a8c62ad098)
-
-The "More battery info" page also now shows what is used. It will either show Estimated from voltage OR Measured by BMS , based on the configuration
-
-![image](https://github.com/user-attachments/assets/44e9f944-8d1e-4641-b4c2-707cc47250a1)
-
 ## SOC Drift overtime
 Some users experience a phenomenon where the battery’s SOC appears to drift when using SOC measured by BMS, causing the charging process to stop before the SOC reaches 100%. This drift may gradually increase over time, reducing the available capacity of the battery. Typical value is 1-2% SOC underreported drift per day
 
@@ -202,9 +191,4 @@ User 2 success story:
 - Then I ran unlock procedure via "More Battery Info" page
 - After the unlock I turned off ignition then B+ and the Liligo together then reverse process turning back on.
 - Contactors closed after.
-
-After battery is unlocked, you can remove the "USE_ESTIMATED_SOC" from the BYD-ATTO-3-BATTERY.h file. Enjoy the easy contactor closing that this brings 🙌
-
-
-
 
