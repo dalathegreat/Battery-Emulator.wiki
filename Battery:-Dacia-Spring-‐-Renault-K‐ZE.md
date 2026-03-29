@@ -101,6 +101,10 @@ You can adjust SOC min percentage and SOC max percentage from the emulator setti
 
 This battery also benefits from automated 30s daily resets, like the [Nissan LEAF platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200#periodic-restart-of-bms). This can be automated with BMS power output.
 
+<img width="448" height="39" alt="image" src="https://github.com/user-attachments/assets/96774b56-d740-4682-a54b-ab6eeb0ca6a0" />
+
+## Fuse sizing:
+
 For fuse sizing, we use the max inverter power / 218V = max fuse size.
 ex, for a 5kW inverter: 5000W / 218V = 23A => use a [25A fuse](https://s.click.aliexpress.com/e/_onOPNy8)
 
