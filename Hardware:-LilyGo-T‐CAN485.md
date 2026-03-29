@@ -52,20 +52,17 @@ To make the board even more professional (DIN mounting solution with CANFD and c
 The chip has the tendacy to run quite hot. Some people book good results by adding a RAM or Raspberry Pi heatsinks on the chip, reducint the heat.
 Above 80 degrees the BE screen turns yellow as a warning, and above 95 degrees damage is possible.
 Take this into consideration when building enclosures for it.
-If the situation is crifical (hot and direct sun), you can use a [Peltier element with fan](https://vi.aliexpress.com/item/1005006997029775.html).
+If the situation is crifical (hot and direct sun), you can use a [Peltier element with fan](https://s.click.aliexpress.com/e/_c4LFUPAt).
 
 There are several enclosure designs that can be 3D printed, so it can be mounted on a DIN rail.
 https://www.thingiverse.com/thing:6788996
-
 https://www.thingiverse.com/thing:7029497
 
 The lilygo has an internal voltage regulator, and input is rated at 5-12 volts. 
-Not all lillygos actually work on 5V. A higher input is needed often. 
+Not all lilygos actually work on 5V. A higher input is needed often. 
 Some report issues above 12 volts, other run boards fine at 14.4 volts. It is not yet determined what causes these variations.
 
-If the conltroller is not ourside (under 0C tempetratures), it is recommended to use a PSU like [DC1036P](https://www.aliexpress.com/w/wholesale-DC1036P.html) or Well DC-HALE36-WL (36W).
-If it is outside, use a 12V source like [**HDR-60-12**](https://www.meanwell.com/Upload/PDF/HDR-60/HDR-60-SPEC.PDF) and a 12V AGM battery.
+If the controller is not outside (under 0C temperature), it is recommended to use a PSU like [DC1036P](https://www.aliexpress.com/w/wholesale-DC1036P.html) or Well DC-HALE36-WL (36W).
+If it is outside, in the cold, use a 12V source like [**HDR-60-12**](https://www.meanwell.com/Upload/PDF/HDR-60/HDR-60-SPEC.PDF) and a 12V AGM battery.
 
 ![HDR-60-12](https://github.com/user-attachments/assets/bdd4f55c-c7f7-41de-b0db-974130046eda)
-
-
