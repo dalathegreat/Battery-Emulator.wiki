@@ -63,4 +63,9 @@ The lilygo has an internal voltage regulator, and input is rated at 5-12 volts.
 Not all lillygos actually work on 5V. A higher input is needed often. 
 Some report issues above 12 volts, other run boards fine at 14.4 volts. It is not yet determined what causes these variations.
 
-It is recommended to use a PSU like [DC1036P](https://www.aliexpress.com/w/wholesale-DC1036P.html) or Well DC-HALE36-WL (36W)
+If the conltroller is not ourside (under 0C tempetratures), it is recommended to use a PSU like [DC1036P](https://www.aliexpress.com/w/wholesale-DC1036P.html) or Well DC-HALE36-WL (36W).
+If it is outside, use a 12V source like [**HDR-60-12**](https://www.meanwell.com/Upload/PDF/HDR-60/HDR-60-SPEC.PDF) and a 12V AGM battery.
+
+![HDR-60-12](https://github.com/user-attachments/assets/bdd4f55c-c7f7-41de-b0db-974130046eda)
+
+
