@@ -89,7 +89,7 @@ Beware of the the mantle strings (cut them) = not to touch the copper conductor.
 The optional [ferrule](https://www.aliexpress.com/item/1005007192861678.html) for the copper conductor is 35smm
 ![HV cable](https://github.com/user-attachments/assets/2fa0341e-07c2-431b-9868-0d48fdc32b1a)
 
-![HV connection Box](https://github.com/user-attachments/assets/f6845b0d-1532-4659-805a-745d98302b64)
+![HV_box](https://github.com/user-attachments/assets/a5dd40f0-78f4-48cb-bb5b-b3971604926e)
 
 ## Configuring the software
 Enable the `CMFA platform, 27 kWh battery` option in the software
