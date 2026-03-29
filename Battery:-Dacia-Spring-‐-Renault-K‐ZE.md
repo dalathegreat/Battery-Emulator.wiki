@@ -99,7 +99,7 @@ Do **NOT** use PWM contactor control.
 Spring keeps the HV voltage between 218V (0% SOC) and 304V (100% SOC)
 You can adjust SOC min percentage and SOC max percentage from the emulator settings to keep the battery voltage somewhere in the above voltage range. Like -5 / 85 with current build (june 2025)
 
-This battery also benefits from automated 30s daily resets, like the Nissan LEAF platform. This can be automated with BMS power output.
+This battery also benefits from automated 30s daily resets, like the [Nissan LEAF platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200#periodic-restart-of-bms). This can be automated with BMS power output.
 
 For fuse sizing, we use the max inverter power / 218V = max fuse size.
 ex, for a 5kW inverter: 5000W / 218V = 23A => use a [25A fuse](https://s.click.aliexpress.com/e/_onOPNy8)
