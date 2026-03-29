@@ -31,7 +31,7 @@ These batteries have 72 cells in series, which creates an operating voltage of a
 In order to read the informations from the BMS, you need:
 - [LiLyGo T-CAN485](https://s.click.aliexpress.com/e/_oDPdyMg) with Battery Emulator installed and configured for this battery and NO inverter.
 - 12V source for LilyGo and battery (it can be a Gel battery, UPS, 12V adapter etc)
-- Low Voltage Connector with those wires connected: 12V, GND, CAN-L and CAN-H
+- Low Voltage Connector with those wires connected: 12V, GND, CAN-L and CAN-H (see the [connections](https://github.com/user-attachments/assets/d26e3b46-573e-42f3-80d2-f24f4cf91722))
 
 ## Software configuration
 For this battery type, use the option called "CMFA platform, 27kWh battery" under the "Battery Protocol" section, NMC chemistry.
