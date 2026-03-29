@@ -33,6 +33,9 @@ In order to read the informations from the BMS, you need:
 - 12V source for LilyGo and battery (it can be a Gel battery, UPS, 12V adapter etc)
 - Low Voltage Connector with those wires connected: 12V, GND, CAN-L and CAN-H (see the [connections](https://github.com/user-attachments/assets/d26e3b46-573e-42f3-80d2-f24f4cf91722))
 
+### Shopping list
+Here is a detailed [shopping list](https://docs.google.com/spreadsheets/d/14ghFL5mUg0hlUOsraOJc9BExlsMp5ClRRITRSQVLfkA/htmlview#gid=1550632359) for this battery implementation.
+
 ## Software configuration
 For this battery type, use the option called "CMFA platform, 27kWh battery" under the "Battery Protocol" section, NMC chemistry.
 
