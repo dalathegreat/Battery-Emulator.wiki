@@ -84,6 +84,11 @@ The polarity of the High Voltage outputs can be seen here, Left is **positive**,
 
 ![Polarity](https://github.com/user-attachments/assets/fc754f5f-2c00-4e67-a97e-3e2f75aa1935)
 
+## HV Cable preparation
+Beware of the the mantle strings (cut them) = not to touch the copper conductor.
+The optional [ferrule](https://www.aliexpress.com/item/1005007192861678.html) for the copper conductor is 35smm
+![HV cable](https://github.com/user-attachments/assets/2fa0341e-07c2-431b-9868-0d48fdc32b1a)
+
 ## Configuring the software
 Enable the `CMFA platform, 27 kWh battery` option in the software
 
