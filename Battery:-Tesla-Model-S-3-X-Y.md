@@ -34,6 +34,7 @@ The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it 
 * Model 3/Y: 2024 RWD - China manufactured pack - Part number 1666969-55-F ✅ (NOTE: Requires DIGITAL_HVIL)
 * Model 3/Y 2023 AWD - USA manufactured pack - part number 1234422-00-A ✅ NCA Chemistry 82Kwh
 * Model ? 2025 Structural battery - (P)2620021-99-F ✅ 92s9p
+* Model 3/Y 2025 RWD - LFP Part number 2084670-55-B (DIGITAL_HVIL)
 * ? (feel free to add specs of your known working packs) 
 
 Note that 2024 and onwards might require setting the "Digital HVIL (2024+)" option in the Settings page to get contactor closing to work
@@ -120,7 +121,11 @@ The connector above will need the following connections...(apart the grounding o
 * Pin 9 - GND 
 * Pin 16 and 15 - To LilyGo CAN-H and CAN-L (Note, you might need to add 120Ohm resistor here, depending on CAN network structure)
 
-Make sure to also hook up 12V to the PCS (two M8 screws close to the X098). Some new Tesla packs might output up to 16V, so take care to not overcharge any lead acid battery connected to them! (Fully charged lead acid can sit at up to 14V only).
+### 12 Volt or 16 Volt?
+Tesla used a standard Lead Acid 12 Volt battery in most applications. Beginning in Mid-2021, Tesla began converting the low voltage battery system in its vehicles to utilize a 15.5V 6.9Ah Li-Ion battery. [ohmmu.com](https://support.ohmmu.com/battery-product-support/tesla-all-models-identifying-low-voltage-battery-system-12v-vs-15-5v) Has some information to know if your car has the standard LA or Li-Ion. In 2024+ a new 12.8V LFP battery was introduced. More information from Weber State University YouTube Channel [Tesla 16V](https://www.youtube.com/watch?v=8-MNFgashpQ), [Tesla Low Voltage Charging System](https://www.youtube.com/watch?v=M1ZEorMeuDo), [Tesla 12.8V LFP](https://www.youtube.com/watch?v=QJsy1ay6tXs)
+At this time, BE does not support the use of the 16V Li-Ion or 12.8V LFP battery for communication to tell the PCS DCDC LV Voltage to charge above the standard 12V LA battery. Using the standard 12 Volt Lead Acid battery will work normally in place of the other Li-Ion/LFP.
+
+Make sure to connect the 12V battery to the PCS (two M8 screws close to the X098) with recommended wire size to supply the 30+ Amp demands.
 
 ℹ️ The 12V requirement is quite large for the Tesla packs. Use a high power 14V source (large fully charged lead acid battery OR 30A lab power supply set to 12-16V). If the 12V supply is too weak, closing contactors wont be possible. The cables also need to be quite thick to avoid voltage drop. 1.5mm² is too small, the cables need to be 2.5mm² at minimum!
 
