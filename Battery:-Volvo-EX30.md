@@ -34,7 +34,11 @@ The following batteries are available for the EX30
    * 390kg , 1837.6(L) × 1450(W) × 150(H)
 
 ## Note on crash lock :boom:
-Batteries that have been involved in a severe collision will be crash locked. Currently these packs can only be unlocked with Autocom diagnostic tools that can handshake the security algorithm. So beware of this when buying a battery!
+Batteries that have been involved in a severe collision will be crash locked. You can unlock the battery by pressing the "Unlock crashed BMS" button in the More Battery Info weserver page.
+
+<img width="711" height="179" alt="image" src="https://github.com/user-attachments/assets/a76021b5-c93c-495d-b6a8-b3d74ee517de" />
+
+Volvo EX30 batteries can be unlocked this way, but Zeekr SEA based batteries require a more involving security algoritm that is not yet implemented in the software.
 
 ## Note on recall :fire: 
 If you are planning to use a 69kWh NMC pack from an EX30, be aware that there is a recall on ~3000 vehicles related to risk of battery fires at high SOC. Try to avoid using one of these affected batteries.
