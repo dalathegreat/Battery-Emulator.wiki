@@ -34,7 +34,7 @@ The following batteries are available for the EX30
    * 390kg , 1837.6(L) × 1450(W) × 150(H)
 
 ## Note on crash lock :boom:
-Batteries that have been involved in a severe collision will be crash locked. You can unlock the battery by pressing the "Unlock crashed BMS" button in the More Battery Info weserver page.
+Batteries that have been involved in a severe collision will be crash locked. You can unlock the battery by pressing the "Unlock crashed BMS" button in the More Battery Info weserver page. Remember that the pyrofuse most likely also is blown if the crash status is set.
 
 <img width="711" height="179" alt="image" src="https://github.com/user-attachments/assets/a76021b5-c93c-495d-b6a8-b3d74ee517de" />
 
