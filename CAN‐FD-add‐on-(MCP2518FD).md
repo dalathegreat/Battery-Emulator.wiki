@@ -59,7 +59,7 @@ NB: Only one GND connector is technically required if the same ground is being u
 ### Software setup
 Then configure the component you want to use CANFD on, by selecting "CAN FD (MCP2518 add-on)" on the component that you intend to connect to the chip.
 
-<img width="494" height="150" alt="image" src="https://github.com/user-attachments/assets/eb5eec51-ce6d-410c-9e07-6b89db208d42" />
+<img alt="image" src="https://github.com/user-attachments/assets/eb5eec51-ce6d-410c-9e07-6b89db208d42" />
 
 
 > [!NOTE]
@@ -67,7 +67,7 @@ Then configure the component you want to use CANFD on, by selecting "CAN FD (MCP
 
 Depending on your add-on board, there may be different oscillator crystals. On the "MCP2518FD Pro" board, it is 40MHz, while on some others, it is 20MHz. If you don’t have a 40MHz oscillator, you need to update `CAN-FD-addon crystal (Mhz):` from `40` to `20` in the settings page
 
-<img width="548" height="112" alt="image" src="https://github.com/user-attachments/assets/27d86751-2c23-422a-869f-68195b2a2538" />
+<img alt="image" src="https://github.com/user-attachments/assets/27d86751-2c23-422a-869f-68195b2a2538" />
 
 Example picture, board with 40.0Mhz crystal:
 
@@ -81,7 +81,7 @@ If you are unsure if the newly added add-on chip works, you can perform the foll
 
 Test settings, for looping back CAN with Schneider CAN to battery CAN
 
-<img width="671" height="686" alt="image" src="https://github.com/user-attachments/assets/b609ef1d-10ba-41ea-85cd-9b61dd09d8bc" />
+<img alt="image" src="https://github.com/user-attachments/assets/b609ef1d-10ba-41ea-85cd-9b61dd09d8bc" />
 
 Example where wires not connected: (Only TX, no RX messages)
 
