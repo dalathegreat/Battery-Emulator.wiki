@@ -115,7 +115,7 @@ Another thing to test if issue with comm is to leave pin 24 (+12V) disconnected 
 
 ## Reading DTCs
 1. To read the DTCs you have to open another browser tab with the CAN-logger view.
-2. Enter filter 1588. Then you can close it and reopen it to get it cleared. (the filter setting will persist)
+2. Enter filter 1588, press OK. Then press "Stop & Back to main page" (the filter setting will persist), reopen CAN logger and it should be cleared and the filter is active. 
 3. Press "More battery info" in the other tab and press read DTC.
 4. Refresh the CAN-log and you should have the readout there. (BE performs a bunch of diag requests once a minute that also will end up in the log with that filter, but that is normal)
 
