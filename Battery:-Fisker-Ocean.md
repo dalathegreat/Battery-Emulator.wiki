@@ -10,7 +10,10 @@ The typelabel on the battery specifies the capacity
 <img alt="image" src="https://github.com/user-attachments/assets/f6a4ba5e-2a9a-4f1f-8414-8944cc976448" />
 
 ## Battery overview
-The front connectors has coolant ports, HV and LV connectors
+
+<img alt="image" src="https://github.com/user-attachments/assets/ca90140d-b6b1-4b05-92a0-6ebb32394074" />
+
+The front connectors has coolant ports, HV and LV connectors. On the back of the battery there is another HV connection.
 
 <img alt="image" src="https://github.com/user-attachments/assets/09da0397-394e-42dd-955f-ec3267f645f8" />
 
