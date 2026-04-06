@@ -84,6 +84,7 @@ If reusing cables from a donor car:
 - Cable to the DC charge port: 70 or 95mm<sup>2</sup>
 - Cable to motor invertor: 35 or 50mm<sup>2</sup>
 - Cable to onboard AC charger/airco/ptc etc.: 6mm<sup>2</sup>
+- 3D printed cover for the CCS or Inverter connector [MEB-Cover_for_inverter_or_CCS.zip](https://github.com/user-attachments/files/26513415/MEB-Cover_for_inverter_or_CCS.zip)
 
 ## Wiring details
 
