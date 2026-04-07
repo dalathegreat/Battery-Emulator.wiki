@@ -10,8 +10,12 @@ Connectors for HV-Connector and Connector Information (CAN-BUS)
 <img width="1025" height="769" alt="image" src="https://github.com/user-attachments/assets/a0aae909-c7cb-4f07-a0a0-bed3451ec20c" />
 
 
-<img width="392" height="837" alt="image" src="https://github.com/user-attachments/assets/ba0b3b41-01af-42d7-bed0-ce08a784ea17" />
+<img width="340" height="257" alt="image" src="https://github.com/user-attachments/assets/486585fa-95f6-4dbf-8b93-e0de3314e720" />
+Pin assignment
+<img width="746" height="771" alt="image" src="https://github.com/user-attachments/assets/0a3cd1db-1be7-42d0-b0b7-aba43ee2ffc2" />
+
+<img width="748" height="520" alt="image" src="https://github.com/user-attachments/assets/8b41a993-d8ff-4e17-965f-0fa7db7ad318" />
 
 
-Hochvolt-Betteriekabel Mercedes 
+suitable high-voltage battery cable for Mercedes
 <img width="769" height="1025" alt="image" src="https://github.com/user-attachments/assets/701c37a2-086f-41b6-86ba-d3f3f623f9be" />
