@@ -6,6 +6,9 @@ Connectors for HV-Connector and Connector Information (CAN-BUS)
 
 <img width="676" height="735" alt="image" src="https://github.com/user-attachments/assets/76c59daa-e46d-4590-9e4f-11aa37626916" />
 
+Aiways high-voltage battery with plug-in connectors
+
+<img width="973" height="1729" alt="image" src="https://github.com/user-attachments/assets/f5b74b0a-3e73-436a-a2f9-d8caa3e92bd6" />
 
 <img width="1025" height="769" alt="image" src="https://github.com/user-attachments/assets/a0aae909-c7cb-4f07-a0a0-bed3451ec20c" />
 
