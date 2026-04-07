@@ -1,4 +1,4 @@
-Battery Aiways U5
+**Battery Aiways U5**
 
 <img width="769" height="1025" alt="image" src="https://github.com/user-attachments/assets/e4d69c2e-a719-4ac4-9c72-6f03416b7d19" />
 
@@ -28,4 +28,4 @@ Suitable connector for the information port of the high-voltage - battery HC18B-
 
 <img width="550" height="362" alt="image" src="https://github.com/user-attachments/assets/fefb75ce-b222-40e1-8c30-431e7711d6ca" />
 
-
+Connection to a hybrid inverter is coming soon...
