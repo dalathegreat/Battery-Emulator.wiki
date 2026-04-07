@@ -11,6 +11,9 @@
 
 There are probably more compatible GoodWe inverters, feel free to add confirmed working ones to the list!
 
+> [!IMPORTANT]
+> The software version "ARM No. 17(449)" is currently preventing battery use. It is recommended to not update GoodWe inverters until we find out why this is
+
 > [!WARNING]
 > An important point is to be prepared for potential issues if you have an RCD (residual current device) on the inverter's AC side while also using solar panels. In this case, you may need to replace the RCD with the 300mA version recommended in the manual, as a 30mA version might trip during the inverter's self-check process
 
@@ -81,6 +84,7 @@ For this inverter type, use the option called "BYD Battery-Box Premium HVS over 
 | Inverter app showing "Battery Communication Failure" | Check that high voltage is present on inverter terminals, and that polarity is right way. Check that CAN communication is up via the CAN logging webserver page. |
 | Battery not detected in SolarGo App | Update inverter firmware to latest version |
 | Inverter not using battery | Make sure the Maximum Charging Current and Maximum Discharging Current is set under the Goodwe App, Parameter Setting page. Sometimes these can be cleared incorrectly after a firmware update |
+| No CAN comm with inverter | Make sure the software on the inverter is not too new. One user reported "After upgrade ARM No. 17(449) and restart communication with BE is abnormal". Another user reported "I have GW25K-ET operating smoothly with firmware version 111117 since October 2025. I intentionally refrained from updating since Octber 2025". It is recommended to downgrade inverter firmware incase you have CAN issues and not able to use battery  |
 
 ## Reading values from the inverter
 There is an excellent repository [available here](https://github.com/marcelblijleven/goodwe) for sniffing data from Goodwe inverters on the network
