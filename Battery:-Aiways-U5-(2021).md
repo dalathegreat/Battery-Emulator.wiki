@@ -20,7 +20,7 @@ Pin assignment
 <img width="748" height="520" alt="image" src="https://github.com/user-attachments/assets/8b41a993-d8ff-4e17-965f-0fa7db7ad318" />
 
 
-suitable high-voltage battery cable for Mercedes
+suitable high-voltage battery cable for Mercedes, Various models fit (for example, the EQC).
 <img width="691" height="721" alt="image" src="https://github.com/user-attachments/assets/9c0466c7-8b6b-4783-9915-28116144ed8a" />
 
 
