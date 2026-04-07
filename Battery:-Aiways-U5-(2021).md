@@ -18,4 +18,11 @@ Pin assignment
 
 
 suitable high-voltage battery cable for Mercedes
-<img width="769" height="1025" alt="image" src="https://github.com/user-attachments/assets/701c37a2-086f-41b6-86ba-d3f3f623f9be" />
+<img width="691" height="721" alt="image" src="https://github.com/user-attachments/assets/9c0466c7-8b6b-4783-9915-28116144ed8a" />
+
+
+Suitable connector for the information port of the high-voltage battery
+
+<img width="550" height="362" alt="image" src="https://github.com/user-attachments/assets/fefb75ce-b222-40e1-8c30-431e7711d6ca" />
+
+
