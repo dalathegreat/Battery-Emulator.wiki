@@ -12,12 +12,11 @@ Aiways high-voltage battery with plug-in connectors
 
 <img width="1025" height="769" alt="image" src="https://github.com/user-attachments/assets/a0aae909-c7cb-4f07-a0a0-bed3451ec20c" />
 
-
-<img width="340" height="257" alt="image" src="https://github.com/user-attachments/assets/486585fa-95f6-4dbf-8b93-e0de3314e720" />
 Pin assignment
-<img width="746" height="771" alt="image" src="https://github.com/user-attachments/assets/0a3cd1db-1be7-42d0-b0b7-aba43ee2ffc2" />
 
-<img width="748" height="520" alt="image" src="https://github.com/user-attachments/assets/8b41a993-d8ff-4e17-965f-0fa7db7ad318" />
+<img width="257" height="235" alt="image" src="https://github.com/user-attachments/assets/d00cda3b-90e1-465a-a311-42e7995aaa09" />
+
+<img width="1205" height="869" alt="image" src="https://github.com/user-attachments/assets/6fa1332a-64c5-422e-8a70-79f513a2c319" />
 
 
 suitable high-voltage battery cable for Mercedes, Various models fit (for example, the EQC).
