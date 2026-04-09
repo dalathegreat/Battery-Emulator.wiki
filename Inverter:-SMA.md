@@ -10,16 +10,19 @@
   * Sunny Boy Storage 5.0 (SBS5.0-10) :heavy_check_mark:
   * Sunny Boy Storage 6.0 (SBS6.0-10) :heavy_check_mark:
 
-  > [!NOTE]
-  > The inverter contains a 120 Ohm terminating resistor on CAN-L/H pins
+  > [!NOTES]
+  > The inverter contains a 120 Ohm terminating resistor on CAN-L/H pins. The SBS2.5-1VL-10 inverter has a slightly different protocol than the other SBS inverters
 </details>
 <details>
   <summary>Sunny Boy Smart Energy</summary>
 
-  * Sunny Boy Smart Energy 3.6 (SBSE3.6-50) :heavy_check_mark:
-  * Sunny Boy Smart Energy 4.0 (SBSE4.0-50) :heavy_check_mark:
-  * Sunny Boy Smart Energy 5.0 (SBSE5.0-50) :heavy_check_mark:
-  * Sunny Boy Smart Energy 6.0 (SBSE6.0-50) :heavy_check_mark:
+  * Sunny Boy Smart Energy 3.8  (SBSE3.8-US-50)  :heavy_check_mark:
+  * Sunny Boy Smart Energy 4.8  (SBSE4.8-US-50)  :heavy_check_mark:
+  * Sunny Boy Smart Energy 5.8  (SBSE5.8-US-50)  :heavy_check_mark:
+  * Sunny Boy Smart Energy 7.7  (SBSE7.7-US-50)  :heavy_check_mark:
+  * Sunny Boy Smart Energy 9.6  (SBSE9.6-US-50)  :heavy_check_mark:
+  * Sunny Boy Smart Energy 11.5 (SBSE11.5-US-50) :heavy_check_mark:
+
 </details>
 <details>
   <summary>Sunny Tripower Smart Energy</summary>
