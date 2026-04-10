@@ -76,6 +76,8 @@ Use a relay board (NO) (5V or 12V) to apply GND to the pins (pin 2AE / 2AD / 2AC
 
 See  [4ch SSR on DIN rail **(DC-CN)**](https://s.click.aliexpress.com/e/_olDgyMC)
 
+![4ch SSR on DIN GND](https://github.com/user-attachments/assets/a1bbcc43-7816-468e-9ce3-37e7703976fd)
+
 ## Wiring, High voltage
 The battery has a service disconnect switch:
 
