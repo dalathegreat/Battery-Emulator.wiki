@@ -2,7 +2,7 @@
 
 The Dacia Spring Electric (27.4kWh) / Renault K-ZE (26.8kWh), are both vehicles in the CMFA-EV platform. 
 
-There are also a fewChinese EVs that also share the same CMFA-EV battery platform, all the following models are compatible with the Battery-Emulator integration:
+There are also a few Chinese EVs that also share the same CMFA-EV battery platform, all the following models are compatible with the Battery-Emulator integration:
 
 * Dacia Spring Electric (2021–present)
 * Renault City K-ZE (2019–present)
@@ -21,7 +21,7 @@ Some 2024+ batteries seem to not respond to CAN. Investigation ongoing!
 
 ### General info
 
-These batteries have 72 cells in series, which creates an operating voltage of approximately 216 to 302VDC. Make sure the inverter you are planning to use is compatible with this voltage range!
+These batteries have 72 cells in series, which creates an operating voltage of approximately **216 to 302VDC**. Make sure [the inverter](https://github.com/dalathegreat/Battery-Emulator/wiki#supported-inverters-list) you are planning to use is compatible with this voltage range!
 
 ![image](https://github.com/user-attachments/assets/78f6bc04-5deb-4018-a675-4b6f7e8a1144)
 
@@ -31,7 +31,7 @@ These batteries have 72 cells in series, which creates an operating voltage of a
 In order to read the informations from the BMS, you need:
 - [LiLyGo T-CAN485](https://s.click.aliexpress.com/e/_oDPdyMg) with Battery Emulator installed and configured for this battery and NO inverter.
 - 12V source for LilyGo and battery (it can be a Gel battery, UPS, 12V adapter etc)
-- Low Voltage Connector with those wires connected: 12V, GND, CAN-L and CAN-H (see the [connections](https://github.com/user-attachments/assets/d26e3b46-573e-42f3-80d2-f24f4cf91722))
+- Low Voltage battery Connector with those wires connected: 12V, GND, CAN-L and CAN-H (see the [connections](https://github.com/user-attachments/assets/d26e3b46-573e-42f3-80d2-f24f4cf91722))
 
 ### Shopping list
 Here is a detailed [shopping list](https://docs.google.com/spreadsheets/d/14ghFL5mUg0hlUOsraOJc9BExlsMp5ClRRITRSQVLfkA/htmlview#gid=1550632359) for this battery implementation.
@@ -42,7 +42,7 @@ For this battery type, use the option called "CMFA platform, 27kWh battery" unde
 ![setari](https://github.com/user-attachments/assets/d0e5612f-e54a-46d5-bbbf-29782649ee41)
 
 ## Battery module - BMS pin diagram. 
-BMW reads from each module the cells voltage + one GND and 2 temp sensors (one for each module). should be ~17Kohm range
+BMS reads from each module the cells voltage + one GND and 2 temp sensors (one for each module). should be ~17Kohm range
 
 <img alt="image" src="https://github.com/user-attachments/assets/346c3f88-9e72-490e-a249-1a20138a5aee" />
 
@@ -59,7 +59,10 @@ The pin numbering is engraved on the LV connector (PT06A-12-10S)
 ![image](https://github.com/user-attachments/assets/e4a1b27a-2bc4-4510-8042-c181663d7c10)
 
 Try to source at least the LV connector; scrapers are happy to cut the cables and usually give them for free.
-Get the HV connector too. Makes things look nicer. Search for HV cable and connector on [eBay](https://www.ebay.com/sch/i.html?_nkw=297A21306R), part#: 297A21306R
+The LV connector usually goes to scrap with the car.
+
+Get the HV connector too; it makes things look nicer. 
+Search for HV cable and connector on [eBay](https://www.ebay.com/sch/i.html?_nkw=297A21306R), part#: 297A21306R
 
 Connect the battery to the Battery-Emulator according to this diagram:
 
