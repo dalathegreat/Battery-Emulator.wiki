@@ -85,6 +85,9 @@ If reusing cables from a donor car:
 - Cable to motor invertor: 35 or 50mm<sup>2</sup>
 - Cable to onboard AC charger/airco/ptc etc.: 6mm<sup>2</sup>
 - 3D printed cover for the CCS or Inverter connector [MEB-Cover_for_inverter_or_CCS.zip](https://github.com/user-attachments/files/26513415/MEB-Cover_for_inverter_or_CCS.zip)
+- 3D printed cover for the AC-onboard charger connector [MEB-Cover_for_internal_Charger.zip](https://github.com/user-attachments/files/26647337/MEB-Cover_for_internal_Charger.zip)
+
+(3D-printed covers are a tight fit and prints might need tweaking on your printer. Printed with Prusa i3 MK4S, 0,2mm SPEED setting in PETG)
 
 ## Wiring details
 
@@ -292,4 +295,5 @@ Example of balancing current after connecting the modules in parallel ⬇️
 
 ### Extra info
 From safety testing, we have concluded that the MEB batteries will automatically open contactors if the temperature sensors inside the battery goes over 70*C. (We automatically write 0W allowed if temperature goes too high, but nice to know there is an extra layer of safety built into the MEB BMS)
+
 
