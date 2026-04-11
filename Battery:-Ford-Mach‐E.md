@@ -31,6 +31,15 @@ Detailed LV connector C144 pin description
 
 <img width="899" height="395" alt="image" src="https://github.com/user-attachments/assets/df23902c-92b0-49ae-a159-34fbd98cba8a" />
 
+For communication only:
+Connect the following pins:
+- Pin 1 to 12V constant (BMS+)
+- Pin 6 to 12V constant
+- Pin 26 to GND for 12V
+- Pin 15 or 21 to CAN-L on Battery-Emulator
+- Pin 16 or 22 to CAN-H on Battery-Emulator
+
+For communication AND contactors:
 Connect the following pins:
 - Pin 1 to 12V constant (BMS+)
 - Pin 5 to 12V constant
