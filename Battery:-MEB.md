@@ -97,6 +97,8 @@ An AWG24 ethernet cable seems to work well. One pair for CAN, one for Pilotline,
 
 For the 12V a 30W power supply has been found to work ok, the BMS draws around 21W.
 
+Note on wiring size: Using 1 strand of a pair for +12VDC, ignition and GND also seems to work but has a maximum allowable length of <10 meter. If going longer you will experience problems closing the contactors, this failure to close contactors will NOT show up in ODIS as an error. It might be possible you hear 1 contactor close, but it will open again as the voltage drop will be to big when the BMS tries to close both contactors.
+
 ### Important information
 The battery control unit uses **CAN-FD** for its communication !!!
 
