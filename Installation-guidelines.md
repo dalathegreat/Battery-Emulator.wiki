@@ -151,6 +151,8 @@ Example, wire shielding cut too close to copper, making the shield touch HV-. Th
 
 <img width="608" height="558" alt="image" src="https://github.com/user-attachments/assets/1b432dc3-173f-4101-ae27-b8d3639a7294" />
 
+Start by checking the easy stuff, measure if HV wiring is leaking to PE. If the wiring is OK, the battery itself can also have an internal leak. These are much harder to diagnose compared to external wiring issues. Checkout this video for more example of leakage to ground https://www.youtube.com/watch?v=00eEj_EgMas
+
 #### Optional stuff!
 
 > [!TIP]  
