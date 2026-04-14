@@ -225,6 +225,9 @@ Batterymanagement mode: 1				= Don’t know.
 BMS ignition: 9						= Don’t know.
 Battery relay: 135					= Don’t know.
 
+## Internal schematics of the Battery ( 37501-AO050  version ) 
+[technical-schematics-kia-64kwh-SG2-spanish.pdf](https://github.com/user-attachments/files/26716116/technical-schematics-kia-64kwh-SG2-spanish.pdf)
+
 ## Credits
 Here are the sources used
 [Kona.64.kWh.contactors.log.files.zip](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/files/13322609/Kona.64.kWh.contactors.log.files.zip)
@@ -232,3 +235,4 @@ Here are the sources used
 * https://docs.google.com/spreadsheets/d/1dbOT9I-Aj7lU7yCiJDpXERjYRVOL_M1Tm2QFgmyYt4Y/htmlview?fbclid=IwAR3HZMGhDfGsOdJrbMfRUDkS8c-25cSwnZcwzIewC10mJ1gy6hf719BUBNM#
 * https://docs.google.com/spreadsheets/d/1-9jZafV9eZeBUnPQo7qQHbX2-_4qZfWfRVpidoF1owA/edit#gid=660740603
 Massive thanks to Lubos, Tyrel Haveman, goev1390, Peter Lord, Projectgus, JejuSoul, Heikki Jaakkola
+[technical-schematics-kia-64kwh-SG2-spanish.pdf](https://github.com/user-attachments/files/26715929/technical-schematics-kia-64kwh-SG2-spanish.pdf)
