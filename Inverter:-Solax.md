@@ -41,6 +41,9 @@ For this inverter type, use the option called "SolaX Triple Power LFP over CAN b
 
 <img width="569" height="160" alt="image" src="https://github.com/user-attachments/assets/4b5a3db7-bd5b-447a-81f5-e6e2da420cbe" />
 
+> [!WARNING]
+> Never use lead-acid battery mode to force a battery to operate. This means there is no communication between the EV battery and inverter, and battery has no way to stop the charge. Users have permanently degraded batteries by operating in this mode!
+
 > [!IMPORTANT]  
 > If you see a **BattVoltFault** fault code on the inverter, you might need to edit the CAN data content. This can happen if you use a 60S battery instead of 96S battery. Follow the steps below
 
