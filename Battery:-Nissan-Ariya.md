@@ -19,6 +19,8 @@ The Ariya battery uses the same 36-pin Yazaki connector as the Nissan LEAF, but 
 
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/42b159ce-0fa6-4fa2-bc50-96158ec9184c)
 
+<img alt="image" src="https://github.com/user-attachments/assets/b20e376c-e785-4bbb-a4d5-8c6cd1537a7b" />
+
 * Pin 34 CAN-H - Connect to LilyGo CAN-H
 * Pin 35 CAN-L - Connect to LilyGo CAN-L
 * Pin 6 Ground - Connect to Ground
