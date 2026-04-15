@@ -103,6 +103,18 @@ Under the Webserver for the Battery-Emulator, select the "More Battery Info" pag
 
 ![image](https://github.com/user-attachments/assets/d5833052-91cb-4b7a-96fc-91f28241642b)
 
+### Example procedure off NVROL to balance battery :b: 
+Zoe gen2 52kWh. First balancing started at last. Procedure that worked on my setup sequentially:
+- Nvrol reset performed
+- 30-ish seconds wait
+- Verify temporization active from More Battery Info page
+- Remove battery can plug from Stark CMR
+- Bms power down (removed plug from stark)
+- Stark CMR power down
+- Connect all back together
+- Stark CMR power up
+- Balancing started immediately, visible from Cellmonitor page
+
 > [!NOTE]
 > The reset requires a 30 seconds sleep after completion. To sleep properly, all CAN communication is halted. If the Battery is connected to the same CAN channel as an inverter, this inverter will prevent the sleep cycle. So in order to properly do the NVROL-sleep, a dedicated CAN channel for the Zoe battery is required
 
