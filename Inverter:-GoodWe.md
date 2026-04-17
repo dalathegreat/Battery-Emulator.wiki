@@ -12,7 +12,7 @@
 There are probably more compatible GoodWe inverters, feel free to add confirmed working ones to the list!
 
 > [!IMPORTANT]
-> The software version "ARM No. 17(449)" is currently preventing battery use. It is recommended to not update GoodWe inverters until we find out why this is
+> The software version "ARM No. 17(449)" is currently preventing battery use. It is recommended to not update GoodWe inverters until we find out why this is. Contact Goodwe support to assist with rollback
 
 > [!WARNING]
 > An important point is to be prepared for potential issues if you have an RCD (residual current device) on the inverter's AC side while also using solar panels. In this case, you may need to replace the RCD with the 300mA version recommended in the manual, as a 30mA version might trip during the inverter's self-check process
