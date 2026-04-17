@@ -41,6 +41,9 @@ For this battery type, use the option called "CMFA platform, 27kWh battery" unde
 
 ![setari](https://github.com/user-attachments/assets/d0e5612f-e54a-46d5-bbbf-29782649ee41)
 
+See [Fronius Gen24 settings](https://github.com/user-attachments/assets/c10cce43-ab5c-4fc6-b7e9-beec40e694f4)
+
+
 ## Battery module - BMS pin diagram. 
 BMS reads from each module the cells voltage + one GND and 2 temp sensors (one for each module). should be ~17Kohm range
 
