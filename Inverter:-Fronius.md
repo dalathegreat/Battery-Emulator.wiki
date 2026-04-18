@@ -14,13 +14,17 @@ On this date (23.04.2025) Fronius deployed a new software version that momentari
 
 - Installed: ROW 1.35.8-1 (Working ✅ ) Works with BE versions below 8.11.0
 - New: ROW 1.36.5-1 (Breaks ❌ ) Works with BE versions above 8.12.0
+- Newest firmware (1.40.8-1) works with the latest BE version. (info updated on 18.04.2026)
 
 It is recommended to always use latest software version of both the Fronius inverter and the Battery-Emulator
 
 ## Hardware limitation :zap:
-All Fronius GEN24 inverters are capped to max 22A on the battery port. This means that if you have a high voltage battery (450V), you will see much higher charge/discharge speed (22A x 450V = 10kW), compared to a low voltage battery (22A x 250V = 5,5kW)
+Fronius GEN24 inverters (3-5kW) are capped to max 12.5A on the battery port.
+Fronius GEN24 inverters (6-10kW) are capped to max 22A on the battery port.
 
-Keep this amperage limit of 22A in mind when designing a battery system for the fronius
+This means that if you have a high voltage battery (450V), you will see much higher charge/discharge speed (22A x 450V = 10kW), compared to a low voltage battery (22A x 250V = 5,5kW)
+
+Keep this amperage limit of 22A in mind when designing a battery system for the Fronius!
 
 ## Software limitation :floppy_disk: 
 ℹ️ There is a NON-Plus variant of Gen24 available, for this you have to purchase a battery license before you can add a battery to the configuration. Contact your installer incase "Battery Operation" feature is missing!
@@ -30,7 +34,6 @@ Keep this amperage limit of 22A in mind when designing a battery system for the 
 This can also be seen from the label on the inverter, incase "Plus" is missing:
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/df592149-0e24-46a9-af1c-760578fe7a6a)
-
 
 ## Setting up the Fronius inverter for DIY battery
 You will need a technician login to the inverter to make changes to the setup. Contact your solar installer incase you don't have the technician login!
