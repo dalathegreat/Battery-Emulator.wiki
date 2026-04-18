@@ -121,6 +121,12 @@ The connector above will need the following connections...(apart the grounding o
 * Pin 9 - GND 
 * Pin 16 and 15 - To LilyGo CAN-H and CAN-L (Note, you might need to add 120Ohm resistor here, depending on CAN network structure)
 
+<img width="520" height="298" alt="Tesla X098 HVC" src="https://github.com/user-attachments/assets/4310e5fc-e0af-4e4c-a821-6bfe465eb66c" />
+
+<img width="1313" height="894" alt="Tesla X098" src="https://github.com/user-attachments/assets/25adade2-3809-4ce7-bf9b-de83cc835679" />
+
+<img width="1301" height="923" alt="Tesla HV Battery and HVIL" src="https://github.com/user-attachments/assets/5ae7d972-89d7-4dbd-9819-d802c2823c1f" />
+
 ### 12 Volt or 16 Volt?
 Tesla used a standard Lead Acid 12 Volt battery in most applications. Beginning in Mid-2021, Tesla began converting the low voltage battery system in its vehicles to utilize a 15.5V 6.9Ah Li-Ion battery. [ohmmu.com](https://support.ohmmu.com/battery-product-support/tesla-all-models-identifying-low-voltage-battery-system-12v-vs-15-5v) Has some information to know if your car has the standard LA or Li-Ion. In 2024+ a new 12.8V LFP battery was introduced. More information from Weber State University YouTube Channel [Tesla 16V](https://www.youtube.com/watch?v=8-MNFgashpQ), [Tesla Low Voltage Charging System](https://www.youtube.com/watch?v=M1ZEorMeuDo), [Tesla 12.8V LFP](https://www.youtube.com/watch?v=QJsy1ay6tXs)
 At this time, BE does not support the use of the 16V Li-Ion or 12.8V LFP battery for communication to tell the PCS DCDC LV Voltage to charge above the standard 12V LA battery. Using the standard 12 Volt Lead Acid battery will work normally in place of the other Li-Ion/LFP.
