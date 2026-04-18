@@ -119,6 +119,8 @@ This battery also benefits from automated 30s daily resets, like the [Nissan LEA
 For fuse sizing, we use the max inverter power / 218V = max fuse size.
 ex, for a 5kW inverter: 5000W / 218V = 23A => use a [25A fuse](https://s.click.aliexpress.com/e/_onOPNy8)
 
+*Fronius Gen24 accepts max 22A on the battery input, so you will be able to draw from the battery 4.7-6.6kW, depending on voltage (SoC)
+
 ## Completed builds:
 DIY wooden support, with space for the fuse underneath
 ![2025-06-07-6133-s2](https://github.com/user-attachments/assets/2cfa7fa2-a4ad-4418-b04d-8a2654401de6)
