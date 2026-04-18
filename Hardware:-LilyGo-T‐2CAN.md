@@ -55,8 +55,10 @@ The T-2CAN has two SH-1.0mm connectors with two GPIOs each, and unpopulated sold
 
 You can connect a 4-pin auto-direction 3.3V-supply TTL-RS485 module to the T-2CAN via the first SH-1.0mm connector. LilyGo sell a [pre-made SH-1.0mm to Dupont cable](https://lilygo.cc/products/dupont-cable). The modules are readily available on Aliexpress:
 
-<img alt="image" src="https://github.com/user-attachments/assets/acc52eea-165e-44f4-a88c-bf2dc9f02262" /> 
-<img alt="image" src="https://github.com/user-attachments/assets/079effb4-5350-4c1c-b9c3-ba6c6e7f9472" />
+<img width="300" src="https://github.com/user-attachments/assets/acc52eea-165e-44f4-a88c-bf2dc9f02262" /> 
+<img width="300" src="https://github.com/user-attachments/assets/079effb4-5350-4c1c-b9c3-ba6c6e7f9472" />
+<img width="300" src="https://github.com/user-attachments/assets/c0433c1d-955c-4d8b-ac22-a85005ccac4e" />
+
 
 The connections should be made like this (the colors match the LilyGo cable):
 
@@ -64,7 +66,7 @@ The connections should be made like this (the colors match the LilyGo cable):
 
 RS485 needs a 120 ohm termination resistor at each end of the bus, for best performance. This may need manually enabling on your RS485 module. For example, the blue modules have empty 'R13' pads which need a solder blob bridging them to enable the 120 ohm termination:
 
-<img alt="image" src="https://github.com/user-attachments/assets/844864f9-7cad-4d89-866b-1a3914c19304" />
+<img width="400" src="https://github.com/user-attachments/assets/844864f9-7cad-4d89-866b-1a3914c19304" />
 
 The TX/RX pins are also used by the bootloader when the ESP32 starts up, which sends a brief chunk of debugging information onto the bus at 115200. This will hopefully be ignored by attached RS485 devices - if there are problems, it may be possible to burn an efuse on the ESP32S3 to disable this.
 
