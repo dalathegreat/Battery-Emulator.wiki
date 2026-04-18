@@ -116,6 +116,10 @@ You can either solder directly to the pads, or attach a 2x13P header and use Dup
 
 A MCP2518 CAN FD module can be connected to the green pins on the diagram above. This can be attached with a 2x5 Dupont connector to the top section of the pin headers (you can make up your own cable with a 2x6 Dupont at the other end for the module). This provides a third non-isolated interface capable of CAN FD (required by some batteries), in addition to the existing two isolated ones.
 
+Make sure you check the crystal frequency of your board and update the 'CAN-FD-addon crystal (Mhz)' value, eg, this one is 20 MHz:
+
+<img width="300" alt="MCP2518 board showing 20 MHz crystal" src="https://github.com/user-attachments/assets/a4d85c09-6cde-47db-8d6c-5a7e7bd726a6" />
+
 #### LED
 
 You can attach a WS2812B LED to the board, connecting to IO35, 5V and GND. It may be easiest to solder this directly to the board using thin jumper wires. It is preferable to use the 5V rather than 3.3V supply as it has more spare capacity.
