@@ -161,6 +161,7 @@ And an overview of the components in a Van Pack:
 (open the image in a new tab to see the details)
 
 
+
 Alternatively, the same capacitors can be installed on the OUTSIDE of the battery, for a much safer install, not requiring dismantling the contactor box
 ![capacitors](https://github.com/user-attachments/assets/3874996b-60b6-4db8-8d99-6aee2bdec403)
 
