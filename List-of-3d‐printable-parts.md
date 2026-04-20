@@ -16,6 +16,12 @@ https://www.thingiverse.com/thing:6929352
 X098/logic connector cap
 https://www.thingiverse.com/thing:6945472
 
+DC Model 3 charge port cap
+https://www.printables.com/model/1695452-tesla-model-3-dc-charge-port-hv-connector-capblank
+
+Model 3 motor connector cap
+https://www.printables.com/model/1695435-tesla-model-3-motor-hv-connector-capblank
+
 ## Nissan Leaf 2013 +
 The 2013+ batteries have an external high voltage heater port. The port can be plugged with silicone, and a 3d-printed blockoff: https://www.thingiverse.com/thing:6534111 (Credit to machining program at William M. Davies vocational school. Lincoln, RI USA)
 
