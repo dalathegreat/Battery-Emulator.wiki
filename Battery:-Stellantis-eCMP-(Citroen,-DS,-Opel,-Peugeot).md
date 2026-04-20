@@ -147,20 +147,20 @@ On this PCB inside the battery, place 2x Y capacitors 10nF between:
 
 In a (75kwh) Van pack it looks a bit different, there doesn't seem to be a BMS ground in the contactor enclosure. But! You can run a wire from the BMS ground through the pack (30cm distance) to meet up in the contactor box. The pcb in the contactor box also looks a bit different. The top yellow wire is B-, the bottom pink wire is B+:
 
-<img width="1126" height="2000" alt="WhatsApp Image 2026-04-18 at 22 06 23 (3)" src="https://github.com/user-attachments/assets/21497144-1718-4406-899a-375725554e42" />
+<img alt="WhatsApp Image 2026-04-18 at 22 06 23 (3)" src="https://github.com/user-attachments/assets/21497144-1718-4406-899a-375725554e42" />
  
 In the BMS enclosure, the 2 bottom blue wires of the top plug are BMS ground: 
 
-<img width="1126" height="2000" alt="WhatsApp Image 2026-04-18 at 22 06 23 (2)" src="https://github.com/user-attachments/assets/faefbb0d-1d5a-4ff7-a1e3-60bf6394f2d4" />
+<img alt="WhatsApp Image 2026-04-18 at 22 06 23 (2)" src="https://github.com/user-attachments/assets/faefbb0d-1d5a-4ff7-a1e3-60bf6394f2d4" />
  
 And an overview of the components in a Van Pack: 
 
-<img width="2000" height="1126" alt="WhatsApp Image 2026-04-18 at 22 06 23" src="https://github.com/user-attachments/assets/8abab5de-e0cc-4409-a704-762ec6b9e1ae" />
+<img alt="WhatsApp Image 2026-04-18 at 22 06 23" src="https://github.com/user-attachments/assets/8abab5de-e0cc-4409-a704-762ec6b9e1ae" />
 (open the image in a new tab to see the details)
 <br><br>
 End result: 
 
-<img width="1126" height="2000" alt="WhatsApp Image 2026-04-18 at 22 06 23 (4)" src="https://github.com/user-attachments/assets/b2f1d4aa-1f5b-4724-9ddf-666187d9448d" />
+<img alt="WhatsApp Image 2026-04-18 at 22 06 23 (4)" src="https://github.com/user-attachments/assets/b2f1d4aa-1f5b-4724-9ddf-666187d9448d" />
 <br><br>
 Alternatively, the same capacitors can be installed on the OUTSIDE of the battery, for a much safer install, not requiring dismantling the contactor box
 ![capacitors](https://github.com/user-attachments/assets/3874996b-60b6-4db8-8d99-6aee2bdec403)
