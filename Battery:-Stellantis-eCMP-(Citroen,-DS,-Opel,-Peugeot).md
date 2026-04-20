@@ -188,3 +188,8 @@ Also you might have stored errors in BMS. When trying to clear the codes you MUS
 
 ### Reverse engineering info
 Can Logs can be found here: https://drive.google.com/drive/folders/1S-Nf0dN5nZi71HhXIoM3GTydEk_VHHuM?usp=drive_link
+
+### Double battery operation :battery: :battery: 
+ECMP integration supports running two packs in parallel
+
+NOTE: When  
