@@ -54,7 +54,6 @@ BMS reads from each module the cells voltage + one GND and 2 temp sensors (one f
 ## Wiring diagram, Low Voltage
 
 The battery contains a terminating resistor. 
-<img width="1653" height="1151" alt="Dacia-Spring_Fronius-Gen24" src="https://github.com/user-attachments/assets/1355354b-2201-45bb-8b31-42d29b67a81f" />
 
 ![image](https://github.com/user-attachments/assets/1355354b-2201-45bb-8b31-42d29b67a81f)
 
