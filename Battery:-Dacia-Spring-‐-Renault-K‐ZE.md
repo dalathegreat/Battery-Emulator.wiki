@@ -133,7 +133,7 @@ ex, for a 5kW inverter: 5000W / 218V = 23A => use a [25A fuse](https://s.click.a
 
 2. Metallic box
 ![HV_box](https://github.com/user-attachments/assets/d6cf2445-4f72-4afb-be99-5bd67baaed64)
-![HV_box](https://github.com/user-attachments/assets/d6cf2445-4f72-4afb-be99-5bd67baaed64)
+![PE on the case](https://github.com/user-attachments/assets/04fe6c93-5634-4061-816c-ce04f0385733)
 
 
 ## Note on missing cellvoltages
