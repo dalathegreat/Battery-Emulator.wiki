@@ -55,10 +55,7 @@ BMS reads from each module the cells voltage + one GND and 2 temp sensors (one f
 
 The battery contains a terminating resistor. 
 
-![image](https://github.com/user-attachments/assets/1355354b-2201-45bb-8b31-42d29b67a81f)
-
 ![image](https://github.com/user-attachments/assets/66b01213-3ff6-415c-9c5b-16282e86b331)
-
 
 The LV connector on the battery has the following pinout:
 
