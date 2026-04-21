@@ -126,10 +126,15 @@ ex, for a 5kW inverter: 5000W / 218V = 23A => use a [25A fuse](https://s.click.a
 * [Fronius Gen24](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) accepts max 22A on the battery input, so you will be able to draw from this battery 4.7-6.6kW, depending on voltage (SoC)
 
 ## Completed builds:
-DIY wooden support, with space for the fuse underneath
+1. DIY wooden support, with space for the fuse underneath
 ![2025-06-07-6133-s2](https://github.com/user-attachments/assets/2cfa7fa2-a4ad-4418-b04d-8a2654401de6)
 
 ![2025-06-07-6131-s](https://github.com/user-attachments/assets/19080cc5-e3af-4e59-8cfe-8b09383e3c89)
+
+2. Metallic box
+![HV_box](https://github.com/user-attachments/assets/d6cf2445-4f72-4afb-be99-5bd67baaed64)
+![HV_box](https://github.com/user-attachments/assets/d6cf2445-4f72-4afb-be99-5bd67baaed64)
+
 
 ## Note on missing cellvoltages
 If you are not seeing all 72 cells in the cellmonitor page, the fuses on the celltaps might be damaged. Telltale sign is that some values get corrupted and charge current goes to 0. This can be repaired by opening the battery, and repairing the damaged traces.
