@@ -191,5 +191,16 @@ Can Logs can be found here: https://drive.google.com/drive/folders/1S-Nf0dN5nZi7
 
 ### Double battery operation :battery: :battery: 
 ECMP integration supports running two packs in parallel
+For double ECMP batteries you need:
+- 2 separate AC/DC PSU or another way to isolate the GND from the 2 BMS
+- 2 HV DC contactors for the 2nd battery to join the 1st one (as long as the DC voltage difference is 2V or lower)
+- an additional CAN communication for BE in order to talk to the 2nd battery
+- an additional fuse for the 2nd battery
+For T2CAN you can get a MCP2518FD and set it up as classic CAN. The 2 onboard CAN connectors will be used for the 2 battery pacs:  native (CANB) for 1st battery, CANA for 2nd battery and the additional MCP2518FD for the inverter
+Currently you cant clear the 2nd battery error codes from BE, only the 1st battery.
+
+Schematics below. As always - take extra care when working with HV batteries
+<img width="760" height="677" alt="double-ecmp-battery-emulator" src="https://github.com/user-attachments/assets/51adb5ee-c9ee-4fbc-a108-1517359cc35e" />
+
 
 NOTE: When  
