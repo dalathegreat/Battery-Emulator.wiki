@@ -163,6 +163,7 @@ If the battery has a 2️⃣ or 3️⃣ symbol, double- or triple battery is sup
    * [RJXZS BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-RJXZS-BMS) ✅
    * [Orion BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Orion-BMS) ✅
    * [Simp BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-SimpBMS) ✅
+   * [DALY BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Daly-SmartBMS) ✅
    * [Ennoid BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ennoid-BMS) ⚠️ (Not tested)
 * DIY LV battery:
    * [DALY BMS](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Daly-SmartBMS) ✅
