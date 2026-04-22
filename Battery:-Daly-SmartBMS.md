@@ -10,7 +10,8 @@ Preface, the entire Battery-Emulator project sets out to achieve safe re-use of 
 
 ## Custom DIY battery with Daly SmartBMS
 The Daly SmartBMS is a series of 4S up to 48S battery management systems allowing to build 12V to 180V DIY batteries.
-It comes with CAN and RS485 communication. For battery emulator integration the RS485 communication was chosen. This allows to use CAN for communication with the inverter (e.g. emulating the pylon LV protocol and talking to many 48V solar inverters (Victron, Deye, GoodWe, ...))
+It comes with CAN and RS485 communication. For battery emulator integration the RS485 communication was chosen. This allows to use CAN for communication with the inverter (e.g. emulating the pylon LV protocol and talking to many 48V solar inverters (Victron, Deye, GoodWe, ...)). 
+But also directly via CAN to Growatt SPH LV and HV inverters.
 
 ### Where do I get the hardware?
 - BMS from e.g. [Aliexpress](https://de.aliexpress.com/item/1005002897035148.html), make sure to buy the "smart" version (i.e. it has RS485)
