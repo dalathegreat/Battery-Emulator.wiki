@@ -121,7 +121,8 @@ This battery also benefits from automated 30s daily resets, like the [Nissan LEA
 For fuse sizing, we use the max inverter power / 218V = max fuse size.
 ex, for a 5kW inverter: 5000W / 218V = 23A => use a [25A fuse](https://s.click.aliexpress.com/e/_onOPNy8)
 
-* [Fronius Gen24](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) accepts max 22A on the battery input, so you will be able to draw from this battery 4.7-6.6kW, depending on voltage (SoC)
+* [Fronius Gen24 6-12kW](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) accepts max 22A on the battery input, so you will be able to draw from this battery 4.7-6.6kW, depending on voltage (SoC)
+* [Fronius Gen24 3-5kW](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Fronius) accepts max 12.5A on the battery input.
 
 ## Completed builds:
 1. DIY wooden support, with space for the fuse underneath
@@ -130,11 +131,11 @@ ex, for a 5kW inverter: 5000W / 218V = 23A => use a [25A fuse](https://s.click.a
 ![2025-06-07-6131-s](https://github.com/user-attachments/assets/19080cc5-e3af-4e59-8cfe-8b09383e3c89)
 
 2. Metallic box
-![HV_box](https://github.com/user-attachments/assets/d6cf2445-4f72-4afb-be99-5bd67baaed64)
+![Dacia Spring battery metalic box](https://github.com/user-attachments/assets/d6cf2445-4f72-4afb-be99-5bd67baaed64)
 ![PE on the case](https://github.com/user-attachments/assets/04fe6c93-5634-4061-816c-ce04f0385733)
 
-
-## Note on missing cellvoltages
-If you are not seeing all 72 cells in the cellmonitor page, the fuses on the celltaps might be damaged. Telltale sign is that some values get corrupted and charge current goes to 0. This can be repaired by opening the battery, and repairing the damaged traces.
+## Note on missing cell voltages
+If you are not seeing all 72 cells in the cell monitor page, the fuses on the cell taps might be damaged.
+A telltale sign is that some values get corrupted, and the charge current goes to 0. This can be repaired by opening the battery and repairing the damaged traces.
 
 ![image](https://github.com/user-attachments/assets/ee3eded2-1dcf-4497-a2fd-6d199d5997ae)
