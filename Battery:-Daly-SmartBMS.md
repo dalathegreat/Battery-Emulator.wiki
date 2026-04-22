@@ -58,7 +58,6 @@ Lastly you may connect power and test actual charging and discharging.
 ![photo_2025-03-03_09-42-26](https://github.com/user-attachments/assets/7918c76f-c953-4b05-b20b-021848db2b9c)
 ![photo_2025-03-03_09-42-25](https://github.com/user-attachments/assets/b60a753e-54a3-4f4b-b36a-a8add1ab1165)
 
-
-
-
+#### Used Tesla Model S cell packs + 45S 60A Daly BMS - On Growatt SPH 7000 BH by Kelas
+<img width="1440" height="1920" alt="IMG_20240901_125617_preview" src="https://github.com/user-attachments/assets/f4872109-3a52-4819-a536-204d7955556a" />
 
