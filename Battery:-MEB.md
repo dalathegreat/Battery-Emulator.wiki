@@ -77,6 +77,7 @@ The pins can also be requested directly from TE.com as (free) sample.
 ![MEB_connector_description](https://github.com/user-attachments/assets/bea70acd-e8af-4952-a188-0b9aba549d59)
 
 The connector marked 'AC Charger' is wired in parallel to the 'motor invertor' port. The DC-charging port has it's own contactors.
+- 3D printed cover for the AC Charger port [MEB-Cover_for_internal_Charger.zip](https://github.com/user-attachments/files/27005556/MEB-Cover_for_internal_Charger.zip)
 
 Cable partnr for the inverter connector : 1EA971015T or or 1EA971015AA or 1EA973732X
 
@@ -85,6 +86,7 @@ If reusing cables from a donor car:
 - Cable to motor invertor: 35 or 50mm<sup>2</sup>
 - Cable to onboard AC charger/airco/ptc etc.: 6mm<sup>2</sup>
 - 3D printed cover for the CCS or Inverter connector [MEB-Cover_for_inverter_or_CCS.zip](https://github.com/user-attachments/files/26513415/MEB-Cover_for_inverter_or_CCS.zip)
+
 
 ## Wiring details
 
@@ -294,4 +296,5 @@ Example of balancing current after connecting the modules in parallel ⬇️
 
 ### Extra info
 From safety testing, we have concluded that the MEB batteries will automatically open contactors if the temperature sensors inside the battery goes over 70*C. (We automatically write 0W allowed if temperature goes too high, but nice to know there is an extra layer of safety built into the MEB BMS)
+
 
