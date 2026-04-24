@@ -20,7 +20,7 @@ There are two current challenges:
 
 - It is necessary to use the PT EXT (non-FD) bus for closing the contactors, but the PT (FD) bus for reading extended information (including temperatures). The buses can be linked together and it does work, but getting the diagnostic information is slow as the interface is very overloaded.  The better option would be to have the PT EXT on the T2-CAN's 2515 interface with the PT bus connected to the 2518 add on board, but it is not clear how best to do this with BE, which normally only uses one bus per battery.
 
-Both locked packs (using external contactor control and coulomb-counting) and non-locked packs (using BMS control native SoC) are currently being tested.
+Both locked packs (using external contactor control and coulomb-counting) and non-locked packs (using BMS contactor control and SoC) are currently being tested.
 
 Whether the packs are balancing is currently unknown.
 
