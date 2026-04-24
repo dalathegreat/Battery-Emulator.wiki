@@ -133,9 +133,9 @@ At this time, BE does not support the use of the 16V Li-Ion or 12.8V LFP battery
 
 Make sure to connect the 12V battery to the PCS (two M8 screws close to the X098) with recommended wire size to supply the 30+ Amp demands.
 
-ℹ️ The 12V requirement is quite large for the Tesla packs. Use a high power 14V source (large fully charged lead acid battery OR 30A lab power supply set to 12-16V). If the 12V supply is too weak, closing contactors wont be possible. The cables also need to be quite thick to avoid voltage drop. 1.5mm² is too small, the cables need to be 2.5mm² at minimum!
+ℹ️ The 12V requirement is quite large for the Tesla packs. Use a high power 14V source (large fully charged lead acid battery OR 30A lab power supply set to 12-16V). If the 12V supply is too weak, closing contactors wont be possible. The cables also need to be quite thick to avoid voltage drop. 1.5mm² is too small, the cables need to be 13mm² (6AWG) at minimum!
 
-![Tesla_battery_conn](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/e94a35ac-076f-406e-9534-5ddfe4650973)
+<img width="895" height="750" alt="image" src="https://github.com/user-attachments/assets/78b05604-c32b-4835-9aac-ee5d76a8af6f" />
 
 ## High voltage interlock circuit (HVIL)
 The Tesla battery contains pyro and glass fuses that can be broken if the battery comes from a crashed vehicle. Do not use the battery unattended with these fuses bypassed !
