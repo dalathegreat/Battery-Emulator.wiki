@@ -126,7 +126,7 @@ Wallmounted Zoe 41kWh battery:
 ![image](https://github.com/user-attachments/assets/e76f45c0-2298-4718-acf3-5234c18a0eb4)
 
 ## Troubleshooting
-The Zoe2 pack has fuses that can be blown. Check under the orange cover if voltage is missing from the battery
+The Zoe2 pack has fuses that can be blown. Telltale sign of this being blown is that the voltage was dropping below what was read by BE, so the voltage was read via CAN as 358 but actual voltage measuring was 310-320v
 
 <img alt="image" src="https://github.com/user-attachments/assets/a433d927-9877-4a1f-ba64-a7b1e05acfb6" />
 
