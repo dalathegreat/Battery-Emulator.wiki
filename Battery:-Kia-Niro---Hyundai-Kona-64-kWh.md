@@ -47,6 +47,7 @@ All the following options use
 - 37501 DD250 is Hyundai Kona 40kWh 
 - 37501 K4003 is Hyundai Kona 64kWh 
 - 37501 K4050 is Hyundai Kona 64kWh? (reports itself as 40kWh) ✅ 
+- 37501 K4050AS is Hyundai Kona 64kWh
 - 37501 K4054 is Hyundai Kona 64kWh ✅ (does not require 5V supply) 
 - 375A0 K4403 is Hyundai Kona 40kWh ✅
 - 37501 K4454 is Hyundai Kona 40kWh ✅ 
