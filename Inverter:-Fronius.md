@@ -141,7 +141,7 @@ Once you have your battery connected to the Fronius, it is possible to add addit
 - https://github.com/callifo/fronius_modbus This integration gives you full control over the charge and discharge of the battery.
 
 ## Notes on offgrid/backup power use
-Gen24 inverters that are smaller than 6.0kW do **not** support running full backup mode. On these smaller inverters, your best bet is to utilize the PVpoint outlet to get power out of the battery.
+Symo Gen24 Gen24 inverters that are smaller than 6.0kW do **not** support running full backup mode (Primo 5.0 has support). On these smaller inverters, your best bet is to utilize the PVpoint outlet to get power out of the battery.
 
 Smartmeter is mandatory for battery use!
 
