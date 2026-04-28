@@ -75,7 +75,8 @@ When turning the system on, follow this startup procedure. Work quick, to avoid 
 ## Which protocol to use
 For this inverter type, use the option called "BYD Battery-Box Premium HVS over CAN Bus" under the "Inverter Protocol" setting
 
-<img width="484" height="68" alt="image" src="https://github.com/user-attachments/assets/a85dbc6b-0464-4176-bddd-21a719f9ea15" />
+![GoodWe Settings](https://github.com/user-attachments/assets/a7cb7668-0fd7-44ca-aac0-6402d05d78b0)
+
 
 ## Troubleshooting tips 
 
