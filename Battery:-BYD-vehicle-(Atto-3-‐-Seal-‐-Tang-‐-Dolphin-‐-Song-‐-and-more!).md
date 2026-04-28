@@ -3,7 +3,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 # Compatible BYD batteries
-The code supports a variety of BYD vehicle batteries. Check the product code sticker, and verify that the battery has already been tested with the Battery-Emulator, indicated by the ✅-mark that contactor closing works.
+The code supports a variety of BYD vehicle batteries. Check the product code sticker, and verify that the battery has already been tested with the Battery-Emulator, indicated by the ✅-mark that contactor closing works and the pack has been confirmed working
 
 |  Product Type |  Byd Model  | Energy | Capacity | Nominal voltage | Status |
 | :-----------: | :---------: | :----: | :------: | :-------------: | :----: |
@@ -20,6 +20,7 @@ The code supports a variety of BYD vehicle batteries. Check the product code sti
 | P94 | Dolphin | 44.928kWh | 135Ah | 332.8V | ✅ 
 | ? | Song Plus | 82.56kWh | 150Ah | 550.4V | ✅ 
 | PM6B | Song Plus | x kWh | 170Ah | 512.0V | ✅ 
+| PM7 | Seal U | 71.800 kWh | 170Ah | 422.4V | - 
 
 Confirmed working BYD Seal 60kWh battery example sticker:
 
