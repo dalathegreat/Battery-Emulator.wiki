@@ -139,3 +139,15 @@ If you are not seeing all 72 cells in the cell monitor page, the fuses on the ce
 A telltale sign is that some values get corrupted, and the charge current goes to 0. This can be repaired by opening the battery and repairing the damaged traces.
 
 ![image](https://github.com/user-attachments/assets/ee3eded2-1dcf-4497-a2fd-6d199d5997ae)
+
+## Inside the battery:
+
+# One 225A main DC fuse
+![Dacia Spring battery 225A fuse](https://github.com/user-attachments/assets/3d305ecc-346d-47fa-8fe7-5a1a63149b5a)
+
+# One main BMS + 6 slaves BMS
+The Master <=> Slaves BMSs seem **not** to be software locked, so you can easily swap the main BMS if it's the same part number.
+
+![Dacia Spring battery BMS](https://github.com/user-attachments/assets/0a333285-c4d3-477b-aa1f-73b69d2a7d2c)
+
+
