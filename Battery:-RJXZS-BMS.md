@@ -68,7 +68,7 @@ For this battery type, use the option called "RJXZS BMS, DIY battery" under the 
 
 <img width="664" height="345" alt="image" src="https://github.com/user-attachments/assets/0a1fe790-2efb-4d39-a0fe-c915f453b899" />
 
-Configure all the settings according to the specifications of the battery you have constructed
+Configure all the settings according to the specifications of the battery you have constructed, the general password to access settings is "0". CAN send ID and CAN receive ID should be 245 and 244 respectively, these settings are locked behind the password "770921".
 
 After uploading the code to the Battery-Emulator, you can check cellvoltages, SOC etc. via the [Webserver](https://github.com/dalathegreat/Battery-Emulator/wiki/Webserver-guide)
 
