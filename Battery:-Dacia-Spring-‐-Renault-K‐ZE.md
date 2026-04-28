@@ -142,11 +142,11 @@ A telltale sign is that some values get corrupted, and the charge current goes t
 
 ## Inside the battery:
 
-# One 225A main DC fuse
+1. One 225A main DC fuse
 ![Dacia Spring battery 225A fuse](https://github.com/user-attachments/assets/3d305ecc-346d-47fa-8fe7-5a1a63149b5a)
 
-# One main BMS + 6 slaves BMS
-The Master <=> Slaves BMSs seem **not** to be software locked, so you can easily swap the main BMS if it's the same part number.
+2. One main BMS + 6 slaves BMS
+The Master <=> Slaves BMSs seem **not** to be software locked, so you can easily swap the main BMS if it's the same part number (printed on the box).
 
 ![Dacia Spring battery BMS](https://github.com/user-attachments/assets/0a333285-c4d3-477b-aa1f-73b69d2a7d2c)
 
