@@ -163,6 +163,7 @@ End result:
 <img alt="WhatsApp Image 2026-04-18 at 22 06 23 (4)" src="https://github.com/user-attachments/assets/b2f1d4aa-1f5b-4724-9ddf-666187d9448d" />
 <br><br>
 Alternatively, the same capacitors can be installed on the OUTSIDE of the battery, for a much safer install, not requiring dismantling the contactor box
+
 ![capacitors](https://github.com/user-attachments/assets/3874996b-60b6-4db8-8d99-6aee2bdec403)
 
 
