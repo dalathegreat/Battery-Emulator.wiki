@@ -150,4 +150,6 @@ The Master <=> Slaves BMSs seem **not** to be software locked, so you can easily
 
 ![Dacia Spring battery BMS](https://github.com/user-attachments/assets/0a333285-c4d3-477b-aa1f-73b69d2a7d2c)
 
-
+3. Inside look.
+The battery case opens very easily. It has many M7 screws; no glue is used to seal it.
+![inside Dacia Spring battery](https://github.com/user-attachments/assets/dc935807-3289-4ebe-b0b0-e4a916a95c5a)
