@@ -126,7 +126,7 @@ ex, for a 5kW inverter: 5000W / 218V = 23A => use a [25A fuse](https://s.click.a
 
 ## Completed builds:
 1. DIY wooden support, with space for the fuse underneath
-![2025-06-07-6133-s2](https://github.com/user-attachments/assets/2cfa7fa2-a4ad-4418-b04d-8a2654401de6)
+![wooden_support](https://github.com/user-attachments/assets/5ee48a99-a986-4720-9fb2-bd1ea2b45970)
 
 ![2025-06-07-6131-s](https://github.com/user-attachments/assets/19080cc5-e3af-4e59-8cfe-8b09383e3c89)
 
