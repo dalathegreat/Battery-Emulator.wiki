@@ -31,15 +31,15 @@ Double battery support is only available for highly stable battery types. The on
 - [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3) ✅ (CAN contactors)
 - [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) ✅ (GPIO contactors)
 - [CMFA Platform (Dacia Spring, Renault KZE](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Dacia-Spring-%E2%80%90-Renault-K%E2%80%90ZE) ✅ (GPIO contactors)
-- Stellantis CMP Smart Car
-- Stellantis ECMP
+- Stellantis CMP Smart Car ✅ (CAN contactors)
+- Stellantis ECMP ✅ (CAN contactors)
 - [Renault Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1) ✅ (GPIO contactors)
 - [Renault Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen2) ✅ (GPIO contactors)
 - [Relion LV](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Relion-LV) ✅ (GPIO contactors)
-- [Kia-Hyundai 39/64 kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh)
+- [Kia-Hyundai 39/64 kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh) ✅ (CAN contactors)
 - Pylon Battery
 - Santa Fe PHEV
-- Tesla 2020+ (Testing ongoing in PR)
+- Tesla 2020+ (Testing ongoing in PR) (CAN contactors)
 If your batteries are not on this list, get in touch with a developer.
 
 #### CAN communication
