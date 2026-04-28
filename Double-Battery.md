@@ -26,17 +26,20 @@ Double-Battery can be run on all inverters. The inverter will think that there i
 ### Which batteries are supported?
 Double battery support is only available for highly stable battery types. The ones with checkmark have been confirmed working well.
 
+- Bolt Ampera
 - [BMW i3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) ✅ (CAN contactors)
 - [BYD Atto 3](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BYD-Atto-3) ✅ (CAN contactors)
 - [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200) ✅ (GPIO contactors)
 - [CMFA Platform (Dacia Spring, Renault KZE](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Dacia-Spring-%E2%80%90-Renault-K%E2%80%90ZE) ✅ (GPIO contactors)
+- Stellantis CMP Smart Car
+- Stellantis ECMP
 - [Renault Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1) ✅ (GPIO contactors)
 - [Renault Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen2) ✅ (GPIO contactors)
 - [Relion LV](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Relion-LV) ✅ (GPIO contactors)
 - [Kia-Hyundai 39/64 kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh)
-- Tesla :x:
-Support was removed, integration not stable enough 
-
+- Pylon Battery
+- Santa Fe PHEV
+- Tesla 2020+ (Testing ongoing in PR)
 If your batteries are not on this list, get in touch with a developer.
 
 #### CAN communication
