@@ -20,6 +20,8 @@ Dyness Tower
  - Dyness Tower T10 ✅
  - Dyness Tower T14 ✅
 
+PylonTech Force H3
+
 configuration:
 
 <img width="545" height="86" alt="image" src="https://github.com/user-attachments/assets/d82e231e-9372-449d-8c2e-c9c22745ec77" />
