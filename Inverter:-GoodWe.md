@@ -43,7 +43,7 @@ Good idea to watch the installation video from GoodWe's training services, on ho
 9. Configure the inverter with the battery connected
 10. Use app Solar Go to connect to inverter via Bluetooth
 11. Go to quick settings (password: goodwe2010)
-12. Select battery. Hopefully it recognizes battery without any user intervention. (HVM*2 works if using both battery inputs form same battery).
+12. Select battery. Hopefully it recognizes battery without any user intervention. (HVM*2 works if using both battery inputs from same battery).
 
 <img width="448" height="909" alt="image" src="https://github.com/user-attachments/assets/c5c2edce-1f0b-4a63-8356-e6a1083bcd48" />
 
