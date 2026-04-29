@@ -14,7 +14,7 @@ It comes with CAN and RS485 communication. For battery emulator integration the 
 But also directly via CAN to Growatt SPH LV and HV inverters.
 
 ### Where do I get the hardware?
-- BMS from e.g. [Aliexpress](https://de.aliexpress.com/item/1005002897035148.html), make sure to buy the "smart" version (i.e. it has RS485)
+- BMS from e.g. [Aliexpress](https://s.click.aliexpress.com/e/_c3AjMTZN), make sure to buy the **"smart"** version (i.e. it has RS485)
 - Cells from Aliexpress, Scrapeyards, ...
 
 ## Battery Emulator Configuration
