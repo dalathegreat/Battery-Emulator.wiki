@@ -174,7 +174,13 @@ Here is an [3D printed SDS for Nizzsan Leaf ZE1](https://www.printables.com/mode
 ## Examples of wiring installs
 Here are some examples on how to wire up the high voltage output from the battery, into a fusebox or DC junction box.
 
-![image](https://github.com/user-attachments/assets/451a9c00-62e8-45ad-b5bc-7c5281ada27c) ![image](https://github.com/user-attachments/assets/f03a88c6-2a57-446f-9f32-492c84ebf088) ![cabluri2](https://github.com/user-attachments/assets/7d286bc5-c761-4b4d-8dbc-4f203d09ce64)
+![image](https://github.com/user-attachments/assets/451a9c00-62e8-45ad-b5bc-7c5281ada27c)
+![image](https://github.com/user-attachments/assets/f03a88c6-2a57-446f-9f32-492c84ebf088)
+![cabluri2](https://github.com/user-attachments/assets/7d286bc5-c761-4b4d-8dbc-4f203d09ce64)
+
+Phoenix 3049408 DIN rail connectors
+![Phoenix 3049408 DIN rail connectors](https://github.com/user-attachments/assets/98e73c65-84ae-4523-bb3e-45b3da39d500)
+
 
 ## Notes on 30kWh battery
 The 2016-2017 30kWh LEAF battery had a software bug in the BMS that causes the amount of kWh reported by the battery to be incorrect, and the state of health % to drop too fast. If you have one of these batteries, and it shows below 50% SOH, your battery might be affected. The Battery-Emulator can perform a degradation reset, and bring the SOH% back to 100%. This can be accessed from the Webserver, via the "More battery info" page. By pressing the "Reset degradation data", the clear is performed. Performing this clear can restore a few kWh of usable energy back.
