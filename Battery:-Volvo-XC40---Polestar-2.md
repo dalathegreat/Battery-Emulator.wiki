@@ -132,4 +132,5 @@ Codes might be divided between consecutive CAN frames, but just add them togethe
 - 0B5E00 - EV Battery Voltage Sense "H" Circuit
 - 0B6300 - EV Battery Voltage Sense "I" Circuit
 - 0D079A - Battery Charging System Positive Contactor Circuit
+- 1A7216 - EV Battery Module 19 Temperature Sensor. General Electrical Failures. Circuit voltage below threshold
 - C29A00 - Lost Communication with EV Battery Pack Sensor Module
