@@ -121,10 +121,11 @@ Below an example wiring diagram
 
 [<img src="https://github.com/user-attachments/assets/ff994eb1-e15a-4bbb-9c80-261a2de44d4a" width="700">](https://github.com/user-attachments/assets/ff994eb1-e15a-4bbb-9c80-261a2de44d4a)
 
-Another Example, Stark Box + i3 battery + Fronius Gen24
+##### Stark Box + i3 battery + Fronius Gen24
+[<img alt="Stark Box i3" src="https://github.com/user-attachments/assets/b66a7674-beda-43b1-b798-2e2b5d54a6fd" width="700">](https://github.com/user-attachments/assets/b66a7674-beda-43b1-b798-2e2b5d54a6fd)
 
-<img alt="image" src="https://github.com/user-attachments/assets/b66a7674-beda-43b1-b798-2e2b5d54a6fd" />
-
+##### SMA Sunny Tripower to Liligo and BMW i3
+[<img alt="SMA i3" src="https://github.com/user-attachments/assets/96d7a08e-04c1-4799-8d1b-9140ef9c7c6a" width="700">](https://github.com/user-attachments/assets/96d7a08e-04c1-4799-8d1b-9140ef9c7c6a)
 
 ## Parts list
 * BMW i3 battery
