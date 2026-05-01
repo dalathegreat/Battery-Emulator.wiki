@@ -8,7 +8,7 @@ You can interact with the Battery-Emulator via the built in Webserver. Here you 
 To be able to use the Webserver, you need to connect to the Battery-Emulator to either your home Wifi, or connect directly to the access point that the Battery-Emulator itself is broadcasting.
 
 ### A: Connect to your home network
-To have the Battery-Emulator accessible in your home network, you need to enter your home wifi credentials into the `USER_SETTINGS.cpp` file. The lines `ssid` and `password` will have placeholders, REPLACE_ME..., this is where you enter your home network credentials. After the file has been modified, flash it onto the hardware via USB.
+To have the Battery-Emulator accessible in your home network, you need to enter your home wifi credentials into the `settings_html.cpp` file. The lines `ssid` and `password` will have placeholders, REPLACE_ME..., this is where you enter your home network credentials. After the file has been modified, flash it onto the hardware via USB.
 
 > [!NOTE]  
 > SSID can max be 63 chars, and password needs to be atleast 8 chars long. Only 2.4Ghz networks are supported, 5Ghz will NOT work! 
@@ -19,7 +19,7 @@ When the board boots, it will attempt to connect to the wifi network you specifi
 
 ![image](https://github.com/user-attachments/assets/b84b4c7a-2b54-4343-a2fc-57ba555b9ab0)
 
-- Connect via USB and read out the serial print via Arduino serial montitor. When the board boots, it will post which IP address it got assigned to. If you only see ????? in the serial monitor, change the baud rate from 9600 to 115200
+- Connect via USB and read out the serial print via Arduino serial monitor. When the board boots, it will post which IP address it got assigned to. If you only see ????? in the serial monitor, change the baud rate from 9600 to 115200
 - Check your router info. Incase your home router has a login page (typically 192.168.1.1), you can via this see what devices are connected to your home network. The board will show up as esp32-xxxxx here in your router table.
 - Bruteforce guessing. If your PC has the IP 192.168.1.10 , you can typically just replace the last number with a few numbers up/down and this way get a connection. For instance if your PC is 192.168.1.10 and the only other device on the network, the emulator might get the next available address, 192.168.1.11
 
@@ -29,7 +29,7 @@ Once the IP of the board has been determined, open a webbrowser on a device that
 > After v7.0.0, the board saves which Wifi it should connect to in persistent memory. Incase you later on change network, you can disable the LOAD_SAVED_SETTINGS_ON_BOOT option to allow your new network to function
 
 ### B: Connect to the Access Point
-By default, there is an access point broadcasted by the board, called "Battery Emulator". The default password is "123456789". This can be changed in the `USER_SETTINGS.cpp` file incase you want to improve cyber-security.
+By default, there is an access point broadcasted by the board, called "Battery Emulator". The default password is "123456789". This can be changed in the `settings_html.cpp` file incase you want to improve cyber-security.
 
 After connecting your laptop/phone to this network, you can open a webbrowser and access the interface. To login , browse to the page [192.168.4.1](192.168.4.1) , this will open the Webserver user interface 
 
@@ -74,7 +74,7 @@ Warning events contain info that users might want to act upon. The system will t
 Critical error events contain info about why the system has stopped operation. Incase it is no longer safe to continue using the battery, an error event will be generated and charging/discharging is set to 0W allowed. Check the Error event description for information on how to proceed or what to check. The front page of the webserver, plus the LED on the board will also turn red when an error event is active.
 
 ## Settings
-This page contains settings for how the battery should be used. They are the same settings you can put in via the 'USER_SETTINGS.h' file. All settings can be changed on the fly.
+This page contains settings for how the battery should be used. They are the same settings you can put in via the 'settings_html.h' file. All settings can be changed on the fly.
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/fb09db6b-72e2-46cb-a9b4-c3e7dfbe738a)
 
@@ -99,7 +99,7 @@ Increases battery life. If enabled, the system will rescale SOC% between the con
 - Max charge speed (A)
 - Max discharge speed (A)
 
-This setting artifically limits the amount of power that can go in/out of the battery. Even though most EV packs can push out hundreds of ampere, most inverters cannot handle large amounts of current. Some inverters even stop funcitoning incase they see a large value allowed. By default this is set to 30A on charge and discharge. You can decrease this value if the wiring or any fuses in your system cannot handle the amount of power. You can also increase this value if you have a high power inverter that becomes limited by the setting.
+This setting artifically limits the amount of power that can go in/out of the battery. Even though most EV packs can push out hundreds of ampere, most inverters cannot handle large amounts of current. Some inverters even stop functioning incase they see a large value allowed. By default this is set to 30A on charge and discharge. You can decrease this value if the wiring or any fuses in your system cannot handle the amount of power. You can also increase this value if you have a high power inverter that becomes limited by the setting.
 
 #### Manual charge voltage limits
 Disabled by default. This option can be enabled to manually limit min/max voltage in the system. Note that not all inverters support voltage based limits, the setting was primarily developed for BYD_CAN. If left disabled, the system will automatically use the entire voltage range of your battery (unless Rescale SOC% is enabled)
@@ -142,7 +142,7 @@ See the page about [CAN logging](https://github.com/dalathegreat/Battery-Emulato
 
 ## Web Server Authentication
 This protection level is not particularly robust (Digest access authentication), however, it is sufficient to prevent non-malicious usage within the internal network on which it operates and the username and password are not sent in clear text. 
-To force web server authentication, you need to configure WEBSERVER_AUTH_REQUIRED to true in USER_SETTINGS.h and specify http_username and http_password in USER_SETTINGS.cpp
+To force web server authentication, you need to configure webserver_auth to true in `webserver.cpp` and specify http_username and http_password in `webserver.cpp`
 
 ## Troubleshooting WiFi Connection / Back to factory settings on Lilygo
 The following can help with instability with WiFi or slow performance found on newer boards of lilygo V1.1 boards from 2024-04-25, you might try to follow next steps to flash V1.0.0 version of original firmware, it is also bringing back to factory settings of lilygo so if you checked by mistake "Erase All Flash Before Sketch Upload" to enabled and your lilygo will be half bricked (wifi no connection at all, some strange errors in BE) you can back to factory and then again flash fresh BE. To do that follow next steps.
