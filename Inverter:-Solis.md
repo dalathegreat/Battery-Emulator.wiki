@@ -2,13 +2,17 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Compatible Solis inverters
-Please note, that naming can be slightly differ for Solis devices depending on the market there are made for. Example:
+Please note that naming conventions may vary slightly for Solis devices depending on the target market. For example:
 
-S6-EH3P(3-10)K-H-EU **(EU Model)**  VS  S6-EH3P(3-10)K-H-AU **(AU Model)**
+S6-EH3P(3–10)K-H-EU (EU model)
+S6-EH3P(3–10)K-H-AU (AU model)
 
-Protocol/Software and housing is the same, difference is mainly in available local network settings. However, always compare technical datasheets to be as sure as possible and look for your specific model in the list below.
+While the protocol, software, and hardware design are generally identical, the main differences lie in the available local energy network settings and region-specific configurations.
 
-Most Solis inverters have a pretty wide range of battery voltage they can operate with. However, always check if the voltage range of the model you have is working with the battery you plan to use!
+However, it is strongly recommended to always compare the technical datasheets to ensure compatibility and to verify that your exact model is included in the supported device list.
+
+**Voltage range:**
+Most Solis inverters support a wide battery voltage range. Nevertheless, you should always confirm that the voltage range of your specific inverter model is compatible with the battery you intend to use.
 
 * RHI-3P(5-10)K-HVES-5G ✅
 * RHI-3P10K-HVES-5G ✅ (can also use PYLON protocol)
