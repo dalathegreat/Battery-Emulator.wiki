@@ -77,7 +77,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [SolaX](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax) |[X3-Ultra Hybrid](https://www.solaxpower.com/our-products/x3-ultra.html) | 3 |✅ ( ⭐⭐ )| Cannot co-exist on EV battery CAN channel. Needs its own CAN channel!
 | [Solxpow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solxpow) | Solxpow X3 12-20kW | 3 | ✅ |  |135-750V
 | [Solinteg](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solxpow) | MHT 10-20kW | 3 | Untested, should work |  |135-750V
-| [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solis) | Various models, please see page for details | 1 and 3 | ✅ ( ⭐⭐⭐ ) | 120-800V
+| [Solis](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solis) | Various models, please see page for details | 1 and 3 | ✅ ( ⭐⭐⭐ ) | Protocol seems to work for most models, however voltage range differs! |120-800V
 | [Sol-Ark](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sol%E2%80%90Ark-LV) | LV 48V | ? | ⚠️ Testers wanted  | | 48V | 
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH15/20/25T](https://www.sungrowpower.com/en/products/residential-energy-storage-system/sht-15-20-25) | 3 |✅ ( :star::star: )| BYD protocol|100-700V
 | [Sungrow](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Sungrow) | [SH5.0/6.0/8.0/10RT](https://en.sungrowpower.com/productDetail/905/mv-power-converter-hybrid-inverter-sh5-0-6-0-8-0-10rt) | 3 |✅ ( ⭐⭐ )| Some AU models not supported|150-600V
