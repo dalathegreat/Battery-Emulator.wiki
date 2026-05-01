@@ -4,7 +4,7 @@
 ## Compatible Solis inverters
 Please note that naming conventions may vary slightly for Solis devices depending on the target market. For example:
 
-S6-EH3P(3–10)K-H-EU (EU model) **VS**  S6-EH3P(3–10)K-H-AU (AU model)
+S6-EH3P(3–10)K-H-EU _(EU model)_ **VS**  S6-EH3P(3–10)K-H-AU `(AU model)`
 
 While the protocol, software, and hardware design are generally identical, the main differences lie in the available local energy network settings and region-specific configurations.
 
