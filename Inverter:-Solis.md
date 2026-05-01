@@ -8,6 +8,8 @@ S6-EH3P(3-10)K-H-EU **(EU Model)**  VS  S6-EH3P(3-10)K-H-AU **(AU Model)**
 
 Protocol/Software and housing is the same, difference is mainly in available local network settings. However, always compare technical datasheets to be as sure as possible and look for your specific model in the list below.
 
+Most Solis inverters have a pretty wide range of battery voltage they can operate with. However, always check if the voltage range of the model you have is working with the battery you plan to use!
+
 * RHI-3P(5-10)K-HVES-5G ✅
 * RHI-3P10K-HVES-5G ✅ (can also use PYLON protocol)
 * S6-EH1P10K-H-US-APST ✅
