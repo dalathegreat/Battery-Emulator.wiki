@@ -5,6 +5,7 @@
 Please note, that naming can be slightly differ for Solis devices depending on the market there are made for. Example:
 
 S6-EH3P(3-10)K-H-EU --> EU Model 
+
 VS
 S6-EH3P(3-10)K-H-AU --> AU Model
 Protocol/Software and housing is the same, difference is mainly in available local network settings. However, always compare technical datasheets to be as sure as possible and look for your specific model in the list below.
