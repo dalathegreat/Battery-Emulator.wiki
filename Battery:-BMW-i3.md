@@ -124,6 +124,9 @@ Below an example wiring diagram
 ##### Stark Box + i3 battery + Fronius Gen24
 [<img alt="Stark Box i3" src="https://github.com/user-attachments/assets/b66a7674-beda-43b1-b798-2e2b5d54a6fd" width="700">](https://github.com/user-attachments/assets/b66a7674-beda-43b1-b798-2e2b5d54a6fd)
 
+##### Stark Box + 2x i3 battery + Fronius Gen24
+<img width="1560" height="1769" alt="image" src="https://github.com/user-attachments/assets/0a2d3dee-e920-4d75-95e9-1329e4691c00" />
+
 ##### SMA Sunny Tripower to Liligo and BMW i3
 [<img alt="SMA i3" src="https://github.com/user-attachments/assets/96d7a08e-04c1-4799-8d1b-9140ef9c7c6a" width="700">](https://github.com/user-attachments/assets/96d7a08e-04c1-4799-8d1b-9140ef9c7c6a)
 
