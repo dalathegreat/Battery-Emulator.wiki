@@ -8,7 +8,7 @@ You can interact with the Battery-Emulator via the built in Webserver. Here you 
 To be able to use the Webserver, you need to connect to the Battery-Emulator to either your home Wifi, or connect directly to the access point that the Battery-Emulator itself is broadcasting.
 
 ### A: Connect to your home network
-To have the Battery-Emulator accessible in your home network, you need to enter your home wifi credentials into the `settings_html.cpp` file. The lines `ssid` and `password` will have placeholders, REPLACE_ME..., this is where you enter your home network credentials. After the file has been modified, flash it onto the hardware via USB.
+To have the Battery-Emulator accessible in your home network, you need to enter your home Wifi credentials into the webserver settings. See the quickstart guide for more information on how to perform the initial Wifi setup.
 
 > [!NOTE]  
 > SSID can max be 63 chars, and password needs to be atleast 8 chars long. Only 2.4Ghz networks are supported, 5Ghz will NOT work! 
