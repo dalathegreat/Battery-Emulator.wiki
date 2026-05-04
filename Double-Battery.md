@@ -92,3 +92,9 @@ Example configuration, Stark CMR + Fronius Gen24 + 2x Nissan LEAF batteries, con
 
 <img alt="image" src="https://github.com/user-attachments/assets/460528ee-cb77-40a8-ab34-1d2296dead27" />
 
+### Example wiring diagram - Stark Box + 2x BMW i3 + Fronius Gen24
+
+<img alt="image" src="https://github.com/user-attachments/assets/eae1fe38-ad2f-4de7-ab56-57cb0606f9bb" />
+
+
+
