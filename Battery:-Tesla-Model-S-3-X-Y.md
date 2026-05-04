@@ -108,6 +108,11 @@ The 650-1000uF (500V) capacitor can be installed inside the battery housing (aka
 This picture shows how to connect the capacitor. If you're using the Tesla HV connector connected outside the pack (recommended) then your load or inverter will be connected to that HV connector and you will only connect the capacitor to the bolts inside shown here.
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/2c6033e7-963a-4193-abd4-44aacc761eec)
 
+If you are adding the capacitor to the outside of battery, connect it to the correct polarity (1=- , 2=+)
+
+<img alt="image" src="https://github.com/user-attachments/assets/c59627d0-6029-4899-8f0a-b52d1697f9d8" />
+
+
 
 ## Low voltage wiring
 The X098 connector has a few connections itself, scroll down to see where the pins should go.
