@@ -6,16 +6,11 @@ The Smart Car platform comes with:
 - 29kWh LFP battery
 - 44kWh LFP battery, 140Ah, 100S, 150x115x30cm dimensions, 350kg
 
+> [!IMPORTANT]
+> There are two versions of the CMP Smart Car platform. One has Borg Warner BMS, the other CATL BMS. At the moment only half of the CMP Smart platform is confirmed working. See the list below for confirmed packs
+
 > [!CAUTION]
 > If the battery is crashed hard, or detects a massive isolation leak, it will lock itself and display Battery Fault Level 5. Currently we have no way to reset this!
-
-44kWh battery
-<img alt="image" src="https://github.com/user-attachments/assets/542b259e-b44d-45f4-acea-5b68303efcc0" />
-
-Inside is 2x 50S modules , total 100S
-<img alt="image" src="https://github.com/user-attachments/assets/4870aa45-2c53-4ce4-8b18-4e5cec230286" />
-
-<img alt="image" src="https://github.com/user-attachments/assets/29763035-0068-489b-a50c-6588e2829e17" />
 
 The following vehicles are part of the CMP Smart Car platform according to Wikipedia
 - Citroën C3 (CC21) (2022–present, Asia, South Africa, Latin America)[21]
@@ -28,6 +23,15 @@ The following vehicles are part of the CMP Smart Car platform according to Wikip
 - Fiat Multipla (coming 2025)[24][25][26]
 - Fiat pickup (coming 2025)
 - Fiat Fastback (coming 2026)
+
+
+44kWh battery
+<img alt="image" src="https://github.com/user-attachments/assets/542b259e-b44d-45f4-acea-5b68303efcc0" />
+
+Inside is 2x 50S modules , total 100S
+<img alt="image" src="https://github.com/user-attachments/assets/4870aa45-2c53-4ce4-8b18-4e5cec230286" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/29763035-0068-489b-a50c-6588e2829e17" />
 
 ## Connectors
 From left to right, liquid cooling ports, HV connector, LV connector
