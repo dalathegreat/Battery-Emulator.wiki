@@ -18,6 +18,8 @@ The same Stellantis eCMP platform integration can be used for **some** Toyota/Ci
 #### V1 vs V2 VANs
 Only V1 VAN packs work, V2 does not. You can spot the V1 by looking at the small HV connector which has 4 screws. On the V2, this connector is larger and has two screws.
 
+<img alt="image" src="https://github.com/user-attachments/assets/eaf73a8d-995f-47da-8ccf-48e190b56171" />
+
 - Toyota Proace / Proace Verso Electric ✔️
 - Citroën e-Jumpy / e-SpaceTourer ✔️
 - Fiat Scudo / Ulysse Electric ✔️
