@@ -119,6 +119,7 @@ LFP low voltage connector in stock on Mouser incase you are not able to get the 
 - Pins 0.3 to 0.5 mm$`^2`$: SZRO-A021T-M0.64 
 - Pins 0.75 to 0.85 mm$`^2`$: SZRO-A031T-M0.64 
 - Dummy Plug: WPHDP-H-1A-H
+- Aliexpress: https://aliexpress.com/item/1005010560783903.html
 
 ### Disabling isolation monitoring via HW modification
 
