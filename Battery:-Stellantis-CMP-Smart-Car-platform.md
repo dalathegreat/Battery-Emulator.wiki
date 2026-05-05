@@ -6,9 +6,6 @@ The Smart Car platform comes with:
 - 29kWh LFP battery
 - 44kWh LFP battery, 140Ah, 100S, 150x115x30cm dimensions, 350kg
 
-> [!IMPORTANT]
-> There are two versions of the CMP Smart Car platform. One has Borg Warner BMS, the other CATL BMS. At the moment only half of the CMP Smart platform is confirmed working. See the list below for confirmed packs
-
 > [!CAUTION]
 > If the battery is crashed hard, or detects a massive isolation leak, it will lock itself and display Battery Fault Level 5. Currently we have no way to reset this!
 
