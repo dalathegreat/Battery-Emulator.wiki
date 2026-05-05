@@ -207,7 +207,7 @@ For T2CAN you can get a MCP2518FD and set it up as classic CAN. The 2 onboard CA
 Currently you cant clear the 2nd battery error codes from BE, only the 1st battery.
 
 Schematics below. As always - take extra care when working with HV batteries
-<img width="760" height="677" alt="double-ecmp-battery-emulator" src="https://github.com/user-attachments/assets/51adb5ee-c9ee-4fbc-a108-1517359cc35e" />
+<img alt="double-ecmp-battery-emulator" src="https://github.com/user-attachments/assets/51adb5ee-c9ee-4fbc-a108-1517359cc35e" />
 
 
 NOTE: When  
