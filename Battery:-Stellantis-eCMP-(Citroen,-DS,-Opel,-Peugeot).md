@@ -15,6 +15,9 @@ The following eCMP ( Peugeot, Citroën, DS, Opel/Vauxhall ) batteries are curren
 ### Supported 50kWh & 75kWh VAN? platform batteries
 The same Stellantis eCMP platform integration can be used for **some** Toyota/Citroen/Fiat/Opel/Peugeot/Vauxhall van batteries. These batteries come in 50 and 75kWh sizes. It is still unclear what packs work, and which require more integration. It is also unclear what specific platform these batteries are.
 
+#### V1 vs V2 VANs
+Only V1 VAN packs work, V2 does not. You can spot the V1 by looking at the small HV connector which has 4 screws. On the V2, this connector is larger and has two screws.
+
 - Toyota Proace / Proace Verso Electric ✔️
 - Citroën e-Jumpy / e-SpaceTourer ✔️
 - Fiat Scudo / Ulysse Electric ✔️
