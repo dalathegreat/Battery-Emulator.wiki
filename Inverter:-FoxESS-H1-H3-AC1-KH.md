@@ -60,7 +60,7 @@ For this inverter type, use the option called "FoxESS compatible HV2600/ECS4100"
 
 ## Installation examples
 Feel free to add your own images here!
-![alt]([url=https://postimg.cc/vg0LRy3j][img]https://i.postimg.cc/vg0LRy3j/shared-image.jpg[/img][/url])
+[![shared-image.jpg](https://i.postimg.cc/Y0HXWqgp/shared-image.jpg)](https://postimg.cc/vg0LRy3j)
 
 # Video Guide
 To aid installation Battery Man has produced a video series using the H3 Pro inverter which documents an install with Tesla LFP batteries and both the LilyGo and Stark CMR. There is a full playlist touching on different aspects
