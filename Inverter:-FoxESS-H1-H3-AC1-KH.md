@@ -59,7 +59,6 @@ For this inverter type, use the option called "FoxESS compatible HV2600/ECS4100"
 | Unable to force charge after inverter firmware update | Remote control has been disabled as part of an update. On the inverter, go in to Settings -> Feature -> Remote Control and select **Enable** |
 
 ## Installation examples
-![alt](https://i.postimg.cc/BQ166SgV/shared-image.jpg)
 ![alt](https://i.postimg.cc/yYzdDqbW/Whats-App-Image-2026-05-06-at-16-41-16.jpg)
 
 Feel free to add your own images here!
