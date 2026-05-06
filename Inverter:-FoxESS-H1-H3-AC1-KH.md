@@ -60,6 +60,7 @@ For this inverter type, use the option called "FoxESS compatible HV2600/ECS4100"
 
 ## Installation examples
 ![alt](https://i.postimg.cc/BQ166SgV/shared-image.jpg)
+
 Feel free to add your own images here!
 
 
