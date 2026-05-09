@@ -168,7 +168,8 @@ BATTERY_TYPE 131
 1. Communicate to battery and identify issues
 2. Physical repair battery 
 3. Built and connect ODIS via bridge
-3. Battery unlock procedure
+4. Battery unlock procedure
+
 
 ## Tools:
   * T25 Torx to open metal cover
@@ -187,6 +188,51 @@ BATTERY_TYPE 131
 
 > **Welded contactor locked:**
 > On the "More Battery Info" page the error "Welded contactors" has the state "At least 1 contactor welded"
+
+
+## Clearing Crash log from MEB using ODIS V25:
+
+1. First go to Self-diagnoses, ODIS will try to detect the VIN but it will fail. This can take some time just wait. When it does fail you can add a VIN. Any VIN shut work: WVGZZZE2ZPE010564 then Start OBD to launch ODIS.
+<img width="1910" height="1036" alt="image" src="https://github.com/user-attachments/assets/865ebd43-63a2-49e9-afd6-a6d1e3d7548c" />
+
+2. After starting ODIS you get this screen where you can select the the vehicle.
+<img width="1917" height="1033" alt="image" src="https://github.com/user-attachments/assets/74bb9f76-bc7d-4b1f-8eca-f6d240f9ab93" />
+
+3. We need to access 008C just double click it.
+Sometimes this will throw a error, When it does just restart the ODIS gateway and continue.
+<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/6a299a41-8a1e-422b-8815-1d94ced097dc" />
+
+4. When we have selected 008C we get the following screen.
+<img width="1579" height="638" alt="image" src="https://github.com/user-attachments/assets/0bd3043b-5d76-48bf-8513-9813e75174a2" />
+
+5. Here we can see the Crash log is active.
+<img width="1918" height="1030" alt="image" src="https://github.com/user-attachments/assets/fe47df75-19b5-4d13-bc52-7757c085821f" />
+
+6. Now we go to Access Authorization. And press the small green arrow.
+<img width="1916" height="1034" alt="image" src="https://github.com/user-attachments/assets/44e0e327-e1e1-4c01-84d1-8a9c774c436c" />
+
+7. To get access we use code 20103 and press implement.
+<img width="1919" height="1028" alt="image" src="https://github.com/user-attachments/assets/1e191a7f-41ed-435d-a924-e9aa518e6600" />
+
+8. Next up we change to basic settings and press the small green error again. Then we can start clearing the crash log memory.
+<img width="1919" height="1029" alt="image" src="https://github.com/user-attachments/assets/e1cca77b-f3b6-4133-8222-15817d4f42ab" />
+
+9. In basic settings we select DTC memory entry deletion trigger and move it to the right with the arrows in the middle. Next, we press next (Arrow on bottom right above red cross). again we press next on the page that follows
+<img width="1919" height="1031" alt="image" src="https://github.com/user-attachments/assets/9ee8e91a-ae2e-4660-9344-80f51874420e" />
+
+10. We see a load of entries but the one we need is the Crash signal. Just search for it and move it to the right. Only clear this one!
+<img width="1919" height="1031" alt="image" src="https://github.com/user-attachments/assets/a95c5d02-1898-4b27-8c23-1b761a98dd45" />
+
+11. Now press start and go back to DTC Memory by the small arrow top right.
+<img width="1919" height="1031" alt="image" src="https://github.com/user-attachments/assets/15e6d950-a76b-4ea7-a592-aa8d071e1535" />
+
+12. Finally, to clear out the crash log press OBD-System and Oke on the next screen.
+<img width="1918" height="1028" alt="image" src="https://github.com/user-attachments/assets/bef26bff-239a-4c6a-99cf-dc1c095bd47c" />
+
+13. If all went successfully we shut see no more crash log after pressing Update NOW
+<img width="1919" height="1038" alt="image" src="https://github.com/user-attachments/assets/e56afa3d-c365-452d-ab5a-7af52f3a0f5e" />
+
+
 
 ### Battery repair procedures
 
