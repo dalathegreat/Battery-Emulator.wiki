@@ -232,6 +232,94 @@ Sometimes this will throw a error, When it does just restart the ODIS gateway an
 13. If all went successfully we shut see no more crash log after pressing Update NOW
 <img width="1919" height="1038" alt="image" src="https://github.com/user-attachments/assets/e56afa3d-c365-452d-ab5a-7af52f3a0f5e" />
 
+### Battery disassemble, and replace pyrofuse steps
+
+1: Remove all little torx screws around the top. There are many, so kame use of a electric impact srewdriver. (TX20)
+<img width="3000" height="4000" alt="20260509_092112" src="https://github.com/user-attachments/assets/3c084d0c-dcbc-40ca-8608-aeb619a974f6" />
+
+2: Remove the larger big head bolts, coated in paraffin. (TX30) Remove the 4 big lug nuts (28mm). They are really tight. If you have a large impact, i'd advise on that.
+<img width="3000" height="4000" alt="20260509_092547" src="https://github.com/user-attachments/assets/715322b3-ce8d-483e-8db7-f6085436c502" />
+
+3: Remove the lid, so you can access the BMS and remove its orange protection cap. (its a loose fit, just grab it and lift the cap.)
+<img width="3000" height="4000" alt="20260509_093624" src="https://github.com/user-attachments/assets/822ccc3a-7617-49d1-ae87-ccfe56e1a2e2" />
+
+4: BMS top view
+<img width="3000" height="4000" alt="20260509_093628" src="https://github.com/user-attachments/assets/7a0d5102-5553-4b16-84e5-27409443a4ac" />
+
+5: Remove both high voltage bus bars, preferrably with insulated tools (TX30)
+<img width="3000" height="4000" alt="20260509_093752" src="https://github.com/user-attachments/assets/d17ee0d3-133f-4973-b498-4b5ca4051e06" />
+
+6: Pull the red lid up to unlock the connector and get it out of the BMS.
+<img width="3000" height="4000" alt="20260509_093848" src="https://github.com/user-attachments/assets/560a51b0-e717-42e5-a113-d953c2aebafa" />
+
+7: Push both sides of this connector and pull it up.
+<img width="3000" height="4000" alt="20260509_093912" src="https://github.com/user-attachments/assets/279c376f-2349-428a-a3a7-77b6d02d364d" />
+
+8: The black connectors just have a locking latch. Put them to the side and light pull to get them out. (mark them R and L to avoid swapping) The pyrofuse can be a bit stuck. just wiggle with a small srewdriver.
+<img width="3000" height="4000" alt="20260509_094207" src="https://github.com/user-attachments/assets/a28feadd-42cc-47d7-8698-468ca3c4ee95" />
+
+9: Loosen all 4 long boths in the corner of the BMS. Loosen the 4 black bolts of the bussbar. Put a small screwdriver under the BMS in order to loosen the adhesive thermal paste, and push it as far to the back as possible to create space for the bussbar.
+<img width="3000" height="4000" alt="20260509_094232" src="https://github.com/user-attachments/assets/e9712991-8910-400c-b903-a5ac78bb704b" />
+
+10: When you know, its easy. Spoiler: lift the bussbar vertically and lift it. :)
+<img width="3000" height="4000" alt="20260509_094426" src="https://github.com/user-attachments/assets/0418c87c-0146-4c06-98cc-cc98c909ac31" />
+
+11: All clear to take it out
+<img width="3000" height="4000" alt="20260509_094437" src="https://github.com/user-attachments/assets/48cb4e34-5526-47b5-98d7-7d4b24b32c92" />
+
+12: There are small locking hooks on the left and the right. Push them in with a screwdriver while you pull upwards. You can put a screwdriver on the corners to push the lid up. (keep the locking hooks in your line of attention! )
+<img width="3000" height="4000" alt="20260509_094604" src="https://github.com/user-attachments/assets/26de8d16-d247-4bad-9dd7-8e627331a7fb" />
+<img width="3000" height="4000" alt="20260509_094607" src="https://github.com/user-attachments/assets/3b64b611-790c-46a6-9f1e-21e9b7131497" />
+
+13: Opened
+<img width="3000" height="4000" alt="20260509_094639" src="https://github.com/user-attachments/assets/21319934-d6f9-4e98-aa70-adb8e9cf44a6" />
+
+14: The cu
+<img width="3000" height="4000" alt="20260509_094649" src="https://github.com/user-attachments/assets/6184b7f5-1774-47e3-b2c2-79cbf99c02ec" />
+lprit: defective pyrofuse.
+
+15: When disassembled, measure your pyrofuse. There are 2 dimensions: one 83mm long and one 85 mm long. Holes of 7mm at 63 vs 70mm heart to heart. I used a nickeplated grounding bar of 20mm wide and 6mm thick, capable of 360 amps.
+<img width="3000" height="4000" alt="20260509_094727" src="https://github.com/user-attachments/assets/fca20d17-4eec-479f-b6a4-fc5c441d3fff" />
+<img width="4000" height="3000" alt="20260509_094734" src="https://github.com/user-attachments/assets/6909d0ee-4706-41be-8a16-2d9dc7971ddd" />
+<img width="4000" height="3000" alt="20260509_094736" src="https://github.com/user-attachments/assets/379099d5-0e36-4abe-9f6c-b4c2ae291d84" />
+
+16: Note the differences
+<img width="4000" height="3000" alt="20260509_095023" src="https://github.com/user-attachments/assets/bda2319b-c41c-496a-b3c8-ffec296b7c2e" />
+
+17: try to recoup the pins of the pyrofuse.
+<img width="4000" height="3000" alt="20260509_100746" src="https://github.com/user-attachments/assets/a7296d59-58b0-4da2-91dc-d90b6189ddbb" />
+
+18: Bussbar in place
+<img width="3000" height="4000" alt="20260509_105037" src="https://github.com/user-attachments/assets/f06f3cff-6db1-4840-bbb6-44a971a8a956" />
+<img width="3000" height="4000" alt="20260509_105039" src="https://github.com/user-attachments/assets/f2041e8e-2493-4659-8e38-af161e96e3d8" />
+<img width="3000" height="4000" alt="20260509_105041" src="https://github.com/user-attachments/assets/17d4d68d-b7ee-4884-916a-bdcf61d972ba" />
+<img width="4000" height="3000" alt="20260509_105110" src="https://github.com/user-attachments/assets/f3fe03af-ca64-4b7c-b8d6-f6aaebd732e6" />
+
+19: close it up
+<img width="3000" height="4000" alt="20260509_105329" src="https://github.com/user-attachments/assets/4b901484-d390-47c4-8c4b-b77a1191d985" />
+
+20: the recouped pins connected to a 2,7 Ohm resistor, isolated with schrinktube
+<img width="4000" height="3000" alt="20260509_130711" src="https://github.com/user-attachments/assets/fc9087bd-9cda-46c8-8a69-770031a99312" />
+
+21: install it on the pyrofuse connector
+<img width="3000" height="4000" alt="20260509_131021" src="https://github.com/user-attachments/assets/4907af76-1150-4746-997d-95b3147659ff" />
+
+22: Put a schrinktube on the connector and resistor so it cant come loose.
+<img width="3000" height="4000" alt="20260509_131102" src="https://github.com/user-attachments/assets/43b55864-6634-4ed6-b987-30f0855f45ba" />
+<img width="3000" height="4000" alt="20260509_131104" src="https://github.com/user-attachments/assets/f394943a-0943-4063-93b8-65c10be000c0" />
+
+23: install everything in reversed order. Dont forget the cable ties to keep it all in place.
+<img width="3000" height="4000" alt="20260509_131517" src="https://github.com/user-attachments/assets/3b0dd885-c866-48bf-8506-6c24a8cc2166" />
+
+24: Install the 2 high voltage bussbars. Dont be afraid of a little protest; its charging the capacitors and electronics. (be very careful though! High voltage DC is really not to be joking with!)
+<img width="3000" height="4000" alt="20260509_131602" src="https://github.com/user-attachments/assets/d8b54d72-1ecd-4925-9dff-91a265cf5208" />
+
+25: Put the orange cap on, and assemble the lid again. (i'd advise on testing first.)
+<img width="4000" height="3000" alt="20260509_131611" src="https://github.com/user-attachments/assets/54ef0f53-0d97-4320-a1aa-63bfd925bc7d" />
+
+
+Good luck, and have fun with your beautiful battery!!
+
 
 
 ### Battery repair procedures
