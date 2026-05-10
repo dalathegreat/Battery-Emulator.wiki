@@ -16,6 +16,7 @@ If you get events like  BATTERY_MISSING or INVERTER_MISSING, you need to check t
 * Make sure the Webserver settings is configured correctly, with the right CAN configuration. Example, make sure the Battery is configured to use the correct CAN interface if you see BATTERY_MISSING, for instance if you use LilyGo T-2CAN and connect the battery to CAN-A, configure that port under the Battery Interface.
 * Make sure you have flashed the correct software onto your Battery-Emulator board (T-CAN485 instead of T-2CAN is a classic mistake)
 * Make sure all CAN devices are turned ON. Verify that the device you are troubleshooting is getting 12V, and that the device is consuming power (typically a few 100mA)
+* Verify that the 12V source provides enough voltage. 13.5V is good, 11V will cause issues
 * Make sure the polarity of High/Low is correct. High goes to High, Low to Low
 * Make sure the terminating resistors are correct. CAN networks should have two 120 Ohm resistors in each end of the network. With everything OFF, you can measure resistance between CAN-H and CAN-L. The result should be 60 Ohm. If it shows 120 Ohm, one resistor is missing at an end. If it shows 40 Ohm, you have too many terminating resistors.
 * On the LilyGo, the termination resistor can be removed like shown here:
