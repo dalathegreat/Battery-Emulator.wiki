@@ -59,8 +59,8 @@ For this inverter type, use the option called "FoxESS compatible HV2600/ECS4100"
 | Unable to force charge after inverter firmware update | Remote control has been disabled as part of an update. On the inverter, go in to Settings -> Feature -> Remote Control and select **Enable** |
 
 ## Installation examples
-![alt](https://i.postimg.cc/yYzdDqbW/Whats-App-Image-2026-05-06-at-16-41-16.jpg)[![image.png](https://i.postimg.cc/2yR36pxF/image.png)](https://postimg.cc/wy29fGZ7)
-FOX H1-6.0-E and zoe 26 kwh
+![alt](https://i.postimg.cc/yYzdDqbW/Whats-App-Image-2026-05-06-at-16-41-16.jpg)
+FOX H1-6.0-E and renault zoe 26 kwh
 Feel free to add your own images here!
 
 
