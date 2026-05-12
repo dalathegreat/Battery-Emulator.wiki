@@ -45,6 +45,8 @@ Save and reboot. Open the "CAN logger" page
 
 You can see  both RX0/TX1 (CAN) function, and RX6/TX3 (CAN-FD). In this successful test both CAN buses can send and receive, since both are visible in the log :heavy_check_mark: 
 
+Bonus: You can also use this handy automated test page for the Stark CMR: https://redispose.se/tests/ For all other hardwares, the above mentioned is a good test!
+
 ## CAN grounding practices
 
 CAN networks are vulnerable to lightning strikes. [See the dedicated wiki page for this for more info](https://github.com/dalathegreat/Battery-Emulator/wiki/Lightning-strike) :cloud_with_lightning: 
