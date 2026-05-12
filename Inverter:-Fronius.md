@@ -140,14 +140,38 @@ Once you have your battery connected to the Fronius, it is possible to add addit
 - [SBAM](https://github.com/atbore-phx/sbam/tree/main) Charge Fronius battery using SolCast weather forecast.
 - https://github.com/callifo/fronius_modbus This integration gives you full control over the charge and discharge of the battery.
 
-## Notes on offgrid/backup power use
-Symo Gen24 Gen24 inverters that are smaller than 6.0kW do **not** support running full backup mode (Primo 5.0 has support). On these smaller inverters, your best bet is to utilize the PVpoint outlet to get power out of the battery.
+## Off-Grid/Backup Configuration
 
-Smartmeter is mandatory for battery use!
+Symo/Primo Gen24 inverters that are smaller than 6.0kW do **not** support running full backup mode (Primo 5.0 has support). On these smaller inverters, your best bet is to utilize the PVpoint outlet to get power out of the battery.
 
-Also note, that Fronius officially supports 2000h offgrid per yer on the Gen24. Exceeding this hour count voids the warranty. 
+A Smart-Meter is mandatory for battery use when connected to a grid (or generator). However, the Gen24 can run 'Off-Grid' if configured specifically for this scenario and limitations. 
 
-To get around this offgrid limitation, you can create a microgrid using a 48V battery that powers a small inverter, and then connect the Gen24 to this microgrid. Then it will be essentially offgrid, without incrementing the 2000h max counter. Example of this running successfully has been done with a Victron a 7.2kwh(LV) , and FroniusGen24 with a 75Kwh battery(HV)
+To run the Gen24 as off-grid but have the facility to connect to a grid (or generator) at some point, then you must follow the Full-Backup configuration design as documented by Fronius. 
+
+If you intend to never connect the inverter to a grid source (or generator), then you can hard wire the Gen24 in Full-Backup mode. In both cases, the smart-meter **MUST NOT** be detected when running in Full-Backup mode. 
+
+If needed for a future grid or generator power source, the smart-meter can be wired in as per normal ready for a grid or generator input, but the modbus comms (D+) must be disconnected to ensure it does not send data to the Gen24. If the gen24 detects a smart-meter when running in full-backup, then it assumes the grid is connected and will shutdown the inverter and not work reliably.  
+
+To hard wire the Gen24 as off-grid and 'cold-start' using the EV battery pack or PV, I/O pins 6 and 7 need to be jumpered to the V+ on the I/O connector as shown below. 
+
+<img width="403" height="478" alt="Screenshot 2026-05-12 at 12 19 41 pm" src="https://github.com/user-attachments/assets/86ee800b-46ea-4e33-9fb6-e0f9e7d24652" />
+
+Additionally, Full-Backup mode needs to be configured on the Gen24 as follows:
+
+<img width="610" height="671" alt="image" src="https://github.com/user-attachments/assets/cfef8792-eaa9-4aa9-92ae-eafeb6e2371b" />
+
+Pin0 is not used when hard wiring for full backup. Pin0 is used for automatic switchover to full-backup int the event of a grid failure. Follow the Fronius documentation for this type of configuration. 
+
+The Fronius Gen24 configuration documents describe both automatic and manual switch-over to backup mode using combination of switches and/or relays. Both options can be commercially sourced if you need a non hard-wired off-grid only solution. 
+
+**IMPORTANT NOTE: **
+When running as Full-Backup, the inverter will run at 53Hz. As such, no other inverter can be active on the AC circuit. Only the Gen24 can be providing power! If you need additional power, then a true Micro-Grid should be used (AC coupling with Victron etc)  
+
+Also note, that Fronius officially supports 2000h off-grid (full-backup) per year on the Gen24. Exceeding this hour count voids the warranty. There is no reports of any inverters shutting down after 2000hours. 
+
+If you dont intend to run To get around this off-grid limitation, you can create a microgrid using a 48V battery that powers a small inverter, and then connect the Gen24 to this microgrid. Then it will be essentially offgrid, without incrementing the 2000h max counter. Example of this running successfully has been done with a Victron a 7.2kwh(LV) , and FroniusGen24 with a 75Kwh battery(HV)
+
+All normal earthing requirements when running in 'off-grid' must still be followed. Consult a qualified electrician for advice. 
 
 ## Notes on capacity reporting
 Fronius supports 22kWh BYD batteries, and the protocol has a max value of 65535 Wh (unsigned 16bit value) for reporting Wh towards inverter. That means we have to restrict reported Wh number towards the inverter, for example when using a 75kWh Tesla battery, it will show up as max 60kWh in Fronius portal.
