@@ -109,7 +109,7 @@ Enable the `CMFA platform, 27 kWh battery` option in the software
 
 Do **NOT** use PWM contactor control.
 
-Spring keeps the HV voltage between 218V (0% SOC) and 304V (100% SOC)
+Spring keeps the HV voltage between 220V (0% SOC) and 296V (100% SOC)
 You can adjust SOC min percentage and SOC max percentage from the emulator settings to keep the battery voltage somewhere in the above voltage range. Like -5 / 85 with current build (june 2025)
 
 This battery also benefits from automated 30s daily resets, like the [Nissan LEAF platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200#periodic-restart-of-bms). This can be automated with BMS power output.
