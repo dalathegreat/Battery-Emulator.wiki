@@ -14,7 +14,7 @@ Before being able to use OTA update, ensure you have the following prerequisites
 * Start by navigating to the web address (Note that IP will be different compared to direct / router connection)
 * At the bottom of the page, click the "Perform OTA update"
 
-![image](https://github.com/user-attachments/assets/d14e3026-79b0-493f-baa8-a7765f2cca95)
+<img alt="image" src="https://github.com/user-attachments/assets/0e2ab64b-4176-4ca2-8b09-7fe832fba59c" />
 
 * On the ElegantOTA page, select the "Select file" option
 
