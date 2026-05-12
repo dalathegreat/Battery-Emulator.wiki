@@ -28,6 +28,23 @@ If you get events like  BATTERY_MISSING or INVERTER_MISSING, you need to check t
 * Try a different powersupply for the board. Powering it via USB from a computer can cause noise on the signal output. Powerbank or phone charger might have cleaner voltage output. If you see CAN_TX_FAILURE occasionally your powersupply might be noisy
 * If you are using a board like T-2CAN, it requires 12V to activate the CAN chips, simply powering it via USB is not enough!
 
+### Loopback testing
+To verify that the CAN channels on the Battery-Emulator hardware you have are working properly, you can perform a loopback test. This can be done by connecting two CAN channels together
+
+Example, loopback test on Stark CMR to verify that both hardware channels are OK
+<img alt="image" src="https://github.com/user-attachments/assets/f1be5044-f2bb-49a2-b2e3-6a399ecde0b3" />
+
+In the Software, enable the following options as a test,
+Sono Motors on CAN1, Schneider Inverter on CANFD2
+
+<img alt="image" src="https://github.com/user-attachments/assets/adf438dd-6106-471c-b922-4896cda46c3b" />
+
+Save and reboot. Open the "CAN logger" page
+
+<img alt="image" src="https://github.com/user-attachments/assets/a49e9193-47bd-4fa7-a6c4-20b9d95c37d4" />
+
+You can see  both RX0/TX1 (CAN) function, and RX6/TX3 (CAN-FD). In this successful test both CAN buses can send and receive, since both are visible in the log :heavy_check_mark: 
+
 ## CAN grounding practices
 
 CAN networks are vulnerable to lightning strikes. [See the dedicated wiki page for this for more info](https://github.com/dalathegreat/Battery-Emulator/wiki/Lightning-strike) :cloud_with_lightning: 
