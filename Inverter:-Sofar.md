@@ -28,9 +28,11 @@ For this inverter type, use the option called "Sofar BMS (Extended) via CAN" und
 > [!IMPORTANT]  
 > If you try to use Pylon: The Pylon protocol is very versatile. By default we emulate a 4x96V Force H2 battery. Not all inverters like this setup, so please adjust the configuration if needed.
 
-Note also that Sofar inverters need to have some special flags set in the Pylon. SEND_1 , INVERT_LOW_HIGH_BYTES and SET_30K_OFFSET
+Note also that Sofar inverters need to have some special flags set in the Pylon. Send Group: 1 , Inverter Byteorder :heavy_check_mark: and 30k offset :heavy_check_mark:
 
-Due to this, it is better to use Sofar CAN instead!
+<img alt="image" src="https://github.com/user-attachments/assets/3b059b6d-1332-44a7-b4d6-7f37596d6c20" />
+
+Due to this, it is better to use Sofar CAN instead! But Pylon is viable if you want the inverter/battery to be able to share the CAN channel
 
 ## Inverter Wiring
 Connect HV cables to battery terminals using OEM connectors. Highly advised to add ~32A DC fuse between.
