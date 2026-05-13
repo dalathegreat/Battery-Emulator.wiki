@@ -127,7 +127,10 @@ Some users experience a phenomenon where the battery’s SOC appears to drift wh
 Repeat this procedure when necessary.
 
 ## How do I unlock a crashed battery?
-There are two methods to try and unlock the battery. Note, not everyone is able to unlock the battery for some reason still unknown. The methods are via More Battery Info page, and alternatively via CAN Replay
+There are two methods to try and unlock the battery. The methods are via More Battery Info page (easy), and alternatively via CAN Replay (harder)
+
+> [!IMPORTANT]
+> To be able to unlock, you need separate control over B+ and IGN pin going towards battery (The two 12V pins on the battery). These need to be powered on/off in a specific sequence 
 
 ### More Battery Info Unlock
 There is a button in the "More Battery Info" page in the webserver, that when pressed will attempt to unlock the crashed battery.
