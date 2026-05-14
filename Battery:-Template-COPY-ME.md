@@ -4,6 +4,9 @@
 ## Compatible batteries
 For this platform...
 
+### Physical dimensions
+Pack size, weight, example pic
+
 ## Software configuration
 For this battery type, use the option called "XYZ" under the "Battery Protocol" section
 
