@@ -5,8 +5,14 @@
 For this platform...
 - Model year, energy amoung
 
-### Physical dimensions
-Pack size (LxWxH), weight, example pic
+### Physical Dimensions
+
+| Parameter | Value |
+|----------|-------|
+| Pack Size (L × W × H) | <!-- e.g. 2400 × 1500 × 150 mm --> |
+| Weight | <!-- e.g. 540 kg --> |
+
+> **Battery holder frame design:** <!-- Link to frame design if available -->
 
 ## Software configuration
 For this battery type, use the option called "XYZ" under the "Battery Protocol" section
@@ -14,20 +20,34 @@ For this battery type, use the option called "XYZ" under the "Battery Protocol" 
 ## Part numbers 
 Part numbers for connectors/cables, along with purchase links to ebay/aliexpress
 
+| Component | Part Number | Purchase Link |
+|-----------|-------------|---------------|
+| <!-- e.g. HV Connector --> | <!-- e.g. TE 123456 --> | [eBay](#) / [AliExpress](#) |
+
 ## Wiring, Low voltage connector
 Post picture of LV connector
 Add diagram of LV connections needed
 
-- 12V consumption (Peak start/Cont): xA / yA
-
-- CAN or CAN-FD? 
-
-- CAN controlled contactors? Externally controlled contactors?
+| Parameter | Value |
+|----------|-------|
+| 12V Consumption — Peak Start | <!-- e.g. 15 A --> |
+| 12V Consumption — Continuous | <!-- e.g. 5 A --> |
+| CAN type | <!-- CAN or CAN-FD or RS485 --> |
+| Contactor Control | <!-- CAN-controlled or Externally controlled --> |
 
 ## Wiring, High voltage connector
-- [x] Interlock required for operation?
-- Number of interlocks needed to be seated: X
+
+<!-- Add a photo of the HV connector and a wiring diagram below -->
+
+| Parameter | Value |
+|----------|-------|
+| Interlock Required | <!-- Yes / No --> |
+| Number of Interlocks | <!-- e.g. 2 --> |
 
 ## Troubleshooting tips
 
+<!-- Document common issues and their solutions -->
+
 ## Example picture from completed install
+
+<!-- Add a photo of a finished installation for reference -->
