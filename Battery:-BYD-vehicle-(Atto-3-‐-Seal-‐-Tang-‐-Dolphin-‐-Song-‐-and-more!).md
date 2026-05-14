@@ -131,7 +131,9 @@ There are two methods to try and unlock the battery. The methods are via More Ba
 
 > [!IMPORTANT]
 > To be able to unlock, you need separate control over B+ and IGN pin going towards battery (The two 12V pins on the battery). These need to be powered on/off in a specific sequence
-Pin 4 12v+ bms
+
+Pin 4 12v+ BMS
+
 Pin 5 12v+ ignition
 
 
