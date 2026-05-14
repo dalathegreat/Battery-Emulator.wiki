@@ -14,6 +14,12 @@ For this platform...
 
 > **Battery holder frame design:** <!-- Link to frame design if available -->
 
+### Special considerations
+- Requires external voltage to start?
+- Risk being permantently crashlocked?
+- Needs to be opened and modified internally to work?
+- More?
+
 ## Software configuration
 For this battery type, use the option called "XYZ" under the "Battery Protocol" section
 
