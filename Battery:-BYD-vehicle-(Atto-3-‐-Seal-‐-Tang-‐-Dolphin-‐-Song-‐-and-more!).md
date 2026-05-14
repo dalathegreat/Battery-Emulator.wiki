@@ -130,7 +130,10 @@ Repeat this procedure when necessary.
 There are two methods to try and unlock the battery. The methods are via More Battery Info page (easy), and alternatively via CAN Replay (harder)
 
 > [!IMPORTANT]
-> To be able to unlock, you need separate control over B+ and IGN pin going towards battery (The two 12V pins on the battery). These need to be powered on/off in a specific sequence 
+> To be able to unlock, you need separate control over B+ and IGN pin going towards battery (The two 12V pins on the battery). These need to be powered on/off in a specific sequence
+Pin 4 12v+ bms
+Pin 5 12v+ ignition
+
 
 ### More Battery Info Unlock
 There is a button in the "More Battery Info" page in the webserver, that when pressed will attempt to unlock the crashed battery.
