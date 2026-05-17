@@ -18,7 +18,9 @@ For this inverter type, use the "Pylon HV" option which is found under the "Inve
 
 Hoymiles's battery compatibility list claims compatibility with BYD HVS too, but the protocol doesn't seem to match BE implementation.
 
-TODO add pic of config
+<img width="788" height="473" alt="image" src="https://github.com/user-attachments/assets/c2f52de5-eea3-49cc-ba7e-3324468ca222" />
+
+TODO: Try with the default 'PYLONTECH' manufacturer name
 
 ## Installation examples
 TODO add pic of working setup
