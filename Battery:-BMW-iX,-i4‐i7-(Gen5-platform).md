@@ -105,3 +105,11 @@ Since the integration has not figured out how to close contactors,we let the Bat
 This diagram assumes using manual contactor control (you will have to make up a 4 pin passthrough inside the battery from the SME/BMU to the spare pins on the external case). Pinout for the contactor connector is above. You can combine all 3 negative contactor connections, leaving the other 3 spare pins for the individual positives. 2WD and 4WD can vary for CANFD pinout - so check!
 
 ![example wiring](https://github.com/user-attachments/assets/341cbda5-2fc5-46bf-a674-2aa203236b29)
+
+## Note on Diagnostic trouble codes (DTC)
+You can read active DTCs via the More Battery Info page. Note that some code will always be active, plus if your battery has been crashed in the past there will be more codes.
+
+Example, working setup with balancing confirmed, on a crashed pack. These DTCs still active
+
+<img alt="image" src="https://github.com/user-attachments/assets/234fceae-4204-4b25-b1d4-d31c3dd57e86" />
+
