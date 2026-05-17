@@ -24,10 +24,10 @@ A checkbox indicates that the battery has been tested and confirmed working
 
 ## Wiring diagram, Low Voltage
 
-Detailed LV connector C144 pin description
-
 A replacement LV connector can be purchased from AliExpress. 
 https://www.aliexpress.com/item/1005008121256506.html
+
+Detailed LV connector C144 pin description
 
 [C144.pdf](https://github.com/user-attachments/files/22634843/C144.pdf)
 
