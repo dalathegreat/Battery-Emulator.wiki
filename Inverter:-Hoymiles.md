@@ -14,9 +14,11 @@ The Hoymiles inverter works via CAN.
     * Pin 4 CAN-H , and Pin 5 CAN-L. With default Ethernet cable color scheme, that's solid blue for CAN-H and blue-white for CAN-L. (See Hoymiles manual for further details)
 
 ## Which protocol to use
-For this inverter type, use the "Pylon HV" option which is found under the "Inverter Protocol" setting. Also required to enable the "30k offset", and the "Invert byteorder" option. The inverter **will not** see correct data unless you enable these options.
+For this inverter type, use the "Pylon HV" option which is found under the "Inverter Protocol" setting. Also required to enable the "30k offset", and the "Invert byteorder" option. The inverter **will not** see correct data unless you enable these options. 
 
 Hoymiles's battery compatibility list claims compatibility with BYD HVS too, but the protocol doesn't seem to match BE implementation.
+
+Note that Hoymiles inverter talks classic CAN, not CAN-FD, which in the screenshot's just the name of the second CAN port in a Stark CMR.
 
 <img width="788" height="473" alt="image" src="https://github.com/user-attachments/assets/c2f52de5-eea3-49cc-ba7e-3324468ca222" />
 
