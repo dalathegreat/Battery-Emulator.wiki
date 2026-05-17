@@ -69,6 +69,7 @@ The Zoe Gen1 batteries appear to start top-balancing at around 93% SOC. Due to t
 You can observe cell-mV-delta at high SOC to confirm when balancing is active, unfortunately the Zoe Gen1 battery does not send which specific cells are being balanced, so there is no visualization in the Cellmonitor page.
 
 ## Troubleshooting
+- If the inverter does not want to use the battery with more than a few watts of power, check your precharge wiring. You might be pulling all the power thru the precharge resistor instead of contactor. Classic mistake to swap these two around!
 - If the cell number 48 is low, your internal battery fuse most likely has blown. Then you need to open up the battery and replace the fuse.
 
 ![image](https://github.com/user-attachments/assets/2490ccd0-aa74-48a3-90f8-d3dd60f7a95f)
