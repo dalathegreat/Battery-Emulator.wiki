@@ -74,7 +74,7 @@ Connect the high voltage lines like in this diagram. Remember to place fuses bot
 
 ![image](https://github.com/user-attachments/assets/0b815552-1d03-4fe4-8cf6-9df94fd42047)
 
-After battery 1 is started, the system will automatically close the contactors on the Battery 2, if it falls within 3.0V of the Battery 1. This happens via CAN communication.
+After battery 1 is started, the system will automatically close the interconnect contactor for Battery 2, if it falls within 1.5V of the Battery 1. Note that if you skip the interconnect contactor and rely on only closing via CAN, you need to manually sync up the system first
 
 #### Externally controlled contactors
 To control the second battery from the software, install an extra relay in the cabinet.
