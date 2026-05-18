@@ -87,7 +87,10 @@ You can add an MCP251**5** add-on board via the GPIO expansion header. Connect t
 - GND to GND
 - VCC to 5V source (Same as USB cable powering board?)
 
-<img width="270" height="169" alt="image" src="https://github.com/user-attachments/assets/36c54405-1e59-4695-94a6-109ecb6db804" />
+<img alt="image" src="https://github.com/user-attachments/assets/36c54405-1e59-4695-94a6-109ecb6db804" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/98ba110e-ac53-4ed0-b527-1b79359c963f" />
+
 
 
 ## Example connection diagram
