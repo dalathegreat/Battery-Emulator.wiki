@@ -10,7 +10,7 @@
 Most likely way more Deye inverters work, since they are all BYD / Pylon compatible!
 
 ## Notes on protocol violation :warning: 
-This inverter will skip any 0W requests, so incase we overvoltage cells, and request stop charge, **Deye will happily continue charging**
+This inverter will skip any 0W requests, so incase we overvoltage cells, and request stop charge, **Deye will happily continue charging** This is due to poor programming on Deye side, they simply do not follow the CAN message 0x110 (Discharge current max byte 4-5) & (Charge current max byte 6&7)
 
 Deye only listens to two things when it comes to stopping charge.
 - 0%, 100% SOC reached
