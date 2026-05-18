@@ -72,9 +72,9 @@ Externally powered contactors behave deterministically based on Battery-Emulator
 #### CAN controller contactors
 Connect the high voltage lines like in this diagram. Remember to place fuses both between the Inverter and packs, and the interconnect between the packs.
 
-![image](https://github.com/user-attachments/assets/0b815552-1d03-4fe4-8cf6-9df94fd42047)
+<img width="785" height="306" alt="image" src="https://github.com/user-attachments/assets/aa7cc21f-4bdc-4a70-89da-0e0a4e572046" />
 
-After battery 1 is started, the system will automatically close the interconnect contactor for Battery 2, if it falls within 1.5V of the Battery 1. Note that if you skip the interconnect contactor and rely on only closing via CAN, you need to manually sync up the system first
+After battery 1 is started, the system will automatically close the interconnect contactor for Battery 2 (Cont ext), if it falls within 1.5V of the Battery 1. Note that if you skip the interconnect contactor and rely on only closing via CAN, you need to manually sync up the system first, otherwise you will blow the fuses
 
 #### Externally controlled contactors
 To control the second battery from the software, install an extra relay in the cabinet.
