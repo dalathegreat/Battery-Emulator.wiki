@@ -55,7 +55,8 @@ For this inverter type, the recommended option is the "BYD Battery-Box Premium H
 > Never use lead-acid battery mode to force a battery to operate. This means there is no communication between the EV battery and inverter, and battery has no way to stop the charge. Users have permanently degraded batteries by operating in this mode!
 
 ### Manual charge voltage limits
-The Deye inverters can rely on charge voltage instead of only SOC%. To enable this feature, go to the Settings page on BE, and enable manual voltage control and set charge voltage max and min discharge voltage.
+The Deye inverters can rely on charge voltage instead of only SOC%. Battery charge voltage defaults to the value set in the integration. This is the theoretical max the battery can take. This becomes the charge target for Deye. To make things safer, you can enable "Manual Charge Voltage Limits", and set the max voltage to your liking. Note that this will reduce the capacity you can extract from the battery, and on integrations that rely on getting fully charged in order to balance/calibrate, you will also disrupt it.
+. To enable this feature, go to the Settings page on BE, and enable manual voltage control and set charge voltage max and min discharge voltage.
 
 <img width="410" height="202" alt="image" src="https://github.com/user-attachments/assets/30f75bf4-ed88-4435-a9f1-561dfe94d7e2" />
 
