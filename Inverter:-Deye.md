@@ -15,9 +15,10 @@ This inverter will skip any 0W requests, so incase we overvoltage cells, and req
 Deye only listens to two things when it comes to stopping charge.
 - 0%, 100% SOC reached
 - Pack voltage limit reached
+
 That is the only time Deye inverters stop charging/discharging. Due to this we recommend reaching out to Deye and demand improved firmware on the Inverter side. It is simply not fully safe to operate a Deye inverter
 
-Be sure to enable the "Deye avoid over/undercharge fix: " option
+Be sure to enable the "Deye avoid over/undercharge fix: " option in the meantime
 <img width="660" height="210" alt="image" src="https://github.com/user-attachments/assets/bdb2e446-c059-4685-ad2a-d0d51de7238f" />
 
 This will force SOC% to either fully charged (100%), fully discharged (0%) incase we need to stop. It looks odd on the inverter side, but it is the only way we can stop Deye inverters at the moment. You have been warned about Deye's lackluster software!
