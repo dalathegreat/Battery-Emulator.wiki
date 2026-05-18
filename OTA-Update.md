@@ -10,6 +10,14 @@ Before being able to use OTA update, ensure you have the following prerequisites
 > [!TIP]
 > Starting from version 7.0.0 , many settings are stored to persistent memory. This means that all the things you configure in Webserver (Wifi settings, max charge/discharge rate, SOC scaling settings, Battery capacity) don't have to be configured again. The system will use the previously set settings automatically!
 
+### Getting the updated file
+You can download the latest release from [Github Releases](https://github.com/dalathegreat/Battery-Emulator/releases) section
+
+After opening the release you want to update to, at the bottom of the page select the .bin file that matches your hardware
+
+<img alt="image" src="https://github.com/user-attachments/assets/b5c3bd15-cd7a-45e8-9e1a-f065d86d1e55" />
+
+
 ### Performing the OTA update
 * Start by navigating to the web address (Note that IP will be different compared to direct / router connection)
 * At the bottom of the page, click the "Perform OTA update"
