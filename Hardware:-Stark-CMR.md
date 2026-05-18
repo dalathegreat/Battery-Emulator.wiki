@@ -76,6 +76,20 @@ The interfaces correspond to the following options in the Battery-Emulator softw
    - RS485 A
    - RS485 B
 
+### Adding a third CAN channel
+You can add an MCP251**5** add-on board via the GPIO expansion header. Connect the wires as following:
+
+- SCK to 14
+- SDI to 12
+- SDO to 34
+- CS to 15
+- INT to 13
+- GND to GND
+- VCC to 5V source (Same as USB cable powering board?)
+
+<img width="270" height="169" alt="image" src="https://github.com/user-attachments/assets/36c54405-1e59-4695-94a6-109ecb6db804" />
+
+
 ## Example connection diagram
 This is an example wiring diagram for connecting the Stark CRM, a Nissan Leaf battery pack, a Fronius inverter and an E-stop button (NC). This diagram shows _high side_ switching contactors which is found in most battery packs. I.e. +12V is "fed into" the battery on the dedicated pins to close the contactors.
 
