@@ -2,7 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ### WIP :construction: 
-This page contains info on how to re-use the Kia Niro Hybrid batteries (Also applies to Hyundai Kona Hybrid)
+This page contains info on how to re-use the Kia Niro Hybrid batteries (Also applies to Hyundai Kona Hybrid & Kia Xceed)
 
 ## Software configuration
 For this battery type, use the option called "Kia/Hyundai Hybrid" under the "Battery Protocol" setting
@@ -13,15 +13,13 @@ For this battery type, use the option called "Kia/Hyundai Hybrid" under the "Bat
 There are two variants of the hybrid battery, HEV and PHEV. Currently only HEV batteries have been tested, but PHEV might also work.
 * 1.56kWh, HEV, 64 Cellss, 168-235VDC ( Nominal 240V ) , weight 33kg
 
-* 8.9kWh, PHEV, 96 Cells, 360v nominal, (Approx size Xcm w x Ycm l x Zcm) 117kg
+* 8.9kWh, PHEV, 96 Cells, 360v nominal. The PHEV is split into two packs, both 4.45kWh 180V.
 
 
 ## Part numbers for batteries
-Here is a list of Kia / Hyundai stickers. The Number G is used for Kia Niro HEV. Checkboxes are added to batteries confirmed working by users.
+Here is a list of Kia / Hyundai part numbers. The Number G is used for Kia Niro HEV. Checkboxes are added to batteries confirmed working by users.
 
 - 37501 G5000, 37501 G2000 is Kia Niro HEV 1.56kWh ✅
-
-- 37504 G5620 is Kia Niro PHEV 8.9Kwh ✅
 
 
 ## Pictures
@@ -66,14 +64,14 @@ overall some manual handling is needed at this point.
 need for CANlogs to complete the full potential...
   
 
-## Wiring diagram PHEV
+##  PHEV
+The PHEV battery consists of 2 battery packs. A main pack and a sub pack. Both packs are 180V 4.45kWh. Both packs have separate BMS.
+The main pack has the relay module onboard. 
+The sub pack does not have a relay module onboard. The HV terminals are LIVE AT ALL TIMES unless you remove the safety plug. 
 
-(2016) PHEV 8.9kWh battery:
+The wiring for the sub pack is built into the main pack, allowing it to plug directly in.
 
+Some example battery packs are 
 
-
-![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/feeb7e80-f806-431d-8abe-dad279a0915f)
-
-
-
-
+Main pack - 37503 -CR710
+Sub pack - 37504-CR620
