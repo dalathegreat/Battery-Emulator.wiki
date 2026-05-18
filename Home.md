@@ -10,15 +10,15 @@
 - Follow the [installation guidelines](https://github.com/dalathegreat/Battery-Emulator/wiki/Installation-guidelines) section for how to install and commission your battery properly 📓 
 
 ## Where do I get the hardware needed?
-There are many hardware kits that can run the Battery-Emulator software. Cheap option is the "LilyGo T-2CAN" (2x CAN). For those that need more reliable and certifiable hardware, the "Stark CMR" is highly recommended. Here are all alternatives:
+There are many hardware kits that can run the Battery-Emulator software. Cheap option is the "LilyGo T-2CAN" (2x CAN). For those that need more reliable and certifiable hardware, the "Stark CMR" is highly recommended. Amount of stars ⭐ signal how easy to use the hardware is for a newcomer:
 
-|  Product |  Product Link | Notes | CAN interfaces |
-| :--------: | :---------: | :---------: | :----------: |
-| LilyGo T-CAN485 |  [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%90CAN485)   | Cheap! CAN & Modbus! | 1 (+ 1 add-on)
-| Stark CMR Module | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR) | Professional HW, CE certified, Massive I/O | 2 (+ 1 add-on)
-| LilyGo T-2CAN | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%902CAN) | Cheap! Dual isolated CAN | 2 (+ 1 add-on)
-| 3LB | Coming soon | Open source triple-CAN | 3
-| ESP32 Devkit V1 | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-ESP32-DevKit-V1) | Build your own! For expert tinkerers
+|  Product |  Product Link | Notes | CAN interfaces | Newcomer friendly |
+| :--------: | :---------: | :---------: | :----------: | :----------: |
+| LilyGo T-CAN485 |  [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%90CAN485)   | Cheap! CAN & Modbus! | 1 (+ 1 add-on) | ⭐
+| Stark CMR Module | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Stark-CMR) | Professional HW, CE certified, Massive I/O | 2 (+ 1 add-on) | ⭐⭐⭐
+| LilyGo T-2CAN | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-LilyGo-T%E2%80%902CAN) | Cheap! Dual isolated CAN | 2 (+ 1 add-on) | ⭐⭐⭐
+| Waveshare ESP32-S3-RS485-CAN  | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-Waveshare-ESP32%E2%80%90S3%E2%80%90RS485%E2%80%90CAN) | Cheap! CAN & Modbus! | 1 | ⭐⭐
+| ESP32 Devkit V1 | [Wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Hardware:-ESP32-DevKit-V1) | Build your own! For expert tinkerers | | ⭐
 
 > [!NOTE]  
 > There is no way to purchase a pre-programmed device. This is a hobbyist open source project. You will be responsible for loading the software and setting it up correctly for your components. There is however a [support Discord group](https://www.patreon.com/dala) available.
