@@ -104,6 +104,9 @@ Since the integration has not figured out how to close contactors,we let the Bat
 
 This diagram assumes using manual contactor control (you will have to make up a 4 pin passthrough inside the battery from the SME/BMU to the spare pins on the external case). Pinout for the contactor connector is above. You can combine all 3 negative contactor connections, leaving the other 3 spare pins for the individual positives. 2WD and 4WD can vary for CANFD pinout - so check!
 
+> [!IMPORTANT]
+> You need a high current capable 12V supply. If you are powering the BMS via the Stark CMR, you need to power it via the 7A capable Precharge circuit, see the Stark Wiki for more info
+
 ![example wiring](https://github.com/user-attachments/assets/341cbda5-2fc5-46bf-a674-2aa203236b29)
 
 ## Note on Diagnostic trouble codes (DTC)
