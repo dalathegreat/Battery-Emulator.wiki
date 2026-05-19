@@ -134,7 +134,7 @@ There are two methods to try and unlock the battery. The methods are via More Ba
 
 - Pin 4 12v+ BMS
 - Pin 5 12v+ ignition
-- Also make sure 12V supply has atleast 12.8V available before starting the unlock procedure
+- Also make sure 12V supply has atleast 12.8V and 2A available before starting the unlock procedure
 
 ### More Battery Info Unlock
 There is a button in the "More Battery Info" page in the webserver, that when pressed will attempt to unlock the crashed battery.
