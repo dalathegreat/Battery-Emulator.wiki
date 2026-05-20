@@ -64,6 +64,7 @@ The connections should be made like this (the colors match the LilyGo cable):
 <img alt="image" src="https://github.com/user-attachments/assets/ca1f9619-5ea8-40ca-811f-482ca10adf04" />
 
 These modules are inconsistent with their TX/RX labelling. Usually the TX pin on the module is an input, which should be connected to TX on the T-2CAN (which is an output). However on some, the TX pin on the module is an output, so should instead go to RX on the T-2CAN (and vice versa for the other pin). Choosing modules with onboard LEDs helps with debugging.
+<br>If you do run into no-communication issues while everything else seems correct, switching around RX and TX will not damage anything, give it a try!
 
 RS485 needs a 120 ohm termination resistor at each end of the bus, for best performance. This may need manually enabling on your RS485 module. For example, the blue modules have empty 'R13' pads which need a solder blob bridging them to enable the 120 ohm termination:
 
