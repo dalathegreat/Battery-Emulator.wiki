@@ -23,6 +23,7 @@ Most Solis inverters support a wide battery voltage range. Nevertheless, you sho
 * S6-EH3P(3-10)K-H-EU ✅ 
 * S6-EH3P(3-10)K2-H (testers wanted, please report back!)
 * S6-EH3P15K-ND-H ✅ 
+* S6-EH3P100K10-NV-YD-H ✅ (Use BYD-WHS inverter setting)
 
 ## Communication wiring
 The Solis inverter works via CAN. The LilyGo board can have both a CAN battery and a CAN inverter connected on the same pins. When the board is used with two CAN devices at the same time that have termination resistors in all ends, the terminating resistor needs to be removed from the board. Please measure CAN termination if you have issues. This is explained in [CAN-troubleshooting](https://github.com/dalathegreat/Battery-Emulator/wiki#can-wiring-troubleshooting)
