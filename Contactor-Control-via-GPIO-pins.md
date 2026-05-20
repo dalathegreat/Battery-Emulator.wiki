@@ -62,7 +62,7 @@ Optional: It is also possible to reduce power consumption of keeping the big con
 
 To use the PWM function, enable the "PWM contactor control" option
 
-<img width="550" height="154" alt="image" src="https://github.com/user-attachments/assets/e27e03c4-ad0d-404f-be21-5405102e5a57" />
+<img alt="image" src="https://github.com/user-attachments/assets/11313500-a108-494c-862c-cb7dc5efb88e" />
 
 By default we use a Hold value of 250, which is suitable for Nissan LEAF contactors. Tweak this value to suit your contactors
 
