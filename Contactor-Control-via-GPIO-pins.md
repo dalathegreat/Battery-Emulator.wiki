@@ -23,9 +23,11 @@ For instance, 3x ASR-10DD can be used. ASR-M02DD is a din mounted version. If yo
 
 To enable the feature in the software, Enable the "Contactor Control via GPIO" option under Hardware Config, Save and reboot
 
-<img width="556" height="94" alt="image" src="https://github.com/user-attachments/assets/04782f6b-500b-4851-8241-b6222e7f81f1" />
+<img alt="image" src="https://github.com/user-attachments/assets/21b395fc-d040-4caf-8617-20c3fcbcd694" />
 
 By default a 100 millisecond long precharge is performed. This value should be set to account for the resistance and capacitance of the inverter you use. 
+
+There is also an option to use "Use Normally Closed logic:" This is for very rare contactor setups, and should for 99.99% of users not be enabled :warning: 
 
 > [!NOTE]
 > Normally EVs perform a much more robust precharge, measuring motor inverter voltage and basing precharge duration based on this info, but since we dont have this info available a simple timer is used. Not optimal, but better than nothing!
