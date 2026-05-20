@@ -220,7 +220,7 @@ BMS port pin 4 is CAN-H pin 5 CAN-L (for Solax X3 G4). Connect only these two wi
 
 |  Problem |  Possible fix |
 | :--------: | :---------: |
-| Inverter stuck in "Waiting..." | Check that high voltage is present on inverter terminals, and that polarity is right way |
+| Inverter stuck in "Waiting..." | Check that high voltage is present on inverter terminals, and that polarity is right way. Also check that the precharge/positive-contactor control has not been accidentally swapped around. A telltale of this accidental swap is that the voltage reading on the inverter side will be jump +-50VDC all the time. |
 | Contactors close, then after a few seconds they open. With the battery on its own, without inverter connected, contactors stay on. | Solax controls contactor opening, this is not working good on CAN controlled packs. See the [Notes on CAN controlled contactors](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Solax#notes-on-can-controlled-contactors) |
 | Inverter screen showing "Bat Mismatch IE102" error | Configure "Reported battery type (in decimal):" to 81 in the webserver settings, OR update Battery-Emulator to latest version |
 
