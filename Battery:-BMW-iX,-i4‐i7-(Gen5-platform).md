@@ -2,7 +2,7 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 > [!WARNING]  
-> CAN bus contactor control is in beta only, and has been known to permanently lock out the battery - therefore non developers should use the GPIO contactor control ONLY. Re-using the iX batteries require opening the battery to change internal wiring for contactors. To do this safely, the correct personal protective equipment (PPE) is required. When handling the inside of a BMW iX battery, please make sure you check your local electrical safety legislation requirements.
+> CAN bus contactor control is in beta only, and has been known to permanently lock out the battery - therefore non developers should use the GPIO contactor control ONLY (Tick "Contactor control via GPIO" in settings). Re-using the iX batteries require opening the battery to change internal wiring for contactors. To do this safely, the correct personal protective equipment (PPE) is required. When handling the inside of a BMW iX battery, please make sure you check your local electrical safety legislation requirements.
 
 # BMW Gen5 BEV Platform - (iX, i4, i5, i7)
 
