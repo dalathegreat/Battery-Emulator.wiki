@@ -63,9 +63,11 @@ The connections should be made like this (the colors match the LilyGo cable):
 
 <img alt="image" src="https://github.com/user-attachments/assets/ca1f9619-5ea8-40ca-811f-482ca10adf04" />
 
+These modules are inconsistent with their TX/RX labelling. Usually the TX pin on the module is an input, which should be connected to TX on the T-2CAN (which is an output). However on some, the TX pin on the module is an output, so should instead go to RX on the T-2CAN (and vice versa for the other pin). Choosing modules with onboard LEDs helps with debugging.
+
 RS485 needs a 120 ohm termination resistor at each end of the bus, for best performance. This may need manually enabling on your RS485 module. For example, the blue modules have empty 'R13' pads which need a solder blob bridging them to enable the 120 ohm termination:
 
-<img width="400" src="https://github.com/user-attachments/assets/844864f9-7cad-4d89-866b-1a3914c19304" />
+<img width="300" src="https://github.com/user-attachments/assets/844864f9-7cad-4d89-866b-1a3914c19304" />
 
 The TX/RX pins are also used by the bootloader when the ESP32 starts up, which sends a brief chunk of debugging information onto the bus at 115200. This will hopefully be ignored by attached RS485 devices - if there are problems, it may be possible to burn an efuse on the ESP32S3 to disable this.
 
