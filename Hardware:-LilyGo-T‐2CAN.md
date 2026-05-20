@@ -57,8 +57,7 @@ You can connect a 4-pin auto-direction 3.3V-supply TTL-RS485 module to the T-2CA
 
 <img width="270" src="https://github.com/user-attachments/assets/acc52eea-165e-44f4-a88c-bf2dc9f02262" /> 
 <img width="270" src="https://github.com/user-attachments/assets/079effb4-5350-4c1c-b9c3-ba6c6e7f9472" />
-<img width="270" src="https://github.com/user-attachments/assets/c0433c1d-955c-4d8b-ac22-a85005ccac4e" />
-
+<img width="270" src="https://github.com/user-attachments/assets/a8ee6ae9-f6cf-4a76-bd77-dbe5ba221a6c" />
 
 The connections should be made like this (the colors match the LilyGo cable):
 
