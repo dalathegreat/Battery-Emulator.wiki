@@ -47,6 +47,12 @@ CAN-L  -  PIN 8
 ## Inverter Configuration
 In "Advanced Settings/Battery Parameters" choose `Pylontech` as battery type and set `01` as battery address (00 is default), save your settings. Check all fuses and everything else twice, then turn on Lilygo, and voila!
 
+### Sofar CAN
+If you use Sofar CAN, select the "General" option
+
+<img alt="image" src="https://github.com/user-attachments/assets/57725b59-e536-4eee-81d4-6c85b86e8651" />
+
+
 ## Sofar CAN
 This inverter can also use the dedicated "Sofar BMS (Extended) via CAN" protocol. The bonus of this protocol, is that it supports multiple batteries, using separate IDs for each battery. 
 
