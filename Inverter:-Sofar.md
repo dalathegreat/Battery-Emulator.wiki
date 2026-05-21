@@ -36,6 +36,10 @@ Due to this, it is better to use Sofar CAN instead! But Pylon is viable if you w
 
 ## Inverter Wiring
 Connect HV cables to battery terminals using OEM connectors. Highly advised to add ~32A DC fuse between.
+
+> [!CAUTION]
+> Standard Staubli connectors don't fit SOFAR BAT ports, make sure to acquire proprietary SOFAR connectors
+
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/b61a8d96-45d5-4652-8091-a850a6b734d4)
 
 Connect CAN H and CAN L from Lilygo to socket no.8.
