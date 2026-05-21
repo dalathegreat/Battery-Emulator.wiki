@@ -39,6 +39,7 @@ Connect HV cables to battery terminals using OEM connectors. Highly advised to a
 
 > [!CAUTION]
 > Standard Staubli connectors don't fit SOFAR BAT ports, make sure to acquire proprietary SOFAR connectors
+> <img alt="image" src="https://github.com/user-attachments/assets/bb70343b-0c03-4ef5-82b1-859f01139191" />
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/b61a8d96-45d5-4652-8091-a850a6b734d4)
 
