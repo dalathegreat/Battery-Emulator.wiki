@@ -49,6 +49,15 @@ For this inverter type, use the option called "FoxESS compatible HV2600/ECS4100"
 
 <img width="495" height="63" alt="image" src="https://github.com/user-attachments/assets/4ef7e184-0b84-4296-96b7-de925626be7d" />
 
+## Note on smartmeter
+
+Note in the CHINT DDSU666 (single phase) meters with the fox. _I bought a generic meter off a UK electrical wholesaler initially as the FoxESS instructions didn’t say it had to be a Fox branded version. It read accurately on the meter, but gave rogue readings to the inverter so was inoperable. I just installed a FoxESS branded meter and it works perfectly out the box (settings 8n1, Ch01, 9600)_
+
+<img alt="image" src="https://github.com/user-attachments/assets/f611bdd0-c9ec-4614-8a76-3e16e6536bc7" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/59e0dd1f-2c1a-4775-850c-a9fa5d67dc11" />
+
+
 ## Troubleshooting
 
 |  Problem |  Possible fix |
