@@ -134,3 +134,24 @@ Codes might be divided between consecutive CAN frames, but just add them togethe
 - 0D079A - Battery Charging System Positive Contactor Circuit
 - 1A7216 - EV Battery Module 19 Temperature Sensor. General Electrical Failures. Circuit voltage below threshold
 - C29A00 - Lost Communication with EV Battery Pack Sensor Module
+
+## Unlocking a permanently locked BMS
+
+If the BMS is permanently locked, reflashing the BMS is required. Some .hex files available on Discord
+
+<img alt="image" src="https://github.com/user-attachments/assets/228bed76-124f-4197-bbad-d0182da2a343" />
+
+Miniwiggler v3 dap attached to BMS board via PCI-e from old motherboard to avoid soldering. 3A 5V PSU not enough, needs to be 10A!
+
+<img alt="image" src="https://github.com/user-attachments/assets/6033fb51-1c8c-4cbf-950f-7c780c35597c" />
+
+<img width="900" height="485" alt="image" src="https://github.com/user-attachments/assets/7614b1ee-e647-4235-8a50-ee85e8a8bd67" />
+
+<img width="621" height="480" alt="image" src="https://github.com/user-attachments/assets/eb9002b7-acbf-4b50-bcd5-f87c76f6d1ab" />
+
+<img width="624" height="475" alt="image" src="https://github.com/user-attachments/assets/b5795b50-df63-4eb7-aaff-7768ab7ad183" />
+
+<img width="624" height="475" alt="image" src="https://github.com/user-attachments/assets/12c7cf54-7f8a-4ab5-b2c4-22c914ca4163" />
+
+
+
