@@ -141,7 +141,7 @@ If the BMS is permanently locked, reflashing the BMS is required. Some .hex file
 
 <img alt="image" src="https://github.com/user-attachments/assets/228bed76-124f-4197-bbad-d0182da2a343" />
 
-Miniwiggler v3 dap attached to BMS board via PCI-e from old motherboard to avoid soldering. 3A 5V PSU not enough, needs to be 10A!
+Miniwiggler v3 dap attached to BMS board via PCI-e from old motherboard to avoid soldering
 
 <img alt="image" src="https://github.com/user-attachments/assets/6033fb51-1c8c-4cbf-950f-7c780c35597c" />
 
