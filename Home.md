@@ -129,6 +129,7 @@ If the battery has a 2️⃣ or 3️⃣ symbol, double- or triple battery is sup
 | Jaguar | [I-PACE](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Jaguar-I%E2%80%90PACE) | 90 | ⚠️ Testing ongoing | 
 | Kia | [e-Niro 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh) | 39/64 | ✅( ⭐⭐⭐ )2️⃣🅱️| 230-410V*
 | Kia | [Niro HEV / Ceed PHEV](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro-Hybrid) | 2 / 8.9 | ✅ ( ⭐ ) |
+| Kia | [XCeed PHEV](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:%E2%80%90Kia%E2%80%90Xceed%E2%80%90PHEV) | 8.9 | ⚠️ (Integration ongoing!) |
 | Kia | [EV6](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-EV6) | 58.2/72.6/77.4 | ⚠️ Testing ongoing | 430-806V | SoC not updating, contactors not closing 
 | Land Rover | [Land Rover](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Land-Rover) | | ⚠️ Untested base added |
 | Mini | [Cooper electric](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-BMW-i3) | 32 | ✅ ( ⭐⭐⭐ )  | 270-400V
