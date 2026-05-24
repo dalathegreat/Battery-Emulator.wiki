@@ -222,6 +222,9 @@ Connections info: https://electrek.co/2017/08/24/tesla-model-3-exclusive-battery
 ![image](https://github.com/user-attachments/assets/aa2efff9-a052-460d-90ff-9c6fbfecc912)
 
 ## Note on balancing :b: 
+Tesla batteries are very specific when they want to balance, and it is hard to get a battery to balance. NMC chemistry seems to be more stable long term, and millivolt deviations between cells are kept low even years in operation in stationary storage. LFP chemistry however get out of balance more easily. LFP also has a very specific need to be charged to 100% to calibrate SOC, and sit at this state to balance, which is unlikely to occur in stationary systems that are used 24/7.
+
+### Current theory on balancing conditions
 
 > [!WARNING]  
 > Not all inverters are OK with contactors opening in operation. One user damaged their Fronius inverter while opening contactors under load. Always ensure 0 current before opening contactors, and if unsure, power off inverter.
@@ -245,6 +248,8 @@ When enabling the Manual LFP balancing , the forced top charge runs for the spec
 
 <img width="414" height="382" alt="image" src="https://github.com/user-attachments/assets/66e289cb-55c6-4fa7-96c2-7c6c892d160f" />
 
+### Replacement BMS to balance
+There is an ongoing open source project called the CellKeeper that aims to replace the BMS inside the Tesla battery with a standalone controller. This would instantly solve the balancing issue. Note that this board is still in development, and as soon as it is ready this page will be updated.
 
 ## Example integration
 Check out this excellent summary from user "k" on the Discord server 🙌 
