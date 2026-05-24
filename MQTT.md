@@ -8,6 +8,7 @@ Main purpose for this implementation is better integration with popular home aut
   - [Discovery](#discovery)
 - [Subscriptions](#subscriptions)
   - [Usage](#usage)
+- [Set Limits](#set_limits)
 - [QoS and LWT](#QoS-and-LWT)
 - [Future improvements](#future-improvements)
 - [Inspiration](#inspiration)
