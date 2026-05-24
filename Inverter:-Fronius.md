@@ -20,7 +20,9 @@ It is recommended to always use latest software version of both the Fronius inve
 
 ## Hardware limitation :zap:
 Fronius GEN24 **Symo** inverters (3-5kW) are capped to max 12.5A on the battery port.
+
 Fronius GEN24 **Symo** inverters (6-10kW) are capped to max 22A on the battery port.
+
 All Fronius GEN24 **Primo** inverters are capped to max 22A on the battery port.
 
 This means that if you have a high voltage battery (450V), you will see much higher charge/discharge speed (22A x 450V = 10kW), compared to a low voltage battery (22A x 250V = 5,5kW)
