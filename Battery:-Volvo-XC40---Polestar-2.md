@@ -127,6 +127,9 @@ Codes might be divided between consecutive CAN frames, but just add them togethe
 
 ## DTC explanation
 - 058D00 - Battery Monitor Module Voltage Monitoring Performance
+- 0AA668 - Battery Voltage System Isolation Fault
+- 0AAB68 - Battery Voltage Isolation Sensor Circuit Intermittent
+- 0AA600 - Battery Voltage System Isolation Fault
 - 0B5900 - Actuator Supply Voltage A Circuit Low
 - 0B5900 - EV Battery Voltage Sense "G" Circuit
 - 0B5E00 - EV Battery Voltage Sense "H" Circuit
