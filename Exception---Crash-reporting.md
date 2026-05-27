@@ -1,8 +1,10 @@
 ### What is a crash?
 
+<img width="435" height="269" alt="image" src="https://github.com/user-attachments/assets/86ccb3d2-15bb-4fd1-afc1-c967970f193c" />
+
 #### :warning: Warning: The board was reset due to an exception or panic. Inform developers!
 
-If you are seeing this message, it means the embedded code on the board crashed fatally, which resulted in an automatic reboot. This is unwanted behavior, and should be investigated by a developer.
+If you are seeing this message, it means the embedded code on the board crashed fatally, which resulted in an automatic reboot to be able to resume operation. This is unwanted behavior, and should be investigated by a developer.
 
 ### How do I help?
 By providing debug logs and reporting a Github issue! This is explained in the steps below.
@@ -10,7 +12,7 @@ By providing debug logs and reporting a Github issue! This is explained in the s
 You can also try to isolate a specific component in the software, for instance try disabling MQTT, or switch some other functionality off. This can help narrow down the component causing the crash
 
 ### Step 1: Gather logs
-If you are seeing panic resets, connect the USB cable to a PC, and enable serial monitor in the Arduino IDE, OR, use a terminal program like Putty. Let the log capture all data that the board spits out, and when the Panic reset occurs, store all the text into a .txt file.
+If you are seeing panic resets frequently, connect the USB cable to a PC, and enable serial monitor in the Arduino IDE, OR, use a terminal program like Putty. Let the log capture all data that the board spits out, and when the Panic reset occurs, store all the text into a .txt file.
 
 :information_source: Remember to set baud rate to 115200 in the right hand side of the monitor, otherwise all text will be garbage =!"=%(=?!
 
