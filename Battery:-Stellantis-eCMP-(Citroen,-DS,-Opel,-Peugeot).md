@@ -27,7 +27,7 @@ Only V1 VAN packs work, V2 does not. You can spot the V1 by looking at the small
 - Citroën e-Jumpy / e-SpaceTourer ✔️
 - Fiat Scudo / Ulysse Electric ✔️
 - Opel (Vauxhall) Zafira / Vivaro ✔️
-- Peugeot Expert / Traveller ✔️
+- Peugeot Partner / Expert / Traveller ✔️
 - Maybe more, feel free to add
 
 ### Supported 44kWh & 82kWh "STLA medium" platform batteries
