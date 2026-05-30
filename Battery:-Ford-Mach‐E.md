@@ -54,7 +54,7 @@ Connect the following pins:
 - Pin 15 or 21 to CAN-L on Battery-Emulator
 - Pin 16 or 22 to CAN-H on Battery-Emulator
 
-
+Battery uses 1.4 amps to run the 12v 1mm2 cable should be enough.
 
 Note: The battery does NOT contain a terminating resistor, so it is a good idea to add a 120 Ohm resistor between CAN-L and CAN-H on the battery side.
 
