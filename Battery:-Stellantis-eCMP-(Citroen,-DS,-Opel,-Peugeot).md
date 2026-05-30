@@ -3,9 +3,9 @@
 
 ## Note on stationary storage :notebook: :zap: 
 1. To use the eCMP battery in stationary storage, the BMS needs to be isolated to keep contactors engaged. This requires opening the battery, exposing yourself to 400V. Only proceed with this battery if you are OK with High Voltage work. For the full procedure, see [this section of the wiki](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-eCMP-(Citroen,-DS,-Opel,-Peugeot)#disabling-isolation-monitoring-via-hw-modification)
-2. Also note that CAN commuinication needs to be completely electrically isolated to keep contactors engaged. This can easiest be achieved by using a "LilyGo T-2CAN" board, or adding a separate CAN Bus isolator, links in the [Lightning strike wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Lightning-strike)
+2. Also note that CAN communication needs to be completely electrically isolated to keep contactors engaged. This can easiest be achieved by using a "LilyGo T-2CAN" board, or adding a separate CAN Bus isolator, links in the [Lightning strike wiki page](https://github.com/dalathegreat/Battery-Emulator/wiki/Lightning-strike)
 
-Failure to fulfill the two requirements will lead to contactors opening after 60 seconds of use, due to Isolation DTC being set inside the battery.
+Failure to fulfill the two requirements will lead to contactors opening after 60 seconds of use (2 minutes on some packs), due to Isolation DTC being set inside the battery.
 
 ### Supported Stellantis e-CMP batteries
 The following eCMP ( Peugeot, Citroën, DS, Opel/Vauxhall ) batteries are currently supported
@@ -198,6 +198,9 @@ Also you might have stored errors in BMS. When trying to clear the codes you MUS
 
 ### Reverse engineering info
 Can Logs can be found here: https://drive.google.com/drive/folders/1S-Nf0dN5nZi71HhXIoM3GTydEk_VHHuM?usp=drive_link
+
+### Troubleshooting tips
+- Try feeding the battery from separate 12V supply than your BE device. A 12V lead-acid battery is fine for troubleshooting.
 
 ### Double battery operation :battery: :battery: 
 ECMP integration supports running two packs in parallel
