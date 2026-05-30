@@ -7,9 +7,9 @@ A checkbox indicates that the battery has been tested and confirmed working
    - 75.7 kWh
    - 98.8 kWh
 - Model years 2023-present
-   - 75.7 kWh
-   - 78 kWh
-   - 98.8 kWh
+   - 75.7 kWh NMC
+   - 78 kWh LFP 600kg
+   - 98.8 kWh NMC
 
 ## Wiring diagrams
 
