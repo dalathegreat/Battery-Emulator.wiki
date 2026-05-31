@@ -71,9 +71,9 @@ Jumpers need to be fitted on interlock detection pins, to make the battery belie
 
 ## Faults stopping pack use (UNDER DEVELOPMENT)
 
-The BMS can have faults that block contactor closing. It is unclear whether this is a crash response a response to a high voltage interlock not being seated or something else.
+The BMS can have faults that block contactor closing. It is unclear whether this is a crash response or a response to a high voltage interlock not being seated or something else.
 
-However, we need to continue the development of clear DTC's. It has been possible by clearing these to allow packs contact us to close when it would not close prior to this.
+However, we need to continue the development of clear DTC's. It has been possible by clearing these to allow packs contactors to close when they would not close prior to this reset.
 
 ### DTC descriptions
 The following DTCs have been decoded
