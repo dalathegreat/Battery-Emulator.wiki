@@ -35,13 +35,17 @@ Connect the pins from the battery to the Battery-Emulator, according to this dia
 
 **Please note these circuit diagrams are currently work in progress, check validity yourself before powering on**
 
-Example Wiring Diagram: LilygoT-CAN485 + Zoe Gen2 + optional equipment stop button
+Example Wiring Diagram: LilyGo T-CAN485 + Zoe Gen2 + optional equipment stop button
 
 ![image](https://github.com/user-attachments/assets/17f5e4e6-7fc5-422d-af9a-fc431361af3b)
 
-Example Wiring Diagram: LilygoT-CAN485 + Zoe Gen2 + optional equipment stop button + CAN Filter (as required for some invertors)
+Example Wiring Diagram: LilyGo T-CAN485 + Zoe Gen2 + optional equipment stop button + CAN Filter (as required for some invertors)
 
 ![image](https://github.com/user-attachments/assets/d17cd1da-b9cd-4cea-9581-ad978865f9a5)
+
+Example Wiring Diagram: LilyGo T-2CAN + Zoe Gen2 + optional equipment stop button
+
+![image](https://github.com/user-attachments/assets/9808b678-1221-40a4-8ffb-9ea98a73be90)
 
 Example Wiring Diagram: Stark CMR + Zoe Gen2
 
