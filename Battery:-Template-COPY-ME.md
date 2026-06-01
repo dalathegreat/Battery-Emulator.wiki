@@ -21,7 +21,7 @@ For this platform...
 - More?
 
 ## Software configuration
-For this battery type, use the option called "XYZ" under the "Battery Protocol" section
+For this battery type, use the option called "Tesla Model S/X 2012-2020" under the "Battery Protocol" section
 
 ## Part numbers 
 Part numbers for connectors/cables, along with purchase links to ebay/aliexpress
