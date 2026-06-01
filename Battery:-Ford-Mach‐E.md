@@ -71,9 +71,13 @@ Jumpers need to be fitted on interlock detection pins, to make the battery belie
 
 ## Faults stopping pack use (UNDER DEVELOPMENT)
 
-The BMS can have faults that block contactor closing. It is unclear whether this is a crash response or a response to a high voltage interlock not being seated or something else.
+If the battery 12 V is powered up with an interlock not connected when you try to get the contactors to close they will not. 
 
-However, we need to continue the development of clear DTC's. It has been possible by clearing these to allow packs contactors to close when they would not close prior to this reset.
+This requires the DTC error clearing and then contactors will immediately close. DTC clear can be accessed from the More Battery Info page
+
+<img width="376" height="81" alt="image" src="https://github.com/user-attachments/assets/2c32c0c3-6bac-420a-904c-d2bb76788970" />
+
+DTC Reading is still under development
 
 ### DTC descriptions
 The following DTCs have been decoded
