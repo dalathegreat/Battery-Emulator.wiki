@@ -60,7 +60,7 @@ The following solar inverters have support. Remember to double check that the vo
 | [Growatt WIT](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt-HV) | WIT 50-100K-HU/AU | | ✅ |
 | [Growatt LV](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Growatt-LV) | N/A | | ⚠️ :zap: | Testing ongoing!
 | [Hoymiles](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Hoymiles) | HAT-5-10.0HV-EUG1 | 3 | ✅ | 
-| [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Huawei-SUN2000) | SUN2000 | | ❌ Requires DC/DC converter, NOT supported | x |
+| [Huawei](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Huawei-SUN2000) | SUN2000 | | ❌ Requires DC/DC converter, NOT supported | [Low Voltage alternative](https://sunvault.ro/shop/acumulatori-litiu/precomanda-solutie-stocare-16-kwh-pentru-invertoarele-huawei/) | 48V |
 | [Ingeteam](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-Ingeteam) | [STORAGE 1Play TL M (3-6 kW)](https://www.ingeteam.com/us/en-us/sectors/energy-storage/p15_57_42/storage-1play-tlm.aspx) | 1 |✅||
 | KACO | [Blueplanet hybrid 6.0- 10.0 TL3](https://kaco-newenergy.com/products/blueplanet-hybrid-100-tl3) | 3 | ⚠️ | Untested, works with HVS / HVM
 | [Maple Leaf Northern Fox](https://github.com/dalathegreat/Battery-Emulator/wiki/Inverter:-FoxESS-H1-H3-AC1-KH) | [H1-H3-AC1-KH](https://solarpowerstore.ca/products/fox-h1-ac1-split-phase-hybrid-inverter?variant=45975399399639) | 1/3 | ✅ ( ⭐⭐ ) | Rebranded FoxESS inverter | 150-850V
