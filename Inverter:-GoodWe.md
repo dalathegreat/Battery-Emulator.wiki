@@ -5,6 +5,7 @@
 * ET/BT :heavy_check_mark: 
 * ET G2  :heavy_check_mark: 
 * EH/BH :heavy_check_mark: 
+* EH-Plus :heavy_check_mark: 
 * EHB :heavy_check_mark: 
 * A-ES :heavy_check_mark: 
 * A-BP :heavy_check_mark: 
