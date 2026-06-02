@@ -156,9 +156,9 @@ If the battery has a 2️⃣ or 3️⃣ symbol, double- or triple battery is sup
 | Tesla | [Model S & X (2012-2020)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-X-2012%E2%80%902020) | All | ✅ ( ⭐ )  | 280-400V |
 | Toyota | [Proace (Stellantis eCMP)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-eCMP-(Citroen,-DS,-Opel,-Peugeot)) | 50/75 | ✅ ( ⭐⭐ ) 🅱️  | 320-450V
 | Volkswagen, Audi, Škoda, Cupra and Ford | [MEB Platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-MEB) | 48/55/61/82 | ✅ ( ⭐⭐ ) 🅱️  | 252-450V* | Requires [precharge circuit](https://github.com/dalathegreat/Battery-Emulator/wiki/High-Voltage-source)
-| Volvo | [EX30](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-EX30) | 55/69 | ⚠️ (CAN logs wanted!) | 300-460V | 
-| Volvo | [XC40/C40](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40---Polestar-2) | 69/78/82 | ✅ ( ⭐⭐ )  | 290-450V | 
-| Volvo | [SPA PHEV](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-SPA-S60-90-V60-90-XC60-90-Hybrid-batteries) | 19 | ✅ ( ⭐ )  | 290-450V | 
+| Volvo | [EX30](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-EX30) | 55/69 | ✅ ( ⭐ ) | 300-460V | 
+| Volvo | [XC40/C40](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-XC40---Polestar-2) | 69/78/82 | ✅ ( ⭐⭐ )  | 290-450V | Requires DC/DC load, can lock itself permanently
+| Volvo | [SPA PHEV](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Volvo-SPA-S60-90-V60-90-XC60-90-Hybrid-batteries) | 19 | ✅ ( ⭐ )  | 290-450V | Requires DC/DC load, can lock itself permanently
 
 ### Other batteries
 * DIY HV battery:
