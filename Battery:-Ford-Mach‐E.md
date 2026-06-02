@@ -82,20 +82,27 @@ DTC Reading is still under development
 ### DTC descriptions
 The following DTCs have been decoded
 
+- B11D5 - Restraints Event - Vehicle Disabled
 - U0100 - Lost Communication With ECM/PCM A
 - U019B - Lost Communication With Battery Charger Control Module 'A'
-- B11D5 - Restraints Event - Vehicle Disabled
+- U0140 - Lost Communication With Body Control Module
+- U0146 - Lost Communication With Serial Data Gateway Module 'A'
 - U0293 - Lost Communication With Hybrid/EV Powertrain Control Module 'A'
 - U0298 - Lost Communication With DC/DC Converter Control Module 'A'
-- P0C44 - Hybrid/EV Battery Pack Coolant Temperature Sensor 'A' Circuit Low
 - U027C - Lost Communication With Off-Board Charger Control Module
-- U0140 - Lost Communication With Body Control Module
 - U0594 - Invalid Data Received From Hybrid/EV Powertrain Control Module 'A'
+- P0C44 - Hybrid/EV Battery Pack Coolant Temperature Sensor 'A' Circuit Low
 - P0A06 - Motor Electronics Coolant Pump 'A' Control Circuit Low
+- P0AA6 - Hybrid/EV Battery Pack 'A' Voltage System Isolation Fault
+- P0AA7 - Hybrid/EV Battery Pack 'A' Voltage Isolation Sensor Circuit
 - P1A42 - Propulsion System Status Signal Performance
-- U0146 - Lost Communication With Serial Data Gateway Module 'A'
 - U3001 - Control Module Improper Shutdown Performance
 - U3003 - Battery Voltage
+- U351B - High Voltage System Interlock Circuit 'D' Low
+- P1A0F - Hybrid Powertrain Control Module - Vehicle Disabled
+- P1A43 - Hybrid/EV Battery Contactor Request Signal Performance
+- P0C48 - Hybrid/EV Battery Pack Coolant Pump 'A' Control Circuit Low
+- P1627 - Module Supply Voltage Out Of Range
 
 #### Status codes
 Status (-2F):
