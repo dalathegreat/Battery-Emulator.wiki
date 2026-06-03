@@ -20,10 +20,10 @@ This platform has a 20kWh batteryy
 - Requires external GPIO contactor control
 
 ## Software configuration
-For this battery type, use the option called "xyz" under the "Battery Protocol" section
+For this battery type, use the option called "Nissan LEAF" under the "Battery Protocol" section
 
 ## Part numbers 
-Part numbers for connectors/cables, along with purchase links to ebay/aliexpress
+The LV connectors are the samme as on Nissan LEAF
 
 | Component | Part Number | Purchase Link |
 |-----------|-------------|---------------|
