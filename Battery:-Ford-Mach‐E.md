@@ -31,9 +31,12 @@ Detailed LV connector C144 pin description
 
 [C144.pdf](https://github.com/user-attachments/files/22634843/C144.pdf)
 
-<img width="534" height="453" alt="image" src="https://github.com/user-attachments/assets/ac6e2c64-678c-4310-9651-18acdffaf2c0" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/ac6e2c64-678c-4310-9651-18acdffaf2c0" />
 
-<img width="899" height="395" alt="image" src="https://github.com/user-attachments/assets/df23902c-92b0-49ae-a159-34fbd98cba8a" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/df23902c-92b0-49ae-a159-34fbd98cba8a" />
+
+[<img width="900" alt="MachE-2 SMA inverter setup" src="https://github.com/user-attachments/assets/1f7fc5c2-b6e8-434a-ae73-afe1f3cc7d83" />](https://github.com/user-attachments/assets/1f7fc5c2-b6e8-434a-ae73-afe1f3cc7d83)
+
 
 For communication only:
 Connect the following pins:
@@ -48,11 +51,13 @@ Connect the following pins:
 - Pin 1 to 12V constant (BMS+)
 - Pin 5 to 12V constant
 - Pin 6 to 12V constant
-- Pin 8 to 12V constant (Relay Control)
+- Pin 8 to 12V constant (Closing battery contractors)
 - Pin 25 to GND for 12V
 - Pin 26 to GND for 12V
 - Pin 15 or 21 to CAN-L on Battery-Emulator
 - Pin 16 or 22 to CAN-H on Battery-Emulator
+
+Tip: use pin 15 and 16 for CAN Communication. Use pin 21 and 22 to add a 120Ω terminating resistor
 
 Battery uses 1.4 amps to run the 12v 1mm2 cable should be enough.
 
