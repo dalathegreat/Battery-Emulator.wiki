@@ -151,7 +151,7 @@ If the battery has a 2️⃣ or 3️⃣ symbol, double- or triple battery is sup
 | Renault | [K‐ZE](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Dacia-Spring-%E2%80%90-Renault-K%E2%80%90ZE) | 27 | ✅ ( ⭐⭐ ) | 216-302V
 | Renault | [Twizy](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Twizy) | 6.1 | ⚠️ Testing ongoing | 48V
 | Renault | [Zoe Gen1](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen1) | 22/41 | ✅ ( ⭐⭐⭐ ) 2️⃣ |  300-400V
-| Renault | [Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen2) | 52 | ✅ ( ⭐⭐ ) 2️⃣🅱️ |  300-400V
+| Renault | [Zoe Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen2) | 52 | ✅ ( ⭐⭐⭐ ) 2️⃣🅱️ |  300-400V
 | Rivian | [R1T](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Rivian-R1T) | 135 | ✅ ( ⭐⭐ )  |  300-400V
 | Tesla | [Model 3 & Y (all sizes)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-3-X-Y) | All | ✅ ( ⭐ )  | 280-400V | Note, balancing only when contactors are opened!
 | Tesla |  [Model S & X (2021+)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Tesla-Model-S-X) | All | ✅ ( ⭐ )  | 310-460V | Note, balancing only when contactors are opened!
