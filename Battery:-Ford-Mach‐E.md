@@ -74,6 +74,12 @@ Jumpers need to be fitted on interlock detection pins, to make the battery belie
 
 <img width="547" height="274" alt="image" src="https://github.com/user-attachments/assets/a7fd6411-7028-40da-a510-c9b1c0c627e8" />
 
+## High voltage isolation Monitoring
+
+Depending on your inverter choice high voltage isolation monitoring of the pack will cause a DTC. If the 12 V side is grounded to earth through its power supply this can result in the BMS stopping communication. This will then cause the inverter to error out.
+
+To avoid this why safety capacitors need to be added between the high voltage and ground.  
+
 ## Faults stopping pack use (UNDER DEVELOPMENT)
 
 If the battery 12 V is powered up with an interlock not connected when you try to get the contactors to close they will not. 
