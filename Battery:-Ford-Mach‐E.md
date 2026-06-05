@@ -128,3 +128,6 @@ Status (-2C):
  - DTC Maturing - Intermittent at Time of Request
  - Malfunction Indicator Lamp is Off for this DTC
 
+Status (-28):
+ - Previously Set DTC - Not Present at Time of Request
+ - Malfunction Indicator Lamp is Off for this DTC
