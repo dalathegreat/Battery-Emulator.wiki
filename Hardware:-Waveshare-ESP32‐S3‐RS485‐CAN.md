@@ -38,3 +38,8 @@ In the **Settings** page, set **GPIO 1/2 function** to **I2C Display (SSD1306)**
 
 > [!NOTE]
 > The status LED and I2C display are mutually exclusive — only one can be active at a time.
+
+### Expansion header
+
+The board has pads for a 20-pin 2.0mm-pitch pin header.
+<img alt="image" src="https://github.com/user-attachments/assets/51ca14a7-0fe7-4997-a0d5-e78f54a986d5" />
