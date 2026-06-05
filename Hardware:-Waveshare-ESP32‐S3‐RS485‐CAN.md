@@ -7,10 +7,10 @@ The Waveshare ESP32-S3-RS485-CAN is an affordable and easy to source board. It s
 On setups that require RS485, and have CAN controlled contactors (E.g. Tesla Battery with a Fronius inverter). This board is a more future proof alternative compared to the LilyGo T-CAN485
 
 > [!IMPORTANT]
-> This board does not support more than 1 CAN channel. If you require more than 1 CAN channel, go with the T-2CAN instead!
+> This board supports more than 1 CAN channel as from FW 10.10.1!
 
 > [!IMPORTANT]
-> This board does not support GPIO controlled contactors. If you need this, go with the T-2CAN instead!
+> This board supports GPIO controlled contactors as from FW 10.10.1. 
 
 ## Purchase link
 The hardware can be bought via sites like AliExpress, or the official [Waveshare](https://www.waveshare.com/esp32-s3-rs485-can.htm)
