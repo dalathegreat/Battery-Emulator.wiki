@@ -44,7 +44,8 @@ Right beside the HV connector there is a plug with 2 small pins, these need to b
 
 [<img src="https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c2928a1c-2760-4727-9bf5-b3f24eda46cb" width="300">](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/c2928a1c-2760-4727-9bf5-b3f24eda46cb)
 
-[<img src="https://github.com/user-attachments/assets/e0071119-c533-4d3e-9a8e-3c2de461a67f" width="300">](https://github.com/user-attachments/assets/e0071119-c533-4d3e-9a8e-3c2de461a67f)
+<img width="550" height="726" alt="image" src="https://github.com/user-attachments/assets/d526d1e6-23a8-4f32-8e03-7e9954b41762" />
+
 
 ### High voltage connector (E196*1B)
 * Pin 1 = HV+
