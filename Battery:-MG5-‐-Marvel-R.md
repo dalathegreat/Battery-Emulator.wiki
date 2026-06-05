@@ -6,8 +6,10 @@
 | MG5  | 52.5  | NMC  |    EU150A52S  | 10847655 | Tested and working |
 | MG5  | 61    | NMC  |    EU174A61S  | 11163326 | Not tested |
 | MG5  | 50.3  | LFP  |    X  | x | Not tested |
-| MG Marvel R  | 69.9  | NMC  |  EU199A70S | 10953172  | Tested and working, SOH to be verified |
+| MG Marvel R  | 69.92 | NMC  |  EU199A69S |           | Reported working |
+| MG Marvel R  | 69.9  | NMC  |  EU199A70S | 10953172  | Reported working (using experimental branch) |
 
+Until it is merged, the [this branch](https://github.com/dalathegreat/Battery-Emulator/pull/2417) may be needed with some MG5 (and MarvelR/ZS packs).
 
 # MG5 Batteries
 
