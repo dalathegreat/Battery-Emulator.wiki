@@ -1,9 +1,10 @@
 # Fisker Ocean
 
-The Fisker Ocean was produced between 2022-2024, and came with two battery variants
+The Fisker Ocean was produced between 2022-2024, and came with three battery variants
 
-- 113kWh
-- 106kWh
+- 73kWH  LFP
+- 113kWh NMC
+- 106kWh NMC
 
 The typelabel on the battery specifies the capacity
 
