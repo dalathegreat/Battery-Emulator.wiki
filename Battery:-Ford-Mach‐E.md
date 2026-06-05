@@ -24,7 +24,7 @@ A checkbox indicates that the battery has been tested and confirmed working
 
 ## Wiring diagram, Low Voltage
 
-Warning - If BE powers down with contactors closed the battery continues with closed contactors. Use Relay or Stark CMR to supply power to the BECM (BMS) 
+Warning - If BE powers down with contactors closed the contactors remain closed. Use Relay or Stark CMR to supply power to the BECM (BMS) to power down the BECM if Battery Emulator goes down. 
 
 A replacement LV connector can be purchased from AliExpress. 
 https://www.aliexpress.com/item/1005008121256506.html
