@@ -14,7 +14,7 @@ One of the options is the HIA4V1 board original or modified for Lilygo or Stark 
 > [!CAUTION]
 > There are various HIA4V1 board version avaiable that have different output polarization! Make sure to test separately (testmode described below) before connecting to the battery. There has been cases where the HIA4V1 has damaged the BMS due to overvoltage/wrong polarity. So going for other hardware is recommended
 
-# TPS55288EVM-045 + XPPOWER (emco) G05 high voltage source
+# Option A: TPS55288EVM-045 + XPPOWER (emco) G05 high voltage source
 The Texas Instruments TPS55288EVM-045 Evaluation Module + XPPOWER (emco) G05 high voltage source is the latest option in external precharge. Support for this was added in firmware v10.11.0
 
 ## Wiring diagram
@@ -28,7 +28,7 @@ Parts needed:
 
 <img width="1123" height="794" alt="image" src="https://github.com/user-attachments/assets/939952d4-aa99-4db0-88f1-238af4c45f69" />
 
-# HIA4V1
+# Option B: HIA4V1
 The HIA4V1 has been used successfully to precharge the MEB battery's inverter port. It can be found on aliexpress. Without modification it requires manually tuning the resistor (marked 104 in the picture below) to match the external voltage to the internal battery voltage. Given the thin traces on the board, it is probably a good idea to put a circuit breaker between the battery and this board.
 
 ![image](https://github.com/user-attachments/assets/b6f05eae-92d4-44cd-a668-91911b32e44e)
