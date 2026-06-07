@@ -155,6 +155,8 @@ This will make Battery Emulator ignore requests from the inverter to open contac
 > [!WARNING]
 > This contactor-opening-suppression seems to cause issues with double-input inverters, since the inverter insists on waiting for both batteries to open their contactors before starting. There is a pending change to allow stubborn integrations to suspend their initial closing (but then not to reopen once closed), but this needs further testing.
 
+Additional: When experiencing a "waiting" status when all other settings are good, unchecking this box can result in normal operation. Be aware of this, as Solax is not too helpful in telling why it is in actual "waiting" status, this can be an easy test.
+
 ## Reverse engineering information
 
 Some interesting findings based on dynamically changing some of the CAN values for testing:
