@@ -2,8 +2,9 @@
 > Working with high voltage is dangerous. Always follow local laws and regulations regarding high voltage work. If you are unsure about the rules in your country, consult a licensed electrician for more information.
 
 ## Compatible batteries
-For this platform...
-- Model year, energy amoung
+The model years 2022-2025 came with the following batteries
+- 107kWh gross (98kWh net usable) 
+- 143kWh gross (131kWh net usable)
 
 ### Physical Dimensions
 
@@ -32,7 +33,7 @@ Part numbers for connectors/cables, along with purchase links to ebay/aliexpress
 
 ## Wiring, Low voltage connector
 
-<img width="1443" height="445" alt="image" src="https://github.com/user-attachments/assets/02e0e14c-9cdb-40f9-8985-2713b82f1f70" />
+<img alt="image" src="https://github.com/user-attachments/assets/02e0e14c-9cdb-40f9-8985-2713b82f1f70" />
 
 
 Post picture of LV connector
