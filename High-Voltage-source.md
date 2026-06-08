@@ -98,6 +98,11 @@ During precharge the inverter will see a high voltage on its inputs pins. The in
 In order to prevent this we decouple the positive input from the inverter while precharging. This is done via a normaly closed (NC) high voltage contact. When the precharge sequence is active, this contact will be opened, decoupling the battery and precharge circuit from the inverter.
 We use a normally closed contact, because this does not require any power during normal operation.
 
+Type used: SEV100ADXL (1NC contact and controlled via 12V)
+[Link to contactor](https://nl.aliexpress.com/item/1005004650010865.html?spm=a2g0o.detail.pcDetailTopMoreOtherSeller.1.2c18pc9apc9aDj&gps-id=pcDetailTopMoreOtherSeller&scm=1007.40050.354490.0&scm_id=1007.40050.354490.0&scm-url=1007.40050.354490.0&pvid=09f5a17f-9a78-4a39-b571-88f5f414ad8b&_t=gps-id:pcDetailTopMoreOtherSeller,scm-url:1007.40050.354490.0,pvid:09f5a17f-9a78-4a39-b571-88f5f414ad8b,tpp_buckets:668%232846%238114%231999&pdp_ext_f=%7B%22order%22%3A%2216%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%7D&pdp_npi=4%40dis%21EUR%2126.19%2126.19%21%21%2129.09%2129.09%21%402101ea7117488925298473608e3850%2112000041496624126%21rec%21NL%21164472360%21XZ&utparam-url=scene%3ApcDetailTopMoreOtherSeller%7Cquery_from%3A) or google for: Sayoon SEV100AD SEV100BD Hv Dc-relais 100A
+
+The connection is added to the schematic above
+
 ## Overvoltage and reverse-polarity protection
 
 <img width="1001" height="292" alt="image" src="https://github.com/user-attachments/assets/3c1fe3c9-5fb1-4d82-b5ff-3a4572d617ac" />
@@ -105,11 +110,6 @@ We use a normally closed contact, because this does not require any power during
 You can connect three 5KP150A 150V TVS diodes in series to protect against overvoltage (these will clamp the voltage at around 470-480V). Unipolar ones will also conduct like diodes in the forward direction, which will protect against reverse polarity.
 
 If using TVS diodes, fuse protection is very important (as these diodes have a pulse rating of 400A, and usually fail short, so could draw a large momentary current from the battery).
-
-Type used: SEV100ADXL (1NC contact and controlled via 12V)
-[Link to contactor](https://nl.aliexpress.com/item/1005004650010865.html?spm=a2g0o.detail.pcDetailTopMoreOtherSeller.1.2c18pc9apc9aDj&gps-id=pcDetailTopMoreOtherSeller&scm=1007.40050.354490.0&scm_id=1007.40050.354490.0&scm-url=1007.40050.354490.0&pvid=09f5a17f-9a78-4a39-b571-88f5f414ad8b&_t=gps-id:pcDetailTopMoreOtherSeller,scm-url:1007.40050.354490.0,pvid:09f5a17f-9a78-4a39-b571-88f5f414ad8b,tpp_buckets:668%232846%238114%231999&pdp_ext_f=%7B%22order%22%3A%2216%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%7D&pdp_npi=4%40dis%21EUR%2126.19%2126.19%21%21%2129.09%2129.09%21%402101ea7117488925298473608e3850%2112000041496624126%21rec%21NL%21164472360%21XZ&utparam-url=scene%3ApcDetailTopMoreOtherSeller%7Cquery_from%3A) or google for: Sayoon SEV100AD SEV100BD Hv Dc-relais 100A
-
-The connection is added to the schematic above
 
 ## Software configuration (Lilygo or Stark CMR)
 Below the newest SW settings, details depend on your setup, but this is basis.
