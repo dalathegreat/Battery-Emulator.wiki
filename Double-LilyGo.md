@@ -1,3 +1,7 @@
+## NOTE: no longer functional
+
+**Due to numerous issues, Double LilyGo is no longer possible with the latest Battery Emulator code.**
+
 ## Why are isolated CAN channels needed?
 Some Inverters do not like to see automotive CAN frames on the CAN channel meant for stationary storage. When they see these messages, they enter a fault state. To get around this, we can use two LilyGo's in tandem, one interfacing only with battery, and the other interfacing only with inverter. They then talk to each other via Serial communication on the RS485 pins, to relay the data without CAN.
 
