@@ -6,6 +6,11 @@ The model years 2022-2025 came with the following batteries
 - 107kWh gross (98kWh net usable) 
 - 143kWh gross (131kWh net usable)
 
+There are stickers on the battery that informs gross capacity
+
+<img width="1018" height="303" alt="image" src="https://github.com/user-attachments/assets/1bbadf7f-5592-4210-ae8a-04579b18c643" />
+
+
 ### Physical Dimensions
 
 | Parameter | Value |
