@@ -28,6 +28,11 @@ Parts needed:
 
 <img width="1123" height="794" alt="image" src="https://github.com/user-attachments/assets/939952d4-aa99-4db0-88f1-238af4c45f69" />  
 
+Example installation:
+
+<img width="1200" height="702" alt="image" src="https://github.com/user-attachments/assets/829c5f4b-08c2-4e26-a7f6-eaa9e5d9522a" />
+
+
 Jumper settings for the TPS55288EVM-045 board:
 - JP1: ON (device enable)
 - JP2: FB_INT (internal feedback selection)
