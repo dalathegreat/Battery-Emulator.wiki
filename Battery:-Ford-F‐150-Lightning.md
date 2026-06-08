@@ -10,7 +10,6 @@ There are stickers on the battery that informs gross capacity
 
 <img width="1018" height="303" alt="image" src="https://github.com/user-attachments/assets/1bbadf7f-5592-4210-ae8a-04579b18c643" />
 
-
 ### Physical Dimensions
 
 | Parameter | Value |
@@ -19,12 +18,6 @@ There are stickers on the battery that informs gross capacity
 | Weight | <!-- e.g. 540 kg --> |
 
 > **Battery holder frame design:** <!-- Link to frame design if available -->
-
-### Special considerations
-- Requires external voltage to start?
-- Risk being permantently crashlocked?
-- Needs to be opened and modified internally to work?
-- More?
 
 ## Software configuration
 For this battery type, use the option called "xyz" under the "Battery Protocol" section
@@ -90,8 +83,10 @@ Note: The battery does NOT contain a terminating resistor, so it is a good idea 
 
 | Parameter | Value |
 |----------|-------|
-| Interlock Required | <!-- Yes / No --> |
+| Interlock Required | Yes |
 | Number of Interlocks | <!-- e.g. 2 --> |
+
+The interlocks on these connectors need to be seated:
 
 ## Troubleshooting tips
 
