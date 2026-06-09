@@ -16,13 +16,16 @@ The Hoymiles inverter works via CAN.
 ## Which protocol to use
 For this inverter type, use the "Pylon HV" option which is found under the "Inverter Protocol" setting. Also required to enable the "30k offset", and the "Invert byteorder" option. The inverter **will not** see correct data unless you enable these options. 
 
-Hoymiles's battery compatibility list claims compatibility with BYD HVS too, but the protocol doesn't seem to match BE implementation.
+Hoymiles's battery compatibility list claims compatibility with BYD HVS too, but the protocol doesn't seem to match BE implementation. Pick Pylontech brand as the battery type in the S-Miles Installer app.
 
 Note that Hoymiles inverter talks classic CAN, not CAN-FD, which in the screenshot's just the name of the second CAN port in a Stark CMR.
 
 <img width="788" height="473" alt="image" src="https://github.com/user-attachments/assets/c2f52de5-eea3-49cc-ba7e-3324468ca222" />
 
 TODO: Try with the default 'PYLONTECH' manufacturer name
+
+## Automation
+There's [a python library](https://github.com/suaveolent/hoymiles-wifi) that allows controlling the inverter via the DTS wifi connection.
 
 ## Installation examples
 TODO add pic of working setup
