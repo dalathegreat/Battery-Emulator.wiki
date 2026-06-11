@@ -93,7 +93,8 @@ Cable A is 750mm in length.
 Cable B is 2000mm in length.
 
 The Connections on the battery for each plug are clearly marked on Aluminium casting 
-<img width="6144" height="6144" alt="1000043709" src="https://github.com/user-attachments/assets/004d4633-673d-418d-b009-4febad2dab5d" />
+<img width="765" height="345" alt="1000043715" src="https://github.com/user-attachments/assets/f90a47bc-13ca-48c9-84fa-5bdb87a10ff9" />
+
 
 | Parameter | Value |
 |----------|-------|
