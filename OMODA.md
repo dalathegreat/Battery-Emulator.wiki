@@ -38,29 +38,32 @@ This has the ability 6 Power Pins (13A max) + 26 Signals (5A max)
 The rear is protected in a (EDPM KR 06) boot that is cable tied closed 
 
 The connection on the battery has following Pins
-1:  Power Pin 
-3:  Signal
-5:  Signal
-6:  Signal
-7:  Power
-9:  Signal
-10: Signal
-11: Signal
-13: Signal
-14: Power
-15: Signal 
-19: Power
-20: Signal (this is gold plated) 
-23: Signal
-24: Signal
-25: Signal
-26: Power
-27: Signal (this is gold plated) 
-28: Signal
-29: Signal
-30: Signal 
-31: Signal 
-32: Power 
+| Pin Number | Output | Notes  |
+|-----------|-------------|---------------|
+
+|1: | Power  | <!-- --> |
+|3: | Signal | <!-- --> |
+|5: | Signal | <!-- --> |
+|6: | Signal | <!-- --> |
+|7: | Power  | <!-- --> |
+|9: | Signal | <!-- --> |
+|10:| Signal | <!-- --> |
+|11:| Signal | <!-- --> |
+|13:| Signal | <!-- --> |
+|14:| Power  | <!-- --> |
+|15:| Signal | <!-- --> |
+|19:| Power  | <!-- --> |
+|20:| Signal | gold plated | 
+|23:| Signal | <!-- --> |
+|24:| Signal | <!-- --> |
+|25:| Signal | <!-- --> |
+|26:| Power  | <!-- --> |
+|27:| Signal | gold plated | 
+|28:| Signal | <!-- --> |
+|29:| Signal | <!-- --> |
+|30:| Signal | <!-- --> |
+|31:| Signal | <!-- --> |
+|32:| Power  | <!-- --> |
  
 
 
