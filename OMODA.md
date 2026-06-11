@@ -12,7 +12,7 @@ Battery is manufactured by CATL
 | Parameter | Value |
 |----------|-------|
 | Pack Size (L × W × H) | <!-- e.g. 1900 × 1370 × 300 mm --> |
-| Weight | <!-- 437 kg --> |
+| Weight | <!-- e.g. 437 kg --> |
 
 
 <img width="615" height="615" alt="IMG_20260611_205018" src="https://github.com/user-attachments/assets/8f4a519f-c7b1-4c3d-99be-9934143ca983" />
@@ -76,6 +76,7 @@ The connection on the battery has following Pins
 ## Wiring, High voltage connector
 There are two HV Connectors (A) & (B)
 Connectors are Jonhon 2 Pin EVH6 Series (EVH6 L2TJ-A G001 25046021)
+
 Rated: Current is 150-350A, Voltage 1000V DC, IP68  
 Straight Plugs with 70mm² cable 
 
