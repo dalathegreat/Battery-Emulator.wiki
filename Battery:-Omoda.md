@@ -81,16 +81,16 @@ The connection on the battery has following Pins
 ## Wiring, High voltage connector
 There are two HV Connectors (A) & (B)
 Connectors are Jonhon 2 Pin EVH6 Series (EVH6 L2TJ-A G001 25046021)
-<img width="797" height="598" alt="1000043666" src="https://github.com/user-attachments/assets/ba640707-e1ad-49e4-9534-9d37a1eb4a9e" />
-<img width="615" height="615" alt="IMG_20260611_203502" src="https://github.com/user-attachments/assets/762684fb-d742-4820-80fb-a5259f6a7fc1" />
-
 Rated: Current is 150-350A, Voltage 1000V DC, IP68  
 Straight Plugs with 70mm² cable 
 
-<img width="826" height="904" alt="IMG_20260611_162235" src="https://github.com/user-attachments/assets/442ad307-9e51-4770-901a-22ad7567f4f9" />
+<img width="797" height="598" alt="1000043666" src="https://github.com/user-attachments/assets/ba640707-e1ad-49e4-9534-9d37a1eb4a9e" />
+<img width="615" height="615" alt="IMG_20260611_203502" src="https://github.com/user-attachments/assets/762684fb-d742-4820-80fb-a5259f6a7fc1" />
 
 Cable A is 750mm in length.
 Cable B is 2000mm in length.
+
+<img width="826" height="904" alt="IMG_20260611_162235" src="https://github.com/user-attachments/assets/442ad307-9e51-4770-901a-22ad7567f4f9" />
 
 The Connections on the battery for each plug are clearly marked on Aluminium casting 
 <img width="765" height="345" alt="1000043715" src="https://github.com/user-attachments/assets/f90a47bc-13ca-48c9-84fa-5bdb87a10ff9" />
