@@ -34,6 +34,8 @@ Part numbers for connectors/cables, along with purchase links to ebay/aliexpress
 
 ## Wiring, Low voltage connector
 LV Connector is a Amphenol-TPI HC Series (HC18B-S32 2516 326024) 
+<img width="614" height="614" alt="1000043655" src="https://github.com/user-attachments/assets/a852a336-c1c4-433a-a2d1-b2255f21e682" />
+
 This has the ability 6 Power Pins (13A max) + 26 Signals (5A max)
 The rear is protected in a (EDPM KR 06) boot that is cable tied closed 
 
@@ -64,6 +66,7 @@ The connection on the battery has following Pins
 | 31:| Signal | <!-- --> |
 | 32:| Power  | <!-- --> |
  
+<img width="775" height="473" alt="IMG_20260611_161810" src="https://github.com/user-attachments/assets/f0e524a7-18db-4c54-aed8-f78df4dc7568" />
 
 
 **Diagram of LV connections currently needed**
@@ -78,14 +81,19 @@ The connection on the battery has following Pins
 ## Wiring, High voltage connector
 There are two HV Connectors (A) & (B)
 Connectors are Jonhon 2 Pin EVH6 Series (EVH6 L2TJ-A G001 25046021)
+<img width="797" height="598" alt="1000043666" src="https://github.com/user-attachments/assets/ba640707-e1ad-49e4-9534-9d37a1eb4a9e" />
 
 Rated: Current is 150-350A, Voltage 1000V DC, IP68  
 Straight Plugs with 70mm² cable 
 
+<img width="826" height="904" alt="IMG_20260611_162235" src="https://github.com/user-attachments/assets/442ad307-9e51-4770-901a-22ad7567f4f9" />
+
 Cable A is 750mm in length.
 Cable B is 2000mm in length.
 
-The Connections for each plug are clearly marked on Aluminium casting 
+The Connections on the battery for each plug are clearly marked on Aluminium casting 
+
+
 
 
 
