@@ -40,30 +40,29 @@ The rear is protected in a (EDPM KR 06) boot that is cable tied closed
 The connection on the battery has following Pins
 | Pin Number| Output      | Notes         |
 |-----------|-------------|---------------|
-
-|1: | Power  | <!-- --> |
-|3: | Signal | <!-- --> |
-|5: | Signal | <!-- --> |
-|6: | Signal | <!-- --> |
-|7: | Power  | <!-- --> |
-|9: | Signal | <!-- --> |
-|10:| Signal | <!-- --> |
-|11:| Signal | <!-- --> |
-|13:| Signal | <!-- --> |
-|14:| Power  | <!-- --> |
-|15:| Signal | <!-- --> |
-|19:| Power  | <!-- --> |
-|20:| Signal | gold plated | 
-|23:| Signal | <!-- --> |
-|24:| Signal | <!-- --> |
-|25:| Signal | <!-- --> |
-|26:| Power  | <!-- --> |
-|27:| Signal | gold plated | 
-|28:| Signal | <!-- --> |
-|29:| Signal | <!-- --> |
-|30:| Signal | <!-- --> |
-|31:| Signal | <!-- --> |
-|32:| Power  | <!-- --> |
+| 1: | Power  | <!-- --> |
+| 3: | Signal | <!-- --> |
+| 5: | Signal | <!-- --> |
+| 6: | Signal | <!-- --> |
+| 7: | Power  | <!-- --> |
+| 9: | Signal | <!-- --> |
+| 10:| Signal | <!-- --> |
+| 11:| Signal | <!-- --> |
+| 13:| Signal | <!-- --> |
+| 14:| Power  | <!-- --> |
+| 15:| Signal | <!-- --> |
+| 19:| Power  | <!-- --> |
+| 20:| Signal | gold plated | 
+| 23:| Signal | <!-- --> |
+| 24:| Signal | <!-- --> |
+| 25:| Signal | <!-- --> |
+| 26:| Power  | <!-- --> |
+| 27:| Signal | gold plated | 
+| 28:| Signal | <!-- --> |
+| 29:| Signal | <!-- --> |
+| 30:| Signal | <!-- --> |
+| 31:| Signal | <!-- --> |
+| 32:| Power  | <!-- --> |
  
 
 
@@ -83,8 +82,8 @@ Connectors are Jonhon 2 Pin EVH6 Series (EVH6 L2TJ-A G001 25046021)
 Rated: Current is 150-350A, Voltage 1000V DC, IP68  
 Straight Plugs with 70mm² cable 
 
-Cable A is 750mm in length
-Cable B is 2000mm in length
+Cable A is 750mm in length.
+Cable B is 2000mm in length.
 
 The Connections for each plug are clearly marked on Aluminium casting 
 
