@@ -11,8 +11,8 @@ Battery is manufactured by CATL
 
 | Parameter | Value |
 |----------|-------|
-| Pack Size (L × W × H) | <!-- e.g. 1900 × 1370 × 300 mm --> |
-| Weight | <!-- e.g. 437 kg --> |
+| Pack Size (L × W × H) | 1900 × 1370 × 300 mm |
+| Weight | 437 kg |
 
 
 <img width="615" height="615" alt="IMG_20260611_205018" src="https://github.com/user-attachments/assets/8f4a519f-c7b1-4c3d-99be-9934143ca983" />
