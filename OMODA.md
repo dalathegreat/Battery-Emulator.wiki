@@ -38,7 +38,7 @@ This has the ability 6 Power Pins (13A max) + 26 Signals (5A max)
 The rear is protected in a (EDPM KR 06) boot that is cable tied closed 
 
 The connection on the battery has following Pins
-| Pin Number | Output | Notes  |
+| Pin Number| Output      | Notes         |
 |-----------|-------------|---------------|
 
 |1: | Power  | <!-- --> |
@@ -83,8 +83,8 @@ Connectors are Jonhon 2 Pin EVH6 Series (EVH6 L2TJ-A G001 25046021)
 Rated: Current is 150-350A, Voltage 1000V DC, IP68  
 Straight Plugs with 70mm² cable 
 
-Cable A is 750mm  
-Cable B is 2000mm  
+Cable A is 750mm in length
+Cable B is 2000mm in length
 
 The Connections for each plug are clearly marked on Aluminium casting 
 
