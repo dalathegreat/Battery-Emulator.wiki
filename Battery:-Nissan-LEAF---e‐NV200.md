@@ -106,6 +106,7 @@ In case your battery is missing some wires/disconnect switches, here are the OEM
 | Precrimped 22/36 connectors | [AliExpress](https://www.aliexpress.com/item/1005005815234149.html)   |
 | High voltage connector 80kW 297A6-5SH1A |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A65SH1A&_sacat=0)   |
 | High voltage connector 80kW 297A22581R ZOE, also works |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A22581R&_sacat=0)   |
+| High voltage 80kW cable 297A21061R from ZOE41 ( Both end have the good connector ) |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A21061R&_sacat=0)   |
 | High voltage connector 6kW PTC 297A6 3NA0A |  ~~[Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A6-3NA0A&_sacat=0)~~ Is not the right cable. |
 | 4ch SSR on DIN rail. Make sure you get DC-CN. | [AliExpress](https://aliexpress.com/item/1005007825084745.html) |
 
