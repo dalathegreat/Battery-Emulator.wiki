@@ -28,9 +28,9 @@ Part numbers for connectors/cables, along with purchase links to ebay/aliexpress
 
 | Component | Part Number | Purchase Link |
 |-----------|-------------|---------------|
-| <!-- LV Connector --> | <!--  --> | [eBay](#) / [AliExpress](#) |
-| <!-- HV Connector (A)--> | <!-- 806020673AA --> | [eBay](#) / [AliExpress](#) |
-| <!-- HV Connector (B)--> | <!-- 806020675AA --> | [eBay](#) / [AliExpress](#) |
+| LV Connector  | <!--  --> | [eBay](#) / [AliExpress](#) |
+| HV Connector (A)| 806020673AA | [eBay](#) / [AliExpress](#) |
+| HV Connector (B)| 806020675AA | [eBay](#) / [AliExpress](#) |
 
 ## Wiring, Low voltage connector
 LV Connector is a Amphenol-TPI HC Series (HC18B-S32 2516 326024) 
