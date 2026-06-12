@@ -1,15 +1,18 @@
-UNDER CONSTRUCTION, WIKI WIP :construction: 
+## Ford Mach-E / E-Transit wiki
 
 ## Battery specifications
 A checkbox indicates that the battery has been tested and confirmed working
 
-- Model years 2020-2022
+- Mach-E Model years 2020-2022
    - 75.7 kWh
    - 98.8 kWh
-- Model years 2023-present
+- Mach-E Model years 2023-present
    - 75.7 kWh NMC
    - 78 kWh LFP 600kg
    - 98.8 kWh NMC
+- E-Transit Model years 2022-present
+   - 66kWh net, 77kWh gross ✅
+   - 89kWh net :question: 
 
 <img alt="image" src="https://github.com/user-attachments/assets/f03fcded-204f-45e7-8a74-b4bff9bd23f5" />
 
