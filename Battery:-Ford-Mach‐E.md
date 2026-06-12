@@ -8,7 +8,7 @@ A checkbox indicates that the battery has been tested and confirmed working
    - 98.8 kWh
 - Mach-E Model years 2023-present
    - 75.7 kWh NMC
-   - 78 kWh LFP 600kg
+   - 78 kWh LFP 600kg ✅
    - 98.8 kWh NMC
 - E-Transit Model years 2022-present
    - 66kWh net, 77kWh gross ✅
