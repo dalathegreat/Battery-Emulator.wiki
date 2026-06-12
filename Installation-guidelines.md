@@ -100,12 +100,27 @@ If you just want to step down the wire size (from 50mm² cable to 10mm² cable),
 
 
 #### How large fuse do I need?
-Sizing your fuses depends on your target kW and battery voltage. You will generally want to have a 20% overhead to allow for the fuse to work at high temperatures (full load). Use the lowest voltage your battery will see for the calculation.
+Sizing your fuse depends on your target power (kW) and your battery's voltage *range* — not its nominal voltage.
+
+Inverters draw constant **power**, so as the battery discharges and its voltage falls, the **current rises** to compensate. The highest current always occurs at the lowest battery voltage. A fuse sized using nominal or full-charge voltage will be undersized, and may nuisance-blow during long discharges at low state of charge.
+
+**Always use the lowest voltage your battery will reach** (minimum cell voltage × number of cells in series) for the calculation. 
 ```
-Example calculation, 5kW inverter with a Nissan LEAF battery (300-400VDC).
-I=P/U - 5000W/300V=16.6A , *120% = **20A fuse required**
+Example voltage range assessment
+Zoe ZE40 is "96s" — 96 cells in series. Each lithium cell has a safe working window, typically 3.0V minimum to 4.2V maximum:
+Pack minimum: 96 × 3.0V = 288V 
+Pack maximum: 96 × 4.2V = 403V
 ```
-Fuses can either be DC Ceramic, or DC DIN-mounted fuses. Make sure the fuse you are purchasing is certified for DC and for the voltage range of your battery. Look for gBat DC fuses that are certified for use in your country (IEC 60269-7 or similar).
+Then add ~25% overhead, because a fuse's effective rating drops at high ambient temperature — a 25A fuse in a warm enclosure may not reliably carry 25A and may fatigue if run continuously near their rated current.
+```
+Example calculation, 5kW inverter with a Nissan LEAF battery (96s, 300–400VDC range rounded)
+Current at full charge:  I = P/U = 5000W / 400V = 12.5A
+Current at empty:        I = P/U = 5000W / 300V = 16.6A  ← sizing point
+Fuse size = 16.6A × 125% ≈ 20A fuse required
+```
+Note the spread: the same 5kW load draws 33% more current at the bottom of the voltage range than at the top. The wider your battery's voltage range, the bigger this effect. If your fuse blows occasionally during long, high-power discharges, this is the most likely cause — recheck the calculation using your true minimum pack voltage.
+
+The fuse must not be used as your current limiter. Set the inverter or Battery Emulator max discharge current *below* the fuse rating (≤80% is a good rule) so the fuse only acts on genuine faults. Fuses can either be DC Ceramic, or DC DIN-mounted fuses. Make sure the fuse you are purchasing is certified for DC and for the voltage range of your battery. 
 
 > [!CAUTION]
 > Polarized DC breakers should not be used. These are only intended for solar DC, with one direction of current flow. If these are used on batteries that have bi-directional current flow, they will break. For this reason, gBat fuses are recommended!
