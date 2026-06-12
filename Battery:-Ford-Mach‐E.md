@@ -11,6 +11,11 @@ A checkbox indicates that the battery has been tested and confirmed working
    - 78 kWh LFP 600kg
    - 98.8 kWh NMC
 
+<img alt="image" src="https://github.com/user-attachments/assets/f03fcded-204f-45e7-8a74-b4bff9bd23f5" />
+
+75kWh battery, from backside, showing only one HV connector
+
+
 ## Wiring diagrams
 
 [Powertrain_2.pdf](https://github.com/user-attachments/files/18338107/Powertrain_2.pdf)
