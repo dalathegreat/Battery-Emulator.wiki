@@ -121,7 +121,8 @@ If the battery has a 2️⃣ or 3️⃣ symbol, double- or triple battery is sup
 | Citroen | [Spacetourer (Stellantis eCMP)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-eCMP-(Citroen,-DS,-Opel,-Peugeot)) | 50/75 | ✅ ( ⭐⭐ ) 🅱️  | 320-450V
 | Dacia | [Spring](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Dacia-Spring-%E2%80%90-Renault-K%E2%80%90ZE) | 27 | ✅ ( ⭐⭐ ) 2️⃣ | 216-302V
 | Fiat | [Grande Panda (Stellantis CMP Smart Car)](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Stellantis-CMP-Smart-Car-platform) | 44 | ✅ ( ⭐⭐ ) 🅱️   | 300-350V
-| Ford | [Mustang Mach-E](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ford-Mach%E2%80%90E) | 66/88 | ✅ ( ⭐ ) | 300-410V
+| Ford | [Mustang Mach-E](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ford-Mach%E2%80%90E) | 66/88 | ✅ ( ⭐⭐ ) | 300-410V
+| Ford | [E-Transit](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Ford-Mach%E2%80%90E) | 66 | ✅ ( ⭐⭐ ) | 300-410V
 | Geely | [Geometry C](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Geely-Geometry-C) | 53/70 | ⚠️ Testing ongoing | 270-417V*
 | Hyundai |  [E‐GMP platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Hyundai-E%E2%80%90GMP-platform-(58.2-%E2%80%90-77.4-kWh)) |58.2/72.6/77.4/84| ⚠️ (Integration ongoing!) | 430-806V | SoC not updating, contactors not closing 
 | Hyundai | [Kona 39/64kWh](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Kia-Niro---Hyundai-Kona-64-kWh) | 39/64 | ✅( ⭐⭐⭐ )2️⃣🅱️| 230-410V*
