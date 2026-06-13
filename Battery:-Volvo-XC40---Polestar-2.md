@@ -158,5 +158,9 @@ Miniwiggler v3 dap attached to BMS board via PCI-e from old motherboard to avoid
 
 <img width="624" height="475" alt="image" src="https://github.com/user-attachments/assets/12c7cf54-7f8a-4ab5-b2c4-22c914ca4163" />
 
+Flashing tips;
+
+- External 5V to VREF and GND is required
+- If it is toggling "Device has no ID register", thhe supplied current might be too low. You must apply external 5v with around 1A
 
 
