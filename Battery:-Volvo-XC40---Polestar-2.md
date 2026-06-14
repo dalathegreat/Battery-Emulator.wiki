@@ -144,7 +144,9 @@ Codes might be divided between consecutive CAN frames, but just add them togethe
 
 ## Unlocking a permanently locked BMS
 
-If the BMS is permanently locked, reflashing the BMS is required. Some .hex files available on Discord
+If the BMS is permanently locked, replacing the BMS is the easiest solution.
+
+There is a chance that reflashing the BMS can help, but the success rate is low. Some .hex files available on Discord
 
 <img alt="image" src="https://github.com/user-attachments/assets/228bed76-124f-4197-bbad-d0182da2a343" />
 
