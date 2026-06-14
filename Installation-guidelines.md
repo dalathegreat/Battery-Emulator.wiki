@@ -67,7 +67,8 @@ Example: Shipping container
 ![image](https://github.com/user-attachments/assets/7d1b0eb7-437d-4223-8352-524c965b3dc4)
 
 
-### Wires and fuses
+## Wires and fuses
+## Wire gauge
 DC wire sizing is a very important part of planning your battery build. Most inverters accept 6mm² or 10mm²(check your inverter manual for more info), but most EV packs are 50mm². This creates a small problem, you will need to step down this wire size. When stepping down, it's a good idea to install fuses directly near the battery, to protect your wiring. 
 
 Note: Since multiple people have assumed 4-way connecting blocks to be 2x2, resulting in short circuit, please make sure to double check continuity for all components before installing!
@@ -98,6 +99,7 @@ If you just want to step down the wire size (from 50mm² cable to 10mm² cable),
 
 <img width="630" height="546" alt="image" src="https://github.com/user-attachments/assets/227bc434-a549-40d7-8c1c-ef08e28b3106" />
 
+### DC Fuses
 
 #### How large fuse do I need?
 Sizing your fuse depends on your target power (kW) and your battery's voltage *range* — not its nominal voltage.
