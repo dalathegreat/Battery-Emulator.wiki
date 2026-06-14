@@ -14,7 +14,7 @@ There are stickers on the battery that informs gross capacity
 
 | Parameter | Value |
 |----------|-------|
-| Pack Size (L × W × H) | <!-- e.g. 2400 × 1500 × 150 mm --> |
+| Pack Size (L × W × H) | 38"wide 105"long  12.5" high  back half(52") portion  6.5" front half  portion with the exception  of where the bms is. That part is 8" high. |
 | Weight | <!-- e.g. 540 kg --> |
 
 > **Battery holder frame design:** <!-- Link to frame design if available -->
