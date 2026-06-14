@@ -166,7 +166,7 @@ Flashing tips;
 
 - External 5V to VREF and GND is required
 - If it is toggling "Device has no ID register", thhe supplied current might be too low. You must apply external 5v with around 1A
-- If you cannot make connection with memtool, it could be that access is blocked via code, see picture below. password is unknown until now, that BECM board needs to be swapped
+- If you cannot make connection with memtool, it could be that access is blocked via code, see picture below. password is unknown until now, if blocked like picture then BECM board needs to be swapped
 <img width="630" height="262" alt="image" src="https://github.com/user-attachments/assets/83cebe2e-db46-41c9-98a4-d368bdda8aeb" />
 
 
