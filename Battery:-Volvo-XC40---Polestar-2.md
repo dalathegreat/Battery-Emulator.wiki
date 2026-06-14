@@ -3,17 +3,8 @@
 
 # Volvo XC40, C40 / Polestar 2 (SPA platform) battery wiki
 
-## Buying tips
-
-Make sure the contactor assembly (Left picture, silver box) is included with the battery. Some places remove it and sell it separately. Without this you wont get contactors,current sensor, precharge, fuses etc., rendering the battery unusable.
-
-![image](https://github.com/user-attachments/assets/a6b27aa5-f730-418a-8da5-4bb88d64fffe)
-
-> [!NOTE]
-> It is OK to buy a battery from an airbag crashed vehicle. It is possible to clear that fault code via the "More Battery Info" page
-
 > [!CAUTION]
-> If you want to use Battery-Emulator to read info, check cells, on a standalone battery before buying, comment out any sending of 0x140 messages in the VOLVO-SPA-BATTERY.cpp file. Otherwise it will try to close contactors, and without the DC/DC converter it will permanently lock the contactors as welded. See further down for more info on DC/DC requirement
+> Battery can lock itself permanently if started without DC-DC converter on HV side! You have been warned, please read the Wiki carefully!
 
 ### Measurements
 148x176cm and about 500kg
@@ -37,6 +28,17 @@ For this battery type, use the option called "Volvo / Polestar 69/78kWh SPA batt
 
 <img width="592" height="72" alt="image" src="https://github.com/user-attachments/assets/a806096a-cd6b-490c-90c2-4bef79b962b2" />
 
+## Buying tips
+
+Make sure the contactor assembly (Left picture, silver box) is included with the battery. Some places remove it and sell it separately. Without this you wont get contactors,current sensor, precharge, fuses etc., rendering the battery unusable.
+
+![image](https://github.com/user-attachments/assets/a6b27aa5-f730-418a-8da5-4bb88d64fffe)
+
+> [!NOTE]
+> It is OK to buy a battery from an airbag crashed vehicle. It is possible to clear that fault code via the "More Battery Info" page
+
+> [!CAUTION]
+> If you want to use Battery-Emulator to read info, check cells, on a standalone battery before buying, comment out any sending of 0x140 messages in the VOLVO-SPA-BATTERY.cpp file. Otherwise it will try to close contactors, and without the DC/DC converter it will permanently lock the contactors as welded. See further down for more info on DC/DC requirement
 
 ## Wiring diagram, low voltage
 Connect HVIL2_EXT_IN and HVIL2_EXT_OUT together with a cable. (this will close the HVIL loop in BECM.)
@@ -70,7 +72,7 @@ Test wires attached:
 ![image](https://github.com/user-attachments/assets/94943262-6ece-4a84-8934-391d483305fc)
 
 > [!CAUTION]
-> Battery can lock itself if started without DC-DC converter on HV side!
+> Battery can lock itself permanently if started without DC-DC converter on HV side!
 
 In order to start the battery you need to have capacitance and current draw ready on HV lines. This can be achieved by connecting a DC-DC converter (which you can purchase from the link below) to the high-voltage output from the front motor. If you skip this step and try to start the battery directly, an irreversible fault code will trigger (Contactor welded). After this fault code is set, you won't be able to engage the contactors via the CAN bus anymore.
 
