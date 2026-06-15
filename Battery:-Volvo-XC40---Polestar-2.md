@@ -51,8 +51,8 @@ Attached below are pictures of the BMS pinout. Connect the pins to the LilyGo an
 * Pin 42 to LilyGo CAN - H
 * Pin 43 to LilyGo CAN - L
 * Pin 24 & 33 to +12V 
-* Pin 47 or 48 This wire needs to be connected to the battery casing
-* Pin 48 GND (47 and 48 are internally connected, so any of them is fine)
+* Pin 47 This wire needs to be connected to the battery casing for isolation measurement
+* Pin 48 12v GND (47 and 48 are internally connected)
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/117033960/e4ac7515-86fe-482c-b216-d205493f90d8)
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/117033960/56981584-4efd-4f97-8180-f7b1a2977b7c)
