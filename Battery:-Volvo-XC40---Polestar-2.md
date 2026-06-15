@@ -17,7 +17,7 @@ The following SPA platform batteries are supported, checkbox on those confirmed 
    * 75 kWh (usable), 78 kWh (gross) ✅
    * 79 kWh (usable), 82 kWh (gross) Extended range ✅
 * Polestar 2 2020-present
-   * 64 kWh (usable), 69 kWh (gross) Standard range
+   * 64 kWh (usable), 69 kWh (gross) Standard range ✅
    * 75 kWh (usable), 78 kWh (gross) Long range ✅
    * 79 kWh (usable), 82 kWh (gross) Long range ✅
 
