@@ -55,34 +55,36 @@ The low voltage connector(EB212): This connector is the same for all battery ver
 
 To make the battery work, you need to connect:
 
-+12V to the KL30 power pins G1 and G4, this provides power to the BMS and the EDM(relay control).
-Ground to the ground pins H1 and H4. 
-+12V with a 1k resistor to wakeup enable pin D3, this will wake up the BMS.
-CANH to the PT CAN H and Hybrid CAN H pins C1 and A1. 
-CANL to the PT CAN L and Hybrid CAN L pins D1 and B1. 
+* +12V to the KL30 power pins G1 and G4, this provides power to the BMS and the EDM (relay control).
+* Ground to the ground pins H1 and H4. 
+* +12V with a 1k resistor to wakeup enable pin D3, this will wake up the BMS.
+* CANH to the PT CAN H and Hybrid CAN H pins C1 and A1. 
+* CANL to the PT CAN L and Hybrid CAN L pins D1 and B1. 
 
-The battery draws approx 250mA when only the BMS is active and about 500mA when the relays are closed, to close the relays you need approx 3A inrush current.
+The battery draws approx 250mA when only the BMS is active and about 500mA when the relays are closed. To close the relays you need approx 3A inrush current.
 
 There are three CAN buses on the battery:
 
-PT CAN(powertrain CAN): this is the main CAN bus of the car that manages the communication between the complete powertrain. it is 500 kb/s. This CAN bus responds to UDS requests and we can read the battery current and voltages from it.
+1. PT CAN (powertrain CAN) - **required** - 500kb/s: this is the main CAN bus of the car that manages the communication between the complete powertrain. This CAN bus responds to UDS requests and we can read the battery current and voltages from it. 
+2. Hybrid CAN - **required** - 500kb/s: This bus communicates between the CCU(the cars internal charger) and battery. We need it to receive the CAN messages to close the contactors.
+3. Fast charge CAN - _not required_ - 1Mb/s: this CAN bus sends data during DC fast charging to the EVC (electronic vehicle controller) which translates it into hardware signals to the fast charging station. This bus uses extended CAN IDs. We don't need it since we are just using the slow charging pathway.
 
-Hybrid CAN: This bus communicates between the CCU(the cars internal charger) and battery. We need it to receive the CAN messages to close the contactors. This bus is also 500kb/s. Since we need both PT CAN and Hybrid CAN we both connect them to together to the BE. 
+Since we need both PT CAN and Hybrid CAN we connect them together for BE. 
 
-Fast charge CAN: this CAN bus  sends data during DC fast charging to the EVC(electronic vehicle controller) which translates it into hardware signals to the fast charging station. This bus is 1Mb/s and uses extended CAN ID's. We dont need it since we are just using the slow charging pathway.
+An example connection diagram is shown below. It uses an external HV DC/DC that converts the 400V to 12V to charge a lead acid car battery.
 
-Here below an example connection diagram. It uses an external HV DC/DC that converts the 400V to 12V to charge a lead acid car battery.
+Note: If an external 12V DC power supply is used the DC/DC converter is not required.
 <img width="2066" height="600" alt="Screenshot From 2026-01-08 23-02-56" src="https://github.com/user-attachments/assets/043a6f54-27b4-4640-a505-479bffd74fd8" />
 
 
-# sofware configuration
+# Sofware configuration
 
 The MG5 code only runs on hardware that has more than 4Mb of flash memory.
 
-You need to select the MG5 battery and select the correct battery chemistry NMC or LFP and battery interface. Then configure the capacity and all the other options as you want. In order to use the DTC commands you need to enable logging via webserver.
+You need to select the MG5 battery and select the correct battery chemistry (NMC or LFP) and battery interface. Then configure the capacity and all the other options as you want. In order to use the DTC commands you need to enable logging via webserver.
 
-The pause button works, although only if the current is bigger than 1.8A. The open and close contactor button also work. 
-In the battery specific options the contactors can also be controlled. This will however not update the contactor state in the  main webserver screen, it is best to verify the contactor state in the logging tab. When logging is enabled, it should always send a message when the state changes, connected=contactors closed, disconnected or something else=contactors open. But be sure to also verify by measuring before connecting/disconnecting any cables.
+The pause button works, although only if the current is bigger than 1.8A. The open and close contactor button also works. 
+In the battery specific options the contactors can also be controlled. This will however not update the contactor state in the main webserver screen, it is best to verify the contactor state in the logging tab. When logging is enabled, it should always send a message when the state changes, connected=contactors closed, disconnected or something else=contactors open. But be sure to also verify by measuring before connecting/disconnecting any cables.
 
 There is also an option to request the DTC errors and clear the error codes, this is interesting for debugging purposes. When the button is pressed, the BE will request the DTC error codes of the battery, you can see them in the logging screen. It will show the status of each error code, to get the explanation of each DTC code you check the battery diagnostics manual. Whenever a request is made to close the contactors, the BE will also automatically clear all the error codes.
 
