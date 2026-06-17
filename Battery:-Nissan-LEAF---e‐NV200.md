@@ -22,8 +22,8 @@ For this battery type, use the option called "Nissan LEAF battery" under the "Ba
 <img width="598" height="146" alt="image" src="https://github.com/user-attachments/assets/d02bde1e-80c5-464e-9b81-31459391bd9c" />
 
 * If you are using the 2011-2012 24kWh battery, you can enable "Interlock required" in the software for extra safety. Then the software checks that high voltage connectors are plugged in before you can start.
-   * If you use "Interlock required" on a 2013+ battery, both HV plugs need to be seated (80kW and 6kW heater)
-   * For 2013+ it is recommended to **not** use "Interlock required" due to the inconvenience of having to source both HV connectors, and instead just block off the unused HV port with some insulating material
+   * If you use "Interlock required" on a 2013-2023 battery, both HV plugs need to be seated (80kW and 6kW heater).
+   * For 2013-2023 it is recommended to **not** use "Interlock required" due to the inconvenience of having to source both HV connectors, and instead just block off the unused HV port with a cover.
 
 ## Wiring diagram
 The following pictures show an example of hooking up a LEAF battery to a Fronius Gen24 inverter. The same diagram can be useful for planning other inverter combinations.
@@ -162,13 +162,13 @@ If you are mounting the battery indoors, you can also 3d-print a high voltage pl
 ![rcs800_32A](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/ad4aa2ec-505e-4b99-9a8c-1b554799e899)
 ![rcs800_leaf](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/c785254e-8a63-418d-879c-1f970facad1a)
 
-The 2013+ batteries have an external high voltage heater port. The socket can be covered with [3D printed backoff](https://www.printables.com/model/1756569-nissan-leaf-battery-ptc-connector-cover). It can also be plugged with silicone, but beware that certain types of silicone are conductive while uncured. Allow the silicone to cure for 24 hours before engaging contactors in such a case.
+The 2013-2023 batteries have an external high voltage heater port. The socket can be covered with [3D printed backoff](https://www.printables.com/model/1756569-nissan-leaf-battery-ptc-connector-cover). It can also be plugged with silicone, but beware that certain types of silicone are conductive while uncured. Allow the silicone to cure for 24 hours before engaging contactors in such a case.
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a5390194-4a78-43bf-b764-cb2c6341721a)
 
 ## Alternative Service Disconnect Switch
 
-Here is an [3D printed SDS for Nizzsan Leaf 2013+ batteries](https://www.printables.com/model/1337831-nissan-leaf-ze1-service-disconnect-plug)
+Here is an [3D printed SDS for 2013-2023 batteries](https://www.printables.com/model/1337831-nissan-leaf-ze1-service-disconnect-plug)
 
 ![3d_ZE1_SDS](https://github.com/user-attachments/assets/86266cc2-61f1-42b6-b13b-f9d8cf6ccf30)
 
