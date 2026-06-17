@@ -1,6 +1,11 @@
 ## Hardware basics
 The LilyGo T-2CAN is a dual CAN board, excellent for integrations that require separate CAN controllers. It is very easy to use this board on multi-CAN systems compared to the LilyGo T‐CAN485. The CAN interfaces are both galvanically isolated, making it safe to use with inverters such as Solax.
 
+**June 2026 note: There are now two versions of the T-2CAN:**
+
+- **T-2CAN** (classic): Supports 2x CAN
+- **T-2CAN FD**: Supports 1x CAN and 1x CAN FD. Currently needs [this version](https://github.com/dalathegreat/Battery-Emulator/pull/2401) to work. Needs both DIP switches turning ON, and you can't also use the BMS POWER output (this will be remapped to another pin). May allow a second CAN FD add-on in the future (but not currently).
+
 > [!NOTE]
 > This board does not support Modbus/RS485 or CAN FD natively, although both can be [added on](#add-ons).
 
