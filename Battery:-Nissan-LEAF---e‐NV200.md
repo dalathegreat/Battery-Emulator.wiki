@@ -162,13 +162,13 @@ If you are mounting the battery indoors, you can also 3d-print a high voltage pl
 ![rcs800_32A](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/ad4aa2ec-505e-4b99-9a8c-1b554799e899)
 ![rcs800_leaf](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/c785254e-8a63-418d-879c-1f970facad1a)
 
-The 2013+ batteries have an external high voltage heater port. The port can be plugged with silicone, and for instance a 3d-printed blockoff: https://www.thingiverse.com/thing:6534111 (Credit to machining program at William M. Davies vocational school. Lincoln, RI USA)
+The 2013+ batteries have an external high voltage heater port. The socket can be covered with [3D printed backoff](https://www.printables.com/model/1756569-nissan-leaf-battery-ptc-connector-cover). It can also be plugged with silicone, but beware that certain types of silicone are conductive while uncured. Allow the silicone to cure for 24 hours before engaging contactors in such a case.
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/a5390194-4a78-43bf-b764-cb2c6341721a)
 
 ## Alternative Service Disconnect Switch
 
-Here is an [3D printed SDS for Nizzsan Leaf ZE1](https://www.printables.com/model/1337831-nissan-leaf-ze1-service-disconnect-plug/related)
+Here is an [3D printed SDS for Nizzsan Leaf 2013+ batteries](https://www.printables.com/model/1337831-nissan-leaf-ze1-service-disconnect-plug)
 
 ![3d_ZE1_SDS](https://github.com/user-attachments/assets/86266cc2-61f1-42b6-b13b-f9d8cf6ccf30)
 
@@ -205,5 +205,6 @@ To perform a proper SOH% reset, [that sticks between reboots](https://github.com
 - Close contactors
 - Reboot Battery Emulator
 
-After these steps, the SOH reset becomes persistent 
- 
+After these steps, the SOH reset becomes persistent. 
+
+
