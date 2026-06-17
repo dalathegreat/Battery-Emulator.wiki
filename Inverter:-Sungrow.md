@@ -44,7 +44,10 @@
 
 Use **"BYD Battery-Box Premium HVS over CAN Bus"** for inverters with BYD support.
 
-<img width="484" alt="BYD CAN protocol selection" src="https://github.com/user-attachments/assets/a85dbc6b-0464-4176-bddd-21a719f9ea15" />
+Remember to enable "Long inverter CAN timeout" to avoid false positive CAN_INVERTER_MISSING events. The Sungrow is very slow to communicate via CAN, and we incorrectly detect it as missing without this fix
+
+<img width="572" height="215" alt="image" src="https://github.com/user-attachments/assets/7048dcea-f3ec-4050-9240-0e08ec2fdc85" />
+
 
 ### Sungrow SBRXXX Protocol
 
