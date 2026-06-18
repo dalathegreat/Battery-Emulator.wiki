@@ -70,7 +70,7 @@ For this inverter type, use the option called "BYD 11kWh HVM battery over Modbus
 ## Starting and stopping the system
 When turning the system on, follow this startup procedure. Work quick, to avoid the inverter getting stuck in battery not detected mode.
 ### Startup
-1. First start the Fronius inverter via AC switch
+1. First start the Fronius inverter via AC breaker
 2. Turn on the Solar DC switch
 3. Turn on the Battery DC switch
 4. Start the EV battery with 12V & Start the Battery-Emulator hardware with 5/12V
@@ -85,7 +85,7 @@ Important to note when shutting down is to not open any DC breakers/isolators un
    c. Press Open contactors in the Webserver
    d. Power off Battery-Emulator hardware entirely
 2. Once Fronius stops using battery after a few seconds (verify in app to make sure) it can be powered down
-3. Turn off the Fronius inverter via AC switch if installed
+3. Turn off the Fronius inverter via AC breaker
 4. Turn off the Fronius inverter via the DC switch on the Fronius itself
 5. Turn off the Battery DC isolator switch
 6. Turn off the Solar DC isolator switch
