@@ -73,19 +73,22 @@ When turning the system on, follow this startup procedure. Work quick, to avoid 
 1. First start the Fronius inverter via AC switch
 2. Turn on the Solar DC switch
 3. Turn on the Battery DC switch
-4. Start the LEAF battery BMS* with 12V
-5. Start the LilyGo hardware with 5V
-6. Then either handle precharge/contactor closing manually or let the LilyGo hardware handle it automatically
+4. Start the EV battery with 12V & Start the Battery-Emulator hardware with 5/12V
+6. Contactors will close on EV battery (CAN controlled / GPIO control), and Fronius will start to use the battery
 
 ### Shutdown
-1. Turn off the LEAF BMS*, cut the 12V supply to it. Wait 60seconds
-2. LilyGo status LED will turn red. The Fronius inverter will within 30seconds stop using the battery.
-3. After 30s has passed, turn off the contactors incase the LilyGo isn't setup to automatically handle them
-5. Turn off the Fronius inverter via AC switch
-4. Turn off the Battery DC switch
-2. Turn off the Solar DC switch
+Important to note when shutting down is to not open any DC breakers/isolators under load! Doing so can cause DC arcs and prematurely wear them out, and in worst case start a fire
 
-NOTE: LEAF BMS is controlled via terminal #2 IGN in all Leaf batteries
+1. Signal to the inverter that battery is not available, with any of the following options:
+   a. Press PAUSE in the Webserver (best option)
+   b. Press optional Equipment stop if installed
+   c. Press Open contactors in the Webserver
+   d. Power off Battery-Emulator hardware entirely
+2. Once Fronius stops using battery after a few seconds (verify in app to make sure) it can be powered down
+3. Turn off the Fronius inverter via AC switch if installed
+4. Turn off the Fronius inverter via the DC switch on the Fronius itself
+5. Turn off the Battery DC isolator switch
+6. Turn off the Solar DC isolator switch
 
 ## Day to day monitoring
 The performance of the system can be tracked with the app "Solar.web". This app gives direct info on current output/input, SOC% level of battery, graphs, and more. No settings can be changed via this app, but it is a great tool for visualizations and quick status checks.
