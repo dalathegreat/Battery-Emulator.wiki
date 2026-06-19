@@ -69,6 +69,32 @@ In the event of the battery being locked, the pre-charge and two contactors can 
 When accessing the internals of the battery, wear the appropriate safety gloves and follow safe procedures to avoid shorting across HV terminals. To access the contactor block, first remove the top cover, which fortunately is not sealed down; ~ 76 screws and 2 central top bolts require removal. In the pictorial description that follows, details of the full removal of the contactor block is shown, to identify the various parts. With connection points identified, it is now not necessary to remove the block as these 12V connection points are accessible from the top of the block. This current protocol involved connecting 3 circuits individually to the precharge and two contactor relays. This was achieved merely by wiring in extra lines on top of existing wiring connector points. With hindsight, a more effective alternative is included in the discussion below (Unlocking a crashed battery).
 https://github.com/juancruz1953/Images/blob/main/Atto3ContactorBlockRewire.pdf
 
+## Contactor control over CAN (software — no teardown)
+As an alternative to wiring the contactor block to GPIO via SSRs, Battery-Emulator
+can open and close the pack's **own** contactors **over CAN**. For a healthy (non-crashed) pack this means **you don't need to open
+the battery or fit any relays.**
+> Requires firmware **[10.11.0]+**
+### Behaviour
+- **Closing is automatic** — Battery-Emulator closes the contactors once the inverter
+  signals it is ready and there is no active fault.
+- **Opening is sequenced like the car** — power is commanded to zero first, BE waits
+  for current to fall to a safe level (with a timeout), then runs
+  shutdown → open-request → standby. **The pack is never dropped under load.**
+- Manual open/close is available from the **More Battery Info** page.
+  *[confirm exact button labels]*
+### Safety interlocks
+Contactors are commanded **open automatically** whenever:
+- the equipment-stop is active,
+- the inverter withdraws permission to close (e.g. Solax / SMA not yet ready), or
+- the system enters a **FAULT** state — including loss of CAN communication with the
+  battery or inverter (faults after ~60 s).
+### Notes
+- Keep the original startup order: **power the BYD battery first, then
+  Battery-Emulator.**
+- There is no remote dead-man on the control link — if you lose the web UI / VPN, the
+  contactors stay in their current state. For unattended installs, rely on the
+  fault / e-stop / inverter interlocks above and treat manual control as on-site only.
+
 ## Parts list
 Here are some of the part numbers and purchase links, incase your battery came without them
 |  Part |  Product Link | Notes |
@@ -110,21 +136,63 @@ If the contactors do not engage when sending CAN towards the battery, the pack i
 Another way to check is to inspect the "More battery info" on the webserver. This page contains the SOC% value sent by battery (SOC Highprec). If this value stays the same when charging, discharging, the battery is locked.
 
 ## SOC Drift overtime
-Some users experience a phenomenon where the battery’s SOC appears to drift when using SOC measured by BMS, causing the charging process to stop before the SOC reaches 100%. This drift may gradually increase over time, reducing the available capacity of the battery. Typical value is 1-2% SOC underreported drift per day
+All users will experience a phenomenon where the battery’s SOC appears to drift when using SOC measured by BMS, causing the charging process to stop before the SOC reaches 100%. This drift will gradually increase over time, reducing the available capacity of the battery. Typical value is 1-2% SOC underreported drift per day.
 
 > [!NOTE]
-> There is no permanent fix yet, but the following workaround can help recover some capacity.
-> Perform this procedure only when the drift noticeably affects available capacity.
+> As of firmware **10.10.1+** there is an Auto-calibration function to counteract this but the following manual method can still be used for SOC and capacity manipulation if required.
 
-- Go to the "Calibrate SOC" option. From version 10.3.0 this can be done from the "More Battery info" page.
-- Observe what the current "Capacity current: xx AH" is
-- Set the "Calibration target capacity:" to the same setting as the current capacity (We do not want to calibrate AH, so it is important to set these to the same)
+- Go to the "Calibrate SOC" option. From version **10.3.0** this can be done from the "More Battery info" page.
 - Set the "Calibration target SOC:" option to the desired SOC% you want.
+- Set the "Calibration target capacity:" option to the desired AH capacity (this value will be copied by default from the BMS and will effect your SOH (State Of Health) values!
 - Finally, press the "Calibrate SOC" button
 
 <img width="493" height="199" alt="image" src="https://github.com/user-attachments/assets/c37f7670-e43c-4f14-b4da-a1c7199b947f" />
 
-Repeat this procedure when necessary.
+### Automatic SOC calibration
+
+Rather than running the manual *Calibrate SOC* procedure periodically, Battery-Emulator
+can **recalibrate SOC to 100% automatically** whenever it detects the pack is genuinely
+full — correcting the BMS's gradual coulomb-count drift on its own.
+
+> Requires firmware **[10.10.1]+**. Opt-in (off by default).
+
+#### What it does
+When enabled, BE watches for the pack sitting at a true, settled top-of-charge and then
+performs the **same calibration write as the manual button** — a security-access write
+into the BMS — so the correction persists across reboots. It then starts a cooldown so it
+won't repeat unnecessarily.
+
+#### When it triggers
+A calibration is performed only when **all** of these are true at once (whose status is visible in the more batt info page):
+
+- Automatic calibration is **enabled**.
+- The pack is at the **top of charge** — the charge taper has reached its critical stage
+  (cells near full and current capped to the ~1 A tail).
+- The **main contactors are closed** (the pack itself reports closed).
+- **Current is essentially at rest** — roughly between 0.5 A discharge and 3 A charge.
+- That settled, full condition has held **continuously for ≥10 minutes** (a brief current
+  excursion of up to 60 s is tolerated without resetting the timer).
+- Reported SOC has **drifted below 100 % by more than your configured threshold** (so it
+  only acts when there's meaningful drift to correct).
+- At least **1 hour** has passed since the last calibration (cooldown).
+
+If any condition isn't met — for example your setup never quite reaches a sustained full
+charge — it simply won't fire, and you can still calibrate manually.
+
+#### Configuration
+On the **More Battery Info** page:
+- **Auto-calibrate SOC to 100% when full** — the on/off toggle.
+- **Auto-calibrate trigger drift (%)** — how far below 100 % SOC must drift before an automatic
+  recalibration is allowed (higher = less frequent corrections).
+- A live status panel shows each trigger condition (taper reached, current in-window,
+  dwell timer, drift %, cooldown ready, contactors closed) so you can see exactly why a
+  calibration has or hasn't happened.
+
+#### Notes
+- It is deliberately conservative: it requires a genuine, *sustained* full charge **and**
+  real drift **and** the cooldown, so it won't spam writes to the BMS.
+- It writes to the BMS exactly like the manual procedure, so the same persistence and
+  caveats apply.
 
 ## How do I unlock a crashed battery?
 There are two methods to try and unlock the battery. The methods are via More Battery Info page (easy), and alternatively via CAN Replay (harder)
