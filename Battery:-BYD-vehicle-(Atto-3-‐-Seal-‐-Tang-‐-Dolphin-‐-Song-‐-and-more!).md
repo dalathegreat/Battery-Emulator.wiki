@@ -154,7 +154,7 @@ Rather than running the manual *Calibrate SOC* procedure periodically, Battery-E
 can **recalibrate SOC to 100% automatically** whenever it detects the pack is genuinely
 full — correcting the BMS's gradual coulomb-count drift on its own.
 
-> Requires firmware **[10.10.1]+**. Opt-in (off by default).
+> Requires firmware **[10.10.1]+**. (on by default).
 
 #### What it does
 When enabled, BE watches for the pack sitting at a true, settled top-of-charge and then
