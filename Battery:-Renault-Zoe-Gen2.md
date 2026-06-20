@@ -45,7 +45,7 @@ Example Wiring Diagram: LilyGo T-CAN485 + Zoe Gen2 + optional equipment stop but
 
 Example Wiring Diagram: LilyGo T-2CAN + Zoe Gen2 + optional equipment stop button
 
-![image](https://github.com/user-attachments/assets/9808b678-1221-40a4-8ffb-9ea98a73be90)
+![image](https://github.com/user-attachments/assets/cbebaf04-c8e6-409a-90f2-6ffeb2b4b60d)
 
 Example Wiring Diagram: Stark CMR + Zoe Gen2
 
