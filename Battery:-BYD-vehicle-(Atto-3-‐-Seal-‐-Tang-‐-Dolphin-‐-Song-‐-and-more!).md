@@ -57,7 +57,7 @@ https://www.youtube.com/watch?v=YBYWBapnnyM
 ## Battery specifications
 
 ## LV Connectors
-The connection diagram is derived from reverse engineering the pins. Most of these designations require confirmation, although the CAN-H and CAN-L have been properly assigned and confirmed working for PE4, PE6 and P48 battery
+The connection diagram is derived from reverse engineering the pins. The following pinout is valid for, but not limited to, PE4, PE5, PE6 and P48 battery.
  
 <img width="489" height="205" alt="BYD_Atto_BK51_pinout" src="https://github.com/user-attachments/assets/47efe4ca-eff8-4fc8-8b03-2c1cb02ddfe6"/>
 <img width="489" height="257" alt="BYD_Atto_BK51_wiring" src="https://github.com/user-attachments/assets/d7a6202b-e222-40bd-8775-baa04a1be094"/>
