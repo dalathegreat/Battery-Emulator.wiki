@@ -9,6 +9,7 @@ The code works with the following Fronius inverters
 * Fronius Symo Gen24 Plus (all sizes) ✅
 * Fronius Symo Gen24 Plus SC 12.0 ✅
 * Fronius Symo Hybrid 3.0/4.0/5.0-3-S ✅ (ℹ️ Legacy product, no longer available for purchase)
+* Fronius Verto Plus (all sizes) ✅
 
 On this date (23.04.2025) Fronius deployed a new software version that momentarily broke compatibility with Battery-Emulator 
 
@@ -22,10 +23,11 @@ It is recommended to always use latest software version of both the Fronius inve
 * Fronius GEN24 **Symo** inverters (3-5kW) are capped to max 12.5A on the battery port.
 * Fronius GEN24 **Symo** inverters (6-10kW) are capped to max 22A on the battery port.
 * All Fronius GEN24 **Primo** inverters are capped to max 22A on the battery port.
+* All Fronius **Verto** inverters are capped to max 50A on the battery port.
 
 This means that if you have a high voltage battery (450V), you will see much higher charge/discharge speed (22A x 450V = 10kW), compared to a low voltage battery (22A x 250V = 5,5kW)
 
-Keep this amperage limit of 22A in mind when designing a battery system for the Fronius!
+Keep this amperage limit of 22A/50A in mind when designing a battery system for the Fronius!
 
 ## Software limitation :floppy_disk: 
 ℹ️ There is a NON-Plus variant of Gen24 available, for this you have to purchase a battery license before you can add a battery to the configuration. Contact your installer incase "Battery Operation" feature is missing!
