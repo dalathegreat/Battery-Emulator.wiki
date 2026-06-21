@@ -131,6 +131,8 @@ Codes might be divided between consecutive CAN frames, but just add them togethe
 - 058D00 - Battery Monitor Module Voltage Monitoring Performance
 - 0AA668 - Battery Voltage System Isolation Fault
 - 0AAB68 - Battery Voltage Isolation Sensor Circuit Intermittent
+- 0AA400 - Permanently Stuck Contactor
+   - Only way to clear this code is to reprogram BECM module or replace it with a new BECM
 - 0AA600 - Battery Voltage System Isolation Fault
 - 0AA09A - EV Battery Positive Contactor Circuit. Component Failures. Component or system operating conditions
 - 0B5900 - Actuator Supply Voltage A Circuit Low
