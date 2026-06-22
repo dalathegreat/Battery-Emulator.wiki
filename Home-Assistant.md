@@ -35,7 +35,6 @@ fn: |-
     vars.x = [];
     vars.y = [];
     vars.z = [];
-      
 
     for (let j = 0; j < vars.cellnum; j++) {
       vars.z[j] = [];
@@ -45,7 +44,6 @@ fn: |-
       // Populate the matrix with values from the 1D array
       vars.z[j][j] = hass.states["sensor.be_battery_voltage_cell" + (index+1).toString()].state
     }
-    
 
     for (let j = 0; j < vars.cellnum; j++) {
       // Calculate the index in the 1D array corresponding to the 2D matrix element
@@ -56,11 +54,8 @@ fn: |-
       vars.y[index] = hass.states["sensor.be_battery_voltage_cell" + (index+1).toString()].state
     }
 
-    
     vars.ymin = Math.min(...vars.y) - (20.0 / 1000);
     vars.ymax = Math.max(...vars.y) + (20.0 / 1000);
-
-    
   }
 entities:
   - entity: ""
