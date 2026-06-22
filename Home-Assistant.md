@@ -1,4 +1,4 @@
-Home Assistant goodies
+# Home Assistant goodies
 
 ## Pause Charge/Discharge switch (instead of two buttons)
 
@@ -90,6 +90,8 @@ config:
 ```
 
 ### 3D Cell monitor (in relation time) for 96 cells
+
+<img width="465" height="400" alt="image" src="https://github.com/user-attachments/assets/0474bd2d-6473-44b8-9312-9fac23bb1db5" />
 
 ```yaml
 type: custom:plotly-graph
