@@ -105,10 +105,15 @@ Here are some of the part numbers and purchase links, incase your battery came w
 | LV connector |  [AliExpress](https://a.aliexpress.com/_EugRLIo)   | 19pin 1192800MB 1192800FB BYD
 LV connecor Pre-wired  | https://a.aliexpress.com/_EHMKS3i
 | HV cable | ---- | OEM numbers: 1364774600 & SC2EM215300A or SC2EM-2105300
+| HV cable PE5/PE6 | ---- | OEM numbers: EKEA2105300Y / 13568667-00
 
-Example, high voltage cable # 1364774600
+Example, high voltage cable for P48 Pack # 1364774600
 
 ![](https://github.com/juancruz1953/Images/blob/main/HVcableAtto3.jpg)
+
+Example, high voltage cable for PE5/PE6 Pack # EKEA2105300Y / 13568667-00
+
+<img alt="image" src="https://www.partan.eu/media/images/products/2026/04/EKEA-2105300Y.jpg" />
 
 ### Note on reusing HV cable :zap: 
 If you are using the HV cable that came with the battery, and plan to cut off the ends to crimp on new terminals, be aware that the cables contain an outer shield layer. It is very important to properly insulate this, so you do not short high voltage to protective earth accidentally.
