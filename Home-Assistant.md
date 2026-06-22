@@ -18,19 +18,21 @@ template:
 ```
 
 # Home Assistant chart examples
-### Plotly graph cell monitor 180 cell variant (Ref: https://github.com/dbuezas/lovelace-plotly-graph-card/discussions/487)
-````
+
+### Plotly graph cell monitor (Ref: https://github.com/dbuezas/lovelace-plotly-graph-card/discussions/487)
+```yaml
 type: custom:plotly-graph
 raw_plotly_config: true
 title: Battery 0
 fn: |-
   $ex {
+    vars.cellnum = 96; // Adjust the number of cells of your battery here
     vars.x = [];
     vars.y = [];
     vars.z = [];
       
 
-    for (let j = 0; j < 180; j++) {
+    for (let j = 0; j < vars.cellnum; j++) {
       vars.z[j] = [];
       // Calculate the index in the 1D array corresponding to the 2D matrix element
       let index = j;
@@ -40,7 +42,7 @@ fn: |-
     }
     
 
-    for (let j = 0; j < 180; j++) {
+    for (let j = 0; j < vars.cellnum; j++) {
       // Calculate the index in the 1D array corresponding to the 2D matrix element
       let index = j;
       vars.x[index] = index;
@@ -80,4 +82,4 @@ layout:
 config:
   displayModeBar: false
   scrollZoom: false
-````
+```
