@@ -1,3 +1,22 @@
+# Pause Charge/Discharge switch (instead of two buttons)
+
+```yaml
+template:
+  - switch:
+    - name: Pause Charge/Discharge
+      default_entity_id: switch.battery_emulator_charge_discharge_paused
+      icon: mdi:battery-remove
+      state: "{{ is_state('sensor.be_pause_status', 'PAUSED') }}"
+      turn_on:
+        action: button.press
+        target:
+          entity_id: button.battery_emulator_pause_charge_discharge
+      turn_off:
+        action: button.press
+        target:
+          entity_id: button.battery_emulator_resume_charge_discharge
+```
+
 # Home Assistant chart examples
 ### Plotly graph cell monitor 180 cell variant (Ref: https://github.com/dbuezas/lovelace-plotly-graph-card/discussions/487)
 ````
