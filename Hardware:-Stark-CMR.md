@@ -92,6 +92,11 @@ For integrations that need double/triple battery support via CAN, or an addition
 
 After connecting the board, you can enable the add-on CAN by configuring it as **MCP2518FD (GPIO add-on)** to component
 
+Example, Stark CMR used to control 3x separate Nissan LEAF batteries with one of them being on an add-on MCP2518FD board
+
+<img width="413" height="470" alt="image" src="https://github.com/user-attachments/assets/1b5607a5-dd99-4c4c-8667-921bb10513f4" />
+
+
 ## Example connection diagram
 This is an example wiring diagram for connecting the Stark CRM, a Nissan Leaf battery pack, a Fronius inverter and an E-stop button (NC). This diagram shows _high side_ switching contactors which is found in most battery packs. I.e. +12V is "fed into" the battery on the dedicated pins to close the contactors.
 
