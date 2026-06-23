@@ -8,7 +8,7 @@ The board has IO for 2x CAN batteries, along with contactor control for each bat
 <img alt="image" src="https://github.com/user-attachments/assets/b7a9c762-9cdd-45a6-8421-fef5d28dd56a" />
 
 ## Hardware info
-The hardware has more details on this Github page** TODO WHERE IS LINK?**
+The hardware has more details [on this Github page](https://github.com/rjsc/BECom)
 
 ## Purchase link
 TODO?
