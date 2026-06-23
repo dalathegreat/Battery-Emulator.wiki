@@ -46,10 +46,12 @@ Dont forget the driveline connector. When using the 4wd it's only for on the con
 
 The BECM has no built in 120ohm resistor. (BECM = Battery Energy Control Module) 
 Make sure the terminating resistors are correct. CAN networks should have two 120 Ohm resistors in each end of the network. With everything OFF, you can measure resistance between CAN-H and CAN-L. The result should be 60 Ohm.
+You can connect a 120ohm resistor between pin 44 and 45 to terminate the bus in the BECM end.
 
 Attached below are pictures of the BMS pinout. Connect the pins to the LilyGo and 12V supply like this:
 * Pin 42 to LilyGo CAN - H
 * Pin 43 to LilyGo CAN - L
+* Pin 44 - 120ohm termination resistor - Pin 45
 * Pin 24 & 33 to +12V 
 * Pin 47 This wire needs to be connected to the battery casing for isolation measurement
 * Pin 48 12v GND (47 and 48 are internally connected)
