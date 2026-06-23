@@ -77,7 +77,7 @@ The interfaces correspond to the following options in the Battery-Emulator softw
    - RS485 B
 
 ### Adding a third CAN channel
-For integrations that need double/triple battery support via CAN, you can add an MCP251**5** add-on board via the GPIO expansion header. Connect the wires as following:
+For integrations that need double/triple battery support via CAN, or an additional CAN-FD chanel, you can add an MCP251**8FD** add-on board via the GPIO expansion header. Connect the wires as following:
 
 - SCK to 14
 - SDI to 12
