@@ -42,4 +42,6 @@ In the **Settings** page, set **GPIO 1/2 function** to **I2C Display (SSD1306)**
 ### Expansion header
 
 The board has pads for a 20-pin 2.0mm-pitch pin header.
-<img alt="image" src="https://github.com/user-attachments/assets/51ca14a7-0fe7-4997-a0d5-e78f54a986d5" />
+
+<img width="551" height="449" alt="image" src="https://github.com/user-attachments/assets/ceb9e93d-20b7-412f-9979-681d8caf3d0c" />
+
