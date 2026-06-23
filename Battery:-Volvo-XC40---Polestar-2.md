@@ -129,12 +129,19 @@ Codes might be divided between consecutive CAN frames, but just add them togethe
 
 ## DTC explanation
 - 058D00 - Battery Monitor Module Voltage Monitoring Performance
+- 0A9500 - High Voltage Fuse
 - 0AA668 - Battery Voltage System Isolation Fault
 - 0AAB68 - Battery Voltage Isolation Sensor Circuit Intermittent
-- 0AA400 - Permanently Stuck Contactor
+- 0AA400 - EV Battery Negative Contactor Circuit Stuck Closed
    - Only way to clear this code is to reprogram BECM module or replace it with a new BECM
 - 0AA600 - Battery Voltage System Isolation Fault
 - 0AA09A - EV Battery Positive Contactor Circuit. Component Failures. Component or system operating conditions
+- 0AA100 - EV Battery Positive Contactor Circuit Stuck Closed
+   - Only way to clear this code is to reprogram BECM module or replace it with a new BECM
+- 0AA200 - EV Battery Positive Contactor Circuit Stuck Open
+- 0AA500 - EV Battery Negative Contactor Circuit Stuck Open
+- 0AA600 - EV Battery Voltage System Isolation Fault
+- 0AA800 - EV Battery Voltage Isolation Sensor Circuit Range/Performance
 - 0B5900 - Actuator Supply Voltage A Circuit Low
 - 0B5900 - EV Battery Voltage Sense "G" Circuit
 - 0B5E00 - EV Battery Voltage Sense "H" Circuit
