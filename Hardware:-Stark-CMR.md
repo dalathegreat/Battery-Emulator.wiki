@@ -79,19 +79,18 @@ The interfaces correspond to the following options in the Battery-Emulator softw
 ### Adding a third CAN channel
 For integrations that need double/triple battery support via CAN, or an additional CAN-FD chanel, you can add an MCP251**8FD** add-on board via the GPIO expansion header. Connect the wires as following:
 
-- SCK to 14
-- SDI to 12
-- SDO to 34
-- CS to 15
-- INT to 13
+- IMT to 14
+- CS to 12
+- SCK to 17
+- MISO to 34
+- MOSI to 5
+- 3.3V to 3.3V
+- 5V to 5V
 - GND to GND
-- VCC to 5V source (Same as USB cable powering board?)
 
-<img alt="image" src="https://github.com/user-attachments/assets/36c54405-1e59-4695-94a6-109ecb6db804" />
+<img width="458" height="291" alt="image" src="https://github.com/user-attachments/assets/030097fd-9110-4cfe-a5b6-bdf61cfefd8c" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/98ba110e-ac53-4ed0-b527-1b79359c963f" />
-
-
+After connecting the board, you can enable the add-on CAN by configuring it as **MCP2518FD (GPIO add-on)** to component
 
 ## Example connection diagram
 This is an example wiring diagram for connecting the Stark CRM, a Nissan Leaf battery pack, a Fronius inverter and an E-stop button (NC). This diagram shows _high side_ switching contactors which is found in most battery packs. I.e. +12V is "fed into" the battery on the dedicated pins to close the contactors.
