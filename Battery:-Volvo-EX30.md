@@ -130,9 +130,11 @@ Codes might be divided between consecutive CAN frames, but just add them togethe
 - 0EE900 - Battery Charger Coupler Temperature Sensor B Circuit Low
 - 0EEA00 - Battery Charger Coupler Temperature Sensor B Circuit High
 - 106800 - EV Battery Pack Coolant Level Low
+- 125200 - Lost Communication with Battery Charger Power Converter Module "A"
 - 127800 - EV Battery Voltage System Isolation Internal
 - 127900 - EV Battery Voltage System Isolation Front electrical machine
 - 920600 - Crash Occurred
+- 908787 - LIN Bus "A" Bus. Signal / Message Failures. Missing message
 - C06488 - CAN Bus Message Failures BECM going Bus off
 - C10000 - Lost Communication With Engine Control Module
 - C11000 - Lost Communication With Drive Motor Control Module A
