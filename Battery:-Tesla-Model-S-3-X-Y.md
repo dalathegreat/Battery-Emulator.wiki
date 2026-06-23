@@ -32,6 +32,7 @@ The Tesla Model 3/Y packs have many hardware/software revisions. Due to this it 
 * Model 3/Y: 2019 AWD - USA manufactured pack - Part number 1104423-00-M ✅ 
 * Model 3/Y: 2022 AWD - China manufactured pack - Part number 1700012-00-B ✅ 
 * Model 3/Y: 2024 RWD - China manufactured pack - Part number 1666969-55-F ✅ (NOTE: Requires DIGITAL_HVIL)
+* Model 3/Y: 2024 AWD - China manufactured pack - Part number 1700012-00-E ✅ (NOTE: Requires DIGITAL_HVIL)
 * Model 3/Y 2023 AWD - USA manufactured pack - part number 1234422-00-A ✅ NCA Chemistry 82Kwh
 * Model ? 2025 Structural battery - (P)2620021-99-F ✅ 92s9p
 * Model 3/Y 2025 RWD - LFP Part number 2084670-55-B ✅ (DIGITAL_HVIL)
