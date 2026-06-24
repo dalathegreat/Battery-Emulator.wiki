@@ -15,7 +15,7 @@ The BMS expects a capacitance of 940 µF (1000 µF will also work) at the DC bus
 
 The Tesla Model S/X is equipped with an HV Rapid Mate connector. When using the original plug, connect terminal 1 to positive and terminal 2 to negative.
 
-The plug also features two pins; the smaller one is responsible for the HVIL continuity.
+The plug also features two pins; the smaller one is responsible for the HVIL continuity. The bigger one should be connected to battery frame. 
 From the battery side, the pinout is as follows:
 
 <img width="298" height="169" alt="images" src="https://github.com/user-attachments/assets/6e813f7d-066e-48d9-b0ea-d7a9436b48b6" />
