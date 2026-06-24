@@ -13,7 +13,7 @@ A checkbox indicates that the battery has been tested and confirmed working
 - E-Transit Model years 2022-present
    - 66kWh net, 77kWh gross ✅
    - 89kWh net :question: 
-<img width="1686" height="800" alt="Battery Dimensions" src="https://github.com/user-attachments/assets/bc8514f8-c6ec-4ff9-94de-2046af992fdd" />
+<img width="674" height="320" alt="Battery Dimensions" src="https://github.com/user-attachments/assets/bc8514f8-c6ec-4ff9-94de-2046af992fdd" />
 
 98.8kWh AWD Battery, from front side, showing battery dimensions and connections. 
 Red is overall width, Yellow is overall length, Purple is height of short area, Pink is height of the hump to bottom of battery.
