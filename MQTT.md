@@ -1,161 +1,310 @@
 # Introduction
-The Battery-Emulator has MQTT support. It can be configured to publish data to your MQTT broker and then be used in whatever way you choose. You can modify the battery emulator code to publish more data, less data, or other data, as well as subscribing to MQTT topics. There are also advanced functions that can be triggered via MQTT, such as charge limits or balancing commands.
 
-Main purpose for this implementation is better integration with popular home automation platforms such as Home Assistant, in order to for example keep track of battery temperature and cell deviation. If "MQTT" and "Home Assistant" are not familiar words, you will likely not benefit from this until you're up to speed on the current state of home automation.
+The Battery-Emulator has MQTT support. It can be configured to publish data to your MQTT broker and then be used in whatever way you choose. You can modify the Battery-Emulator code to publish more data, less data, or other data, as well as subscribing to MQTT topics. There are also advanced functions that can be triggered via MQTT, such as charge limits.
 
+The main purpose of this implementation is better integration with popular home automation platforms such as Home Assistant, in order to (for example) keep track of battery temperature and cell deviation. If "MQTT" and "Home Assistant" are not familiar words, you will likely not benefit from this until you're up to speed on the current state of home automation.
+
+- [Enabling MQTT in the software](#enabling-mqtt-in-the-software)
 - [Published data](#published-data)
-  - [Custom publishing](#custom-publishing)
-  - [Discovery](#discovery)
+  * [`BE/info`](#beinfo)
+  * [`BE/spec_data`](#bespec_data)
+  * [`BE/balancing_data`](#bebalancing_data)
+  * [`BE/events`](#beevents)
+  * [`BE/status` (availability / LWT)](#bestatus-availability--lwt)
+- [Home Assistant Discovery](#home-assistant-discovery)
+  * [Sensor discovery](#sensor-discovery)
+  * [Cell-voltage discovery](#cell-voltage-discovery)
+  * [Event discovery](#event-discovery)
+  * [Button (command) discovery](#button-command-discovery)
 - [Subscriptions](#subscriptions)
-  - [Usage](#usage)
-- [Set Limits](#set_limits)
-- [QoS and LWT](#QoS-and-LWT)
-- [Future improvements](#future-improvements)
-- [Inspiration](#inspiration)
-- [Breaking Changes](#Breaking-Changes)
+  * [SET_LIMITS](#set_limits)
+- [QoS, retain and LWT](#qos-retain-and-lwt)
+- [Configuration reference](#configuration-reference)
+- [Migrating from older versions](#migrating-from-older-versions)
 - [References](#references)
 
+> **Note:** This page documents the MQTT implementation as found in `Software/src/devboard/mqtt/mqtt.cpp`. The behaviour described here matches recent builds (software version `10.x`). Older releases (`7.x` and earlier) behave differently — see [Migrating from older versions](#migrating-from-older-versions).
+
 # Enabling MQTT in the software
-To start using MQTT, Enable the checkbox "Enable MQTT" under the Connectivity settings in Webserver 
 
-The server IP, username and password for MQTT can be set. Incase you want to use no login info, leave the fields empty.
+To start using MQTT, enable the **Enable MQTT** checkbox under the Connectivity settings in the Webserver.
 
-<img alt="image" src="https://github.com/user-attachments/assets/c796de68-1783-4b03-b4fb-422065fb0290" />
+The server IP/hostname, port, username and password for MQTT can be set there. If you want to use no login info, leave the username and password fields empty.
 
-**NOTE: Make sure that your LAN is not on 192.168.4.x since this causes issues with the builtin ESP accesspoint! **
+The following options are configured at runtime (stored in NVS) and do not require recompiling:
+
+- MQTT server, port, username, password
+- Enable MQTT
+- Home Assistant auto-discovery
+- Transmit all cell voltages
+
+> **NOTE: Make sure that your LAN is not on `192.168.4.x`, since this conflicts with the built-in ESP access point!**
 
 # Published data
-Out of the box, the MQTT implementation publishes to a ```BE/info``` topic that holds SOC, SOH, min/max temperature and min/max cell voltage. On select battery implementations that update cell voltage data, all cell voltages are published in a separate ```BE/spec_data``` topic. Battery emulator events are published to ```BE/events``` topic. By default, all data is published with the ```retain``` flag set, which simplifies having e.g. MQTT Sensors in Home Assistant.
 
-```BE/info``` example payload (sensor configuration autodiscovery topic is avalilable for each value ):
-```
+Out of the box, the implementation publishes the following topics. All topics are prefixed with the configurable topic name, which defaults to `BE`.
+
+| Topic | Contents | Retained |
+| ----- | -------- | -------- |
+| `BE/status` | Availability string (`online` / `offline`) | `offline` (LWT) is retained; `online` is not |
+| `BE/info` | Main battery + system status JSON | No |
+| `BE/spec_data` | All cell voltages (when enabled) | No |
+| `BE/balancing_data` | Per-cell balancing status (when cell voltages enabled) | No |
+| `BE/events` | Battery-Emulator events | No |
+
+When a **second battery** is configured (double-battery setups), additional `BE/spec_data_2` and `BE/balancing_data_2` topics are published, and the second battery's values are added to `BE/info` with a `_2` suffix on each key (e.g. `SOC_2`, `battery_voltage_2`).
+
+The publish interval defaults to **5000 ms**. On each cycle the order is: `status` → `events` → `info` → `spec_data` (if enabled) → `balancing_data` (if enabled).
+
+## `BE/info`
+
+Holds the main battery state plus system/emulator status. Numeric scaling notes:
+
+- All voltages (`battery_voltage`, `cell_min_voltage`, `cell_max_voltage`) are published in **volts** as floats.
+- `cell_voltage_delta` is the raw difference and is published in **millivolts**.
+- `battery_current` is in amperes, power values in watts, energy/capacity values in watt-hours.
+- Temperatures are in °C.
+
+Example payload (single battery):
+
+```json
 {
-  "SOC": 63.300,
-  "StateOfHealth": 92.000,
-  "temperature_min": 5.800,
-  "temperature_max": 7.400,
-  "cell_max_voltage": 3787,
-  "cell_min_voltage": 3765
+  "bms_status": "ACTIVE",
+  "pause_status": "RUNNING",
+  "SOC": 63.30,
+  "SOC_real": 61.05,
+  "state_of_health": 92.00,
+  "temperature_min": 5.8,
+  "temperature_max": 7.4,
+  "stat_batt_power": -1450.0,
+  "battery_current": -3.5,
+  "battery_voltage": 386.4,
+  "cell_max_voltage": 3.787,
+  "cell_min_voltage": 3.765,
+  "cell_voltage_delta": 22.0,
+  "total_capacity": 75000.0,
+  "remaining_capacity_real": 45780.0,
+  "remaining_capacity": 47475.0,
+  "max_discharge_power": 30000.0,
+  "max_charge_power": 12000.0,
+  "balancing_active_cells": 0,
+  "balancing_status": "Ready",
+  "event_level": "INFO",
+  "emulator_status": "RUNNING",
+  "cpu_temp": 41,
+  "emulator_uptime": 10001
 }
 ```
 
-```BE/spec_data``` example payload (has a autodiscovery topic):
-```
+Additional keys appear conditionally:
+
+- `charged_energy` / `discharged_energy` — only on batteries that support charged-energy tracking, and only once both totals are non-zero.
+- `dc_dc_current` / `dc_dc_voltage` — only for Tesla Model 3/Y and Model S/X.
+- `autocal_taper`, `autocal_dwell_s`, `autocal_cooldown_ready`, `autocal_soc_drift` — only for the BYD Atto 3.
+
+`balancing_status` is one of: `Unknown`, `Error`, `Ready`, `Active`, `Blocked`.
+
+## `BE/spec_data`
+
+Published only when **Transmit all cell voltages** is enabled, and only on battery implementations that report per-cell voltages. Cell voltages are published in **volts** as floats (older versions published integer millivolts here).
+
+```json
 {
-"cell_voltages": [3779, 3780, 3782, 3767, 3783, 3769, 3782, 3768, 3782, 3777, 3782, 3776, 3781, 3776, 3775, 3765, 3782, 3776, 3782, 3777, 3773, 3765, 3774, 3768, 3773, 3765, 3772, 3771, 3773, 3772, 3772, 3768, 3773, 3772, 3772, 3767, 3772, 3778, 3784, 3778, 3773, 3769, 3773, 3767, 3783, 3769, 3782, 3769, 3779, 3777, 3775, 3777, 3774, 3774, 3780, 3767, 3773, 3770, 3773, 3769, 3775, 3765, 3777, 3777, 3783, 3774, 3787, 3776, 3776, 3775, 3784, 3767, 3778, 3763, 3776, 3763, 3784, 3773, 3778, 3767, 3777, 3771, 3787, 3775, 3783, 3774, 3784, 3772, 3781, 3773, 3780, 3773, 3773, 3766, 3773, 3765]
+  "cell_voltages": [3.779, 3.780, 3.782, 3.767, 3.783, 3.769, 3.782, 3.768]
 }
 ```
 
-```BE/events``` example payload (has a autodiscovery topic):
-```
+## `BE/balancing_data`
+
+Published alongside `spec_data` (same enable flag) for batteries that report cell data. Each array element is the balancing status for the corresponding cell.
+
+```json
 {
-	"event_type": "RESET_SW",
-	"severity": "INFO",
-	"last_event": "9",
-	"count": "1",
-	"data": "3",
-	"message": "Info: The board was reset via software, webserver or OTA. Normal operation",
-	"milis": "10001"
+  "cell_balancing": [0, 0, 1, 0, 0, 0, 1, 0]
 }
 ```
 
-## Discovery
-If you want to implement discovery topics for your data, an example can be found in ```mqtt.cpp:publish_cell_data()```, in the block below ```if (mqtt_first_transmission == true)```. The example is a bit complex since it publishes discovery topics for a dynamic amount of cell voltages, but it should sink in after staring at it for a few minutes. The current discovery topic is hardcoded to ```homeassistant/...``` which should probably be configurable in the future.
+## `BE/events`
 
-homeassistant/sensor/BE/cell_voltage96/config example payload:
-```
+One message is published per new, not-yet-published event. All values are strings.
+
+```json
 {
-	"name": "Battery Cell Voltage 96",
-	"object_id": "be_battery_voltage_cell96",
-	"unique_id": "BE_battery_voltage_cell96",
-	"device_class": "voltage",
-	"state_class": "measurement",
-	"state_topic": "BE/spec_data",
-	"unit_of_measurement": "V",
-	"enabled_by_default": true,
-	"expire_after": 240,
-	"value_template": "{{ value_json.cell_voltages[95] }}",
-	"device": {
-		"identifiers": [
-			"battery-emulator"
-		],
-		"manufacturer": "DalaTech",
-		"model": "BatteryEmulator",
-		"name": "Battery Emulator"
-	},
-	"origin": {
-		"name": "BatteryEmulator",
-		"sw": "7.6.0",
-		"url": "https://github.com/dalathegreat/Battery-Emulator"
-	}
-}
-```
-homeassistant/sensor/BE/SOC/config example payload:
-```
-{
-	"name": "SOC (scaled)",
-	"state_topic": "BE/info",
-	"unique_id": "BE_SOC",
-	"object_id": "be_SOC",
-	"value_template": "{{ value_json.SOC }}",
-	"unit_of_measurement": "%",
-	"device_class": "battery",
-	"state_class": "measurement",
-	"enabled_by_default": true,
-	"expire_after": 240,
-	"device": {
-		"identifiers": [
-			"battery-emulator"
-		],
-		"manufacturer": "DalaTech",
-		"model": "BatteryEmulator",
-		"name": "Battery Emulator"
-	},
-	"origin": {
-		"name": "BatteryEmulator",
-		"sw": "7.6.0",
-		"url": "https://github.com/dalathegreat/Battery-Emulator"
-	}
+  "event_type": "RESET_SW",
+  "severity": "INFO",
+  "count": "1",
+  "data": "3",
+  "message": "Info: The board was reset via software, webserver or OTA. Normal operation",
+  "millis": "10001"
 }
 ```
 
-## MQTT Sensor
-All data plublished has a discovery topic so you dont have to configure anything on Home assistant. It's recommended your MQTT broker has persistence enabled to ensure the availability is retained when restarting HA.
+> **Changed from 7.x:** the `last_event` field no longer exists, and the timestamp key is now spelled `millis` (previously `milis`).
 
-You can use this for inspiration on how to implement your own MQTT data publishing and integrate it into Home Assistant without using discovery. Also, see the [References](#references) section.
+## `BE/status` (availability / LWT)
+
+A plain-text availability topic (not JSON):
+
+- `online` is republished on every publish cycle (not retained).
+- `offline` is registered as the broker's Last Will and Testament (QoS 1, **retained**), so the broker marks the device offline if the connection drops.
+
+This topic is referenced by the `availability` block of every Home Assistant discovery message.
+
+# Home Assistant Discovery
+
+When **Home Assistant auto-discovery** is enabled, the device publishes retained configuration topics so entities are created automatically. Discovery topics are published under the hardcoded `homeassistant/...` prefix (the entity/object portion is derived from the configurable topic name and object-id prefix).
+
+All discovery payloads share a common block:
+
+```json
+{
+  "device": {
+    "identifiers": ["battery-emulator"],
+    "manufacturer": "DalaTech",
+    "model": "BatteryEmulator",
+    "name": "Battery Emulator"
+  },
+  "availability": [{ "topic": "BE/status" }],
+  "payload_available": "online",
+  "payload_not_available": "offline",
+  "enabled_by_default": true
+}
+```
+
+The full set of auto-discovered sensors is generated from the battery and global templates, and includes (where supported): `SOC (Scaled)`, `SOC (real)`, `State Of Health`, `Temperature Min/Max`, `Stat Batt Power`, `Battery Current`, `Cell Max/Min Voltage`, `Cell Voltage Delta`, `Battery Voltage`, `Battery Total/Remaining Capacity (scaled & real)`, `Battery Max Charge/Discharge Power`, `Battery Charged/Discharged Energy`, `Balancing Active Cells`, `Balancing Status`, `DC-DC Current/Voltage` (Tesla), the `BYD Auto-cal` set (BYD Atto 3), and the global entities `BMS Status`, `Pause Status`, `Event Level`, `Emulator Status`, `Emulator Uptime` and `CPU Temperature`. With a second battery, each battery sensor is duplicated with a ` 2` name suffix.
+
+## Sensor discovery
+
+Topic: `homeassistant/sensor/<topic_name>/<entity_id>/config`
+
+Example (`homeassistant/sensor/BE/SOC/config`):
+
+```json
+{
+  "name": "SOC (Scaled)",
+  "state_topic": "BE/info",
+  "unique_id": "BE_SOC",
+  "default_entity_id": "sensor.be_SOC",
+  "value_template": "{{ value_json.SOC }}",
+  "unit_of_measurement": "%",
+  "device_class": "battery",
+  "state_class": "measurement",
+  "device": { "identifiers": ["battery-emulator"], "manufacturer": "DalaTech", "model": "BatteryEmulator", "name": "Battery Emulator" },
+  "availability": [{ "topic": "BE/status" }],
+  "payload_available": "online",
+  "payload_not_available": "offline",
+  "enabled_by_default": true
+}
+```
+
+## Cell-voltage discovery
+
+Topic: `homeassistant/sensor/<topic_name>/cell_voltage<N>/config` (second battery uses a `_2_` suffix in the topic).
+
+Example (`homeassistant/sensor/BE/cell_voltage96/config`):
+
+```json
+{
+  "name": "Battery Cell Voltage 96",
+  "default_entity_id": "sensor.be_battery_voltage_cell96",
+  "unique_id": "BEbe__battery_voltage_cell96",
+  "device_class": "voltage",
+  "state_class": "measurement",
+  "state_topic": "BE/spec_data",
+  "unit_of_measurement": "V",
+  "value_template": "{{ value_json.cell_voltages[95] }}",
+  "device": { "identifiers": ["battery-emulator"], "manufacturer": "DalaTech", "model": "BatteryEmulator", "name": "Battery Emulator" },
+  "availability": [{ "topic": "BE/status" }],
+  "payload_available": "online",
+  "payload_not_available": "offline",
+  "enabled_by_default": true
+}
+```
+
+## Event discovery
+
+Topic: `homeassistant/sensor/<topic_name>/event/config`
+
+```json
+{
+  "name": "Event",
+  "state_topic": "BE/events",
+  "unique_id": "BE_event",
+  "default_entity_id": "sensor.be_event",
+  "value_template": "{{ value_json.event_type ~ ' (c:' ~ value_json.count ~ ',m:' ~ value_json.millis ~ ') ' ~ value_json.message }}",
+  "json_attributes_topic": "BE/events",
+  "json_attributes_template": "{{ value_json | tojson }}",
+  "device": { "identifiers": ["battery-emulator"], "manufacturer": "DalaTech", "model": "BatteryEmulator", "name": "Battery Emulator" },
+  "availability": [{ "topic": "BE/status" }],
+  "payload_available": "online",
+  "payload_not_available": "offline",
+  "enabled_by_default": true
+}
+```
+
+## Button (command) discovery
+
+In addition to sensors, Home Assistant **Button** entities are auto-discovered for the supported commands, so they can be triggered from the HA dashboard. These are published once on MQTT connect.
+
+Topic: `homeassistant/button/<topic_name>/<command>/config`
+
+| Button | Command | Action |
+| ------ | ------- | ------ |
+| Reset BMS | `BMSRESET` | Triggers the BMS reset feature (only if remote BMS reset is enabled) |
+| Pause charge/discharge | `PAUSE` | Triggers the pause feature |
+| Resume charge/discharge | `RESUME` | Resumes from the paused state |
+| Restart Battery Emulator | `RESTART` | Restarts the Battery-Emulator |
+| Open Contactors | `STOP` | Triggers the stop feature |
+
+Example (`homeassistant/button/BE/PAUSE/config`):
+
+```json
+{
+  "name": "Pause charge/discharge",
+  "unique_id": "be_PAUSE",
+  "command_topic": "BE/command/PAUSE",
+  "device": { "identifiers": ["battery-emulator"], "manufacturer": "DalaTech", "model": "BatteryEmulator", "name": "Battery Emulator" },
+  "availability": [{ "topic": "BE/status" }],
+  "payload_available": "online",
+  "payload_not_available": "offline",
+  "enabled_by_default": true
+}
+```
 
 # Subscriptions
-The battery emulator subscribes to [topic_name]/command/+ which defaults to BE/command/+
 
-The currently supported commands are
-- BMSRESET - Triggers the BMS reset feature
-- PAUSE - Triggers the pause feature
-- RESUME - Resumes from the paused state
-- RESTART - Triggers a restart of the battery emulator
-- STOP - Triggers the stop feature of the battery emulator
-- SET_LIMITS - Sets a temporary charge and/or discharge limit
+The Battery-Emulator subscribes to `<topic_name>/command/+`, which defaults to `BE/command/+` (subscription QoS 1).
 
-- OPEN_CONTACTORS - Tesla specific CAN command 
-- START_LFP_BALANCING - Tesla specific force charge above 99%
-- STOP_LFP_BALANCING - Tesla specific STOP force charge above 99%
-- TESLA_BMS_RESET - Tesla specific to reset the BMS via CAN. Useful to close contactors remotely
+The currently supported commands are:
 
-e.g. BE/command/BMSRESET
+- `BMSRESET` — Triggers the BMS reset feature. **Only acted upon if remote BMS reset is enabled** (see [Configuration reference](#configuration-reference)); otherwise the message is ignored.
+- `PAUSE` — Triggers the pause feature
+- `RESUME` — Resumes from the paused state
+- `RESTART` — Restarts the Battery-Emulator (pauses, then reboots the board after a short delay)
+- `STOP` — Triggers the stop feature (opens contactors)
+- `SET_LIMITS` — Sets a temporary charge and/or discharge limit
+
+For example: `BE/command/PAUSE`
+
+> **Changed from 7.x:** the Tesla-specific commands `OPEN_CONTACTORS`, `START_LFP_BALANCING`, `STOP_LFP_BALANCING` and `TESLA_BMS_RESET` are not handled by the current MQTT command handler.
 
 ## SET_LIMITS
 
-Sets a temporary charge and/or discharge limit for the period of [timeout] seconds which overrides any battery or manual limit in settings. Battery Emulator will use the lowest max_charge and max_discharge from the battery, manual setting or temporary setting.
+Sets a temporary charge and/or discharge limit for `timeout` seconds, overriding any battery or manual limit in settings. The Battery-Emulator uses the lowest `max_charge` / `max_discharge` from the battery, the manual setting, or this temporary setting.
 
-Limits are set as deciAmpere i.e. 300 = 30.0 A
+Limits are set as deciampere, i.e. `300` = 30.0 A.
 
-| Parameter | Data Type | Default |
-| --------- | -------- | ------- |
-| max_charge | number | | disable limit|
-| max_discharge | number | disable limit |
-| timeout | seconds | 30 |
+| Parameter      | Data type | Default       |
+| -------------- | --------- | ------------- |
+| `max_charge`    | number    | disable limit |
+| `max_discharge` | number    | disable limit |
+| `timeout`       | seconds   | 30            |
 
-Example payload (Max Charge 30A, Max Discharge 40A, Timeout 60 seconds):
-```
+If `max_charge` or `max_discharge` is omitted (or not an integer), the corresponding limit is disabled. If `timeout` is omitted, it defaults to 30 seconds.
+
+Example payload (max charge 30 A, max discharge 40 A, timeout 60 seconds), published to `BE/command/SET_LIMITS`:
+
+```json
 {
   "max_charge": 300,
   "max_discharge": 400,
@@ -163,64 +312,56 @@ Example payload (Max Charge 30A, Max Discharge 40A, Timeout 60 seconds):
 }
 ```
 
-Once the timeout expires it will revert back to unrestricted power. If you want to cancel your set limit quickly, you can send a new message with a short timeout, for instance 1 second.
+Once the timeout expires, the limit reverts to unrestricted. To cancel a limit quickly, send a new message with a short timeout (for instance `1` second).
 
-Example of Webserver visualizing that a Remote MQTT limit is in use
+# QoS, retain and LWT
 
-<img width="490" height="363" alt="image" src="https://github.com/user-attachments/assets/51266daa-0288-4f66-8dbf-33bb6daeac51" />
+- **Publish QoS** defaults to `0`. This is currently set by the `MQTT_QOS` define at the top of `mqtt.cpp` (it is no longer in `USER_SETTINGS.h`).
+- **Subscription QoS** is `1`.
+- **Retain:** only the Home Assistant discovery configuration topics and the LWT `offline` message are retained. The live state topics (`info`, `spec_data`, `balancing_data`, `events`, and the `online` status message) are published **without** the retain flag. Because state is not retained, it is recommended to rely on auto-discovery and the availability topic in Home Assistant rather than expecting the last value to survive a broker restart.
+- **Last Will and Testament (LWT):** registered on `<topic_name>/status` with payload `offline`, QoS 1, retained. Used for Home Assistant availability.
 
-# QoS and LWT
-- Publishing defaults to QoS 0, you can override this by updating MQTT_QOS in USER_SETTINGS.h. If you set a QoS of 1 or higher the battery emulator could crash if the message queue overflows.
-- Subscription is limited to QoS 1
-- Last Will and Testament (LWT) is supported for Home Assistant.
+# Configuration reference
 
-# Inspiration
-A fairly complex Home Assistant example that uses MQTT for cell voltages, SOC and temperature. Other graphs are based on a mix of MQTT, Fronius Modbus TCP and an internal Fronius API:
+Runtime settings (set in the Webserver, stored in NVS):
 
-![HA_prt_sc](https://github.com/dalathegreat/Battery-Emulator/assets/81711263/f548ba20-a303-4d05-b805-cbd9a69956f2)
+| Setting | Default | Notes |
+| ------- | ------- | ----- |
+| MQTT enabled | off | Master enable |
+| MQTT server / port | empty / `0` | Broker address |
+| MQTT username / password | empty | Leave empty for anonymous |
+| HA auto-discovery | off | Publishes `homeassistant/...` config topics |
+| Transmit all cell voltages | off | Enables `spec_data` and `balancing_data` |
+| Topic name | `BE` | NVS key `MQTTTOPIC` |
+| Object-id prefix | `be_` | NVS key `MQTTOBJIDPREFIX` |
+| Device name | `Battery Emulator` | NVS key `MQTTDEVICENAME` |
+| HA device id | `battery-emulator` | NVS key `HADEVICEID` |
+| Remote BMS reset | off | NVS key `REMBMSRESET`; gates the `BMSRESET` command |
 
-Another Battery-Emulator dashboard on Home Assistant:
+Compile-time / fixed values:
 
-![image](https://github.com/user-attachments/assets/b063ad70-56e9-4fd9-83a4-e091500ef5da)
+| Value | Default | Location |
+| ----- | ------- | -------- |
+| `MQTT_QOS` | `0` | `mqtt.cpp` |
+| MQTT message buffer | `4096` bytes | `mqtt.h` |
+| Connection timeout | `2000` ms | `mqtt.cpp` |
+| Publish interval | `5000` ms | `mqtt.cpp` |
 
-# Breaking Changes
+# Migrating from older versions
 
-Changes in PRs [#566](https://github.com/dalathegreat/Battery-Emulator/pull/566) and [#567](https://github.com/dalathegreat/Battery-Emulator/pull/567) introduced on v7.6.0 have introduced updates to the MQTT topic naming conventions for Home Assistant (HA), sensor names, and the addition of a prefix to the cell information. These updates bring consistency across sensor object IDs but may break compatibility for users already using MQTT in HA.
+If you are upgrading from a `7.x` (or earlier) installation, note the following behavioural changes:
 
-For new installations, the default values are now set in usersettings.cpp as follows:
-
-const char* mqtt_topic_name = "BE";
-
-const char* mqtt_object_id_prefix = "be_";
-
-const char* mqtt_device_name = "Battery Emulator";
-
-
-To keep previous naming conventions and maintain backward compatibility, you can comment out the following line in user_settings.h:
-
-#define MQTT_MANUAL_TOPIC_OBJECT_NAME
-
-However, please note that the cell voltage sensor IDs will still change, as they now include the prefix to align with other sensors.
-
-If you prefer to maintain the current sensor configurations in HA and avoid any updates, you can disable the autodiscovery feature by commenting out the following line in user_settings.h:
-
-#define HA_AUTODISCOVERY
-
-With HA_AUTODISCOVERY commented out, configuration topics will not be sent to HA, thereby preventing the creation of new sensors.
-
-<b>Summary</b>
-To retain the existing configuration from installations before v7.6.0 in upcoming updates, comment out the following lines:
-
-#define MQTT_MANUAL_TOPIC_OBJECT_NAME
-
-#define HA_AUTODISCOVERY
+- **MQTT client library changed** from PubSubClient to the native ESP-IDF `esp-mqtt` client. The old warning about QoS ≥ 1 crashing the message queue no longer applies in the same way.
+- **Cell voltages and pack/cell voltages in `info` and `spec_data` are now floats in volts**, not integer millivolts. Update any Home Assistant value templates accordingly (a value that used to read `3787` now reads `3.787`).
+- **JSON keys renamed:** `StateOfHealth` → `state_of_health`. In `BE/events`, `milis` → `millis`, and `last_event` was removed.
+- **Retain behaviour changed:** state topics are no longer retained; only discovery configs and the LWT are.
+- **More data published:** `BE/info` now carries many more fields, and new `BE/balancing_data` (+ `_2`) topics exist. Second-battery data is published with a `_2` suffix.
+- **Configuration moved from compile-time `#define`s to runtime settings.** Topic name, object-id prefix, device name and device id are now editable in the Webserver and stored in NVS, rather than via `MQTT_MANUAL_TOPIC_OBJECT_NAME` / `HA_AUTODISCOVERY` in `user_settings.h`.
+- **New Home Assistant Button entities** are auto-discovered for the supported commands.
+- **The four Tesla-specific commands were removed** from the command handler.
 
 # References
-- [Home Assistant MQTT overview](https://www.home-assistant.io/integrations/mqtt/)
-  Covers brokers, discovery, various configuration and Home Assistant services related to MQTT
 
-- [Home Assistant MQTT Sensor](https://www.home-assistant.io/integrations/sensor.mqtt/)
-  Explains manual (non-discovery) setup of MQTT related sensors. In a way offers more control over details compared to using Discovery, but requires more work
-
-- [PubSubClient](https://github.com/knolleary/pubsubclient)
-  The library currently used for MQTT
+- [Home Assistant MQTT overview](https://www.home-assistant.io/integrations/mqtt/) — brokers, discovery, configuration and HA services related to MQTT
+- [Home Assistant MQTT Sensor](https://www.home-assistant.io/integrations/sensor.mqtt/) — manual (non-discovery) setup of MQTT sensors
+- [ESP-IDF MQTT (esp-mqtt) documentation](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/protocols/mqtt.html) — the MQTT client library currently used
