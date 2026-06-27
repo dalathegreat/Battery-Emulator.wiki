@@ -314,6 +314,39 @@ Example payload (max charge 30 A, max discharge 40 A, timeout 60 seconds), publi
 
 Once the timeout expires, the limit reverts to unrestricted. To cancel a limit quickly, send a new message with a short timeout (for instance `1` second).
 
+## Remote BMS reset (`BMSRESET`) and the BMS power GPIO
+
+The `BMSRESET` command does **not** send any battery protocol/CAN message. It performs a **hardware power-cycle of the BMS** by toggling the `BMS_POWER` GPIO pin, using the exact same routine as the optional *Periodic BMS reset every 24h* feature. The purpose is to force the BMS to recalculate SOC and clear drift/memory leaks by removing its power for a configured time. (This is unrelated to the Tesla-specific CAN BMS reset, which is a separate, webserver-initiated feature.)
+
+This requires hardware support: the board must define a `BMS_POWER` pin **and** you must have physically wired the BMS's power supply through it (via a relay/MOSFET). Boards that define the pin include LilyGo T-CAN485, LilyGo-2-CAN, 3LB, Stark CMR, Waveshare and BeCom; the generic/default HAL leaves it unconnected (`GPIO_NUM_NC`), so the toggle is a no-op there.
+
+### Enabling it
+
+The `BMSRESET` command (and the auto-discovered "Reset BMS" Home Assistant button) is only acted upon when **"Remote BMS reset via MQTT allowed"** (`REMBMSRESET`) is enabled. If it is disabled, the command is silently ignored. Note that the HA button is published regardless of this setting, so it can appear in Home Assistant but do nothing until the option is enabled.
+
+### GPIO behavior (important)
+
+The `BMS_POWER` pin is only configured as an output and driven **HIGH** at boot if **at least one** of the following is true:
+
+- *Periodic BMS reset every 24h* is enabled, **or**
+- *Remote BMS reset via MQTT allowed* is enabled, **or**
+- the board forces it on (only the Stark CMR board does this).
+
+If none of these apply, the initialization block is skipped entirely — the pin is never set as an output and therefore stays low/floating. This is why the pin is not driven high unless one of these options is enabled.
+
+Both options behave identically with respect to the pin: enabling **"Remote BMS reset via MQTT allowed"** alone is enough to drive the pin HIGH at boot, exactly like the periodic option. There is a brief window during startup, before this init runs, where the pin is not yet driven; expect a short low/indeterminate period at power-on before it goes HIGH. (On the Stark CMR board the pin is always HIGH at boot regardless of either option.)
+
+### Reset sequence
+
+When a reset runs (via MQTT, the HA button, or the 24h timer), the pin goes **LOW** for the configured duration, then HIGH again:
+
+1. **Pause** the emulator so it stops requesting charge/discharge.
+2. **Wait for safe current** — proceeds when current is 0 A, or below 1.0 A after 5 s. If current is still flowing after 10 s the reset **aborts** (to avoid damaging contactors under load) and raises `EVENT_PERIODIC_BMS_RESET_FAILURE`. Exception: if the emulator drives the contactors directly, it cuts power immediately since it can hold the contactors closed.
+3. **Cut BMS power** — drive `BMS_POWER` LOW.
+4. **Hold** for the *Periodic BMS reset off time* (`BMSRESETDUR`, default **30 s**, configurable in the webserver).
+5. **Power back on** — drive `BMS_POWER` HIGH, then wait a fixed **3 s** warmup.
+6. **Unpause**. Done.
+
 # QoS, retain and LWT
 
 - **Publish QoS** defaults to `0`. This is currently set by the `MQTT_QOS` define at the top of `mqtt.cpp` (it is no longer in `USER_SETTINGS.h`).
@@ -346,6 +379,39 @@ Compile-time / fixed values:
 | MQTT message buffer | `4096` bytes | `mqtt.h` |
 | Connection timeout | `2000` ms | `mqtt.cpp` |
 | Publish interval | `5000` ms | `mqtt.cpp` |
+
+# Running multiple Battery Emulators on one broker
+
+Multiple Battery Emulators can share the same MQTT broker, but **they do not separate themselves automatically** — out of the box they will collide. Only the MQTT client ID is unique by default (`BatteryEmulatorClient-<hostname>`, where the default hostname is `esp32-XXXXXX`), which is enough to stop the broker from disconnecting them, but everything used for data and Home Assistant comes from four values that default to the same fixed strings on every unit:
+
+| Field | NVS key | Default | Used for |
+| ----- | ------- | ------- | -------- |
+| Topic name | `MQTTTOPIC` | `BE` | All publish topics, the `command/+` subscription, and the LWT topic |
+| Object-ID prefix | `MQTTOBJIDPREFIX` | `be_` | Entity IDs and the button/cell-voltage `unique_id`s |
+| HA device name | `MQTTDEVICENAME` | `Battery Emulator` | Display name of the device in Home Assistant |
+| HA device ID | `HADEVICEID` | `battery-emulator` | `device.identifiers` — how Home Assistant groups entities into a device |
+
+## What collides if you leave the defaults
+
+Two emulators with default settings will:
+
+- Publish to the **same topics** (`BE/info`, `BE/spec_data`, `BE/events`, …), so their data interleaves and overwrites each other.
+- Subscribe to the **same** `BE/command/+`, so a single `PAUSE` / `STOP` / `BMSRESET` / `SET_LIMITS` command controls **both** boards at once.
+- Share the **same LWT** topic `BE/status`, so one going offline marks the shared availability offline.
+- Produce **identical Home Assistant discovery** — same `unique_id`s and, critically, the same `device.identifiers`. Home Assistant therefore merges everything under a **single device**, with the two boards fighting over each entity's state. The result is one device showing flapping/conflicting values, not two batteries.
+
+## How to run multiple cleanly
+
+Enable **"Customized MQTT topics"** in the webserver and give each emulator its own values. Which fields matter for what:
+
+- **Topic name** — make it unique. This separates all data, command and LWT topics, and makes the sensor/event/cell `unique_id`s distinct (most are built as `<topic_name>_<entity>`).
+- **Object-ID prefix** — make it unique. Button `unique_id`s are `<prefix><command>` and do **not** include the topic name, so without a unique prefix the HA buttons (`be_PAUSE`, etc.) still collide even if the topics differ.
+- **HA device ID** — make it unique. This is the one most easily missed: without it, Home Assistant still groups every unit's entities under one device even when the topics and prefixes are unique.
+- **HA device name** — cosmetic, but set it too so the devices are distinguishable in the UI.
+
+In short, a unique **topic name + object-ID prefix + HA device ID** per unit is the minimum for clean separation, plus a unique device name for readability.
+
+> **Note:** the legacy hostname-based naming mode (the compile-time `mqtt_manual_topic_object_name` flag) auto-derives the topic name, prefix and device name from the hostname, but still hardcodes the HA device ID to `battery-emulator`. As a result, even that mode would merge all units under one Home Assistant device. There is currently no automatic per-device derivation of the HA device ID.
 
 # Migrating from older versions
 
