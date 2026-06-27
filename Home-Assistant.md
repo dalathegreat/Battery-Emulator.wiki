@@ -5,18 +5,72 @@
 ```yaml
 template:
   - switch:
-    - name: Pause Charge/Discharge
-      default_entity_id: switch.battery_emulator_charge_discharge_paused
-      icon: mdi:battery-remove
-      state: "{{ is_state('sensor.be_pause_status', 'PAUSED') }}"
-      turn_on:
-        action: button.press
-        target:
-          entity_id: button.battery_emulator_pause_charge_discharge
-      turn_off:
-        action: button.press
-        target:
-          entity_id: button.battery_emulator_resume_charge_discharge
+      - name: Pause Charge/Discharge
+        default_entity_id: switch.battery_emulator_charge_discharge_paused
+        availability: "{{ states('sensor.be_pause_status') in ['RUNNING', 'RESUMING', 'PAUSED', 'PAUSING'] }}"     # Unavailable when the state is unknown or BE is offline
+        state: "{{ states('sensor.be_pause_status') in ['RUNNING', 'RESUMING'] }}"      # ON = running/resuming, OFF = paused/pausing — reflects the real state
+        icon: mdi:battery-remove
+        turn_on:
+          - action: mqtt.publish
+            data:
+              topic: "BE/command/RESUME"
+              payload: "PRESS"
+        turn_off:
+          - action: mqtt.publish
+            data:
+              topic: "BE/command/PAUSE"
+              payload: "PRESS"
+```
+
+## SET_LIMITS user interface
+
+```yaml
+input_number:
+  - be_limit_timeout:
+      name: BE limit timeout
+      min: 1
+      max: 3600
+      step: 1
+      icon: mdi:camera-timer
+      mode: box
+      unit_of_measurement: 's'
+
+mqtt:
+  - number:
+      - name: "BE charge current limit"
+        unique_id: be_charge_current_limit
+        command_topic: "BE/command/SET_LIMITS"
+        availability_topic: "BE/status"
+        payload_available: "online"
+        payload_not_available: "offline"
+        min: 0
+        max: 30          # set to your battery/inverter max
+        step: 0.5
+        unit_of_measurement: "A"
+        icon: mdi:battery-arrow-up
+        retain: false
+        command_template: >-
+          {"max_charge": {{ ((value | float(0)) * 10) | round(0) | int }},
+           "max_discharge": {{ ((states('number.be_discharge_current_limit') | float(0)) * 10) | round(0) | int }},
+           "timeout": {{ states('input_number.be_limit_timeout') | float(30) | int }}}
+
+  - number:
+      - name: "BE discharge current limit"
+        unique_id: be_discharge_current_limit
+        command_topic: "BE/command/SET_LIMITS"
+        availability_topic: "BE/status"
+        payload_available: "online"
+        payload_not_available: "offline"
+        min: 0
+        max: 30
+        step: 0.5
+        unit_of_measurement: "A"
+        icon: mdi:battery-arrow-down
+        retain: false
+        command_template: >-
+          {"max_charge": {{ ((states('number.be_charge_current_limit') | float(0)) * 10) | round(0) | int }},
+           "max_discharge": {{ ((value | float(0)) * 10) | round(0) | int }},
+           "timeout": {{ states('input_number.be_limit_timeout') | float(30) | int }}}
 ```
 
 ## Chart examples
