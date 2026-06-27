@@ -2,6 +2,8 @@
 
 ## Pause Charge/Discharge switch (instead of two buttons)
 
+Create a manually configured template switch which not only will toggle Battery Emulator paused state, but will also reflect this in reality.
+
 ```yaml
 template:
   - switch:
@@ -22,7 +24,9 @@ template:
               payload: "PRESS"
 ```
 
-## SET_LIMITS user interface
+## [SET_LIMITS](https://github.com/dalathegreat/Battery-Emulator/wiki/MQTT#set_limits) user interface
+
+Use an input number helper to select the **limit timeout**, and create two MQTT number entities to select the desired current limits. Always set the desired timeout first, and change the current values after.
 
 ```yaml
 input_number:
