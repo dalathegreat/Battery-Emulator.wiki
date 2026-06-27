@@ -12,12 +12,12 @@ template:
         availability: "{{ states('sensor.be_pause_status') in ['RUNNING', 'RESUMING', 'PAUSED', 'PAUSING'] }}" # Unavailable when the state is unknown or BE is offline
         state: "{{ states('sensor.be_pause_status') in ['PAUSED', 'PAUSING'] }}" # OFF = running/resuming, ON = paused/pausing — reflects the real state
         icon: mdi:battery-remove
-        turn_on:
+        turn_off:
           - action: mqtt.publish
             data:
               topic: "BE/command/RESUME"
               payload: "PRESS"
-        turn_off:
+        turn_on:
           - action: mqtt.publish
             data:
               topic: "BE/command/PAUSE"
