@@ -288,6 +288,8 @@ The currently supported commands are:
 
 For example: `BE/command/PAUSE`
 
+You can manually configure a switch in [Home Assistant](https://github.com/dalathegreat/Battery-Emulator/wiki/Home-Assistant#pause-chargedischarge-switch-instead-of-two-buttons) so you don't just have two buttons.
+
 > **Changed from 7.x:** the Tesla-specific commands `OPEN_CONTACTORS`, `START_LFP_BALANCING`, `STOP_LFP_BALANCING` and `TESLA_BMS_RESET` are not handled by the current MQTT command handler.
 
 ## SET_LIMITS
@@ -315,6 +317,8 @@ Example payload (max charge 30 A, max discharge 40 A, timeout 60 seconds), publi
 ```
 
 Once the timeout expires, the limit reverts to unrestricted. To cancel a limit quickly, send a new message with a short timeout (for instance `1` second).
+
+Check out [Home Assistant page](https://github.com/dalathegreat/Battery-Emulator/wiki/Home-Assistant#set_limits-user-interface) to make a user interface there for this feature.
 
 ## Remote BMS reset (`BMSRESET`) and the BMS power GPIO
 
