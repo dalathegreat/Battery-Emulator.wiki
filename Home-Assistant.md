@@ -47,6 +47,8 @@ mqtt:
         availability_topic: "BE/status"
         payload_available: "online"
         payload_not_available: "offline"
+        device:
+          identifiers: ["battery-emulator"]
         min: 0
         max: 30          # set to your battery/inverter max
         step: 0.5
@@ -65,6 +67,8 @@ mqtt:
         availability_topic: "BE/status"
         payload_available: "online"
         payload_not_available: "offline"
+        device:
+          identifiers: ["battery-emulator"]
         min: 0
         max: 30
         step: 0.5
