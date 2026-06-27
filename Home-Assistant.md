@@ -80,6 +80,17 @@ mqtt:
            "max_discharge": {{ ((value | float(0)) * 10) | round(0) | int }},
            "timeout": {{ states('input_number.be_limit_timeout') | float(30) | int }}}
 ```
+Note: if you use [multiple Battery Emulators on the same MQTT broker](https://github.com/dalathegreat/Battery-Emulator/wiki/MQTT#running-multiple-battery-emulators-on-one-broker), for example with topic name + object-ID prefix + HA device ID set as `be-testboard` some of the above change accordingly:
+
+```yaml
+    - name: "be-testboard charge current limit"
+      unique_id: be_testboard_charge_current_limit
+      command_topic: "be-testboard/command/SET_LIMITS"
+      availability_topic: "be-testboard/status"
+      device:
+        identifiers: ["be-testboard"]
+```
+
 
 ## Chart examples
 
