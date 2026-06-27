@@ -9,8 +9,8 @@ template:
   - switch:
       - name: Pause Charge/Discharge
         default_entity_id: switch.battery_emulator_charge_discharge_paused
-        availability: "{{ states('sensor.be_pause_status') in ['RUNNING', 'RESUMING', 'PAUSED', 'PAUSING'] }}"     # Unavailable when the state is unknown or BE is offline
-        state: "{{ states('sensor.be_pause_status') in ['RUNNING', 'RESUMING'] }}"      # ON = running/resuming, OFF = paused/pausing — reflects the real state
+        availability: "{{ states('sensor.be_pause_status') in ['RUNNING', 'RESUMING', 'PAUSED', 'PAUSING'] }}" # Unavailable when the state is unknown or BE is offline
+        state: "{{ states('sensor.be_pause_status') in ['PAUSED', 'PAUSING'] }}" # OFF = running/resuming, ON = paused/pausing — reflects the real state
         icon: mdi:battery-remove
         turn_on:
           - action: mqtt.publish
@@ -148,6 +148,11 @@ layout:
     nticks: 1
     visible: false
     height: 410
+  margin:
+    t: 10
+    l: 40
+    r: 10
+    b: 10
   yaxis:
     range:
       - $ex vars.ymin
@@ -159,13 +164,12 @@ config:
 
 ### 3D Cell monitor (in relation time) for 96 cells
 
-<img width="465" height="400" alt="image" src="https://github.com/user-attachments/assets/0474bd2d-6473-44b8-9312-9fac23bb1db5" />
+<img width="461" height="435" alt="image" src="https://github.com/user-attachments/assets/2a423539-2e38-4bcb-9e39-62d4e56408a5" />
 
 ```yaml
 type: custom:plotly-graph
 raw_plotly_config: true
 hours_to_show: 1d
-title: Battery 0
 defaults:
   entity:
     internal: true
@@ -178,27 +182,24 @@ defaults:
        }
 fn: $ex vars.data = []
 layout:
-  height: 400
+  height: 410
   margin:
     t: 0
     l: 0
-    r: 90
+    r: 60
     b: 0
   scene:
-    camera:
-      eye:
-        x: 2
-        "y": 2
-        z: 2
     xaxis:
       title: Hour of Day
-      tickformat: "%H:%M:%S"
+      tickformat: "%H:%M"
     yaxis:
       title: BMS
       tickmode: linear
       dtick: 1
     zaxis:
       title: V
+config:
+  displayModeBar: false
 entities:
   - entity: sensor.be_battery_voltage_cell1
   - entity: sensor.be_battery_voltage_cell2
