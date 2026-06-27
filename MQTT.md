@@ -112,7 +112,7 @@ Published only when **Transmit all cell voltages** is enabled, and only on batte
 
 ```json
 {
-  "cell_voltages": [3.779, 3.780, 3.782, 3.767, 3.783, 3.769, 3.782, 3.768]
+  "cell_voltages": [3.779, 3.780, 3.782, 3.767, 3.783, 3.769, ..., 3.782, 3.768]
 }
 ```
 
@@ -122,7 +122,7 @@ Published alongside `spec_data` (same enable flag) for batteries that report cel
 
 ```json
 {
-  "cell_balancing": [0, 0, 1, 0, 0, 0, 1, 0]
+  "cell_balancing": [true,true,true,true,false,false,false,false,true,...,false]
 }
 ```
 
