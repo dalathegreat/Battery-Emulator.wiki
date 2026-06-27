@@ -18,8 +18,10 @@ The main purpose of this implementation is better integration with popular home 
   * [Button (command) discovery](#button-command-discovery)
 - [Subscriptions](#subscriptions)
   * [SET_LIMITS](#set_limits)
+  * [Remote BMS reset (`BMSRESET`) and the BMS power GPIO](#remote-bms-reset-bmsreset-and-the-bms-power-gpio)
 - [QoS, retain and LWT](#qos-retain-and-lwt)
 - [Configuration reference](#configuration-reference)
+- [Running multiple Battery Emulators on one broker](#running-multiple-battery-emulators-on-one-broker)
 - [Migrating from older versions](#migrating-from-older-versions)
 - [References](#references)
 
