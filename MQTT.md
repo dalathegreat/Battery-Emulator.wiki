@@ -292,7 +292,7 @@ For example: `BE/command/PAUSE`
 
 ## SET_LIMITS
 
-Sets a temporary charge and/or discharge limit for `timeout` seconds, overriding any battery or manual limit in settings. The Battery-Emulator uses the lowest `max_charge` / `max_discharge` from the battery, the manual setting, or this temporary setting.
+Sets a **temporary** charge and/or discharge current limit for `timeout` seconds. While the limit is active it overrides the manual (user-set) limit in settings.
 
 Limits are set as deciampere, i.e. `300` = 30.0 A.
 
