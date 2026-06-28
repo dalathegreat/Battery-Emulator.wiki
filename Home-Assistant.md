@@ -33,7 +33,7 @@ input_number:
   - be_limit_timeout:
       name: BE limit timeout
       min: 1
-      max: 3600
+      max: 86400
       step: 1
       icon: mdi:camera-timer
       mode: box
