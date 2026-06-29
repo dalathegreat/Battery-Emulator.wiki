@@ -7,7 +7,7 @@ The purpose is to force the BMS to recalculate SOC and clear drift/memory leaks 
 
 - Nissan LEAF
 
-### GPIO behavior (important)
+### GPIO behavior
 
 The `BMS_POWER` pin is only configured as an output and driven **HIGH** at boot if **at least one** of the following is true:
 
@@ -55,7 +55,7 @@ By default the system will power off for 30 seconds during the daily reboots. Th
 
 ### Remote trigger through MQTT
 
-Battery Emulator's MQTT implementation subscribes to the `BMSRESET` command topic to trigger a hardware power-cycle of the BMS. 
+Battery Emulator's [MQTT](https://github.com/dalathegreat/Battery-Emulator/wiki/MQTT#button-command-discovery) implementation subscribes to the `BMSRESET` command topic to trigger a hardware power-cycle of the BMS. 
 
 The `BMSRESET` command (and the auto-discovered "Reset BMS" Home Assistant button) is only acted upon when **"Remote BMS reset via MQTT allowed"** (`REMBMSRESET`) is enabled. If it is disabled, the command is silently ignored. Note that the HA button is published regardless of this setting, so it can appear in Home Assistant but do nothing until the option is enabled.
 
