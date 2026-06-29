@@ -8,6 +8,10 @@ The purpose is to force the BMS to recalculate SOC and clear drift/memory leaks 
 ### Batteries that benefit from Periodic Reset
 
 - [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200)
+- [Dacia Spring / Renault K-ZE](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Dacia-Spring-%E2%80%90-Renault-K%E2%80%90ZE)
+- various Renault types
+
+
 
 ### GPIO behavior
 
