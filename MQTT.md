@@ -17,7 +17,7 @@ The main purpose of this implementation is better integration with popular home 
   * [Event discovery](#event-discovery)
   * [Button (command) discovery](#button-command-discovery)
 - [Subscriptions](#subscriptions)
-  * [Opening and closing contactors (`STOP` / `RESUME`)](#opening-and-closing-contactors-stop--resume)
+  * [Opening and closing contactors (`STOP` / `RESUME`)](#opening-and-closing-contactors-stop-and-pause-vs-resume)
   * [SET_LIMITS](#set_limits)
   * [Remote BMS reset (`BMSRESET`) and the BMS power GPIO](#remote-bms-reset-bmsreset-and-the-bms-power-gpio)
   * [Opening and closing contactors](#opening-and-closing-contactors)
@@ -268,9 +268,9 @@ The currently supported commands are:
 
 - `BMSRESET` — Triggers a hardware power-cycle of the BMS. **Only acted upon if remote BMS reset is enabled** (see [Remote BMS reset and the BMS power GPIO](#remote-bms-reset-bmsreset-and-the-bms-power-gpio)); otherwise the message is ignored.
 - `PAUSE` — Triggers the pause feature
-- `RESUME` — Resumes from the paused state, and clears an equipment stop, allowing contactors to re-close (see [Opening and closing contactors](#opening-and-closing-contactors-stop--resume))
+- `RESUME` — Resumes from the paused state, and clears an equipment stop, allowing contactors to re-close (see [Opening and closing contactors](#opening-and-closing-contactors-stop-and-pause-vs-resume))
 - `RESTART` — Restarts the Battery-Emulator (pauses, then reboots the board after a short delay)
-- `STOP` — Triggers the equipment stop (opens contactors); see [Opening and closing contactors](#opening-and-closing-contactors-stop--resume)
+- `STOP` — Triggers the equipment stop (opens contactors); see [Opening and closing contactors](#opening-and-closing-contactors-stop-and-pause-vs-resume)
 - `SET_LIMITS` — Sets a temporary charge and/or discharge limit
 
 For example: `BE/command/PAUSE`
