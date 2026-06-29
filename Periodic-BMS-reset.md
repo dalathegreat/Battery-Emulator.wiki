@@ -5,7 +5,7 @@ The purpose is to force the BMS to recalculate SOC and clear drift/memory leaks 
 
 ### Batteries that benefit from Periodic Reset
 
-- Nissan LEAF
+- [Nissan LEAF](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Nissan-LEAF---e%E2%80%90NV200)
 
 ### GPIO behavior
 
