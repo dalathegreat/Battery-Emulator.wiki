@@ -490,7 +490,8 @@ lvgl:
                       # runtime (see CELL branch). lv_chart is unavailable in 
                       # ESPHome (LV_USE_CHART is compiled out at time of writing).
 ```
-<img width="1195" height="609" alt="kép" src="https://github.com/user-attachments/assets/51d6d268-4acc-48da-8db6-088645825628" />
+<img width="700" height="357" alt="Battery Monitor" src="https://github.com/user-attachments/assets/ba6d861f-7658-48a2-a537-c5f4e888c9fa" />
+
 
 
 
