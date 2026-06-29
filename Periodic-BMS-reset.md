@@ -53,9 +53,9 @@ Local triggering has the benefit of operating completely standalone, without any
 
 <img width="448" height="39" alt="image" src="https://github.com/user-attachments/assets/85f72732-a5b4-4b2e-b6b4-8ee18ca57609" />
 
-Enable the `Periodic BMS reset every 24h` option. When this is enabled, the GPIO pin will be toggled ON upon start, and after 24 hours it will turn off for 30seconds.
+Enable the **"Periodic BMS reset every 24h"** option. When this is enabled, the GPIO pin will be toggled ON upon start, and after 24 hours it will turn off for 30seconds.
 
-The day starts when Battery-Emulator is powered on. So after 24 hours of uptime, the reset will be triggered.
+The day starts when Battery Emulator is powered on and booted successfully. After 24 hours of uptime, the reset will be triggered.
 
 ### Remote trigger through MQTT
 
