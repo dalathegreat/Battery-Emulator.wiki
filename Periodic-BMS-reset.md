@@ -32,6 +32,10 @@ When a reset runs (via MQTT, the HA button, or the 24h timer), the pin goes **LO
 5. **Power back on** — drive `BMS_POWER` HIGH, then wait a fixed **3 s** warmup.
 6. **Unpause**. Done.
 
+By default the system will power off for 30 seconds during the daily reboots. This time can be tweaked in the Webserver settings if you want the reset to be shorter or longer. Some batteries are OK with as short resets as 2 seconds. Here is the setting:
+
+<img width="363" height="95" alt="image" src="https://github.com/user-attachments/assets/d5731ec2-c1e2-4dcb-9758-16374e5fc86a" />
+
 ## Taking it into use
 
 There are two ways you can implement Periodic BMS reset:
@@ -48,10 +52,6 @@ Local triggering has the benefit of operating completely standalone, without any
 Enable the `Periodic BMS reset every 24h` option. When this is enabled, the GPIO pin will be toggled ON upon start, and after 24 hours it will turn off for 30seconds.
 
 The day starts when Battery-Emulator is powered on. So after 24 hours of uptime, the reset will be triggered.
-
-By default the system will power off for 30 seconds during the daily reboots. This time can be tweaked in the Webserver settings if you want the reset to be shorter or longer. Some batteries are OK with as short resets as 2 seconds. Here is the setting:
-
-<img width="363" height="95" alt="image" src="https://github.com/user-attachments/assets/d5731ec2-c1e2-4dcb-9758-16374e5fc86a" />
 
 ### Remote trigger through MQTT
 
