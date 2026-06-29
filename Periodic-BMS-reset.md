@@ -1,7 +1,9 @@
 ## Why is Periodic Reset needed?
 Some EV batteries are not able to operate 24/7 nonstop under all conditions. Over time the SOC% will become less and less accurate, and in some integrations like the Nissan LEAF, even the GIDS (Wh remaining) becomes confused (see [Issue 86](https://github.com/dalathegreat/Battery-Emulator/issues/86)). Balancing also becomes a problem on some packs.
 
-The purpose is to force the BMS to recalculate SOC and clear drift/memory leaks by removing its power for a configured time. This requires hardware support: the board must define a `BMS_POWER` pin **and** you must have physically wired the BMS's power supply through it (via a relay/MOSFET). Boards that define the pin include LilyGo T-CAN485, LilyGo-2-CAN, 3LB, Stark CMR, Waveshare and BeCom; the generic/default HAL leaves it unconnected (`GPIO_NUM_NC`), so the toggle is a no-op there.
+The solution is to periodically reset the 12V power going into the BMS.
+
+The purpose is to force the BMS to recalculate SOC and clear drift/memory leaks by removing its power for a configured time. This requires hardware support: the board must define a `BMS_POWER` pin **and** you must have physically wired the BMS's power supply through it (via a relay/MOSFET). Boards that define the pin include LilyGo T-CAN485, LilyGo-2-CAN, 3LB, Stark CMR, Waveshare and BeCom; the generic/default HAL leaves it unconnected (`GPIO_NUM_NC`), so the toggle is a no-op there. 
 
 ### Batteries that benefit from Periodic Reset
 
@@ -43,9 +45,7 @@ Local triggering has the benefit of operating completely standalone, without any
 
 <img width="448" height="39" alt="image" src="https://github.com/user-attachments/assets/85f72732-a5b4-4b2e-b6b4-8ee18ca57609" />
 
-The solution is to periodically reset the 12V power going into the BMS. This can be automated by using the `Periodic BMS reset every 24h` option. When this is enabled, a GPIO pin (See the HAL file for your hardware to see which pin), will be toggled ON upon start, and after 24 hours it will turn off for 30seconds. When the power is cut to this pin, the emulator is put into Paused state, meaning no CAN messages will be sent towards the battery, and the charge/discharge limits will go to 0W. After the 30 seconds have passed, power is turned back on to the pin, and the emulator is unpaused. This 3.3V pin can be used to control the 12V power going into the BMS via an SSR or other type of relay.
-
-This makes it possible to use the problematic BMS (like Nissan LEAF batteries) continuously, without any worry of SOC% drifting overtime.
+Enable the `Periodic BMS reset every 24h` option. When this is enabled, the GPIO pin will be toggled ON upon start, and after 24 hours it will turn off for 30seconds.
 
 The day starts when Battery-Emulator is powered on. So after 24 hours of uptime, the reset will be triggered.
 
