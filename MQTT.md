@@ -17,8 +17,10 @@ The main purpose of this implementation is better integration with popular home 
   * [Event discovery](#event-discovery)
   * [Button (command) discovery](#button-command-discovery)
 - [Subscriptions](#subscriptions)
+  * [Opening and closing contactors (`STOP` / `RESUME`)](#opening-and-closing-contactors-stop--resume)
   * [SET_LIMITS](#set_limits)
   * [Remote BMS reset (`BMSRESET`) and the BMS power GPIO](#remote-bms-reset-bmsreset-and-the-bms-power-gpio)
+  * [Opening and closing contactors](#opening-and-closing-contactors)
 - [QoS, retain and LWT](#qos-retain-and-lwt)
 - [Configuration reference](#configuration-reference)
 - [Running multiple Battery Emulators on one broker](#running-multiple-battery-emulators-on-one-broker)
@@ -112,7 +114,7 @@ Published only when **Transmit all cell voltages** is enabled, and only on batte
 
 ```json
 {
-  "cell_voltages": [3.779, 3.780, 3.782, 3.767, 3.783, 3.769, ..., 3.782, 3.768]
+  "cell_voltages": [3.779, 3.780, 3.782, 3.767, 3.783, 3.769, 3.782, 3.768]
 }
 ```
 
@@ -258,39 +260,41 @@ Topic: `homeassistant/button/<topic_name>/<command>/config`
 | Restart Battery Emulator | `RESTART` | Restarts the Battery-Emulator |
 | Open Contactors | `STOP` | Triggers the stop feature |
 
-Example (`homeassistant/button/BE/PAUSE/config`):
-
-```json
-{
-  "name": "Pause charge/discharge",
-  "unique_id": "be_PAUSE",
-  "command_topic": "BE/command/PAUSE",
-  "device": { "identifiers": ["battery-emulator"], "manufacturer": "DalaTech", "model": "BatteryEmulator", "name": "Battery Emulator" },
-  "availability": [{ "topic": "BE/status" }],
-  "payload_available": "online",
-  "payload_not_available": "offline",
-  "enabled_by_default": true
-}
-```
-
 # Subscriptions
 
 The Battery-Emulator subscribes to `<topic_name>/command/+`, which defaults to `BE/command/+` (subscription QoS 1).
 
 The currently supported commands are:
 
-- `BMSRESET` — Triggers the BMS reset feature. **Only acted upon if remote BMS reset is enabled** (see [Configuration reference](#configuration-reference)); otherwise the message is ignored.
+- `BMSRESET` — Triggers a hardware power-cycle of the BMS. **Only acted upon if remote BMS reset is enabled** (see [Remote BMS reset and the BMS power GPIO](#remote-bms-reset-bmsreset-and-the-bms-power-gpio)); otherwise the message is ignored.
 - `PAUSE` — Triggers the pause feature
-- `RESUME` — Resumes from the paused state
+- `RESUME` — Resumes from the paused state, and clears an equipment stop, allowing contactors to re-close (see [Opening and closing contactors](#opening-and-closing-contactors-stop--resume))
 - `RESTART` — Restarts the Battery-Emulator (pauses, then reboots the board after a short delay)
-- `STOP` — Triggers the stop feature (opens contactors)
+- `STOP` — Triggers the equipment stop (opens contactors); see [Opening and closing contactors](#opening-and-closing-contactors-stop--resume)
 - `SET_LIMITS` — Sets a temporary charge and/or discharge limit
 
 For example: `BE/command/PAUSE`
 
-You can manually configure a switch in [Home Assistant](https://github.com/dalathegreat/Battery-Emulator/wiki/Home-Assistant#pause-chargedischarge-switch-instead-of-two-buttons) so you don't just have two buttons.
+## Opening and closing contactors (`STOP` and `PAUSE` vs. `RESUME`)
 
-> **Changed from 7.x:** the Tesla-specific commands `OPEN_CONTACTORS`, `START_LFP_BALANCING`, `STOP_LFP_BALANCING` and `TESLA_BMS_RESET` are not handled by the current MQTT command handler.
+The auto-discovered button labelled **"Open Contactors"** is the `STOP` command. There is **no separate "Close Contactors" command or button** — closing the contactors is exposed through MQTT as the `RESUME` command (the auto-discovered "Resume charge/discharge" button). The naming is asymmetric, which is why it can look as though closing is missing: `STOP` is named after its contactor effect, while its inverse `RESUME` is named after its pause effect.
+
+Under the hood, `STOP` latches an equipment-stop state, and `RESUME` clears it:
+
+- `STOP` sets the equipment-stop flag, which forces the contactor state machine open and prevents it from re-closing.
+- `RESUME` clears the equipment-stop flag, which allows the contactor state machine to run through precharge and close again.
+
+So the effective mapping is:
+
+| Command | Effect on contactors | HA button label |
+| ------- | -------------------- | --------------- |
+| `STOP`   | Opens (sets equipment stop) | Open Contactors |
+| `RESUME` | Closes (clears equipment stop) | Resume charge/discharge |
+
+Two things to keep in mind:
+
+- `RESUME` *allows* the contactors to close; it does not *force* them closed. They only actually close if the inverter also permits closing and the normal preconditions are met (battery detected, past the post-boot startup delay, no faults). If the inverter is what is holding the contactors open, `RESUME` will not override that.
+- `RESUME` does double duty — it both ends a `PAUSE` and clears an equipment stop. There is no command that closes the contactors without also resuming charge/discharge, just as `STOP` cannot open them without also pausing.
 
 ## SET_LIMITS
 
@@ -316,9 +320,19 @@ Example payload (max charge 30 A, max discharge 40 A, timeout 60 seconds), publi
 }
 ```
 
-Once the timeout expires, the limit reverts to unrestricted. To cancel a limit quickly, send a new message with a short timeout (for instance `1` second).
+### How the limit is applied and expires
 
-Check out [Home Assistant page](https://github.com/dalathegreat/Battery-Emulator/wiki/Home-Assistant#set_limits-user-interface) to make a user interface there for this feature.
+- **Temporary by design.** The main loop checks every cycle whether `now > (timestamp_of_last_command + timeout)`. Once that is true, the remote limit flags are cleared and the remote values are zeroed, so the limit must be **re-sent before each timeout** to stay in effect.
+- **Not persisted.** The remote limit is never written to flash, so it is also cleared by a reboot. After power-on no remote limit is active until a new `SET_LIMITS` is received.
+- **Reverts to the manual/BMS limit, not to "unrestricted".** When the remote limit expires, the allowed current falls back to the manual (user-set) limit, or to the BMS/inverter-derived limit if no manual limit applies.
+- **Overrides rather than combines with the manual limit.** While a remote limit is active, the manual user limit is bypassed — the remote value is used instead. The remote limit can therefore sit *above* your manual limit during the active window. It still only ever *lowers* the BMS/inverter-derived allowed current (it caps, it cannot raise the battery's own limit).
+
+To cancel a limit quickly, send a new message with a short timeout (for instance `1` second).
+
+
+
+
+
 
 ## Remote BMS reset (`BMSRESET`) and the BMS power GPIO
 
