@@ -19,7 +19,6 @@ The main purpose of this implementation is better integration with popular home 
 - [Subscriptions](#subscriptions)
   * [Opening and closing contactors (`STOP` / `RESUME`)](#opening-and-closing-contactors-stop-and-pause-vs-resume)
   * [SET_LIMITS](#set_limits)
-  * [Remote BMS reset (`BMSRESET`) and the BMS power GPIO](#remote-bms-reset-bmsreset-and-the-bms-power-gpio)
   * [Opening and closing contactors](#opening-and-closing-contactors)
 - [QoS, retain and LWT](#qos-retain-and-lwt)
 - [Configuration reference](#configuration-reference)
@@ -266,7 +265,7 @@ The Battery-Emulator subscribes to `<topic_name>/command/+`, which defaults to `
 
 The currently supported commands are:
 
-- `BMSRESET` — Triggers a hardware power-cycle of the BMS. **Only acted upon if remote BMS reset is enabled** (see [Remote BMS reset and the BMS power GPIO](#remote-bms-reset-bmsreset-and-the-bms-power-gpio)); otherwise the message is ignored.
+- `BMSRESET` — Triggers a hardware power-cycle of the BMS. **Only acted upon if remote BMS reset is enabled** (see [Remote trigger through MQTT](https://github.com/dalathegreat/Battery-Emulator/wiki/Periodic-BMS-reset#remote-trigger-through-mqtt)); otherwise the message is ignored.
 - `PAUSE` — Triggers the pause feature
 - `RESUME` — Resumes from the paused state, and clears an equipment stop, allowing contactors to re-close (see [Opening and closing contactors](#opening-and-closing-contactors-stop-and-pause-vs-resume))
 - `RESTART` — Restarts the Battery-Emulator (pauses, then reboots the board after a short delay)
@@ -328,44 +327,6 @@ Example payload (max charge 30 A, max discharge 40 A, timeout 60 seconds), publi
 - **Overrides rather than combines with the manual limit.** While a remote limit is active, the manual user limit is bypassed — the remote value is used instead. The remote limit can therefore sit *above* your manual limit during the active window. It still only ever *lowers* the BMS/inverter-derived allowed current (it caps, it cannot raise the battery's own limit).
 
 To cancel a limit quickly, send a new message with a short timeout (for instance `1` second).
-
-
-
-
-
-
-## Remote BMS reset (`BMSRESET`) and the BMS power GPIO
-
-The `BMSRESET` command does **not** send any battery protocol/CAN message. It performs a **hardware power-cycle of the BMS** by toggling the `BMS_POWER` GPIO pin, using the exact same routine as the optional *Periodic BMS reset every 24h* feature. The purpose is to force the BMS to recalculate SOC and clear drift/memory leaks by removing its power for a configured time. (This is unrelated to the Tesla-specific CAN BMS reset, which is a separate, webserver-initiated feature.)
-
-This requires hardware support: the board must define a `BMS_POWER` pin **and** you must have physically wired the BMS's power supply through it (via a relay/MOSFET). Boards that define the pin include LilyGo T-CAN485, LilyGo-2-CAN, 3LB, Stark CMR, Waveshare and BeCom; the generic/default HAL leaves it unconnected (`GPIO_NUM_NC`), so the toggle is a no-op there.
-
-### Enabling it
-
-The `BMSRESET` command (and the auto-discovered "Reset BMS" Home Assistant button) is only acted upon when **"Remote BMS reset via MQTT allowed"** (`REMBMSRESET`) is enabled. If it is disabled, the command is silently ignored. Note that the HA button is published regardless of this setting, so it can appear in Home Assistant but do nothing until the option is enabled.
-
-### GPIO behavior (important)
-
-The `BMS_POWER` pin is only configured as an output and driven **HIGH** at boot if **at least one** of the following is true:
-
-- *Periodic BMS reset every 24h* is enabled, **or**
-- *Remote BMS reset via MQTT allowed* is enabled, **or**
-- the board forces it on (only the Stark CMR board does this).
-
-If none of these apply, the initialization block is skipped entirely — the pin is never set as an output and therefore stays low/floating. This is why the pin is not driven high unless one of these options is enabled.
-
-Both options behave identically with respect to the pin: enabling **"Remote BMS reset via MQTT allowed"** alone is enough to drive the pin HIGH at boot, exactly like the periodic option. There is a brief window during startup, before this init runs, where the pin is not yet driven; expect a short low/indeterminate period at power-on before it goes HIGH. (On the Stark CMR board the pin is always HIGH at boot regardless of either option.)
-
-### Reset sequence
-
-When a reset runs (via MQTT, the HA button, or the 24h timer), the pin goes **LOW** for the configured duration, then HIGH again:
-
-1. **Pause** the emulator so it stops requesting charge/discharge.
-2. **Wait for safe current** — proceeds when current is 0 A, or below 1.0 A after 5 s. If current is still flowing after 10 s the reset **aborts** (to avoid damaging contactors under load) and raises `EVENT_PERIODIC_BMS_RESET_FAILURE`. Exception: if the emulator drives the contactors directly, it cuts power immediately since it can hold the contactors closed.
-3. **Cut BMS power** — drive `BMS_POWER` LOW.
-4. **Hold** for the *Periodic BMS reset off time* (`BMSRESETDUR`, default **30 s**, configurable in the webserver).
-5. **Power back on** — drive `BMS_POWER` HIGH, then wait a fixed **3 s** warmup.
-6. **Unpause**. Done.
 
 # QoS, retain and LWT
 
