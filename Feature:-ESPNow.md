@@ -27,7 +27,7 @@ Due to the size limitation of the ESPNow V1 message , the Battery data was split
 
 ```yaml
 # =============================================================================
-# Battery-Emulator ESP-NOW monitor — Guition 4848S040 (ST7701S 480x480 + GT911)
+# Battery-Emulator ESP-NOW monitor — Guition 4848S040 display
 # Receives all ESP-NOW broadcast fields and shows every bit on a tabbed UI.
 # Hardware block reused verbatim from nagyrobi/esp32-evse_esphome-lvgl pak/.
 # Tested with ESPHome 2026.6.3
@@ -490,7 +490,8 @@ lvgl:
                       # runtime (see CELL branch). lv_chart is unavailable in 
                       # ESPHome (LV_USE_CHART is compiled out at time of writing).
 ```
-<img width="1195" height="609" alt="kép" src="https://github.com/user-attachments/assets/a1dcaf05-2d07-495d-a33e-db38b71768f9" />
+<img width="1195" height="609" alt="kép" src="https://github.com/user-attachments/assets/51d6d268-4acc-48da-8db6-088645825628" />
+
 
 
 
