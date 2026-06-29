@@ -490,6 +490,9 @@ lvgl:
                       # runtime (see CELL branch). lv_chart is unavailable in 
                       # ESPHome (LV_USE_CHART is compiled out at time of writing).
 ```
+<img width="1195" height="609" alt="kép" src="https://github.com/user-attachments/assets/a1dcaf05-2d07-495d-a33e-db38b71768f9" />
+
+
 
 ### Arduino
 Contents of **battery.h** file:
