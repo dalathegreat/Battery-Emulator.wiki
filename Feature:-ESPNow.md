@@ -256,9 +256,7 @@ espnow:
                   lv_obj_t* b = lv_obj_get_child(cont, i);
                   if (!b) continue;
                   int v  = id(cell_mv)[i];
-                  int x0 = (int)((long)i     * W / n);        // even spacing, no drift
-                  int x1 = (int)((long)(i+1) * W / n);
-                  int bw = x1 - x0 - gap; if (bw < 1) bw = 1;
+                  int x0 = xoff + i * slot;                   // uniform spacing & gap
                   long bh = (long)(v-lo) * H / (hi-lo); if (bh < 3) bh = 3; if (bh > H) bh = H;
                   lv_obj_set_pos(b, x0, (int)(H - bh));        // anchor to bottom
                   lv_obj_set_size(b, bw, (int)bh);
