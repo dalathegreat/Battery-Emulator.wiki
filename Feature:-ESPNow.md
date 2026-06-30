@@ -21,6 +21,8 @@ Due to the size limitation of the ESPNow V1 message , the Battery data was split
 * battery cell status - contains the current cell voltages 
 * battery balancing status - contains the current balancing status of each cell  
 
+Note: enabling ESPNow increases CPU and energy usage. Compare CPU temperature before enabling, and some time after enabling, and make decisions accordingly.
+
 ##  **Examples of implementation**
 
 ### ESPHome and LVGL
