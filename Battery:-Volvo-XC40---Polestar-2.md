@@ -144,14 +144,24 @@ Codes might be divided between consecutive CAN frames, but just add them togethe
 - 0AA500 - EV Battery Negative Contactor Circuit Stuck Open
 - 0AA600 - EV Battery Voltage System Isolation Fault
 - 0AA800 - EV Battery Voltage Isolation Sensor Circuit Range/Performance
+- 0B3B00 - EV Battery Voltage Sense "A" Circuit
 - 0B5900 - Actuator Supply Voltage A Circuit Low
 - 0B5900 - EV Battery Voltage Sense "G" Circuit
 - 0B5E00 - EV Battery Voltage Sense "H" Circuit
 - 0B6300 - EV Battery Voltage Sense "I" Circuit
 - 0D079A - Battery Charging System Positive Contactor Circuit
 - 0D1500 - Battery Charging System High Voltage Interlock Circuit Open
+- 0DE621 - EV Battery Pack Cell Voltage Low. General Signal Failures. Signal too low
+- 0DE722 - EV Battery Pack Cell Voltage High. General Signal Failures. Signal too high
 - 0E2F00 - High Voltage Fuse "B"
+- 1A3016 - EV Battery Module 1 Cell Voltage Sensor. General Electrical Failures. Circuit voltage below threshold
+- 1A3049 - EV Battery Module 1 Cell Voltage Sensor. System Internal Failures. Internal electronic failure
+- 1A3216 - EV Battery Module 3 Cell Voltage Sensor. General Electrical Failures. Circuit voltage below threshold
+- 1A3249 - EV Battery Module 3 Cell Voltage Sensor. System Internal Failures. Internal electronic failure
+- 1A3217 - Battery Module 3 Cell Voltage Sensor. General Electrical Failures. Circuit voltage above threshold
 - 1A7216 - EV Battery Module 19 Temperature Sensor. General Electrical Failures. Circuit voltage below threshold
+- 1C2000 - Pack Cell Degraded Module 1
+- 1C2200 - Pack Cell Degraded Module 3
 - A01600 - Power Sustain Relay (PSR)
 - C10000 - Lost Communication With Engine Control Module (ECM)
 - C29A00 - Lost Communication with EV Battery Pack Sensor Module
