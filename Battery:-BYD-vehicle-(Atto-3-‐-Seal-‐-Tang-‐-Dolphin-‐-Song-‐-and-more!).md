@@ -23,7 +23,7 @@ To get contactor closing to function, start BYD battery first, and Battery-Emula
 | P99 | ? | 44.928kWh | 135Ah | 320.0V | -
 | ? | Song Plus | 82.56kWh | 150Ah | 550.4V | ✅ 
 | PM6B | Song Plus | x kWh | 170Ah | 512.0V | ✅ 
-| PM7 | Seal U | 71.800 kWh | 170Ah | 422.4V | - 
+| PM7 | Seal U | 71.800 kWh | 170Ah | 422.4V | ✅
 
 Confirmed working BYD Seal 60kWh battery example sticker:
 
