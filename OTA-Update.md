@@ -35,3 +35,13 @@ After opening the release you want to update to, at the bottom of the page selec
 ![bild](https://github.com/dalathegreat/BYD-Battery-Emulator-For-Gen24/assets/26695010/15be4272-7666-45dc-88a2-1881f17436f1)
 
 * Congratulations, you have now updated the firmware remotely over the air! 🥳 
+
+## Troubleshooting
+If you see "Upload failed" or some other error code, you can try the following things
+
+<img width="572" height="373" alt="image" src="https://github.com/user-attachments/assets/19417d34-ea78-49db-a522-f6ca00e7658e" />
+
+- Make sure you are sending the right .bin file for the correct hardware
+- Improve Wifi coverage if signal is weak, remove obstructions if needed
+- OTA updating from another device (Laptops are better than smartphones)
+- Connect directly to the AccessPoint network broadcasted by the Battery-Emulator, stand near the device, and send the OTA file
