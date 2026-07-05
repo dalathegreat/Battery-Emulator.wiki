@@ -70,8 +70,6 @@ To enable the Equipment Stop Button functionality, go to the Webserver, Settings
 
 Set the Switch Behavior to either latching or momentary, depending on the type of button you are using.
 
-![image](https://github.com/user-attachments/assets/57c18a8f-03e9-44b4-9801-8972c5f19c37)
-
 LATCHING_SWITCH: A normally closed (NC) latching switch. When the switch is pressed, it activates the equipment stop and keeps the stop active as long as the physical switch remains in the pressed position. The stop will only deactivate when the switch is manually returned to its normal (closed) state.
 
 MOMENTARY_SWITCH: A normally closed (NC) push switch. A short press activates the equipment stop. To deactivate, press and hold the button for 15 seconds. This mode keeps the stop state persistent between reboots.
