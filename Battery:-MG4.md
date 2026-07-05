@@ -13,9 +13,9 @@
 
 ## Current status
 
-There are three current challenges:
+There are a couple of current challenges:
 
-- Most packs (~75% of ones tested) will close contactors when requested, and report the state-of-charge over the PT EXT CAN, but others do not. It is not clear why not, perhaps they are crash-locked and need resetting.
+- Most packs (~75% of ones tested) will close contactors when requested, and report the state-of-charge over the PT EXT CAN, but others do not. It is not clear why not, perhaps they are crash-locked and need resetting, the 49kWh pack is reported to have closed contactors once 12V was applied to PIN 4 on the LV connector.
 
 - It is currently necessary to use the PT EXT (non-FD) bus for closing the contactors, but the PT (FD) bus for reading extended information (including temperatures, SoH, cell min, max and voltages). 
 
@@ -33,6 +33,8 @@ Both locked packs (using external contactor control and coulomb-counting) and no
 For this battery type, use the option called "MG4 battery" under the "Battery config" setting
 
 ![be](https://github.com/user-attachments/assets/8fb9bcd5-d6ef-4244-a7e1-85e20a467dc5)
+
+<img width="782" height="146" alt="image" src="https://github.com/user-attachments/assets/f10832ae-26af-4aae-8062-bb24aa542473" />
 
 ## Connectors
 
@@ -76,8 +78,6 @@ The battery has three CAN buses:
 
 **CAN BMS** seems to be the raw data from the BMS, we're not currently sure what information it contains.  It's a regular CAN interface at 25000kbit.
 
-
-The PT and PT EXT buses may be able to be bridged together (connecting the high/low pins in parallel) which provides the necessary information as well as allowing OBD/UDS communication (necessary to reset the battery if isolation failure detection occurs).
 
 ## High Voltage Interlock (HVIL)
 
