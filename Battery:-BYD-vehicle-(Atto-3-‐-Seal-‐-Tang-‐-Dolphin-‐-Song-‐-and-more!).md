@@ -56,13 +56,18 @@ https://www.youtube.com/watch?v=YBYWBapnnyM
 
 ## Battery specifications
 
-## LV Connectors
-The connection diagram is derived from reverse engineering the pins. The following pinout is valid for, but not limited to, PE4, PE5, PE6 and P48 battery.
+## LV Connector Type A
+The connection diagram is derived from reverse engineering the pins. The following pinout is valid for, but not limited to, PE4, PE5, PE6 and P48 battery. It can be identified easily by seeing that there are 4 rows of pins, and three thicker pins on the side
  
 <img width="489" height="205" alt="BYD_Atto_BK51_pinout" src="https://github.com/user-attachments/assets/47efe4ca-eff8-4fc8-8b03-2c1cb02ddfe6"/>
 <img width="489" height="257" alt="BYD_Atto_BK51_wiring" src="https://github.com/user-attachments/assets/d7a6202b-e222-40bd-8775-baa04a1be094"/>
 
 <img alt="image" src="https://github.com/user-attachments/assets/7ec4c2c3-e985-4ef6-9ad6-307e1721f642" />
+
+## LV Connector Type B
+This connector appears on newer battery types, such as the PA4
+
+<img width="958" height="628" alt="image" src="https://github.com/user-attachments/assets/82f97ce5-716c-4893-a2cb-d6a0627cbc69" />
 
 ## HV Connectors
 High voltage connectors vary a bit between the different BYD variants. Due to this, it is best to try and source the high voltage cable from the same type of vehicle that the battery came from.
