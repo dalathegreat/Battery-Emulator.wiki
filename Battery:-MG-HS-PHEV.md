@@ -26,9 +26,11 @@ Battery voltage and current, min/max cell temperatures, and individual cell volt
 | Year |  Model | Battery capacity | Supported? | Notes |
 | :--------: | :---------: | :---------: | :----------: | :----------: |
 | 2018- | MG HS PHEV | 16.6kWh | ✅ | 
-| 2022- | MG HS PHEV (2nd Gen) | 24.7kWh | Untested | Same as [Roewe RX5](https://en.wikipedia.org/wiki/Roewe_RX5)
+| 2022- | MG HS PHEV (Gen2) | 24.7kWh | Untested | Same as [Roewe RX5](https://en.wikipedia.org/wiki/Roewe_RX5)
 
 Initial focus has been on getting the 16.6kWh battery working with Battery-Emulator (BE).
+
+The Gen2 batteries use a different architecture (similar to the MG4), so are unlikely to work with this integration.
 
 ## Prerequisites
 
