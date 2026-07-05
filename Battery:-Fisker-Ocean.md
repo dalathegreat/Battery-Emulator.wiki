@@ -29,10 +29,8 @@ The low voltage connector has three CAN channels. The following pins are require
 - CAN H: Blue wire → CANHB
 - CAN L: Violet wire → CANLB
 
-<img width="300" height="400" alt="Fiska Ocean battery pinout" src="https://github.com/user-attachments/assets/79ea436f-5d18-457c-86e5-05a204d01b8e" />
+<img alt="battery pinout1 " src="https://github.com/user-attachments/assets/ce059a37-0b7c-4be8-9ab4-478aec3bda19" />
 
-
-<img alt="image" src="https://github.com/user-attachments/assets/c9baedd5-7179-49d4-beab-ae356c4739d0" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/411b9dac-4dfa-4727-ad38-ec57b5736644" />
 
