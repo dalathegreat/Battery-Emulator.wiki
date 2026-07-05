@@ -14,7 +14,7 @@ To get contactor closing to function, start BYD battery first, and Battery-Emula
 | ??? | Atto 3 | 50kWh | ? | ? | ✅ 
 | P48 | Atto 3 | 60.48kWh | 150Ah | 403.2V | ✅ 
 | VD6 | Seal U DM-i | 18,32kWh | 54Ah | 339.2V | -
-| PA4 | Tang | 86.4kWh  | 135Ah | 640V | -
+| PA4 | Tang | 86.4kWh  | 135Ah | 640V | - (Type B LV connector)
 | PE5 | Seal   | 82.56kWh | 150Ah | 550.4V | ✅ 
 | PE6 | Seal   | 82.56kWh | 150Ah | 550.4V | ✅ 
 | PK3 | Dolphin | 49.92kWh | 150Ah | 332.8V | -
@@ -65,7 +65,7 @@ The connection diagram is derived from reverse engineering the pins. The followi
 <img alt="image" src="https://github.com/user-attachments/assets/7ec4c2c3-e985-4ef6-9ad6-307e1721f642" />
 
 ## LV Connector Type B
-This connector appears on newer battery types, such as the PA4
+This connector appears on newer battery types, such as the PA4. The pinout is currently not decoded
 
 <img width="958" height="628" alt="image" src="https://github.com/user-attachments/assets/82f97ce5-716c-4893-a2cb-d6a0627cbc69" />
 
