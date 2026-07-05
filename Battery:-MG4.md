@@ -9,8 +9,6 @@
 | 2022- | MG4 EH32 | 64kWh NMC       |   ✅⚠️ Testing ongoing| 380V | 291.2-452.4V |
 | 2022- | MG4 EH32 | 77kWh NMC       |   ✅⚠️ Testing ongoing| 380V | 302.4-469.8V |
 | 2026- | MG4 EH?? | 64kWh LFP       |    TBC                 |  ??? | ???          |
-| 2026- | MG4 Urban| 43kWh ?         |    TBC                 |  ??? | ???          |
-| 2026- | MG4 Urban| 54kWh SemiSolid |    TBC                 |  ??? | ???          |
 
 
 ## Current status
@@ -19,11 +17,17 @@ There are three current challenges:
 
 - Most packs (~75% of ones tested) will close contactors when requested, and report the state-of-charge over the PT EXT CAN, but others do not. It is not clear why not, perhaps they are crash-locked and need resetting.
 
-- It is necessary to use the PT EXT (non-FD) bus for closing the contactors, but the PT (FD) bus for reading extended information (including temperatures). The buses can be linked together and it does work, but getting the diagnostic information is slow as the interface is very overloaded.  The better option would be to have the PT EXT on the T2-CAN's 2515 interface with the PT bus connected to the 2518 add on board, but it is not clear how best to do this with BE, which normally only uses one bus per battery.
+- It is currently necessary to use the PT EXT (non-FD) bus for closing the contactors, but the PT (FD) bus for reading extended information (including temperatures, SoH, cell min, max and voltages). 
 
-- It is not known whether the packs are balancing.
+The buses can be linked together and it does work, but getting the diagnostic information is inconsistent.  
 
-Both locked packs (using external contactor control and coulomb-counting) and non-locked packs (using BMS contactor control and SoC) are currently being tested.
+The better option is to have the PT EXT on the T2-CAN's 2515 interface with the PT bus connected to the 2518 add on board, the latest versions of the MG4 code support this on the shunt dropdown, select "Battery second interface" and select the interface PT EXT is connected to, you can ignore all the other settings.
+
+The BMS SoC drifts over time, we're still work on how to get it to reset once max cell reaches the appropriate level, in the meantime the MG4 code now has the option to "Use estimated SOC" which will snap to 100% and coulomb count backwards from there, the BE SoC is persistent across reboots, but not power cycles.
+
+- It is not known whether the packs are balancing, but the LFP packs seem to be 3-5mv accept at the extremes.
+
+Both locked packs (using external contactor control and coulomb-counting) and non-locked packs (using BMS contactor control and SoC) are currently being tested, we've successfully replaced a locked BMU with an unlocked one from a catastrophically damaged pack, so this is worth keeping in mind as an option.
 
 ## Software configuration
 For this battery type, use the option called "MG4 battery" under the "Battery config" setting
@@ -90,7 +94,6 @@ The 51kWh packs are 1880mm x 1440mm x 110mm and 400kg, the 64/77kWh are 1880mm x
 ![565167202_24727149553573186_4603669578284620967_n](https://github.com/user-attachments/assets/30d5c69e-8828-436a-92e8-b6a98ac62792)
 
 ![goes-here](https://github.com/user-attachments/assets/aa4dad13-8870-4695-b182-521248e2ca03)
-
 
 
 You will also need to use an isolated 12V power supply (a 2-pin power supply with no earth pin) to power the BMS as well as the Battery Emulator hardware (unless you are using isolated CAN), to ensure that there is no current path between the BMS case and the inverter's ground.
