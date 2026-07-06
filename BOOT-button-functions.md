@@ -1,6 +1,10 @@
+On boards that have a dedicated button wired to `GPIO0` (typically the small **BOOT** or **FLA** button used to also enter the bootloader) has a special purpose: holding it down while powering up the board will enter it into bootloader mode, allowing you to [install the firmware](https://github.com/dalathegreat/Battery-Emulator/wiki/Software-installation) into the flash memory of the MCU.
+
+At runtime, after Battery Emulator has booted up, this button can be used for maintenance tasks requiring physical presence at the location.
+
 # Button long-press actions
 
-On boards that have a dedicated button wired to `GPIO0` (typically the small **BOOT** button used to also enter the bootloader), Battery-Emulator supports three maintenance actions that are triggered by pressing and holding that button for different lengths of time. This gives you a way to recover access to the device, or reset it, using only the physical button — without needing the web interface, a serial connection, or a re-flash.
+There are three maintenance actions that are triggered by pressing and holding that button for different lengths of time. This gives you a way to recover access to the device, or reset it, using only the physical button — without needing the web interface, a serial connection, or a re-flash.
 
 All three actions are chosen by **how long you hold the button before releasing it**. Nothing happens while the button is still down; the device only decides what to do at the moment you let go. This means you can safely hold the button and watch the LED feedback until you reach the length you want, and you can always abort simply by releasing early or before five seconds have passed.
 
@@ -24,7 +28,7 @@ Holding the button for **30 seconds or more** performs a full factory reset and 
 
 ## After the device restarts
 
-The 15-second and 30-second actions both restart the device. Before restarting, Battery-Emulator safely pauses operation and opens the contactors, so the reset happens in a controlled way rather than opening the contactors mid-operation.
+The 15-second and 30-second actions both restart the device. Before restarting, Battery Emulator safely pauses operation and opens the contactors, so the reset happens in a controlled way rather than opening the contactors mid-operation.
 
 After a Wi-Fi settings wipe or a factory reset, the device comes back up without a configured client network and will not try to join your local network until you set it up again. In both cases it is reachable through its own access point, so you can connect to that and use the web interface to reconfigure it.
 
