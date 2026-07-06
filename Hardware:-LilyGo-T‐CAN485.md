@@ -66,3 +66,7 @@ If the controller is not outside (under 0C temperature), it is recommended to us
 If it is outside, in the cold, use a 12V source like [**HDR-60-12**](https://www.meanwell.com/Upload/PDF/HDR-60/HDR-60-SPEC.PDF) and a 12V AGM battery.
 
 ![HDR-60-12](https://github.com/user-attachments/assets/bdd4f55c-c7f7-41de-b0db-974130046eda)
+
+### Boot button 
+The BOOT button has [special features to enable AP, wipe wifi settings or factory reset the device](https://github.com/dalathegreat/Battery-Emulator/wiki/BOOT-button-functions)
+
