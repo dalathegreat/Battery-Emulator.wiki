@@ -62,6 +62,16 @@ For this battery type, use the option called "Stellantis ECMP battery" under the
 ### HV connection
 There are **three High Voltage Interlock (HVIL) connections** that need to be seated on the battery. Depending on which battery you get, there will be multiple pins to jumper.
 
+If you fail to jumper all HVIL pins, an event will be raised, and under the More Batter info page you will see a low IN reading
+
+HVIL circuit open (bad)
+HVIL IN Voltage: 2mV
+HVIL Out Voltage: 4998mV
+
+HVIL circuit closed (good)
+HVIL IN Voltage: 4970mV
+HVIL Out Voltage: 4998mV
+
 Example of jumpered HVIL on **unused** HV connector on the rear end of the battery:
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/3664687f-5375-4a1d-a7e2-6d728fef3afa" />
