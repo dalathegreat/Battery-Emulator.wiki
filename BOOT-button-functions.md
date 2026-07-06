@@ -1,4 +1,4 @@
-On boards that have a dedicated button wired to `GPIO0` (typically labelled **BOOT** or **FLA**) has a special purpose: holding it down while powering up the board will enter it into bootloader mode, allowing you to [install the firmware](https://github.com/dalathegreat/Battery-Emulator/wiki/Software-installation) into the flash memory of the MCU.
+The dedicated button wired to `GPIO0` (typically labelled **BOOT** or **FLA** on boards that have it) has a special purpose: holding it down while powering up the board will enter it into bootloader mode, allowing you to [install the firmware](https://github.com/dalathegreat/Battery-Emulator/wiki/Software-installation) into the flash memory of the MCU.
 
 At runtime, after Battery Emulator has booted up, this button can be used for maintenance tasks requiring physical presence at the location.
 
