@@ -29,6 +29,14 @@ While for the 52.5 kWh battery they are farther way, not on the EDM:
 
 <img width="1054" height="595" alt="image" src="https://github.com/user-attachments/assets/d4eb6ff4-0dbf-4cb6-968f-9ae6bac74ac7" />
 
+#### Main Service Disconnect
+Make sure the MSD is fitted. Without this, the battery will be disabled.
+
+Example, missing MSD:
+
+<img width="234" height="224" alt="image" src="https://github.com/user-attachments/assets/bc0df0ca-6537-4cf4-8aa1-38e08be2754b" />
+
+
 # MG Marvel R Batteries
 
 <img width="1428" height="398" alt="image" src="https://github.com/user-attachments/assets/1ed1f68e-69d6-41dc-b7b3-549a731b0dce" />
