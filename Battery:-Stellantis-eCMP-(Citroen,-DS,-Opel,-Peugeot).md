@@ -60,18 +60,28 @@ For this battery type, use the option called "Stellantis ECMP battery" under the
 ![image](https://github.com/user-attachments/assets/3e1a7684-045e-40a9-aa94-60d13f858e0b)
 
 ### HV connection
-There are High Voltage Interlock (HVIL) connections that need to be seated on the battery. Depending on which battery you get, there will be multiple pins to jumper.
+There are **three High Voltage Interlock (HVIL) connections** that need to be seated on the battery. Depending on which battery you get, there will be multiple pins to jumper.
 
-Example of jumpered HVIL on unused HV connector
-![image](https://github.com/user-attachments/assets/3664687f-5375-4a1d-a7e2-6d728fef3afa)
+Example of jumpered HVIL on **unused** HV connector on the rear end of the battery:
 
-Polarity on cable side for the van pack: 
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/3664687f-5375-4a1d-a7e2-6d728fef3afa" />
+
+Polarity on cable side for the VAN Pack:
+
 <img alt="image" src="https://github.com/user-attachments/assets/9c578303-187b-44d3-b066-734042d8fe07" />
-for the 50 kwh car packs this polarity is REVERSED!!!
 
-<a name="HVIL"></a> To disable completely the HVIL, just short the 2 wires from the BMS connector:
 
-![image](https://github.com/user-attachments/assets/93296fba-66ec-4333-962a-19dfa3e37b24)
+
+> [!CAUTION]
+> **For the 50kWh CAR Packs this polarity is REVERSED!!!**
+> 
+> <img width="50%" alt="image" src="https://github.com/user-attachments/assets/2fbfd036-eb1e-4935-a1e4-29fbc8fb1817" />
+
+<a name="HVIL"></a>
+> [!TIP]
+> To disable completely the HVIL, just short the 2 wires from the BMS connector:
+> 
+> ![image](https://github.com/user-attachments/assets/93296fba-66ec-4333-962a-19dfa3e37b24)
 
 
 ### Wiring pinout
