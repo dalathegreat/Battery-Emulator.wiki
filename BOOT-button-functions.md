@@ -8,8 +8,6 @@ There are three maintenance actions that are triggered by pressing and holding t
 
 All three actions are chosen by **how long you hold the button before releasing it**. Nothing happens while the button is still down; the device only decides what to do at the moment you let go. This means you can safely hold the button and watch the LED feedback until you reach the length you want, and you can always abort simply by releasing early or before five seconds have passed.
 
-<img width="187" height="311" alt="bootbutt" src="https://github.com/user-attachments/assets/dbcfac4e-3249-4f97-ab98-5b8bc3eeb8d1" />
-
 On boards fitted with a status LED, the device flashes the LED white while you hold the button so you can see which action you are about to trigger, with the flashing getting faster as you pass each threshold. As soon as you release, the LED returns to its normal status display. On boards without a status LED — or where that connection has been configured to drive a display instead of an LED — the actions still work in exactly the same way; you simply won't see the flashing and will need to time the hold yourself.
 
 ## The three actions
