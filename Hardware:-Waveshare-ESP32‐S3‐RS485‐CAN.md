@@ -45,3 +45,7 @@ The board has pads for a 20-pin 2.0mm-pitch pin header.
 
 <img width="551" height="449" alt="image" src="https://github.com/user-attachments/assets/ceb9e93d-20b7-412f-9979-681d8caf3d0c" />
 
+### Boot button 
+The BOOT button has [special features to enable AP, wipe wifi settings or factory reset the device](https://github.com/dalathegreat/Battery-Emulator/wiki/BOOT-button-functions)
+
+
