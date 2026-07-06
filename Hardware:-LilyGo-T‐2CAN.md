@@ -160,3 +160,6 @@ The screens are available in several sizes. Some are monochrome, others are two-
 
 STL for 3D printing 
 [Open Frame DIN] (https://www.thingiverse.com/thing:7278747)
+
+### Boot button 
+The BOOT button has [special features to enable AP, wipe wifi settings or factory reset the device](https://github.com/dalathegreat/Battery-Emulator/wiki/BOOT-button-functions)
