@@ -104,27 +104,22 @@ raw_plotly_config: true
 title: Battery 0
 fn: |-
   $ex {
-    vars.cellnum = 96; // Adjust the number of cells of your battery here
+    vars.cellnum = 96; // Adjust to the number of cells your battery reports through the emulator
+    vars.cellnam = "sensor.be_battery_voltage_cell";  // Adjust to entity_id without index number
     vars.x = [];
     vars.y = [];
     vars.z = [];
 
     for (let j = 0; j < vars.cellnum; j++) {
       vars.z[j] = [];
-      // Calculate the index in the 1D array corresponding to the 2D matrix element
       let index = j;
-
-      // Populate the matrix with values from the 1D array
-      vars.z[j][j] = hass.states["sensor.be_battery_voltage_cell" + (index+1).toString()].state
+      vars.z[j][j] = hass.states[vars.cellnam + (index+1).toString()].state
     }
 
     for (let j = 0; j < vars.cellnum; j++) {
-      // Calculate the index in the 1D array corresponding to the 2D matrix element
       let index = j;
       vars.x[index] = index;
-      // Populate the matrix with values from the 1D array
-
-      vars.y[index] = hass.states["sensor.be_battery_voltage_cell" + (index+1).toString()].state
+      vars.y[index] = hass.states[vars.cellnam + (index+1).toString()].state
     }
 
     vars.ymin = Math.min(...vars.y) - (20.0 / 1000);
@@ -162,7 +157,7 @@ config:
   scrollZoom: false
 ```
 
-### 3D Cell monitor (in relation time) for 96 cells
+### 3D Cell monitor (in relation with time) for 96 cells
 
 <img width="461" height="435" alt="image" src="https://github.com/user-attachments/assets/2a423539-2e38-4bcb-9e39-62d4e56408a5" />
 
