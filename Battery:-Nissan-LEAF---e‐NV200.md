@@ -176,11 +176,12 @@ Phoenix 3049408 DIN rail connectors
 
 
 ## Notes on 30kWh battery
-The 2016-2017 30kWh LEAF battery had a software bug in the BMS that causes the amount of kWh reported by the battery to be incorrect, and the state of health % to drop too fast. If you have one of these batteries, and it shows below 50% SOH, your battery might be affected. The Battery-Emulator can perform a degradation reset, and bring the SOH% back to 100%. This can be accessed from the Webserver, via the "More battery info" page. By pressing the "Reset degradation data", the clear is performed. Performing this clear can restore a few kWh of usable energy back.
+The 2016-2017 30kWh LEAF battery had a software bug in the BMS that caused the amount of kWh reported by the battery to be incorrect, and the state of health % to drop too fast. If you have one of these batteries, and it shows below 50% SOH, your battery might be affected. The Battery-Emulator can perform a degradation reset, and bring the SOH% back to 100%. This can be accessed from the Webserver, via the "More battery info" page. By pressing the "Reset degradation data", the clear is performed. 
+
+Performing this clear can restore a few kWh of usable energy back. 
 
 > [!IMPORTANT]
 > The degradation reset only works on 2011-2017 batteries. Performing it on 2018+ 40/62kWh packs will have a negative effect, since it will restore the battery data too low. So only perform this reset on 24/30kWh packs!
-
 
 ![image](https://github.com/user-attachments/assets/2fbe8098-7aae-4242-aa07-dd39160f8f02)
 
@@ -189,7 +190,7 @@ To perform a proper SOH% reset, [that sticks between reboots](https://github.com
 
 - Open contactors
 - Reset battery degradation via the More Battery Info page
-- Disconnect CAN cables (I also disconnected the inverter cable as they share a single CAN bus)
+- Disconnect CAN cables (also disconnect them from the inverter if they share a single CAN bus)
 - Keep BMS power ON, but remove CHG/IGN 12V signal
 - Wait 3 minutes
 - Reconnect CAN cables
@@ -197,6 +198,23 @@ To perform a proper SOH% reset, [that sticks between reboots](https://github.com
 - Close contactors
 - Reboot Battery Emulator
 
-After these steps, the SOH reset becomes persistent. 
+After these steps, the SOH reset to 100% becomes persistent. 
 
+Note that after you reset the SOH to 100%, the BMS will let charging and discharging the cells likely beyond the limits which are safe to use on long term, in respect to the longevity of the cells. In stationary usage the battery charges and discharges much slower, and in a different pattern than when it used to do in a car, so a SOH recalibration in the BMS will take very long to happen, to match reality. 
 
+It's recommended to [set up MQTT](https://github.com/dalathegreat/Battery-Emulator/wiki/MQTT#home-assistant-discovery) and a [home automation system](https://github.com/dalathegreat/Battery-Emulator/wiki/Home-Assistant#chart-examples) which lets you track cell voltages and delta on longer term, to be able to investigate the behaviour. 
+
+To see some results, follow these steps after you do the reset:
+
+- Disable "Rescale SOC" if you have it set
+- Let the battery to charge to full
+- Let the battery to charge to empty
+- Let the battery to charge to full again
+- Watch how the values of **Cell Voltage Delta** and **SOC (real)** change over time as approaching full and empty
+
+For example:
+<img width="2200" height="1000" alt="image" src="https://github.com/user-attachments/assets/0e80926b-ad16-450d-884f-cf2724240689" />
+
+Try to find the widest time area of **Cell Voltage Delta** where the value changes least - that's the most comfortable and safe "zone" for the cells to operate. Look at the **SOH** graph in the same time period - that should give you the min and the max percentage of SOC rescaling yo can set in Battery Emulator, to prevent the battery to go in the high cell voltage delta zone. Take into account the absolute minimum SOC value your inverter is willing to go until (eg. Fronius allows discharging to 5% only, doesn't go below), you can reduce min SOC rescale about by that amount. 
+
+This way you'll still be in the safe zone with your battery, but you'll likely be able to use bigger capacity than the original SOH allowed in the BMS before reset.
