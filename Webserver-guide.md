@@ -26,9 +26,11 @@ When the board boots, it will attempt to connect to the wifi network you specifi
 Once the IP of the board has been determined, open a webbrowser on a device that is connected to the same home network, and type in the IP. This will open the Webserver user interface
 
 ### B: Connect to the Access Point
-By default, there is an access point broadcasted by the board, called "BatteryEmulator". The default password is "123456789". It is strongly recommended to be changed in the webserver to improve cyber-security.
+By default, there is an access point broadcasted by the board, called "BatteryEmulator". The default password is "123456789". It is strongly recommended to be changed in the webserver to improve cyber-security. 
 
 After connecting your laptop/phone to this network, you can open a webbrowser and access the interface. To login, browse to the page [192.168.4.1](http://192.168.4.1), this will open the Webserver user interface.
+
+If you don't plan to use the Access Point on a regular basis, disable it. Not only the system will be more secure, but it will also consume less energy plus the board will run 10 degrees cooler because the radio will not be transmitting continuously. Bonus: less radio interference.
 
 > [!TIP]  
 > If you disabled the Access Point earlier and need to use it again without having access to the home network, you can [turn it back on with the BOOT button](https://github.com/dalathegreat/Battery-Emulator/wiki/BOOT-button-functions#start-wi-fi-access-point) on the board.
