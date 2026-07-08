@@ -155,7 +155,7 @@ This topic is referenced by the `availability` block of every Home Assistant dis
 
 # Home Assistant Discovery
 
-When [Home Assistant](https://github.com/dalathegreat/Battery-Emulator/wiki/Home-Assistant#chart-examples) auto-discovery is enabled, the device publishes retained configuration topics so entities are created automatically. Discovery topics are published under the hardcoded `homeassistant/...` prefix (the entity/object portion is derived from the configurable topic name and object-id prefix).
+When [Home Assistant](https://github.com/dalathegreat/Battery-Emulator/wiki/Home-Assistant) auto-discovery is enabled, the device publishes retained configuration topics so entities are created automatically. Discovery topics are published under the hardcoded `homeassistant/...` prefix (the entity/object portion is derived from the configurable topic name and object-id prefix).
 
 All discovery payloads share a common block:
 
