@@ -15,20 +15,23 @@ To have the Battery-Emulator accessible in your home network, you need to enter 
 
 When the board boots, it will attempt to connect to the wifi network you specified. Your router will give it a unique IP, so next up is figuring out what the actual address is. There are a few options you can do
 
-- Connect temporarily to the Battery-Emulator wifi network, navigate to 192.168.4.1 via a webbrowser, and read out the IP address it got
+- Connect temporarily to the Battery-Emulator's Access Point, navigate to 192.168.4.1 via a webbrowser, and read out the IP address it got
 
 ![image](https://github.com/user-attachments/assets/b84b4c7a-2b54-4343-a2fc-57ba555b9ab0)
 
-- Connect via USB and read out the serial print via Arduino serial monitor. When the board boots, it will post which IP address it got assigned to. If you only see ????? in the serial monitor, change the baud rate from 9600 to 115200
-- Check your router info. Incase your home router has a login page (typically 192.168.1.1), you can via this see what devices are connected to your home network. The board will show up as esp32-xxxxx here in your router table.
+- Connect via USB and read out the serial print via a serial terminal. When the board boots, it will post which IP address it got assigned to. If you only see ????? in the terminal, change the baud rate from 9600 to 115200
+- Check your router info. Incase your home router has a login page (typically 192.168.1.1), you can via this see what devices are connected to your home network. The board will show up as esp32-xxxxx in your DHCP leases table.
 - Bruteforce guessing. If your PC has the IP 192.168.1.10 , you can typically just replace the last number with a few numbers up/down and this way get a connection. For instance if your PC is 192.168.1.10 and the only other device on the network, the emulator might get the next available address, 192.168.1.11
 
 Once the IP of the board has been determined, open a webbrowser on a device that is connected to the same home network, and type in the IP. This will open the Webserver user interface
 
 ### B: Connect to the Access Point
-By default, there is an access point broadcasted by the board, called "Battery Emulator". The default password is "123456789". This can later be changed in the webserver incase you want to improve cyber-security.
+By default, there is an access point broadcasted by the board, called "BatteryEmulator". The default password is "123456789". It is strongly recommended to be changed in the webserver to improve cyber-security.
 
-After connecting your laptop/phone to this network, you can open a webbrowser and access the interface. To login , browse to the page [192.168.4.1](192.168.4.1) , this will open the Webserver user interface 
+After connecting your laptop/phone to this network, you can open a webbrowser and access the interface. To login, browse to the page [192.168.4.1](http://192.168.4.1), this will open the Webserver user interface.
+
+> [!TIP]  
+> If you disabled the Access Point earlier and need to use it again without having access to the home network, you can [turn it back on with the BOOT button](https://github.com/dalathegreat/Battery-Emulator/wiki/BOOT-button-functions#start-wi-fi-access-point) on the board.
 
 > [!TIP]  
 > You can improve signal quality on the LilyGo board by adding an external Wifi antenna. You can easily salvage one from an old router. There is a SMD resistor that needs to be moved in order for the board to use the external antenna
