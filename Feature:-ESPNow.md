@@ -1,11 +1,10 @@
 ## Some ESPNow background 
 
-ESP-NOW is a low-power, low-latency wireless protocol by Espressif that allows direct device-to-device communication without a router. It works on the data-link layer, bypassing higher OSI layers, which results in fast response times and minimal overhead. It supports ESP8266, ESP32, ESP32-S, and ESP32-C series chips and can coexist with Wi-Fi and Bluetooth LE.
+ESP-NOW is a low-latency wireless protocol by Espressif that allows direct device-to-device communication without a router. It works on the data-link layer, bypassing higher OSI layers, which results in fast response times and minimal overhead. It supports ESP8266, ESP32, ESP32-S, and ESP32-C series chips and can coexist with Wi-Fi and Bluetooth LE.
 It’s ideal for smart home devices, remote controls, and sensor networks, supporting one-to-one, one-to-many, and many-to-many communication with payloads up to 250 bytes.
 
 ### **Key Features:**
 * Low latency (millisecond-level delay)
-* Ultra-low power consumption
 * No gateway required
 * Encrypted or unencrypted communication
 * Range up to ~220 meters in open space
@@ -21,7 +20,7 @@ Due to the size limitation of the ESPNow V1 message , the Battery data was split
 * battery cell status - contains the current cell voltages 
 * battery balancing status - contains the current balancing status of each cell  
 
-Note: enabling ESPNow increases CPU and energy usage. Compare CPU temperature before enabling, and some time after enabling, and make decisions accordingly.
+Note: enabling ESPNow increases the temperature of the ESP chip, as it shares the radio interface with Wi-Fi. Without ESP-NOW, the Wi-Fi client connection lets the modem duty-cycle down to the network's DTIM interval. The moment ESP-NOW is active, the connectionless path needs the PHY/RX chain powered continuously — Espressif's own FAQ states that once the device enters modem-sleep it can't service ESP-NOW. So you flip from a low duty-cycle radio to a ~100%-on radio, and the PA/PHY idle current is what generates heat with ESPNow enabled. It's the radio staying lit.
 
 ##  **Examples of implementation**
 
