@@ -67,10 +67,41 @@ The connection diagram is derived from reverse engineering the pins. The followi
 <img alt="image" src="https://github.com/user-attachments/assets/7ec4c2c3-e985-4ef6-9ad6-307e1721f642" />
 
 ## LV Connector Type B
-This connector appears on newer battery types, such as the PA4. The pinout is currently not decoded
+This connector appears on newer battery types, such as the PA4.
+
+PA4:
 
 <img width="958" height="628" alt="image" src="https://github.com/user-attachments/assets/82f97ce5-716c-4893-a2cb-d6a0627cbc69" />
 
+PC5B (upside down compared to PA4):
+
+<img width="600" height="594" alt="image" src="https://github.com/user-attachments/assets/d35c27e4-4f72-4dec-82f9-182f6e7bb3a5" />
+
+PC5B pinout from manual:
+
+- 4 - Constant 12V power
+- 5 - Ignition 12V power
+- 8 - Charging Subnet CAN-L
+- 10 - Energy Subnet CAN-L
+- 12 - DC charging pos/neg power supply (12V in)
+- 13 - HV interlock signal 1
+- 14 - DC+ temp sensor signal
+- 15 - Charging Subnet CAN-H
+- 16 - GND
+- 17 - Energy Subnet CAN-H
+- 18 - HV interlock signal 2
+- 20 - DC- temp sensor signal
+- 21 - DC charging port temp sensor GND
+- 22 - Collision signal
+- 23 - GND
+- 24 - DC charging pos contactor control signal
+- 25 - Charging connection confirmation CC
+- 26 - DC charging aux power supply wakeup A+
+- 29 - Ignition 12V power
+- 30 - On board charging connection signal
+- 31 - DC charging negative contactor control signal
+- 32 - DC charging sensor signal
+- 33 - Charging connection confirmation CC2
 ## HV Connectors
 High voltage connectors vary a bit between the different BYD variants. Due to this, it is best to try and source the high voltage cable from the same type of vehicle that the battery came from.
 
