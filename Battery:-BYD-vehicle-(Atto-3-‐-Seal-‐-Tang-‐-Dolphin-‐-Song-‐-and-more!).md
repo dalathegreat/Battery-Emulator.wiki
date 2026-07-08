@@ -67,7 +67,7 @@ The connection diagram is derived from reverse engineering the pins. The followi
 <img alt="image" src="https://github.com/user-attachments/assets/7ec4c2c3-e985-4ef6-9ad6-307e1721f642" />
 
 ## LV Connector Type B
-This connector appears on newer battery types, such as the PA4.
+This connector appears on newer battery types, such as the PA4. The software does NOT have support for TypeB batteries yet :x: 
 
 PA4:
 
