@@ -77,6 +77,8 @@ PC5B (upside down compared to PA4):
 
 <img width="600" height="594" alt="image" src="https://github.com/user-attachments/assets/d35c27e4-4f72-4dec-82f9-182f6e7bb3a5" />
 
+<img width="250" height="170" alt="image" src="https://github.com/user-attachments/assets/bb074af4-adb4-491d-97ed-309b1b9b32cd" />
+
 PC5B pinout from manual:
 
 - 4 - Constant 12V power
