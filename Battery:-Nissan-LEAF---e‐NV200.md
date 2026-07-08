@@ -208,9 +208,9 @@ It's recommended to [set up MQTT](https://github.com/dalathegreat/Battery-Emulat
 To see some results, follow these steps after you do the reset:
 
 - Disable "Rescale SOC" if you have it set
-- Let the battery to charge to full
 - Let the battery to charge to empty
-- Let the battery to charge to full again
+- Let the battery to charge to full
+- Let the battery to charge to empty again
 - Watch how the values of **Cell Voltage Delta** and **SOC (real)** change over time as approaching full and empty
 
 For example:
