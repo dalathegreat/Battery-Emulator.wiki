@@ -205,7 +205,7 @@ Note that after you reset the SOH to 100%, the BMS will let charging and dischar
 
 It's recommended to [set up MQTT](https://github.com/dalathegreat/Battery-Emulator/wiki/MQTT#home-assistant-discovery) and a [home automation system](https://github.com/dalathegreat/Battery-Emulator/wiki/Home-Assistant#chart-examples) which lets you track cell voltages and delta on longer term, to be able to investigate the behaviour. 
 
-To see some results, follow these steps after you do the reset:
+To see some results, follow these steps after you do the reset (in normal ambient conditions, avoid extreme cold or hot periods):
 
 - Disable "Rescale SOC" if you have it set
 - Let the battery to charge to empty
