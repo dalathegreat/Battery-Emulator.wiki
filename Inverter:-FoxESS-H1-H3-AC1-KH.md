@@ -49,6 +49,15 @@ For this inverter type, use the option called "FoxESS compatible HV2600/ECS4100"
 
 <img width="495" height="63" alt="image" src="https://github.com/user-attachments/assets/4ef7e184-0b84-4296-96b7-de925626be7d" />
 
+The default values allow for a 400V EV battery to be used. If you are using a low voltage battery, you can lower the "FoxESS module count", it works in steps of 1-8 , each step being 50V. So if you are using a 200V battery, set the module count to 4
+
+<img width="570" height="97" alt="image" src="https://github.com/user-attachments/assets/0d730cc1-752e-4870-b1e7-3e5fb0ecd950" />
+
+By default the battery will appear as a HV2600 battery. If you want to change this, the following enumerations have been successfully tested:
+
+- FoxESS battery type: **82** is HV2600 V2 (BMS main controller)
+- FoxESS battery subtype: **130** is HV2600 V1, **131** is ECS4100 v1, **132** is HV2600 V2 (the attached sub-stacks)
+
 ## Note on smartmeter
 
 Note in the CHINT DDSU666 (single phase) meters with the fox. _I bought a generic meter off a UK electrical wholesaler initially as the FoxESS instructions didn’t say it had to be a Fox branded version. It read accurately on the meter, but gave rogue readings to the inverter so was inoperable. I just installed a FoxESS branded meter and it works perfectly out the box (settings 8n1, Ch01, 9600)_
