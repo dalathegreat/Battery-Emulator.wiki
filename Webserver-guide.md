@@ -108,6 +108,41 @@ Disabled by default. This option can be enabled to manually limit min/max voltag
 
 ![image](https://github.com/user-attachments/assets/16184922-ff83-4cc4-9705-68422cc695c4)
 
+### Log
+When **General logging via Webserver** (or SD-card logging) is enabled, a **Log** button appears on the front page. This page streams the general debug log from the emulator, and lets you **Refresh** the data, **Export to .txt**, and **Delete the log file**.
+
+> [!NOTE]
+> Logging adds overhead. Webserver and SD-card logging are fine for troubleshooting, but USB-serial logging in particular can cause performance issues and should be left off during normal operation.
+
+### Logging destinations (USB, SD card and syslog)
+Battery-Emulator keeps two independent log streams: **general logging** (human-readable status/debug text) and **CAN message logging** (the raw bus traffic covered under CAN logging above). General logging can be sent to any combination of four sinks — the Webserver [Log](#log) page, USB serial, an SD card, and a remote syslog server — while CAN message logging can additionally be written to USB serial or an SD card. All of these are toggled under Settings → Debug options, and every general-log line is prefixed with an uptime timestamp (`seconds.milliseconds`).
+
+> [!NOTE]
+> Logging is entirely optional and off by default. Enable only the sinks you actually need — each one adds processing overhead, and USB serial in particular is best left off during normal operation.
+
+#### USB serial
+**General logging via USB serial** and **CAN message logging via USB serial** stream the log live over the USB cable. Open a serial terminal on the connected computer at **115200 baud** to watch it in real time. This is the quickest way to see what the board is doing during bring-up, but it is also the heaviest option.
+
+> [!WARNING]
+> USB serial logging causes performance issues and should be avoided if possible — especially CAN message logging, which prints every incoming and outgoing frame.
+
+#### SD card
+On hardware that has an SD/µSD slot, **General logging to SD card** and **CAN message logging to SD card** persist the log across reboots. Entries are buffered in RAM and flushed to two files in the card root: general logging to **`/log.txt`** and CAN traffic to **`/canlog.txt`**. You can download or clear these files from the browser — the general log via the [Log](#log) page's *Export to .txt* / *Delete log file* buttons, and the CAN log via the [CAN logger](#can-logging) page. Because it survives power cycles, SD logging is the best option for catching an intermittent fault that only shows up after hours of running.
+
+> [!NOTE]
+> SD logging only works on SD-equipped boards, and on hardware where the slot pins are shared the µSD slot must first be enabled under the Hardware config. CAN-to-SD logging is high-volume and adds load, so enable it only while actively troubleshooting.
+
+#### Remote syslog
+**General logging to syslog server** forwards each general-log line as a UDP **syslog** datagram in **RFC 5424** format to a server of your choice — handy for aggregating logs from a permanently installed system into an existing logging/monitoring setup. Configure the **server IP**, **UDP port** (default 514) and **facility** (0–23, default 1 = user) under Debug options.
+
+Each line is tagged with a syslog **severity**: lines that originate from an event carry that event's level (error → *err*, warning → *warning*, firmware update → *notice*, info → *info*), and all other lines are sent as *debug*. The datagram uses the board's hostname and an app-name of `BatteryEmulator`, and it leaves the timestamp field empty (NILVALUE `-`) so the receiving syslog server stamps each message on arrival. Datagrams are only sent while the board is joined to your Wi-Fi, or while a client is connected to its Access Point.
+
+> [!TIP]
+> If you own a Synology NAS, in the Log Center set up a Log Receiving entry in **IETF** format.
+
+> [!NOTE]
+> Remote syslog is not available on small-flash builds.
+
 
 ## Cellmonitor
 Via this page you can keep track of all the cells in your battery. At the top of the page there is a quick readout of Min/Max/Deviation inside the battery. The view also has a grid view of all cells and their values, along with a graph at the bottom for quick visualization on how balanced the battery is. The two cells that are lowest and highest will be highlighted red for quicker identification where they are.
@@ -134,7 +169,7 @@ Via this page you can update the software. [See the page OTA Update for more inf
 This button will restart the emulator. Can be useful to get out of a latched error message blocking operation (critical cell condition, etc.). Pressing the button will prompt you, "Are you sure you want to reboot?"
 
 > [!Note]  
-> Rebooting the Emulator might open contactors! If you have configured the hardware to control contactors via GPIO (see [Automatic Contactor Control](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins)), they will absolutely open during a reboot! CAN controlled contactors have undefined behavior during reboot
+> Rebooting the Emulator might open contactors! If you have configured the hardware to control contactors via GPIO (see [Automatic Contactor Control](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins)), they will absolutely open during a reboot! CAN controlled contactors have undefined behavior during reboot.
 
 > [!Note]  
 > Rebooting the Emulator might put your inverter in a fault state. Some inverters take the reboot without any issues (Fronius Gen24), but others can properly lock themselves (SMA Tripower), and require a reset on the inverter side to get going again. 
