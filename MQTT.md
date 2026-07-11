@@ -4,27 +4,27 @@ The Battery-Emulator has MQTT support. It can be configured to publish data to y
 
 The main purpose of this implementation is better integration with popular home automation platforms such as Home Assistant, in order to (for example) keep track of battery temperature and cell deviation. If "MQTT" and "Home Assistant" are not familiar words, you will likely not benefit from this until you're up to speed on the current state of home automation.
 
+> **Note on naming:** the MQTT topic name, the Home Assistant object-ID prefix, the HA device name, and the HA device identifier are no longer independently configurable settings. All four are automatically set to the device's **hostname**, which itself defaults to `battery-emulator-xxxx` (`xxxx` being the last two bytes of the device's MAC address) unless a custom hostname has been set on the Connectivity settings page. The examples on this page use `battery-emulator-a1b2` as a stand-in for this value — substitute your device's actual hostname wherever you see it.
+
 - [Enabling MQTT in the software](#enabling-mqtt-in-the-software)
 - [Published data](#published-data)
-  * [`BE/info`](#beinfo)
-  * [`BE/spec_data`](#bespec_data)
-  * [`BE/balancing_data`](#bebalancing_data)
-  * [`BE/events`](#beevents)
-  * [`BE/status` (availability / LWT)](#bestatus-availability--lwt)
+  * [`<hostname>/info`](#hostnameinfo)
+  * [`<hostname>/spec_data`](#hostnamespec_data)
+  * [`<hostname>/balancing_data`](#hostnamebalancing_data)
+  * [`<hostname>/events`](#hostnameevents)
+  * [`<hostname>/status` (availability / LWT)](#hostnamestatus-availability--lwt)
 - [Home Assistant Discovery](#home-assistant-discovery)
   * [Sensor discovery](#sensor-discovery)
   * [Cell-voltage discovery](#cell-voltage-discovery)
   * [Event discovery](#event-discovery)
   * [Button (command) discovery](#button-command-discovery)
 - [Subscriptions](#subscriptions)
-  * [Opening and closing contactors (`STOP` / `RESUME`)](#opening-and-closing-contactors-stop-and-pause-vs-resume)
+  * [Opening and closing contactors (`STOP` and `PAUSE` vs. `RESUME`)](#opening-and-closing-contactors-stop-and-pause-vs-resume)
   * [SET_LIMITS](#set_limits)
-  * [Opening and closing contactors](#opening-and-closing-contactors)
-- [QoS, retain and LWT](#qos-retain-and-lwt)
 - [Running multiple Battery Emulators on one broker](#running-multiple-battery-emulators-on-one-broker)
 - [References](#references)
 
-> **Note:** This page documents the MQTT implementation as found in `Software/src/devboard/mqtt/mqtt.cpp`. The behaviour described here matches recent builds (software version `10.x`). Older releases (`7.x` and earlier) behave differently — see [Migrating from older versions](#migrating-from-older-versions).
+> **Note:** This page documents the MQTT implementation as found in `Software/src/devboard/mqtt/mqtt.cpp`. The behaviour described here matches recent builds. Older releases behave differently, notably around topic naming (see [Running multiple Battery Emulators on one broker](#running-multiple-battery-emulators-on-one-broker)).
 
 # Enabling MQTT in the software
 
@@ -39,25 +39,27 @@ The following options are configured at runtime (stored in NVS) and do not requi
 - Home Assistant auto-discovery
 - Transmit all cell voltages
 
+The device's **Hostname** field (also on the Connectivity settings page) determines the MQTT topic name, the HA object-ID prefix, the HA device name, and the HA device identifier — see the note at the top of this page.
+
 > **NOTE: Make sure that your LAN is not on `192.168.4.x`, since this conflicts with the built-in ESP access point!**
 
 # Published data
 
-Out of the box, the implementation publishes the following topics. All topics are prefixed with the configurable topic name, which defaults to `BE`.
+Out of the box, the implementation publishes the following topics. All topics are prefixed with the device's topic name (its hostname), shown here as `battery-emulator-a1b2`.
 
 | Topic | Contents | Retained |
 | ----- | -------- | -------- |
-| `BE/status` | Availability string (`online` / `offline`) | `offline` (LWT) is retained; `online` is not |
-| `BE/info` | Main battery + system status JSON | No |
-| `BE/spec_data` | All cell voltages (when enabled) | No |
-| `BE/balancing_data` | Per-cell balancing status (when cell voltages enabled) | No |
-| `BE/events` | Battery-Emulator events | No |
+| `battery-emulator-a1b2/status` | Availability string (`online` / `offline`) | `offline` (LWT) is retained; `online` is not |
+| `battery-emulator-a1b2/info` | Main battery + system status JSON | No |
+| `battery-emulator-a1b2/spec_data` | All cell voltages (when enabled) | No |
+| `battery-emulator-a1b2/balancing_data` | Per-cell balancing status (when cell voltages enabled) | No |
+| `battery-emulator-a1b2/events` | Battery-Emulator events | No |
 
-When a **second battery** is configured (double-battery setups), additional `BE/spec_data_2` and `BE/balancing_data_2` topics are published, and the second battery's values are added to `BE/info` with a `_2` suffix on each key (e.g. `SOC_2`, `battery_voltage_2`).
+When a **second battery** is configured (double-battery setups), additional `battery-emulator-a1b2/spec_data_2` and `battery-emulator-a1b2/balancing_data_2` topics are published, and the second battery's values are added to `.../info` with a `_2` suffix on each key (e.g. `SOC_2`, `battery_voltage_2`). A **third battery**, where supported, follows the same pattern with a `_3` suffix and `.../spec_data_3` / `.../balancing_data_3` topics.
 
 The publish interval defaults to **5000 ms**. On each cycle the order is: `status` → `events` → `info` → `spec_data` (if enabled) → `balancing_data` (if enabled).
 
-## `BE/info`
+## `<hostname>/info`
 
 Holds the main battery state plus system/emulator status. Numeric scaling notes:
 
@@ -66,7 +68,7 @@ Holds the main battery state plus system/emulator status. Numeric scaling notes:
 - `battery_current` is in amperes, power values in watts, energy/capacity values in watt-hours.
 - Temperatures are in °C.
 
-Example payload (single battery):
+Example payload (single battery), published to `battery-emulator-a1b2/info`:
 
 ```json
 {
@@ -105,9 +107,9 @@ Additional keys appear conditionally:
 
 `balancing_status` is one of: `Unknown`, `Error`, `Ready`, `Active`, `Blocked`.
 
-## `BE/spec_data`
+## `<hostname>/spec_data`
 
-Published only when **Transmit all cell voltages** is enabled, and only on battery implementations that report per-cell voltages. Cell voltages are published in **volts** as floats (older versions published integer millivolts here).
+Published only when **Transmit all cell voltages** is enabled, and only on battery implementations that report per-cell voltages. Cell voltages are published in **volts** as floats.
 
 ```json
 {
@@ -115,7 +117,7 @@ Published only when **Transmit all cell voltages** is enabled, and only on batte
 }
 ```
 
-## `BE/balancing_data`
+## `<hostname>/balancing_data`
 
 Published alongside `spec_data` (same enable flag) for batteries that report cell data. Each array element is the balancing status for the corresponding cell.
 
@@ -125,7 +127,7 @@ Published alongside `spec_data` (same enable flag) for batteries that report cel
 }
 ```
 
-## `BE/events`
+## `<hostname>/events`
 
 One message is published per new, not-yet-published event. All values are strings.
 
@@ -140,9 +142,7 @@ One message is published per new, not-yet-published event. All values are string
 }
 ```
 
-> **Changed from 7.x:** the `last_event` field no longer exists, and the timestamp key is now spelled `millis` (previously `milis`).
-
-## `BE/status` (availability / LWT)
+## `<hostname>/status` (availability / LWT)
 
 A plain-text availability topic (not JSON):
 
@@ -153,45 +153,48 @@ This topic is referenced by the `availability` block of every Home Assistant dis
 
 # Home Assistant Discovery
 
-When [Home Assistant](https://github.com/dalathegreat/Battery-Emulator/wiki/Home-Assistant) auto-discovery is enabled, the device publishes retained configuration topics so entities are created automatically. Discovery topics are published under the hardcoded `homeassistant/...` prefix (the entity/object portion is derived from the configurable topic name and object-id prefix).
+When [Home Assistant](https://github.com/dalathegreat/Battery-Emulator/wiki/Home-Assistant) auto-discovery is enabled, the device publishes retained configuration topics so entities are created automatically. Discovery topics are published under the hardcoded `homeassistant/...` prefix; the entity/object portion and the device identity are both derived from the device's hostname.
 
 All discovery payloads share a common block:
 
 ```json
 {
   "device": {
-    "identifiers": ["battery-emulator"],
+    "identifiers": ["battery-emulator-a1b2"],
     "manufacturer": "DalaTech",
     "model": "BatteryEmulator",
-    "name": "Battery Emulator"
+    "name": "battery-emulator-a1b2"
   },
-  "availability": [{ "topic": "BE/status" }],
+  "availability": [{ "topic": "battery-emulator-a1b2/status" }],
   "payload_available": "online",
   "payload_not_available": "offline",
   "enabled_by_default": true
 }
 ```
 
-The full set of auto-discovered sensors is generated from the battery and global templates, and includes (where supported): `SOC (Scaled)`, `SOC (real)`, `State Of Health`, `Temperature Min/Max`, `Stat Batt Power`, `Battery Current`, `Cell Max/Min Voltage`, `Cell Voltage Delta`, `Battery Voltage`, `Battery Total/Remaining Capacity (scaled & real)`, `Battery Max Charge/Discharge Power`, `Battery Charged/Discharged Energy`, `Balancing Active Cells`, `Balancing Status`, `DC-DC Current/Voltage` (Tesla), the `BYD Auto-cal` set (BYD Atto 3), and the global entities `BMS Status`, `Pause Status`, `Event Level`, `Emulator Status`, `Emulator Uptime` and `CPU Temperature`. With a second battery, each battery sensor is duplicated with a ` 2` name suffix.
+`manufacturer` and `model` are fixed values; `identifiers` and `name` are the device's hostname, so each Battery-Emulator on the network appears as its own distinct HA device as long as each has a unique hostname (the default, MAC-based hostname already guarantees this).
+
+The full set of auto-discovered sensors is generated from the battery and global templates, and includes (where supported): `SOC (Scaled)`, `SOC (real)`, `State Of Health`, `Temperature Min/Max`, `Stat Batt Power`, `Battery Current`, `Cell Max/Min Voltage`, `Cell Voltage Delta`, `Battery Voltage`, `Battery Total/Remaining Capacity (scaled & real)`, `Battery Max Charge/Discharge Power`, `Battery Charged/Discharged Energy`, `Balancing Active Cells`, `Balancing Status`, `DC-DC Current/Voltage` (Tesla), the `BYD Auto-cal` set (BYD Atto 3), and the global entities `BMS Status`, `Pause Status`, `Event Level`, `Emulator Status`, `Emulator Uptime` and `CPU Temperature`. With a second (or third) battery, each battery sensor is duplicated with a ` 2` (or ` 3`) name suffix.
 
 ## Sensor discovery
 
-Topic: `homeassistant/sensor/<topic_name>/<entity_id>/config`
+Topic: `homeassistant/sensor/<hostname>/<entity_id>/config`
 
-Example (`homeassistant/sensor/BE/SOC/config`):
+Example (`homeassistant/sensor/battery-emulator-a1b2/SOC/config`):
 
 ```json
 {
   "name": "SOC (Scaled)",
-  "state_topic": "BE/info",
-  "unique_id": "BE_SOC",
-  "default_entity_id": "sensor.be_SOC",
+  "state_topic": "battery-emulator-a1b2/info",
+  "unique_id": "battery-emulator-a1b2_SOC",
+  "default_entity_id": "sensor.battery-emulator-a1b2_SOC",
   "value_template": "{{ value_json.SOC }}",
   "unit_of_measurement": "%",
   "device_class": "battery",
   "state_class": "measurement",
-  "device": { "identifiers": ["battery-emulator"], "manufacturer": "DalaTech", "model": "BatteryEmulator", "name": "Battery Emulator" },
-  "availability": [{ "topic": "BE/status" }],
+  "suggested_display_precision": 1,
+  "device": { "identifiers": ["battery-emulator-a1b2"], "manufacturer": "DalaTech", "model": "BatteryEmulator", "name": "battery-emulator-a1b2" },
+  "availability": [{ "topic": "battery-emulator-a1b2/status" }],
   "payload_available": "online",
   "payload_not_available": "offline",
   "enabled_by_default": true
@@ -200,22 +203,24 @@ Example (`homeassistant/sensor/BE/SOC/config`):
 
 ## Cell-voltage discovery
 
-Topic: `homeassistant/sensor/<topic_name>/cell_voltage<N>/config` (second battery uses a `_2_` suffix in the topic).
+Topic: `homeassistant/sensor/<hostname>/cell_voltage<N>/config` (second battery uses a `_2_` suffix in the topic, third battery `_3_`).
 
-Example (`homeassistant/sensor/BE/cell_voltage96/config`):
+Example (`homeassistant/sensor/battery-emulator-a1b2/cell_voltage96/config`):
 
 ```json
 {
   "name": "Battery Cell Voltage 96",
-  "default_entity_id": "sensor.be_battery_voltage_cell96",
-  "unique_id": "BEbe__battery_voltage_cell96",
+  "default_entity_id": "sensor.battery-emulator-a1b2_battery_voltage_cell96",
+  "unique_id": "battery-emulator-a1b2_battery_voltage_cell96",
   "device_class": "voltage",
   "state_class": "measurement",
-  "state_topic": "BE/spec_data",
+  "suggested_display_precision": 3,
+  "icon": "mdi:current-dc",
+  "state_topic": "battery-emulator-a1b2/spec_data",
   "unit_of_measurement": "V",
   "value_template": "{{ value_json.cell_voltages[95] }}",
-  "device": { "identifiers": ["battery-emulator"], "manufacturer": "DalaTech", "model": "BatteryEmulator", "name": "Battery Emulator" },
-  "availability": [{ "topic": "BE/status" }],
+  "device": { "identifiers": ["battery-emulator-a1b2"], "manufacturer": "DalaTech", "model": "BatteryEmulator", "name": "battery-emulator-a1b2" },
+  "availability": [{ "topic": "battery-emulator-a1b2/status" }],
   "payload_available": "online",
   "payload_not_available": "offline",
   "enabled_by_default": true
@@ -224,19 +229,20 @@ Example (`homeassistant/sensor/BE/cell_voltage96/config`):
 
 ## Event discovery
 
-Topic: `homeassistant/sensor/<topic_name>/event/config`
+Topic: `homeassistant/sensor/<hostname>/event/config`
 
 ```json
 {
   "name": "Event",
-  "state_topic": "BE/events",
-  "unique_id": "BE_event",
-  "default_entity_id": "sensor.be_event",
+  "state_topic": "battery-emulator-a1b2/events",
+  "unique_id": "battery-emulator-a1b2_event",
+  "default_entity_id": "sensor.battery-emulator-a1b2_event",
   "value_template": "{{ value_json.event_type ~ ' (c:' ~ value_json.count ~ ',m:' ~ value_json.millis ~ ') ' ~ value_json.message }}",
-  "json_attributes_topic": "BE/events",
+  "json_attributes_topic": "battery-emulator-a1b2/events",
   "json_attributes_template": "{{ value_json | tojson }}",
-  "device": { "identifiers": ["battery-emulator"], "manufacturer": "DalaTech", "model": "BatteryEmulator", "name": "Battery Emulator" },
-  "availability": [{ "topic": "BE/status" }],
+  "icon": "mdi:information-outline",
+  "device": { "identifiers": ["battery-emulator-a1b2"], "manufacturer": "DalaTech", "model": "BatteryEmulator", "name": "battery-emulator-a1b2" },
+  "availability": [{ "topic": "battery-emulator-a1b2/status" }],
   "payload_available": "online",
   "payload_not_available": "offline",
   "enabled_by_default": true
@@ -247,7 +253,7 @@ Topic: `homeassistant/sensor/<topic_name>/event/config`
 
 In addition to sensors, Home Assistant **Button** entities are auto-discovered for the supported commands, so they can be triggered from the HA dashboard. These are published once on MQTT connect.
 
-Topic: `homeassistant/button/<topic_name>/<command>/config`
+Topic: `homeassistant/button/<hostname>/<command>/config`
 
 | Button | Command | Action |
 | ------ | ------- | ------ |
@@ -259,7 +265,7 @@ Topic: `homeassistant/button/<topic_name>/<command>/config`
 
 # Subscriptions
 
-The Battery-Emulator subscribes to `<topic_name>/command/+`, which defaults to `BE/command/+` (subscription QoS 1).
+The Battery-Emulator subscribes to `<hostname>/command/+`, e.g. `battery-emulator-a1b2/command/+` (subscription QoS 1).
 
 The currently supported commands are:
 
@@ -270,7 +276,7 @@ The currently supported commands are:
 - `STOP` — Triggers the equipment stop (opens contactors); see [Opening and closing contactors](#opening-and-closing-contactors-stop-and-pause-vs-resume)
 - `SET_LIMITS` — Sets a temporary charge and/or discharge limit
 
-For example: `BE/command/PAUSE`
+For example: `battery-emulator-a1b2/command/PAUSE`
 
 ## Opening and closing contactors (`STOP` and `PAUSE` vs. `RESUME`)
 
@@ -307,7 +313,7 @@ Limits are set as deciampere, i.e. `300` = 30.0 A.
 
 If `max_charge` or `max_discharge` is omitted (or not an integer), the corresponding limit is disabled. If `timeout` is omitted, it defaults to 30 seconds.
 
-Example payload (max charge 30 A, max discharge 40 A, timeout 60 seconds), published to `BE/command/SET_LIMITS`:
+Example payload (max charge 30 A, max discharge 40 A, timeout 60 seconds), published to `battery-emulator-a1b2/command/SET_LIMITS`:
 
 ```json
 {
@@ -328,8 +334,7 @@ To cancel a limit quickly, send a new message with a short timeout (for instance
 
 # Running multiple Battery Emulators on one broker
 
-Multiple Battery Emulators can share the same MQTT broker, and they separate themselves automatically because MQTT topic name, Prefix for MQTT object ID, HA device name and HA device ID will all default to the hostname (which defaults to `battery-emulator-xxx` if not changed).
-
+Multiple Battery Emulators can share the same MQTT broker, and they separate themselves automatically: the MQTT topic name, the HA object-ID prefix, the HA device name, and the HA device identifier all default to the device's hostname, which itself defaults to `battery-emulator-a1b2` (`a1b2` being the last two bytes of the device's MAC address) — making it unique out of the box without any manual configuration. If you'd prefer a friendlier name, set a custom hostname on the Connectivity settings page; just make sure each device on the same broker gets a different one.
 
 # References
 
