@@ -1,6 +1,6 @@
 # Home Assistant goodies
 
-## Pause Charge/Discharge switch (instead of two buttons)
+## Pause Charge/Discharge switch (instead of just two buttons)
 
 Create a manually configured template switch which not only will toggle Battery Emulator paused state, but will also reflect this in reality.
 
@@ -8,7 +8,7 @@ Create a manually configured template switch which not only will toggle Battery 
 template:
   - switch:
       - name: Pause Charge/Discharge
-        default_entity_id: switch.battery_emulator_charge_discharge_paused
+        default_entity_id: switch.battery_emulator_a1b2_charge_discharge_paused
         availability: "{{ states('sensor.battery_emulator_a1b2_pause_status') in ['RUNNING', 'RESUMING', 'PAUSED', 'PAUSING'] }}" # Unavailable when the state is unknown or BE is offline
         state: "{{ states('sensor.battery_emulator_a1b2_pause_status') in ['PAUSED', 'PAUSING'] }}" # OFF = running/resuming, ON = paused/pausing — reflects the real state
         icon: mdi:battery-remove
@@ -184,102 +184,102 @@ layout:
 config:
   displayModeBar: false
 entities:
-  - entity: sensor.be_battery_voltage_cell1
-  - entity: sensor.be_battery_voltage_cell2
-  - entity: sensor.be_battery_voltage_cell3
-  - entity: sensor.be_battery_voltage_cell4
-  - entity: sensor.be_battery_voltage_cell5
-  - entity: sensor.be_battery_voltage_cell6
-  - entity: sensor.be_battery_voltage_cell7
-  - entity: sensor.be_battery_voltage_cell8
-  - entity: sensor.be_battery_voltage_cell9
-  - entity: sensor.be_battery_voltage_cell10
-  - entity: sensor.be_battery_voltage_cell11
-  - entity: sensor.be_battery_voltage_cell12
-  - entity: sensor.be_battery_voltage_cell13
-  - entity: sensor.be_battery_voltage_cell14
-  - entity: sensor.be_battery_voltage_cell15
-  - entity: sensor.be_battery_voltage_cell16
-  - entity: sensor.be_battery_voltage_cell17
-  - entity: sensor.be_battery_voltage_cell18
-  - entity: sensor.be_battery_voltage_cell19
-  - entity: sensor.be_battery_voltage_cell20
-  - entity: sensor.be_battery_voltage_cell21
-  - entity: sensor.be_battery_voltage_cell22
-  - entity: sensor.be_battery_voltage_cell23
-  - entity: sensor.be_battery_voltage_cell24
-  - entity: sensor.be_battery_voltage_cell25
-  - entity: sensor.be_battery_voltage_cell26
-  - entity: sensor.be_battery_voltage_cell27
-  - entity: sensor.be_battery_voltage_cell28
-  - entity: sensor.be_battery_voltage_cell29
-  - entity: sensor.be_battery_voltage_cell30
-  - entity: sensor.be_battery_voltage_cell31
-  - entity: sensor.be_battery_voltage_cell32
-  - entity: sensor.be_battery_voltage_cell33
-  - entity: sensor.be_battery_voltage_cell34
-  - entity: sensor.be_battery_voltage_cell35
-  - entity: sensor.be_battery_voltage_cell36
-  - entity: sensor.be_battery_voltage_cell37
-  - entity: sensor.be_battery_voltage_cell38
-  - entity: sensor.be_battery_voltage_cell39
-  - entity: sensor.be_battery_voltage_cell40
-  - entity: sensor.be_battery_voltage_cell41
-  - entity: sensor.be_battery_voltage_cell42
-  - entity: sensor.be_battery_voltage_cell43
-  - entity: sensor.be_battery_voltage_cell44
-  - entity: sensor.be_battery_voltage_cell45
-  - entity: sensor.be_battery_voltage_cell46
-  - entity: sensor.be_battery_voltage_cell47
-  - entity: sensor.be_battery_voltage_cell48
-  - entity: sensor.be_battery_voltage_cell49
-  - entity: sensor.be_battery_voltage_cell50
-  - entity: sensor.be_battery_voltage_cell51
-  - entity: sensor.be_battery_voltage_cell52
-  - entity: sensor.be_battery_voltage_cell53
-  - entity: sensor.be_battery_voltage_cell54
-  - entity: sensor.be_battery_voltage_cell55
-  - entity: sensor.be_battery_voltage_cell56
-  - entity: sensor.be_battery_voltage_cell57
-  - entity: sensor.be_battery_voltage_cell58
-  - entity: sensor.be_battery_voltage_cell59
-  - entity: sensor.be_battery_voltage_cell60
-  - entity: sensor.be_battery_voltage_cell61
-  - entity: sensor.be_battery_voltage_cell62
-  - entity: sensor.be_battery_voltage_cell63
-  - entity: sensor.be_battery_voltage_cell64
-  - entity: sensor.be_battery_voltage_cell65
-  - entity: sensor.be_battery_voltage_cell66
-  - entity: sensor.be_battery_voltage_cell67
-  - entity: sensor.be_battery_voltage_cell68
-  - entity: sensor.be_battery_voltage_cell69
-  - entity: sensor.be_battery_voltage_cell70
-  - entity: sensor.be_battery_voltage_cell71
-  - entity: sensor.be_battery_voltage_cell72
-  - entity: sensor.be_battery_voltage_cell73
-  - entity: sensor.be_battery_voltage_cell74
-  - entity: sensor.be_battery_voltage_cell75
-  - entity: sensor.be_battery_voltage_cell76
-  - entity: sensor.be_battery_voltage_cell77
-  - entity: sensor.be_battery_voltage_cell78
-  - entity: sensor.be_battery_voltage_cell79
-  - entity: sensor.be_battery_voltage_cell80
-  - entity: sensor.be_battery_voltage_cell81
-  - entity: sensor.be_battery_voltage_cell82
-  - entity: sensor.be_battery_voltage_cell83
-  - entity: sensor.be_battery_voltage_cell84
-  - entity: sensor.be_battery_voltage_cell85
-  - entity: sensor.be_battery_voltage_cell86
-  - entity: sensor.be_battery_voltage_cell87
-  - entity: sensor.be_battery_voltage_cell88
-  - entity: sensor.be_battery_voltage_cell89
-  - entity: sensor.be_battery_voltage_cell90
-  - entity: sensor.be_battery_voltage_cell91
-  - entity: sensor.be_battery_voltage_cell92
-  - entity: sensor.be_battery_voltage_cell93
-  - entity: sensor.be_battery_voltage_cell94
-  - entity: sensor.be_battery_voltage_cell95
-  - entity: sensor.be_battery_voltage_cell96
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell1
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell2
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell3
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell4
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell5
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell6
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell7
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell8
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell9
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell10
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell11
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell12
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell13
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell14
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell15
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell16
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell17
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell18
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell19
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell20
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell21
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell22
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell23
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell24
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell25
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell26
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell27
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell28
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell29
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell30
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell31
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell32
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell33
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell34
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell35
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell36
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell37
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell38
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell39
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell40
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell41
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell42
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell43
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell44
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell45
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell46
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell47
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell48
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell49
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell50
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell51
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell52
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell53
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell54
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell55
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell56
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell57
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell58
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell59
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell60
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell61
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell62
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell63
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell64
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell65
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell66
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell67
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell68
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell69
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell70
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell71
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell72
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell73
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell74
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell75
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell76
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell77
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell78
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell79
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell80
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell81
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell82
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell83
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell84
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell85
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell86
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell87
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell88
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell89
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell90
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell91
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell92
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell93
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell94
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell95
+  - entity: sensor.battery_emulator_a1b2_battery_voltage_cell96
   - entity: ""
     internal: false
     type: surface
