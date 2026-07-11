@@ -9,18 +9,18 @@ template:
   - switch:
       - name: Pause Charge/Discharge
         default_entity_id: switch.battery_emulator_charge_discharge_paused
-        availability: "{{ states('sensor.be_pause_status') in ['RUNNING', 'RESUMING', 'PAUSED', 'PAUSING'] }}" # Unavailable when the state is unknown or BE is offline
-        state: "{{ states('sensor.be_pause_status') in ['PAUSED', 'PAUSING'] }}" # OFF = running/resuming, ON = paused/pausing — reflects the real state
+        availability: "{{ states('sensor.battery_emulator_a1b2_pause_status') in ['RUNNING', 'RESUMING', 'PAUSED', 'PAUSING'] }}" # Unavailable when the state is unknown or BE is offline
+        state: "{{ states('sensor.battery_emulator_a1b2_pause_status') in ['PAUSED', 'PAUSING'] }}" # OFF = running/resuming, ON = paused/pausing — reflects the real state
         icon: mdi:battery-remove
         turn_off:
           - action: mqtt.publish
             data:
-              topic: "BE/command/RESUME"
+              topic: "battery_emulator_a1b2/command/RESUME"
               payload: "PRESS"
         turn_on:
           - action: mqtt.publish
             data:
-              topic: "BE/command/PAUSE"
+              topic: "battery_emulator_a1b2/command/PAUSE"
               payload: "PRESS"
 ```
 
@@ -43,12 +43,12 @@ mqtt:
   - number:
       - name: "BE charge current limit"
         unique_id: be_charge_current_limit
-        command_topic: "BE/command/SET_LIMITS"
-        availability_topic: "BE/status"
+        command_topic: "battery_emulator_a1b2/command/SET_LIMITS"
+        availability_topic: "battery_emulator_a1b2/status"
         payload_available: "online"
         payload_not_available: "offline"
         device:
-          identifiers: ["battery-emulator"]
+          identifiers: ["battery_emulator_a1b2"]
         min: 0
         max: 30          # set to your battery/inverter max
         step: 0.5
@@ -63,12 +63,12 @@ mqtt:
   - number:
       - name: "BE discharge current limit"
         unique_id: be_discharge_current_limit
-        command_topic: "BE/command/SET_LIMITS"
-        availability_topic: "BE/status"
+        command_topic: "battery_emulator_a1b2/command/SET_LIMITS"
+        availability_topic: "battery_emulator_a1b2/status"
         payload_available: "online"
         payload_not_available: "offline"
         device:
-          identifiers: ["battery-emulator"]
+          identifiers: ["battery_emulator_a1b2"]
         min: 0
         max: 30
         step: 0.5
@@ -80,18 +80,6 @@ mqtt:
            "max_discharge": {{ ((value | float(0)) * 10) | round(0) | int }},
            "timeout": {{ states('input_number.be_limit_timeout') | float(30) | int }}}
 ```
-Note: if you use [multiple Battery Emulators on the same MQTT broker](https://github.com/dalathegreat/Battery-Emulator/wiki/MQTT#running-multiple-battery-emulators-on-one-broker), for example with topic name + object-ID prefix + HA device ID set as `be-testboard` some of the above change accordingly:
-
-```yaml
-    - name: "be-testboard charge current limit"
-      unique_id: be_testboard_charge_current_limit
-      command_topic: "be-testboard/command/SET_LIMITS"
-      availability_topic: "be-testboard/status"
-      device:
-        identifiers: ["be-testboard"]
-```
-
-
 ## Chart examples
 
 ### 2D cell monitor
@@ -105,7 +93,7 @@ title: Battery 0
 fn: |-
   $ex {
     vars.cellnum = 96; // Adjust to the number of cells your battery reports through the emulator
-    vars.cellnam = "sensor.be_battery_voltage_cell";  // Adjust to entity_id without index number
+    vars.cellnam = "sensor.battery_emulator_a1b2_battery_voltage_cell";  // Adjust to entity_id without index number
     vars.x = [];
     vars.y = [];
     vars.z = [];
