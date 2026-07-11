@@ -327,39 +327,6 @@ Example payload (max charge 30 A, max discharge 40 A, timeout 60 seconds), publi
 
 To cancel a limit quickly, send a new message with a short timeout (for instance `1` second).
 
-# QoS, retain and LWT
-
-- **Publish QoS** defaults to `0`. This is currently set by the `MQTT_QOS` define at the top of `mqtt.cpp` (it is no longer in `USER_SETTINGS.h`).
-- **Subscription QoS** is `1`.
-- **Retain:** only the Home Assistant discovery configuration topics and the LWT `offline` message are retained. The live state topics (`info`, `spec_data`, `balancing_data`, `events`, and the `online` status message) are published **without** the retain flag. Because state is not retained, it is recommended to rely on auto-discovery and the availability topic in Home Assistant rather than expecting the last value to survive a broker restart.
-- **Last Will and Testament (LWT):** registered on `<topic_name>/status` with payload `offline`, QoS 1, retained. Used for Home Assistant availability.
-
-# Configuration reference
-
-Runtime settings (set in the Webserver, stored in NVS):
-
-| Setting | Default | Notes |
-| ------- | ------- | ----- |
-| MQTT enabled | off | Master enable |
-| MQTT server / port | empty / `0` | Broker address |
-| MQTT username / password | empty | Leave empty for anonymous |
-| HA auto-discovery | off | Publishes `homeassistant/...` config topics |
-| Transmit all cell voltages | off | Enables `spec_data` and `balancing_data` |
-| Topic name | Hostname | NVS key `MQTTTOPIC` |
-| Object-id prefix | Hostname_ | NVS key `MQTTOBJIDPREFIX` |
-| Device name | Hostname | NVS key `MQTTDEVICENAME` |
-| HA device id | Hostname | NVS key `HADEVICEID` |
-| Remote BMS reset | off | NVS key `REMBMSRESET`; gates the `BMSRESET` command |
-
-Compile-time / fixed values:
-
-| Value | Default | Location |
-| ----- | ------- | -------- |
-| `MQTT_QOS` | `0` | `mqtt.cpp` |
-| MQTT message buffer | `4096` bytes | `mqtt.h` |
-| Connection timeout | `2000` ms | `mqtt.cpp` |
-| Publish interval | `5000` ms | `mqtt.cpp` |
-
 # Running multiple Battery Emulators on one broker
 
 Multiple Battery Emulators can share the same MQTT broker, and they separate themselves automatically because MQTT topic name, Prefix for MQTT object ID, HA device name and HA device ID will all default to the hostname (which defaults to `battery-emulator-xxx` if not changed).
