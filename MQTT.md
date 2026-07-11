@@ -162,7 +162,7 @@ All discovery payloads share a common block:
   "device": {
     "identifiers": ["battery-emulator-a1b2"],
     "manufacturer": "DalaTech",
-    "model": "BatteryEmulator",
+    "model": "Battery Emulator",
     "name": "battery-emulator-a1b2"
   },
   "availability": [{ "topic": "battery-emulator-a1b2/status" }],
