@@ -21,7 +21,6 @@ The main purpose of this implementation is better integration with popular home 
   * [SET_LIMITS](#set_limits)
   * [Opening and closing contactors](#opening-and-closing-contactors)
 - [QoS, retain and LWT](#qos-retain-and-lwt)
-- [Configuration reference](#configuration-reference)
 - [Running multiple Battery Emulators on one broker](#running-multiple-battery-emulators-on-one-broker)
 - [References](#references)
 
