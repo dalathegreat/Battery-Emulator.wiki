@@ -75,8 +75,46 @@ Warning events contain info that users might want to act upon. The system will t
 ### Error 🔴 
 Critical error events contain info about why the system has stopped operation. Incase it is no longer safe to continue using the battery, an error event will be generated and charging/discharging is set to 0W allowed. Check the Error event description for information on how to proceed or what to check. The front page of the webserver, plus the LED on the board will also turn red when an error event is active.
 
+## Cellmonitor
+Via this page you can keep track of all the cells in your battery. At the top of the page there is a quick readout of Min/Max/Deviation inside the battery. The view also has a grid view of all cells and their values, along with a graph at the bottom for quick visualization on how balanced the battery is. The two cells that are lowest and highest will be highlighted red for quicker identification where they are.
+
+![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/b03a0865-08e4-47f9-9472-1602ac02cf64)
+
+### Interpreting the values
+In general, the lower the voltage deviation in mV, the better. A battery with 10mV deviation is considerably healthier than one with 100mV deviation. Individual cells that are lower than the rest can be a sign of early stages of cellfailures/degradation/overheating, however, this depends heavily on the chemistry of the battery. Some chemistries like LMO can have way larger deviations at lower SOC% compared to NCM chemistries. 
+
+Deviations can also grow under heavy load. If you pull tens of kW out of the battery, the mV deviation usually increases. This is completely normal.
+
+The system will automatically go into a warning state incase a cellvoltage goes too high or too low. If this happens, an Event will be raised (see the event page), and further charging/discharging will be halted. 
+
+### Balancing status
+On some battery types (Nissan LEAF, Renault Zoe Gen2, more), we visualize the balancing status that the BMS sends in the graph view. You will see cyan colored bars for cells that balance, along with a text saying BALANCING when you hover over the cell.
+
+<img width="954" height="312" alt="image" src="https://github.com/user-attachments/assets/196174c1-c83a-46a0-b52e-88b4b9e2f0a3" />
+
+
+## Perform OTA Update
+Via this page you can update the software. [See the page OTA Update for more info how](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update)
+
+## Reboot Emulator
+This button will restart the emulator. Can be useful to get out of a latched error message blocking operation (critical cell condition, etc.). Pressing the button will prompt you, "Are you sure you want to reboot?"
+
+> [!Note]  
+> Rebooting the Emulator might open contactors! If you have configured the hardware to control contactors via GPIO (see [Automatic Contactor Control](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins)), they will absolutely open during a reboot! CAN controlled contactors have undefined behavior during reboot.
+
+> [!Note]  
+> Rebooting the Emulator might put your inverter in a fault state. Some inverters take the reboot without any issues (Fronius Gen24), but others can properly lock themselves (SMA Tripower), and require a reset on the inverter side to get going again. 
+
+## CAN logging
+See the page about [CAN logging](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging) for more information about the CAN logging function.
+
 ## Settings
-This page contains settings for how the battery should be used. They are the same settings you can put in via the 'settings_html.h' file. All settings can be changed on the fly.
+
+### Web Server Authentication
+This protection level is not particularly robust (Digest access authentication), however, it is sufficient to prevent non-malicious usage within the internal network on which it operates and the username and password are not sent in clear text. 
+To force web server authentication, you need to configure webserver_auth to true in `webserver.cpp` and specify http_username and http_password in `webserver.cpp`
+
+### Battery
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/fb09db6b-72e2-46cb-a9b4-c3e7dfbe738a)
 
@@ -144,39 +182,3 @@ Each line is tagged with a syslog **severity**: lines that originate from an eve
 > Remote syslog is not available on small-flash builds.
 
 
-## Cellmonitor
-Via this page you can keep track of all the cells in your battery. At the top of the page there is a quick readout of Min/Max/Deviation inside the battery. The view also has a grid view of all cells and their values, along with a graph at the bottom for quick visualization on how balanced the battery is. The two cells that are lowest and highest will be highlighted red for quicker identification where they are.
-
-![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/b03a0865-08e4-47f9-9472-1602ac02cf64)
-
-### Interpreting the values
-In general, the lower the voltage deviation in mV, the better. A battery with 10mV deviation is considerably healthier than one with 100mV deviation. Individual cells that are lower than the rest can be a sign of early stages of cellfailures/degradation/overheating, however, this depends heavily on the chemistry of the battery. Some chemistries like LMO can have way larger deviations at lower SOC% compared to NCM chemistries. 
-
-Deviations can also grow under heavy load. If you pull tens of kW out of the battery, the mV deviation usually increases. This is completely normal.
-
-The system will automatically go into a warning state incase a cellvoltage goes too high or too low. If this happens, an Event will be raised (see the event page), and further charging/discharging will be halted. 
-
-### Balancing status
-On some battery types (Nissan LEAF, Renault Zoe Gen2, more), we visualize the balancing status that the BMS sends in the graph view. You will see cyan colored bars for cells that balance, along with a text saying BALANCING when you hover over the cell.
-
-<img width="954" height="312" alt="image" src="https://github.com/user-attachments/assets/196174c1-c83a-46a0-b52e-88b4b9e2f0a3" />
-
-
-## Perform OTA Update
-Via this page you can update the software. [See the page OTA Update for more info how](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update)
-
-## Reboot Emulator
-This button will restart the emulator. Can be useful to get out of a latched error message blocking operation (critical cell condition, etc.). Pressing the button will prompt you, "Are you sure you want to reboot?"
-
-> [!Note]  
-> Rebooting the Emulator might open contactors! If you have configured the hardware to control contactors via GPIO (see [Automatic Contactor Control](https://github.com/dalathegreat/Battery-Emulator/wiki/Contactor-Control-via-GPIO-pins)), they will absolutely open during a reboot! CAN controlled contactors have undefined behavior during reboot.
-
-> [!Note]  
-> Rebooting the Emulator might put your inverter in a fault state. Some inverters take the reboot without any issues (Fronius Gen24), but others can properly lock themselves (SMA Tripower), and require a reset on the inverter side to get going again. 
-
-## CAN logging
-See the page about [CAN logging](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging) for more information about the CAN logging function.
-
-## Web Server Authentication
-This protection level is not particularly robust (Digest access authentication), however, it is sufficient to prevent non-malicious usage within the internal network on which it operates and the username and password are not sent in clear text. 
-To force web server authentication, you need to configure webserver_auth to true in `webserver.cpp` and specify http_username and http_password in `webserver.cpp`
