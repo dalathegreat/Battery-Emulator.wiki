@@ -25,8 +25,8 @@ When the board boots, it will attempt to connect to the wifi network you specifi
 
 Once the IP of the board has been determined, open a webbrowser on a device that is connected to the same home network, and type in the IP. This will open the Webserver user interface
 
-### B: Connect to the Access Point
-By default, there is an access point broadcasted by the board, called "BatteryEmulator". The default password is "123456789". It is strongly recommended to be changed in the webserver to improve cyber-security. 
+### B: Connect to the Wi-Fi access point (AP)
+By default, there is an AP broadcasted by the board, with the SSID `battery-emulator-xxxx` (containing the last two bytes of its MAC address). The default password is `123456789`. You have to change it in the webserver to improve cyber-security: when the AP is running with the factory-default password, it is automatically disabled after 5 minutes (raising a corresponding event). If a custom AP password has been set, it stays enabled indefinitely. Limiting the default-password AP to a short provisioning window mitigates the attack vector while keeping first-time setup and recovery access fully functional.
 
 After connecting your laptop/phone to this network, you can open a webbrowser and access the interface. To login, browse to the page [192.168.4.1](http://192.168.4.1), this will open the Webserver user interface.
 
