@@ -23,7 +23,6 @@ The main purpose of this implementation is better integration with popular home 
 - [QoS, retain and LWT](#qos-retain-and-lwt)
 - [Configuration reference](#configuration-reference)
 - [Running multiple Battery Emulators on one broker](#running-multiple-battery-emulators-on-one-broker)
-- [Migrating from older versions](#migrating-from-older-versions)
 - [References](#references)
 
 > **Note:** This page documents the MQTT implementation as found in `Software/src/devboard/mqtt/mqtt.cpp`. The behaviour described here matches recent builds (software version `10.x`). Older releases (`7.x` and earlier) behave differently — see [Migrating from older versions](#migrating-from-older-versions).
@@ -346,10 +345,10 @@ Runtime settings (set in the Webserver, stored in NVS):
 | MQTT username / password | empty | Leave empty for anonymous |
 | HA auto-discovery | off | Publishes `homeassistant/...` config topics |
 | Transmit all cell voltages | off | Enables `spec_data` and `balancing_data` |
-| Topic name | `BE` | NVS key `MQTTTOPIC` |
-| Object-id prefix | `be_` | NVS key `MQTTOBJIDPREFIX` |
-| Device name | `Battery Emulator` | NVS key `MQTTDEVICENAME` |
-| HA device id | `battery-emulator` | NVS key `HADEVICEID` |
+| Topic name | Hostname | NVS key `MQTTTOPIC` |
+| Object-id prefix | Hostname_ | NVS key `MQTTOBJIDPREFIX` |
+| Device name | Hostname | NVS key `MQTTDEVICENAME` |
+| HA device id | Hostname | NVS key `HADEVICEID` |
 | Remote BMS reset | off | NVS key `REMBMSRESET`; gates the `BMSRESET` command |
 
 Compile-time / fixed values:
@@ -363,49 +362,8 @@ Compile-time / fixed values:
 
 # Running multiple Battery Emulators on one broker
 
-Multiple Battery Emulators can share the same MQTT broker, but **they do not separate themselves automatically** — out of the box they will collide. Only the MQTT client ID is unique by default (`BatteryEmulatorClient-<hostname>`, where the default hostname is `esp32-XXXXXX`), which is enough to stop the broker from disconnecting them, but everything used for data and Home Assistant comes from four values that default to the same fixed strings on every unit:
+Multiple Battery Emulators can share the same MQTT broker, and they separate themselves automatically because MQTT topic name, Prefix for MQTT object ID, HA device name and HA device ID will all default to the hostname (which defaults to `battery-emulator-xxx` if not changed).
 
-| Field | NVS key | Default | Used for |
-| ----- | ------- | ------- | -------- |
-| Topic name | `MQTTTOPIC` | `BE` | All publish topics, the `command/+` subscription, and the LWT topic |
-| Object-ID prefix | `MQTTOBJIDPREFIX` | `be_` | Entity IDs and the button/cell-voltage `unique_id`s |
-| HA device name | `MQTTDEVICENAME` | `Battery Emulator` | Display name of the device in Home Assistant |
-| HA device ID | `HADEVICEID` | `battery-emulator` | `device.identifiers` — how Home Assistant groups entities into a device |
-
-## What collides if you leave the defaults
-
-Two emulators with default settings will:
-
-- Publish to the **same topics** (`BE/info`, `BE/spec_data`, `BE/events`, …), so their data interleaves and overwrites each other.
-- Subscribe to the **same** `BE/command/+`, so a single `PAUSE` / `STOP` / `BMSRESET` / `SET_LIMITS` command controls **both** boards at once.
-- Share the **same LWT** topic `BE/status`, so one going offline marks the shared availability offline.
-- Produce **identical Home Assistant discovery** — same `unique_id`s and, critically, the same `device.identifiers`. Home Assistant therefore merges everything under a **single device**, with the two boards fighting over each entity's state. The result is one device showing flapping/conflicting values, not two batteries.
-
-## How to run multiple cleanly
-
-Enable **"Customized MQTT topics"** in the webserver and give each emulator its own values. Which fields matter for what:
-
-- **Topic name** — make it unique. This separates all data, command and LWT topics, and makes the sensor/event/cell `unique_id`s distinct (most are built as `<topic_name>_<entity>`).
-- **Object-ID prefix** — make it unique. Button `unique_id`s are `<prefix><command>` and do **not** include the topic name, so without a unique prefix the HA buttons (`be_PAUSE`, etc.) still collide even if the topics differ.
-- **HA device ID** — make it unique. This is the one most easily missed: without it, Home Assistant still groups every unit's entities under one device even when the topics and prefixes are unique.
-- **HA device name** — cosmetic, but set it too so the devices are distinguishable in the UI.
-
-In short, a unique **topic name + object-ID prefix + HA device ID** per unit is the minimum for clean separation, plus a unique device name for readability.
-
-> **Note:** the legacy hostname-based naming mode (the compile-time `mqtt_manual_topic_object_name` flag) auto-derives the topic name, prefix and device name from the hostname, but still hardcodes the HA device ID to `battery-emulator`. As a result, even that mode would merge all units under one Home Assistant device. There is currently no automatic per-device derivation of the HA device ID.
-
-# Migrating from older versions
-
-If you are upgrading from a `7.x` (or earlier) installation, note the following behavioural changes:
-
-- **MQTT client library changed** from PubSubClient to the native ESP-IDF `esp-mqtt` client. The old warning about QoS ≥ 1 crashing the message queue no longer applies in the same way.
-- **Cell voltages and pack/cell voltages in `info` and `spec_data` are now floats in volts**, not integer millivolts. Update any Home Assistant value templates accordingly (a value that used to read `3787` now reads `3.787`).
-- **JSON keys renamed:** `StateOfHealth` → `state_of_health`. In `BE/events`, `milis` → `millis`, and `last_event` was removed.
-- **Retain behaviour changed:** state topics are no longer retained; only discovery configs and the LWT are.
-- **More data published:** `BE/info` now carries many more fields, and new `BE/balancing_data` (+ `_2`) topics exist. Second-battery data is published with a `_2` suffix.
-- **Configuration moved from compile-time `#define`s to runtime settings.** Topic name, object-id prefix, device name and device id are now editable in the Webserver and stored in NVS, rather than via `MQTT_MANUAL_TOPIC_OBJECT_NAME` / `HA_AUTODISCOVERY` in `user_settings.h`.
-- **New Home Assistant Button entities** are auto-discovered for the supported commands.
-- **The four Tesla-specific commands were removed** from the command handler.
 
 # References
 
