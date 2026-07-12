@@ -55,7 +55,7 @@ The default values allow for a 400V EV battery to be used. If you are using a lo
 
 By default the battery will appear as a HV2600 battery. If you want to change this, the following enumerations have been successfully tested:
 
-- FoxESS battery type: **82** is HV2600 V2, **83** is ECS4100 (BMS main controller)
+- FoxESS battery type: **82** is HV2600 V1, **83** is ECS4100, **84** is HV2600 V2 (BMS main controller)
 - FoxESS battery subtype: **130** is HV2600 V1, **131** is ECS4100 v1, **132** is HV2600 V2 (the attached sub-stacks)
 
 <img width="948" height="428" alt="image" src="https://github.com/user-attachments/assets/c1ba7a23-c589-47d3-860e-8e9acd17871e" />
