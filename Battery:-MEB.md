@@ -189,8 +189,8 @@ BATTERY_TYPE 131
 The connection is indicated as a VDA c-lock connection size NW16.
 After some searching i found these at Autodock for a few Euro's.
 See picture below, they fit perfect.
-<img width="900" height="900" alt="20260526_165440" src="https://github.com/user-attachments/assets/10c76104-315a-4c75-a329-149e16fd8354" />
-<img width="900" height="900" alt="20260526_165433" src="https://github.com/user-attachments/assets/6b1bb225-c4e2-4a42-9558-e23f8ce0e8a2" />
+<img width="600" height="700" alt="20260526_165440" src="https://github.com/user-attachments/assets/10c76104-315a-4c75-a329-149e16fd8354" />
+<img width="600" height="700" alt="20260526_165433" src="https://github.com/user-attachments/assets/6b1bb225-c4e2-4a42-9558-e23f8ce0e8a2" />
 
 
 
