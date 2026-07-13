@@ -22,4 +22,7 @@ In this mode, charging up to 5.0A is allowed. Current can be lowered manually vi
 > If one cell is below 2000mV, the function disables instantly. It is not safe to recover such an undercharged cell.
 
 ## Notes on SOC
-Some inverters wont charge if SOC is 0.xx%. Use the Scaled SOC feature, and set minSOC to -15%. This will force SOC to appear higher towards t he inverter, and allow it to hopefully charge
+Some inverters wont charge if SOC is 0.xx%. Use the Scaled SOC feature, and set minSOC to -10%. This will force SOC to appear higher towards t he inverter, and allow it to hopefully charge
+
+<img width="309" height="191" alt="image" src="https://github.com/user-attachments/assets/605995e7-f08f-41ae-8924-98c2e6cbf8df" />
+
