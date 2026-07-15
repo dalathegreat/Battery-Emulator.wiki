@@ -19,6 +19,7 @@ Most Solis inverters support a wide battery voltage range. Nevertheless, you sho
 * S6-EH1P(3.8-11.4)K-H-US ✅
 * S6-EH3P(3-10)K-H-AU ✅
 * S6-EH3P20K-H ✅
+* S6-EH3P50K-H ✅
 * S6-EH3P29.9 K-H ✅ 
 * S6-EH3P(3-10)K-H-EU ✅ 
 * S6-EH3P(3-10)K2-H (testers wanted, please report back!)
