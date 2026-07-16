@@ -73,7 +73,7 @@ Below are some products you can use to increase the resilience of your CAN/RS485
 | PHOENIX CONTACT CAN Repeater IXXAT |  [Ebay](https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2332490.m570.l1313&_nkw=PHOENIX+CONTACT+CAN+Repeater+IXXAT&_sacat=0)   |
 | Phoenix contact  PSI-REP-DNET CAN - Repeater | [Datasheet](https://www.phoenixcontact.com/en-pc/products/repeater-psi-rep-dnet-can-2313423)
 
-Example CAN isolator in use:
+Example of CAN isolator in use, and PE connections between elements:
 
 <img width="1350" height="787" alt="image" src="https://github.com/user-attachments/assets/ec1bf2cd-3c1c-4419-9b00-90097b8ba9b3" />
 
