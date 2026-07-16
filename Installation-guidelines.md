@@ -68,23 +68,23 @@ Example: Shipping container
 
 
 ## Wires and fuses
-## Wire gauge
+### Wire gauge (cross sectional area)
 DC wire sizing is a very important part of planning your battery build. Most inverters accept 6mm² or 10mm²(check your inverter manual for more info), but most EV packs are 50mm². This creates a small problem, you will need to step down this wire size. When stepping down, it's a good idea to install fuses directly near the battery, to protect your wiring. 
 
 Note: Since multiple people have assumed 4-way connecting blocks to be 2x2, resulting in short circuit, please make sure to double check continuity for all components before installing!
 
-* When selecting the hardware (wires,fuses,switches), make sure they are rated for the voltages in your system. Hardware designed for solar will often work great with EV batteries. Do note that if you are using an 800V battery, you need to buy hardware that is capable of 1000VDC, it is not enough to go with 500VDC certification.
+* When selecting the hardware (wires, fuses, switches), make sure they are rated for the DC voltages in your system. Hardware designed for solar will often work great with EV batteries. Do note that if you are using an 800V battery, you need to buy hardware that is capable of 1000VDC, it is not enough to go with 500VDC certification.
 
-* Also keep in mind that longer DC cabling will cause larger voltage drops. Try to keep the DC wiring run as short as possible. 20-30meter is doable, but if you start to go longer distances (80m?), you will need to have a much larger diameter wire to avoid voltage drop. For instance 10-25mm² might be required when going longer distances. Use a voltage drop cabling calculator suited for your country to see how large diameter you need for a specific distance. 
-   * 12V control/signal wire has the same limitations, increase cable area to be able to go longer distances. Use a calculator.
+* Also keep in mind that longer DC cabling will cause larger voltage drops. Try to keep the DC wiring run as short as possible. 20-30meter is acceptable, but if you start to go longer distances (80m?), you will need to have a much larger cross sectional area wire to avoid power losses. For instance 10-25mm² might be required when going longer. Use a voltage drop cabling calculator suited for your country to see the correct cable sizing you need for a specific distance. To get a picture of how much loss you can accumulate over various length of Cu and Al cabling, [check out this calculator](https://docs.google.com/spreadsheets/d/1rSTNwgxBgrDaf8wo9_7r2cqsKLavUIEs/edit?usp=sharing&ouid=100957746627782596285&rtpof=true&sd=true) (ymmv, this is purely informational!). Around 1% of loss can be acceptable.
+   * 12V control/signal wire has the same limitations, increase cable cross sectional area to be able to go longer distances. Use a calculator.
    * CAN communication at 500kbps is good for 100meter max!
 
 * DC cabling should also be installed in a conduit, to avoid any external factors damaging the insulation around the wires. The conduit material can either be plastic or aluminium, depends on what's typical in your region.
 
-* Avoid installing communication wires next to high voltage wiring, in order to avoid signal interference. Keep 300mm distance between AC / DC / CAN cabling at all times when possible to avoid interference
+* Avoid installing communication wires next to high voltage wiring, in order to avoid signal interference. Keep 300mm distance between AC / DC / CAN cabling at all times when possible to avoid interference.
 
 > [!CAUTION]
-> Verify polarity of HV system before wiring it to the inverter. Many EV batteries don't have markings which side is +/-, so doing a test run without the inverter connected is a good idea to ensure polarity. Incorrect polarity will destroy your system
+> Verify polarity of HV system before wiring it to the inverter. Many EV batteries don't have markings which side is +/-, so doing a test run without the inverter connected is a good idea to ensure polarity. Incorrect polarity will destroy your system.
 
 Example, 50mm² cable stepped down to 10mm², and at the same time fused off with a 25A solar DC ceramic fuse
 
@@ -139,7 +139,7 @@ Don't buy cheap products from AliExpress unless you intend to burn your house do
 
 
 #### Disconnect switches
-Some countries have legislation that dictate a need for DC disconnect switches (also known as DC isolation switch). The idea behind this is that these switches will be installed in a place where first responders and firefighters can easily turn off your solar/battery combination. Check your local legislation to see if this is required in your area
+Some countries have legislation that dictate a need for DC disconnect switches (also known as DC isolation switch). The idea behind this is that these switches will be installed in a place where first responders and firefighters can easily turn off your solar/battery combination. Check your local legislation to see if this is required in your area.
 
 <img width="600" height="600" alt="1170104_1_5" src="https://github.com/user-attachments/assets/ea8b7746-1911-48f4-a694-e6193fcf6eb6" />
 
