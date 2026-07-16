@@ -75,5 +75,6 @@ Below are some products you can use to increase the resilience of your CAN/RS485
 
 Example CAN isolator in use:
 
-<img alt="image" src="https://github.com/user-attachments/assets/803da193-8c8a-49a8-b9ca-38cadd919b1d" />
+<img width="1350" height="787" alt="image" src="https://github.com/user-attachments/assets/ec1bf2cd-3c1c-4419-9b00-90097b8ba9b3" />
+
 
