@@ -10,7 +10,7 @@ Even lightning strikes that occur a kilometer away can produce electromagnetic s
 * **CAN Transceivers:** The transceiver chips that handle communication on the CAN bus are especially vulnerable to surge damage, which can result in communication errors or permanent failure. Inverters usually have rugged designs, but automotive BMS were never intended to be tied to the ground this way, so similar protection is often lacking.
 * **Modbus Inputs:** Just like CAN transceivers, Modbus communication ports can take damage from surge voltages, leading to miscommunication or failure in the system's data exchange.
 * **Signal Wires:** Long runs of signal cables can act as antennas, picking up electromagnetic pulses (EMPs) from nearby lightning strikes, which may induce damaging voltages into the system.
-* **Independent PE connections:** Earth points can quickly come to different potentials during thunderstorms. When lightning hits the ground nearby, if PE connection is not common, the interconnected equipment may see tens of thousands of Volts between their grounds for a moment, just enough to instantly damage the components.
+* **Separate PE connections:** Earth points can quickly come to different potentials during thunderstorms. When lightning hits the ground nearby, if PE connection is not common, the interconnected equipment may see tens of thousands of Volts between their grounds for a moment, just enough to instantly damage the components.
 
 ## How to troubleshoot a damaged system
 
