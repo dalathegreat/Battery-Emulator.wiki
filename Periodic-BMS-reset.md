@@ -11,8 +11,6 @@ The purpose is to force the BMS to recalculate SOC and clear drift/memory leaks 
 - [Dacia Spring / Renault K-ZE](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Dacia-Spring-%E2%80%90-Renault-K%E2%80%90ZE)
 - various Renault types
 
-
-
 ### GPIO behavior
 
 The `BMS_POWER` pin is only configured as an output and driven **HIGH** at boot if **at least one** of the following is true:
@@ -21,10 +19,20 @@ The `BMS_POWER` pin is only configured as an output and driven **HIGH** at boot 
 - *Remote BMS reset via MQTT allowed* is enabled, **or**
 - the board forces it on (only the Stark CMR board does this).
 
-If none of these apply, the initialization block is skipped entirely — the pin is never set as an output and therefore stays low/floating. This is why the pin is not driven high unless one of these options is enabled.
+If none of these apply, the initialization block is skipped entirely — the pin is never set as an output and therefore stays low/floating. This is why the pin is not driven high unless one of these options is enabled, and this is why when you don't use this feature, you will have to power your BMS directly
 
-Both options behave identically with respect to the pin: enabling **"Periodic BMS reset every 24h"** or **"Remote BMS reset via MQTT allowed"** alone is enough to drive the pin HIGH at boot, exactly like the periodic option. There is a brief window during startup, before this init runs, where the pin is not yet driven; expect a short low/indeterminate period at power-on before it goes HIGH. (On the Stark CMR board the pin is always HIGH at boot regardless of either option.)
+Both options behave identically with respect to the pin: enabling **"Periodic BMS reset every 24h"** or **"Remote BMS reset via MQTT allowed"** alone is enough to drive the pin HIGH at boot, exactly like the periodic option. 
 
+The configured pin will remain **HIGH** during regular reboots and OTA in case BMS Reset is configured as the following:
+
+- LilyGo T-2CAN: GPIO3 and GPIO2 (both the default and the option)
+- LilyGo T-CAN485: only GPIO25
+- Waveshare ESP32‐S3‐RS485‐CAN: GPIO6 (default and only option)
+- BECom: GPIO1 (default and only option)
+- Stark CMR: GPIO23 (by hardware) and GPIO25
+
+In other cases there may be a brief window during startup, before this init runs, where the pin is not yet driven; expect a short low/indeterminate period at power-on before it goes HIGH.
+    
 ### Reset sequence
 
 When a reset runs (via MQTT, the HA button, or the 24h timer), the pin goes **LOW** for the configured duration, then HIGH again:
