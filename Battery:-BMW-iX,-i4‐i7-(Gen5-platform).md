@@ -71,7 +71,7 @@ The connector is referred to as A332*1B. The following connections must be made.
 | Pin | Mandatory/Optional | Description                            | Connection  Information                     |
 |-----|--------------------|----------------------------------------|---------------------------------------------|
 | 1   | M                  | Supply, terminal 30                    | 12V                                         |
-| 2   | O                  | Ground                                 | GND                                         |
+| 2   | M                  | Ground                                 | GND                                         |
 | 3   | M                  | Terminal 30c signal                    | 12V                                         |
 | 4   | M                  | Wake-up signal                         | 12V                                         |
 | 5   | -                  | not used                               |                                             |
