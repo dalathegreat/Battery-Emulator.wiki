@@ -48,8 +48,7 @@ The MG4 battery has an HV connector (Orange), and a 12 pin Low Voltage signal co
 
 ![39d3687d-7d61-4841-a597-aa59d4bf7a2a](https://github.com/user-attachments/assets/72f9c20d-9ba6-4e33-b265-d71948dd2923)
 
-<img width="545" height="382" alt="mg4LV" src="https://github.com/user-attachments/assets/9e5c4138-e508-4b6b-939f-37065e6e7f13" />
-
+<img width="545" height="382" alt="MG4_LV" src="https://github.com/user-attachments/assets/9081d58b-6734-4354-ba69-618edd2eb096" />
 
 This is the Low voltage connector plug: https://www.aliexpress.com/item/1005004677986133.html
 
@@ -64,7 +63,8 @@ Lots of useful information here: [MG4 ESS SM.pdf](https://github.com/user-attach
 
 ### Power connections
 
-The battery needs a 12V-14V supply, and draws 600mA continuous with the contactors closed, and ~3A briefly when closing the contactors. 
+The battery needs a 12V-14V supply to pins 1 & 3, and draws 600mA continuous with the contactors closed, and ~3A briefly when closing the contactors. 
+On the 49.1kWh pack, the pin 4 IgnRelay also requires 12V before the contactors will close.
 
 To reduce potential issues with the isolation measurement, it is preferable to have a 12V supply that is isolated from the grid (eg, powered from a 2-pin double-insulated adapter).
 
