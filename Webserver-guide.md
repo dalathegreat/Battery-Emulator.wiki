@@ -150,7 +150,10 @@ If enabled, the system will rescale SOC% between the configured min/max-percenta
 - Max charge speed (A)
 - Max discharge speed (A)
 
-This setting caps the amount of power that can go in/out of the battery. Even though most EV packs can push out hundreds of ampere, most inverters will not handle so large amounts of current. Some inverters even stop functioning in case they see allowed a large value. By default this is set to 30A on charge and discharge. Set this value to correspond to the parameters of your inverter, the wiring or the fuses in your system (whichever the lowest). It is important for these numbers to be correct, in order for the filters to operate correctly.
+This setting caps the amount of power that can go in/out of the battery. Even though most EV packs can push out hundreds of ampere, most inverters will not handle so large amounts of current. Some inverters even stop functioning in case they see allowed a large value. By default this is set to 30A on charge and discharge. Set this value to correspond to the parameters of your inverter (Inverter Power / Vmin), the wiring or the fuses in your system (whichever the lowest). It is important for these numbers to be correct, in order for the filters to operate correctly. 
+
+> [!TIP]
+> If you have a 3kW inverter, the Max charge/discharge speed would be 3000W / 300Vmin = 10A
 
 #### Manual charge voltage limits
 
