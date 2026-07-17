@@ -1,3 +1,7 @@
+<img width="578" height="187" alt="image" src="https://github.com/user-attachments/assets/9d191ca9-8fa5-48a6-8eff-e7c5339eaa73" />
+
+
+
 ## Webserver
 You can interact with the Battery-Emulator via the built in Webserver. Here you can check battery status, change battery settings, update the software over-the-air, check active events, monitor cellvoltages plus much more! It is easy to commission a new system, and the preferred way to monitor a newly setup battery system.
 
