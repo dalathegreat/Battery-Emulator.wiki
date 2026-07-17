@@ -1,7 +1,3 @@
-<img width="578" height="187" alt="image" src="https://github.com/user-attachments/assets/9d191ca9-8fa5-48a6-8eff-e7c5339eaa73" />
-
-
-
 ## Webserver
 You can interact with the Battery-Emulator via the built in Webserver. Here you can check battery status, change battery settings, update the software over-the-air, check active events, monitor cellvoltages plus much more! It is easy to commission a new system, and the preferred way to monitor a newly setup battery system.
 
@@ -23,24 +19,23 @@ When the board boots, it will attempt to connect to the wifi network you specifi
 
 ![image](https://github.com/user-attachments/assets/b84b4c7a-2b54-4343-a2fc-57ba555b9ab0)
 
-- Connect via USB and read out the serial print via a serial terminal. When the board boots, it will post which IP address it got assigned to. If you only see ????? in the terminal, change the baud rate from 9600 to 115200
-- Check your router info. Incase your home router has a login page (typically 192.168.1.1), you can via this see what devices are connected to your home network. The board will show up as esp32-xxxxx in your DHCP leases table.
-- Bruteforce guessing. If your PC has the IP 192.168.1.10 , you can typically just replace the last number with a few numbers up/down and this way get a connection. For instance if your PC is 192.168.1.10 and the only other device on the network, the emulator might get the next available address, 192.168.1.11
+- Connect via USB and read out the serial print via a serial terminal. When the board boots, it will post which IP address it got assigned to. If you only see ????? in the terminal, change the baud rate from 9600 to 115200.
+- Check your router info. Incase your home router has a login page (typically 192.168.1.1), you can via this see what devices are connected to your home network. The board will show up as `battery-emulator-a1b2` in your DHCP leases table.
 
 Once the IP of the board has been determined, open a webbrowser on a device that is connected to the same home network, and type in the IP. This will open the Webserver user interface
 
 ### B: Connect to the Wi-Fi access point (AP)
-By default, there is an AP broadcasted by the board, with the SSID `battery-emulator-xxxx` (containing the last two bytes of its MAC address). The default password is `123456789`. You have to change it in the webserver to improve cyber-security: when the AP is running with the factory-default password, it is automatically disabled after 5 minutes (raising a corresponding event). If a custom AP password has been set, it stays enabled indefinitely. Limiting the default-password AP to a short provisioning window mitigates the attack vector while keeping first-time setup and recovery access fully functional.
+By default, there is an AP broadcasted by the board, with the SSID `battery-emulator-a1b2` (containing the last two bytes of its MAC address). The default password is `123456789`. You have to change it in the webserver to improve cyber-security: when the AP is running with the factory-default password, it is automatically disabled after 5 minutes (raising a corresponding event). If a custom AP password has been set, it stays enabled indefinitely. Limiting the default-password AP to a short provisioning window mitigates the attack vector while keeping first-time setup and recovery access fully functional.
 
 After connecting your laptop/phone to this network, you can open a webbrowser and access the interface. To login, browse to the page [192.168.4.1](http://192.168.4.1), this will open the Webserver user interface.
 
-If you don't plan to use the Access Point on a regular basis, disable it. Not only the system will be more secure, but it will also consume less energy plus the board will run 10 degrees cooler because the radio will not be transmitting continuously. Bonus: less radio interference.
+If you don't plan to use the Access Point on a regular basis, disable it. Not only the system will be more secure, but it will also consume less energy plus the board will run 10 degrees cooler because the radio will not be transmitting continuously. Bonus: less radio interference. 
 
 > [!TIP]  
 > If you disabled the Access Point earlier and need to use it again without having access to the home network, you can [turn it back on with the BOOT button](https://github.com/dalathegreat/Battery-Emulator/wiki/BOOT-button-functions#start-wi-fi-access-point) on the board.
 
 > [!TIP]  
-> You can improve signal quality on the LilyGo board by adding an external Wifi antenna. You can easily salvage one from an old router. There is a SMD resistor that needs to be moved in order for the board to use the external antenna
+> You can improve signal quality on the LilyGo board by adding an external Wifi antenna. You can easily salvage one from an old router. There is a SMD resistor that needs to be moved in order for the board to use the external antenna.
 
 ![image](https://github.com/user-attachments/assets/31867de0-66a2-4674-a80c-a9193d389e9b)
 
@@ -92,15 +87,17 @@ Deviations can also grow under heavy load. If you pull tens of kW out of the bat
 The system will automatically go into a warning state incase a cellvoltage goes too high or too low. If this happens, an Event will be raised (see the event page), and further charging/discharging will be halted. 
 
 ### Balancing status
+
 On some battery types (Nissan LEAF, Renault Zoe Gen2, more), we visualize the balancing status that the BMS sends in the graph view. You will see cyan colored bars for cells that balance, along with a text saying BALANCING when you hover over the cell.
 
 <img width="954" height="312" alt="image" src="https://github.com/user-attachments/assets/196174c1-c83a-46a0-b52e-88b4b9e2f0a3" />
 
-
 ## Perform OTA Update
+
 Via this page you can update the software. [See the page OTA Update for more info how](https://github.com/dalathegreat/Battery-Emulator/wiki/OTA-Update)
 
 ## Reboot Emulator
+
 This button will restart the emulator. Can be useful to get out of a latched error message blocking operation (critical cell condition, etc.). Pressing the button will prompt you, "Are you sure you want to reboot?"
 
 > [!Note]  
@@ -109,24 +106,33 @@ This button will restart the emulator. Can be useful to get out of a latched err
 > [!Note]  
 > Rebooting the Emulator might put your inverter in a fault state. Some inverters take the reboot without any issues (Fronius Gen24), but others can properly lock themselves (SMA Tripower), and require a reset on the inverter side to get going again. 
 
-## CAN logging
-See the page about [CAN logging](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging) for more information about the CAN logging function.
+
 
 ## Settings
 
 ### Web Server Authentication
+
 This protection level is not particularly robust (Digest access authentication), however, it is sufficient to prevent non-malicious usage within the internal network on which it operates and the username and password are not sent in clear text. 
-To force web server authentication, you need to configure webserver_auth to true in `webserver.cpp` and specify http_username and http_password in `webserver.cpp`
+
+### Inverter config
+
+<img width="578" height="187" alt="image" src="https://github.com/user-attachments/assets/9d191ca9-8fa5-48a6-8eff-e7c5339eaa73" />
+
+From the appropriate dropdown lists you select the Inverter protocol and the interface you wish the Emulator to talk with your inverter.
+
+The "Ramp up charge limits gradually" filter smooths sudden increases in the battery's charge power limits before sending them to the inverter to prevent oscillation, using a low pass filter in the software. For this to properly work, you have set correctly your battery charge/discharge limits as described further.
 
 ### Battery
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/fb09db6b-72e2-46cb-a9b4-c3e7dfbe738a)
 
 #### Battery Capacity
+
 How much energy can your battery store? Some batteries autodetect this via CAN communication, but for some battery types that do not have this it is good to manually define the value so that your inverter knows how large the battery is.
 
 #### Rescale SOC%
-Increases battery life. If enabled, the system will rescale SOC% between the configured min/max-percentage. By not using the entire battery, the amount of cycles the battery can last increases. Good practice is to use this feature, and restrict SOC% between 20-80%.
+
+If enabled, the system will rescale SOC% between the configured min/max-percentage. By not using the entire battery, the amount of cycles the battery can last increases. Good practice is to use this feature, and restrict SOC% between 20-80%, however, scaling SOC max too low may cause oscillations when charge approaches the scaled 100%. If you run into this, enable "Ramp up charge limits gradually" in "Inverter config" and raise SOC max percentage to 100%.
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/7fbe14b7-6e74-4aed-9db4-1b3e362618ca)
 
@@ -140,41 +146,48 @@ Increases battery life. If enabled, the system will rescale SOC% between the con
 > Starting from software 8.10.0, it is now possible to do [negative rescaling](https://github.com/dalathegreat/Battery-Emulator/pull/1040)
 
 #### Battery charge/discharge limit
+
 - Max charge speed (A)
 - Max discharge speed (A)
 
-This setting artificially limits the amount of power that can go in/out of the battery. Even though most EV packs can push out hundreds of ampere, most inverters will not handle so large amounts of current. Some inverters even stop functioning in case they see allowed a large value. By default this is set to 30A on charge and discharge. You can decrease this value if the wiring or any fuses in your system cannot handle the amount of power. You can also increase this value if you have a high power inverter that becomes limited by the setting.
+This setting caps the amount of power that can go in/out of the battery. Even though most EV packs can push out hundreds of ampere, most inverters will not handle so large amounts of current. Some inverters even stop functioning in case they see allowed a large value. By default this is set to 30A on charge and discharge. Set this value to correspond to the parameters of your inverter, the wiring or the fuses in your system (whichever the lowest). It is important for these numbers to be correct, in order for the filters to operate correctly.
 
 #### Manual charge voltage limits
+
 Disabled by default. This option can be enabled to manually limit min/max voltage in the system. Note that not all inverters support voltage based limits, the setting was primarily developed for BYD_CAN. If left disabled, the system will automatically use the entire voltage range of your battery (unless Rescale SOC% is enabled)
 
 ![image](https://github.com/user-attachments/assets/16184922-ff83-4cc4-9705-68422cc695c4)
 
 ### Log
+
 When **General logging via Webserver** (or SD-card logging) is enabled, a **Log** button appears on the front page. This page streams the general debug log from the emulator, and lets you **Refresh** the data, **Export to .txt**, and **Delete the log file**.
 
 > [!NOTE]
 > Logging adds overhead. Webserver and SD-card logging are fine for troubleshooting, but USB-serial logging in particular can cause performance issues and should be left off during normal operation.
 
 ### Logging destinations (USB, SD card and syslog)
+
 Battery-Emulator keeps two independent log streams: **general logging** (human-readable status/debug text) and **CAN message logging** (the raw bus traffic covered under CAN logging above). General logging can be sent to any combination of four sinks — the Webserver [Log](#log) page, USB serial, an SD card, and a remote syslog server — while CAN message logging can additionally be written to USB serial or an SD card. All of these are toggled under Settings → Debug options, and every general-log line is prefixed with an uptime timestamp (`seconds.milliseconds`).
 
 > [!NOTE]
 > Logging is entirely optional and off by default. Enable only the sinks you actually need — each one adds processing overhead, and USB serial in particular is best left off during normal operation.
 
 #### USB serial
+
 **General logging via USB serial** and **CAN message logging via USB serial** stream the log live over the USB cable. Open a serial terminal on the connected computer at **115200 baud** to watch it in real time. This is the quickest way to see what the board is doing during bring-up, but it is also the heaviest option.
 
 > [!WARNING]
 > USB serial logging causes performance issues and should be avoided if possible — especially CAN message logging, which prints every incoming and outgoing frame.
 
 #### SD card
+
 On hardware that has an µSD slot, **General logging to SD card** and **CAN message logging to SD card** persist the log across reboots. Entries are buffered in RAM and flushed to two files in the card root: general logging to **`/log.txt`** and CAN traffic to **`/canlog.txt`**. You can download or clear these files from the browser — the general log via the [Log](#log) page's *Export to .txt* / *Delete log file* buttons, and the CAN log via the [CAN logger](#can-logging) page. Because it survives power cycles, SD logging is the best option for catching an intermittent fault that only shows up after hours of running.
 
 > [!NOTE]
 > SD logging only works on SD-equipped boards, and on hardware where the slot pins are shared the µSD slot must first be enabled under the Hardware config. CAN-to-SD logging is high-volume and adds load, so enable it only while actively troubleshooting.
 
 #### Remote syslog
+
 **General logging to syslog server** forwards each general-log line as a UDP **syslog** datagram in **RFC 5424** format to a server of your choice — handy for aggregating logs from a permanently installed system into an existing logging/monitoring setup. Configure the **server IP**, **UDP port** (default 514) and **facility** (0–23, default 1 = user) under Debug options.
 
 Each line is tagged with a syslog **severity**: lines that originate from an event carry that event's level (error → *err*, warning → *warning*, firmware update → *notice*, info → *info*), and all other lines are sent as *debug*. The datagram uses the board's hostname and an app-name of `BatteryEmulator`, and it leaves the timestamp field empty (NILVALUE `-`) so the receiving syslog server stamps each message on arrival. Datagrams can only be received while the board is joined to the Wi-Fi.
@@ -184,5 +197,12 @@ Each line is tagged with a syslog **severity**: lines that originate from an eve
 
 > [!NOTE]
 > Remote syslog is not available on small-flash builds.
+
+#### CAN logging
+
+See the page about [CAN logging](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging) for more information about the CAN logging function.
+
+
+
 
 
