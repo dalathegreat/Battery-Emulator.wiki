@@ -10,6 +10,8 @@
 * A-ES :heavy_check_mark: 
 * A-BP :heavy_check_mark: 
 
+Note: Some Goodwe inverters require an activation code that must be purchased to enable battery mode. Activation code is expensive!
+
 There are probably more compatible GoodWe inverters, feel free to add confirmed working ones to the list!
 
 > [!IMPORTANT]
