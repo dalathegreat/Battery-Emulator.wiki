@@ -29,13 +29,10 @@ Here is a list of all different BMW iX batteries, and their specifications / vol
 | Total weight                                        | 649 kg | 521 kg | 436 kg | | 518 kg | 500.9 kg | 564.5 kg | | |
 | Cooling system                                      | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant |
 
-<figure>
-    <img src="https://github.com/user-attachments/assets/a5e87534-044c-489e-a761-210db6ac2065"
-         alt="SE11">
-    <figcaption>SE11 battery being transported on a trailer</figcaption>
-</figure>
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a5e87534-044c-489e-a761-210db6ac2065" alt="SE11" width="600"><br>
+  <em>SE11 battery being transported on a trailer</em>
+</p>
 
 ## Software configuration
 For this battery type, use the option called "BMW iX and i4-7 platform" under the "Battery Protocol" setting.
@@ -58,11 +55,10 @@ The low-voltage connector on the outside of the pack is a Hirschmann 805-587-545
 
 If you are having trouble sourcing the Hirschmann connector, a cheap alternative can be found on Aliexpress. [Purchase Link](https://nl.aliexpress.com/item/1005005722083920.html) . IMPORTANT SIDE NOTE: its available in 2 different types. The difference is the locating pin. Be sure to order the one with the locating pin on the 8-16 side, and not on the 1-9 side.
 
-<figure>
-    <img src="https://github.com/user-attachments/assets/86b6118d-5d22-4e34-bec4-0d5ff918a76f"
-         alt="Hirschmann 805-587-545">
-    <figcaption>Hirschmann connector with locating pin on the 8-16 side</figcaption>
-</figure>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/86b6118d-5d22-4e34-bec4-0d5ff918a76f" alt="Hirschmann 805-587-545"><br>
+  <em>Hirschmann connector with locating pin on the 8-16 side</em>
+</p>
 
 Some packs have the LV connection at the front of the pack and appear to use a back to back connector instead.
 
@@ -135,11 +131,10 @@ These connections need to be made to the contactors inside the SME (BMW's name f
   Alternatively, the connections can be made by cutting or soldering to the 6 cables. The 3 grounds can be shared between the contactors. If you decide to combine the 3 grounds, you are left with 4 cables to be connected to the battery emulator.
 </details>
 
-<figure>
-    <img src="https://github.com/user-attachments/assets/766296e9-1509-488d-abde-d4a849110c91"
-         alt="internal SME connector">
-    <figcaption>Pinout of internal SME connector: Precharge and Pos Main and Neg Main need to be controlled by the battery emulator</figcaption>
-</figure>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/766296e9-1509-488d-abde-d4a849110c91" alt="internal SME connector"><br>
+  <em>Pinout of internal SME connector: Precharge and Pos Main and Neg Main need to be controlled by the battery emulator</em>
+</p>
 
 The cables from the SME need to be connected to the battery emulator, such that the battery emulator is able to control the contactors. Therefore you first need to route the cables outside the SME, for instance by creating a small hole in the lid of the SME. Afterwards these cables need to be routed to the outside of the pack.
 
@@ -176,8 +171,7 @@ Some packs (e.g. SE16) have an integrated A332*1B connector, which cannot be use
 ## Note on Diagnostic trouble codes (DTC)
 You can read active DTCs via the More Battery Info page. Note that some code will always be active, plus if your battery has been crashed in the past there will be more codes.
 
-<figure>
-    <img src="https://github.com/user-attachments/assets/234fceae-4204-4b25-b1d4-d31c3dd57e86"
-         alt="known DTC">
-    <figcaption>Example of the DTCs present on a working setup using an SE26. Balancing is working with these DTCs active.</figcaption>
-</figure>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/234fceae-4204-4b25-b1d4-d31c3dd57e86" alt="known DTCs"><br>
+  <em>Example of the DTCs present on a working setup using an SE26. Balancing is working with these DTCs active.</em>
+</p>
