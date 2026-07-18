@@ -175,3 +175,6 @@ You can read active DTCs via the More Battery Info page. Note that some code wil
   <img src="https://github.com/user-attachments/assets/234fceae-4204-4b25-b1d4-d31c3dd57e86" alt="known DTCs"><br>
   <em>Example of the DTCs present on a working setup using an SE26. Balancing is working with these DTCs active.</em>
 </p>
+
+## Note on Balancing
+Balancing has not been confirmed by all users. Currently this topic is still under investigation. Please do not assume that your pack will support balancing without verifying this first.
