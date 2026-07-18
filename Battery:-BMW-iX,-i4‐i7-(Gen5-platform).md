@@ -29,9 +29,12 @@ Here is a list of all different BMW iX batteries, and their specifications / vol
 | Total weight                                        | 649 kg | 521 kg | 436 kg | | 518 kg | 500.9 kg | 564.5 kg | | |
 | Cooling system                                      | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant | Coolant |
 
-### SE11 battery being transported on a trailer
+<figure>
+    <img src="https://github.com/user-attachments/assets/a5e87534-044c-489e-a761-210db6ac2065"
+         alt="SE11">
+    <figcaption>SE11 battery being transported on a trailer</figcaption>
+</figure>
 
-<img alt="image" src="https://github.com/user-attachments/assets/a5e87534-044c-489e-a761-210db6ac2065" />
 
 
 ## Software configuration
@@ -55,8 +58,11 @@ The low-voltage connector on the outside of the pack is a Hirschmann 805-587-545
 
 If you are having trouble sourcing the Hirschmann connector, a cheap alternative can be found on Aliexpress. [Purchase Link](https://nl.aliexpress.com/item/1005005722083920.html) . IMPORTANT SIDE NOTE: its available in 2 different types. The difference is the locating pin. Be sure to order the one with the locating pin on the 8-16 side, and not on the 1-9 side.
 
-<img width="588" height="395" alt="image" src="https://github.com/user-attachments/assets/86b6118d-5d22-4e34-bec4-0d5ff918a76f" />
-
+<figure>
+    <img src="https://github.com/user-attachments/assets/86b6118d-5d22-4e34-bec4-0d5ff918a76f"
+         alt="Hirschmann 805-587-545">
+    <figcaption>Hirschmann connector with locating pin on the 8-16 side</figcaption>
+</figure>
 
 Some packs have the LV connection at the front of the pack and appear to use a back to back connector instead.
 
@@ -115,12 +121,12 @@ On [Thingiverse](https://www.thingiverse.com/thing:6845382/files) you can downlo
 ## Connectors on the inside of the pack
 To control the contactors via manual contactor control, some connections have to be made on the inside of the pack.
 
-These connections need to be made to the contactors inside the SME (BMW's name for the battery management system). The SME is usually located at the rear left of the battery pack. To create the connections you need to take off the lid of the battery pack, disconnect the high-voltage and low-voltage cabling from the SME, disconnect the cooling hoses to the SME, and take the SME out of the pack. Afterwards you need to remove the top lid of the SME. A connection needs to be established to the pre-charge contactor, negative contactor and positive contactor in the SME. Each contactor needs a supply voltage and a ground, therefore 6 connections need to be made. These connections can be established in multiple ways.
+These connections need to be made to the contactors inside the SME (BMW's name for the battery management system). The SME is usually located at the rear left of the battery pack. To create the connections you need to take off the lid of the battery pack, disconnect the high-voltage and low-voltage cabling from the SME, disconnect the cooling hoses to the SME, and take the SME out of the pack. Afterwards you need to remove the top lid of the SME. A connection needs to be established to the pre-charge contactor, main negative contactor and main positive contactor in the SME. Each contactor needs a supply voltage and a ground, therefore 6 connections need to be made. These connections can be established in multiple ways.
 
 <details>
   <summary>To the connector inside the SME via a PCB</summary>
 
-  The cleanest solution, without cutting wires, is to connect to the black, white, blue, green, grey and purple cables inside the SME via a custom PCB. The PCB needs to contain the Molex 560020-1030 surface mounted PCB connector, to receive the existing cable. The 3 grounds can be shared between the contactors, which leaves 4 connections to be made between the battery emulator and the custom PCB: precharge supply, negative supply, positive supply and ground.
+  The cleanest solution, without cutting wires, is to connect to the black, white, blue, green, grey and purple cables inside the SME via a custom PCB. The PCB needs to contain the Molex 560020-1030 surface mounted PCB connector, to receive the existing cable. The 3 grounds can be shared between the contactors, which leaves 4 connections to be made between the battery emulator and the custom PCB: precharge contactor supply, main negative contactor supply, main positive contactor supply and ground.
 </details>
 
 <details>
@@ -129,11 +135,13 @@ These connections need to be made to the contactors inside the SME (BMW's name f
   Alternatively, the connections can be made by cutting or soldering to the 6 cables. The 3 grounds can be shared between the contactors. If you decide to combine the 3 grounds, you are left with 4 cables to be connected to the battery emulator.
 </details>
 
-### Pinout of internal SME connector
+<figure>
+    <img src="https://github.com/user-attachments/assets/766296e9-1509-488d-abde-d4a849110c91"
+         alt="internal SME connector">
+    <figcaption>Pinout of internal SME connector: Precharge and Pos Main and Neg Main need to be controlled by the battery emulator</figcaption>
+</figure>
 
-![image](https://github.com/user-attachments/assets/766296e9-1509-488d-abde-d4a849110c91)
-
-These 4 cables need to be connected to the battery emulator, such that the battery emulator is able to control the contactors. Therefore you first need to route the cables outside the SME, for instance by creating a small hole in the lid of the SME. Afterwards these cables need to be routed to the outside of the pack.
+The cables from the SME need to be connected to the battery emulator, such that the battery emulator is able to control the contactors. Therefore you first need to route the cables outside the SME, for instance by creating a small hole in the lid of the SME. Afterwards these cables need to be routed to the outside of the pack.
 
 ### Passing the contactor cabling to the outside of the pack
 
@@ -151,7 +159,7 @@ Some packs (e.g. SE26, SE27) have a free-standing A332*1B connector, of which so
 <details>
   <summary>Integrated A332*1B connector</summary>
 
-Some packs (e.g. SE16) have an integrated A332*1B connector, which cannot be used to pass the cables to the outside of the pack. The cables must be passed through the lid of the pack and the pack, or via a hole drilled through the housing. Please keep water ingress in mind when passing the cable to the outside of the pack in this manner.
+Some packs (e.g. SE16) have an integrated A332*1B connector, which cannot be used to pass the cables to the outside of the pack. The cables must be passed through the opening between the lid of the pack and the housing of the pack, or via a hole drilled through the housing of the pack. Please keep water ingress in mind when passing the cable to the outside of the pack in this manner.
 
 </details>
 
@@ -168,6 +176,8 @@ Some packs (e.g. SE16) have an integrated A332*1B connector, which cannot be use
 ## Note on Diagnostic trouble codes (DTC)
 You can read active DTCs via the More Battery Info page. Note that some code will always be active, plus if your battery has been crashed in the past there will be more codes.
 
-Example, working setup with balancing confirmed, on a crashed pack. These DTCs still active
-
-<img alt="image" src="https://github.com/user-attachments/assets/234fceae-4204-4b25-b1d4-d31c3dd57e86" />
+<figure>
+    <img src="https://github.com/user-attachments/assets/234fceae-4204-4b25-b1d4-d31c3dd57e86"
+         alt="known DTC">
+    <figcaption>Example of the DTCs present on a working setup using an SE26. Balancing is working with these DTCs active.</figcaption>
+</figure>
