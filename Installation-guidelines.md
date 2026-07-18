@@ -34,10 +34,12 @@ While on the topic of temperatures, it is also important to keep the hardware ru
 
 **ESP32 tips** :thermometer: Mounting the Battery-Emulator hardware inside a small plastic case can lead to overheating if the ambient temperature is high enough. If you experience wifi issues, and notice high CPU temperatures, the following steps can be taken to reduce temperatures and improve stability;
 
-1. Open the lid / drill some ventilation holes if possible. Only do this if the enclosure is not exposed to water!
-2. You can also mount a small heatsink to the CPU. RAM heatsinks make for great makeshift ESP32 heatsinks!
+1. Disable AccessPoint. Connecting the Battery-Emulator directly to your home wifi instead of using an AP will keep the CPU cooler!
+2. Disable ESPNow. This feature increases CPU temperature significantly!
+3. Open the lid / drill some ventilation holes if possible. Only do this if the enclosure is not exposed to water!
+4. You can also mount a small heatsink to the CPU. RAM heatsinks make for great makeshift ESP32 heatsinks!
 https://vi.aliexpress.com/w/wholesale-Raspberry-Pi--aluminium-heatsink.html
-3. For extreme ambient temperatures (>40°C), you can further combat the overheating by mounting a fan to provide some air circulation
+5. For extreme ambient temperatures (>40°C), you can further combat the overheating by mounting a fan to provide some air circulation
 
 
 ![image](https://github.com/user-attachments/assets/8c828ea3-f3f3-4a54-a73e-b279aa7613f3)
