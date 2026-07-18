@@ -116,11 +116,16 @@ This protection level is not particularly robust (Digest access authentication),
 
 ### Inverter config
 
-<img width="578" height="187" alt="image" src="https://github.com/user-attachments/assets/9d191ca9-8fa5-48a6-8eff-e7c5339eaa73" />
+<img width="573" height="247" alt="image" src="https://github.com/user-attachments/assets/afe30cac-f433-4410-bfe6-822d4dce4c9e" />
 
 From the appropriate dropdown lists you select the Inverter protocol and the interface you wish the Emulator to talk with your inverter.
 
-The "Ramp up charge limits gradually" filter smooths sudden increases in the battery's charge power limits before sending them to the inverter to prevent oscillation, using a low pass filter in the software. For this to properly work, you have set correctly your battery charge/discharge limits as described further.
+**Ramp up charge limits gradually** filter smooths sudden increases in the battery's charge power limits before sending them to the inverter to prevent oscillation, using a low pass filter in the software. For this to properly work, you have set correctly your battery charge/discharge limits as described further.
+
+**Charge power tapering based on SOC** will start gradually reducing the allowed charge power when approaching top of SOC, from full allowed power down to 0W at 100% SOC, for a smooth approach to full instead of an abrupt cutoff. Also works with Scaled SOC. It has two settings: **Start tapering at SOC, percent**, this is the (scaled) SOC where charge power tapering begins; and **Float charge power, W** which is the minimum charge power held during tapering until 100% SOC is reached. Recommended to set it to 5-10% of the inverter's max power. 0 disables this, tapering will go linearly to 0W.
+
+> [!NOTE]
+> Certain battery integrations will enable **Charge power tapering based on SOC** automatically, making it mandatory to use this function. 
 
 ### Battery
 
@@ -204,8 +209,3 @@ Each line is tagged with a syslog **severity**: lines that originate from an eve
 #### CAN logging
 
 See the page about [CAN logging](https://github.com/dalathegreat/Battery-Emulator/wiki/CAN-logging) for more information about the CAN logging function.
-
-
-
-
-
