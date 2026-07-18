@@ -151,34 +151,24 @@ The inverter needs to be able to control the closing of the contactors. This is 
 
   For this inverter type, use the option called `SMA SBS compatible BYD Battery-Box HVS` as "Inverter Protocol" setting
 
-  <img width="490" height="73" alt="image" src="https://github.com/user-attachments/assets/3d6dfb3d-6fef-4bec-9d87-b61ede4d45be"/>
-
-  <img width="434" height="43" alt="image" src="https://github.com/user-attachments/assets/41921be0-8880-4253-a833-7ca6997fa25f"/>
 </details>
 <details>
   <summary>Details for Sunny Boy Smart Energy</summary>
   
   For this inverter type, use the option called `SMA compatible BYD Battery-Box HVS` as "Inverter Protocol"
 
-  <img width="490" height="73" alt="image" src="https://github.com/user-attachments/assets/3d6dfb3d-6fef-4bec-9d87-b61ede4d45be"/>
-
-  <img width="434" height="43" alt="image" src="https://github.com/user-attachments/assets/41921be0-8880-4253-a833-7ca6997fa25f"/>
 </details>
 <details>
   <summary>Details for Sunny Tripower Smart Energy</summary>
   
   For this inverter type, use the option called `SMA compatible BYD Battery-Box HVS` as "Inverter Protocol"
 
-  <img width="486" height="63" alt="image" src="https://github.com/user-attachments/assets/b8085682-5d39-4235-9fdd-46d49920d395"/>
-  
-  <img width="434" height="43" alt="image" src="https://github.com/user-attachments/assets/41921be0-8880-4253-a833-7ca6997fa25f"/>
 </details>
 <details>
   <summary>Details for Sunny Island</summary>
   
   For this inverter type, use the option called a`SMA Low Voltage (48V) protocol via CAN` as "Inverter Protocol"
 
-  <img width="484" height="64" alt="image" src="https://github.com/user-attachments/assets/303f755c-a578-42f8-a3dc-b10a8fe6a0ea" />
 </details>
 
 ## Inverter setup
