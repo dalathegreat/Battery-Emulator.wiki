@@ -55,10 +55,37 @@ The default values allow for a 400V EV battery to be used. If you are using a lo
 
 By default the battery will appear as a HV2600 battery. If you want to change this, the following enumerations have been successfully tested:
 
-- FoxESS battery type: **82** is HV2600 V1, **83** is ECS4100, **84** is HV2600 V2 (BMS main controller)
-- FoxESS battery subtype: **130** is HV2600 V1, **131** is ECS4100 v1, **132** is HV2600 V2 (the attached sub-stacks)
+- Fox ESS Battery Type Enum Lookup
+Reverse-engineered Fox ESS battery type enum list.
 
-<img width="948" height="428" alt="image" src="https://github.com/user-attachments/assets/c1ba7a23-c589-47d3-860e-8e9acd17871e" />
+Test conditions
+Values were tested by changing the battery type enum and observing:
+Battery name shown in Fox Cloud
+Battery icon
+
+CAN communication status
+Battery telemetry availability (SOC, voltage, charge/discharge)
+
+Test settings:
+Battery subtype: 131 used for all entries
+Module count: default value used
+Last confirmed valid battery profile found:
+134 (0x86) – S28-H2.0
+
+![alt](url)
+<img width="652" height="4096" alt="11750" src="https://github.com/user-attachments/assets/ef6d11ad-1cca-4fa6-bf62-fb88a3631dff" />
+
+
+
+Notes
+
+Tested with battery subtype 131 on all entries.
+Default module count used.
+Values were checked by observing Fox Cloud battery name, icon, CAN communication and telemetry.
+
+Last confirmed valid battery profile found: 134 (0x86) S28-H2.0.
+Values above 134 tested as empty/no battery profiles.
+
 
 ## Note on smartmeter
 
