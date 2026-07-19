@@ -69,8 +69,6 @@ Battery telemetry availability (SOC, voltage, charge/discharge)
 Test settings:
 Battery subtype: 131 used for all entries
 Module count: default value used
-Last confirmed valid battery profile found:
-134 (0x86) – S28-H2.0
 
 ![alt](url)
 <img width="652" height="4096" alt="11750" src="https://github.com/user-attachments/assets/ef6d11ad-1cca-4fa6-bf62-fb88a3631dff" />
@@ -79,11 +77,7 @@ Last confirmed valid battery profile found:
 
 Notes
 
-Tested with battery subtype 131 on all entries.
-Default module count used.
-Values were checked by observing Fox Cloud battery name, icon, CAN communication and telemetry.
-
-Last confirmed valid battery profile found: 134 (0x86) S28-H2.0.
+Last confirmed valid battery profile found: 134 (0x86) S28-H2.0
 Values above 134 tested as empty/no battery profiles.
 
 
