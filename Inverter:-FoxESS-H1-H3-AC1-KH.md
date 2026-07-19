@@ -67,7 +67,8 @@ CAN communication status
 Battery telemetry availability (SOC, voltage, charge/discharge)
 
 Test settings:
-Battery subtype: 131 used for all entries
+Battery subtype: 131 used for all entries. 
+
 Module count: default value used
 
 ![alt](url)
