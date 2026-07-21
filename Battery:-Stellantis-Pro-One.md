@@ -12,7 +12,7 @@ The following vehicles are supported
 
 
 ## HV connector
-
+The battery needs to see capacitance on the HV lines in order to engage contactors. Two 470uF capacitors in parallel is confirmed working
 
 ## Low voltage connector
 
