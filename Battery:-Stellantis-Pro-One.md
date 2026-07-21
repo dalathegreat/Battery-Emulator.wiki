@@ -17,12 +17,15 @@ The following vehicles are supported
 The battery needs to see capacitance on the HV lines in order to engage contactors. Two 470uF capacitors in parallel is confirmed working
 
 HV connector (175 A max). This is the easiest one to source and use, while the others are much harder to find. (Has HVIL that needs to be seated!)
+
 <img width="532" height="504" alt="image" src="https://github.com/user-attachments/assets/90a39489-3849-4bad-9aff-9a248af7c7ce" />
 
 Another HV connector, rated for up to 600 A, can also be used if you can find one. (Has HVIL that needs to be seated!)
+
 <img width="642" height="568" alt="image" src="https://github.com/user-attachments/assets/e07080f1-49e8-4c1d-b6a8-b89fcbc08dde" />
 
 The HV connector on the right side (DC fast charging) cannot be used with the Battery Emulator. (Has HVIL that needs to be seated!)
+
 <img width="648" height="469" alt="image" src="https://github.com/user-attachments/assets/e88453b0-85e5-41e7-afae-79dfc71928e9" />
 
 ## Low voltage connector
