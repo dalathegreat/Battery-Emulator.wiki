@@ -16,11 +16,11 @@ The following vehicles are supported
 ## HV connector
 The battery needs to see capacitance on the HV lines in order to engage contactors. Two 470uF capacitors in parallel is confirmed working
 
-https://nl.aliexpress.com/item/1005003639011124.html?spm=a2g0o.order_list.order_list_main.18.252f79d2fTtchH&gatewayAdapt=glo2nld
-
 HV connector (175 A max). This is the easiest one to source and use, while the others are much harder to find. (Has HVIL that needs to be seated!)
 
 <img width="532" height="504" alt="image" src="https://github.com/user-attachments/assets/90a39489-3849-4bad-9aff-9a248af7c7ce" />
+
+https://nl.aliexpress.com/item/1005003639011124.html?spm=a2g0o.order_list.order_list_main.18.252f79d2fTtchH&gatewayAdapt=glo2nld
 
 Another HV connector, rated for up to 600 A, can also be used if you can find one. (Has HVIL that needs to be seated!)
 
