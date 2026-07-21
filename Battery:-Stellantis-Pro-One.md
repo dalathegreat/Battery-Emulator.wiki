@@ -16,6 +16,8 @@ The following vehicles are supported
 ## HV connector
 The battery needs to see capacitance on the HV lines in order to engage contactors. Two 470uF capacitors in parallel is confirmed working
 
+https://nl.aliexpress.com/item/1005003639011124.html?spm=a2g0o.order_list.order_list_main.18.252f79d2fTtchH&gatewayAdapt=glo2nld
+
 HV connector (175 A max). This is the easiest one to source and use, while the others are much harder to find. (Has HVIL that needs to be seated!)
 
 <img width="532" height="504" alt="image" src="https://github.com/user-attachments/assets/90a39489-3849-4bad-9aff-9a248af7c7ce" />
@@ -31,6 +33,8 @@ The HV connector on the right side (DC fast charging) cannot be used with the Ba
 ## Low voltage connector
 
 <img width="691" height="1019" alt="image" src="https://github.com/user-attachments/assets/8e205682-7ae7-48ce-a08f-4194a8a79655" />
+
+https://nl.aliexpress.com/item/1005005787269820.html?spm=a2g0o.order_list.order_list_main.12.252f79d2fTtchH&gatewayAdapt=glo2nld
 
 ### Wiring pinout
 
