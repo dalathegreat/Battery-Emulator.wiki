@@ -31,15 +31,14 @@ Another HV connector for ? (Has HVIL that needs to be seated!)
 
 ### Wiring pinout
 
-Pin 4 is GND
-Pin 12 is 12v
-Pin 14 is 12v
-Pin 15 is CAN H
-Pin 16 is CAN L
-Pin 22 is 12v
-Pin 24 and 25 interlock together
+- Pin 4 is GND
+- Pin 12 is 12v
+- Pin 14 is 12v
+- Pin 15 is CAN H
+- Pin 16 is CAN L
+- Pin 22 is 12v
+- Pin 24 and 25 interlock together
 
 ## Software configuration
-To use this battery, select the "XXXX" battery option
-
+To use this battery, select the "Stellantis Pro One 110kWh (E-Ducato/ProMaster/Proace)" battery option
 
