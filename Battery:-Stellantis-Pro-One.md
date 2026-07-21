@@ -14,6 +14,15 @@ The following vehicles are supported
 ## HV connector
 The battery needs to see capacitance on the HV lines in order to engage contactors. Two 470uF capacitors in parallel is confirmed working
 
+HV connector for ? (Has HVIL that needs to be seated!)
+<img width="532" height="504" alt="image" src="https://github.com/user-attachments/assets/90a39489-3849-4bad-9aff-9a248af7c7ce" />
+
+Another HV connector for ? (Has HVIL that needs to be seated!)
+<img width="642" height="568" alt="image" src="https://github.com/user-attachments/assets/e07080f1-49e8-4c1d-b6a8-b89fcbc08dde" />
+
+Another HV connector for ? (Has HVIL that needs to be seated!)
+<img width="648" height="469" alt="image" src="https://github.com/user-attachments/assets/e88453b0-85e5-41e7-afae-79dfc71928e9" />
+
 ## Low voltage connector
 
 <img width="691" height="1019" alt="image" src="https://github.com/user-attachments/assets/8e205682-7ae7-48ce-a08f-4194a8a79655" />
