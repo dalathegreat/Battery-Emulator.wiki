@@ -182,7 +182,10 @@ layout:
     zaxis:
       title: V
     camera:
-      center: { x: 0, y: 0, z: -0.1 }
+      center:
+        x: 0
+        "y": 0
+        z: -0.1
 config:
   displayModeBar: false
 entities:
