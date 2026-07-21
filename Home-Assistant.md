@@ -147,7 +147,7 @@ config:
 
 ### 3D Cell monitor (in relation with time) for 96 cells
 
-<img width="461" height="435" alt="image" src="https://github.com/user-attachments/assets/2a423539-2e38-4bcb-9e39-62d4e56408a5" />
+<img width="606" height="542" alt="image" src="https://github.com/user-attachments/assets/3f16715d-5c31-4402-868a-c99b248657c9" />
 
 ```yaml
 type: custom:plotly-graph
@@ -176,11 +176,13 @@ layout:
       title: Hour of Day
       tickformat: "%H:%M"
     yaxis:
-      title: BMS
+      title: Cells
       tickmode: linear
       dtick: 1
     zaxis:
       title: V
+    camera:
+      center: { x: 0, y: 0, z: -0.1 }
 config:
   displayModeBar: false
 entities:
@@ -286,6 +288,13 @@ entities:
     x: $ex vars.xs
     "y": $ex vars.data.map((_,i)=>i)
     z: $ex vars.data
+    colorbar:
+      thickness: 7
+      len: 0.7
+      outlinewidth: 0
+      tickfont:
+        size: 10
+      #x: 1
 ```
 
 
