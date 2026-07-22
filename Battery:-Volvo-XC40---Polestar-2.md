@@ -6,6 +6,9 @@
 > [!CAUTION]
 > Battery can lock itself permanently if started without DC-DC converter on HV side! You have been warned, please read the Wiki carefully!
 
+> [!CAUTION]
+> Offgrid: BMS can take damage if 12V battery runs low. One user reported bricked BMS when lead acid battery went to 7V overnight offgrid. Beware!
+
 ### Measurements
 148x176cm and about 500kg
 
