@@ -8,7 +8,10 @@
 The following vehicles are supported
 - E-Ducato 110kWh
 - ProMaster 110kWh
-- Proace 110kWh
+- Proace Max 110kWh
+- Movano 110Kwh
+- Jumper 110Kwh
+- Boxer 110Kwh
 
 ## Connectors
 
