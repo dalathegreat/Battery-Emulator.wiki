@@ -43,7 +43,6 @@ The Positive (+) wire is close to the data port and the Negative (-) wire is clo
 
 ![423205153-0e4498c8-f8b8-41d3-bd6f-fa9e5d0640d2](https://github.com/user-attachments/assets/53fc2333-4e02-4cda-bf2a-4128baa3be46)
 ![Zoe_harness](https://github.com/user-attachments/assets/e6d800e2-0fc6-4d7a-ab19-7a00199740ca)
-![Cut_here](https://github.com/user-attachments/assets/e0c1bea2-873d-4cc3-8c4f-d38d8f4af8e3)
 
 An even more detailed connection diagram, with automatic contactor control via solid state relays for maximum safety. This diagram features the optional BMS reset relay (if you are not using this, just supply BAT+IGN with constant 12V), and an optional equipment stop circuit.
 
@@ -78,7 +77,7 @@ Before the contactors turn on, both Inverter and Battery needs to give OK ✅ si
 
 ### Manual control 🖐️
 > [!WARNING]  
-New hardware requirement for Fronius :warning: Battery voltage is reported towards Fronius inverters only after contactors are engaged. **This means that old legacy installls using manual A/B/C switches for turning on battery contactors will no longer function with Fronius inverters.** Only automatically controlled  contactors via GPIO will work. This is a new stricter safety requirement to get the Fronius inverter to startup faster and with less errors. The bonus is that GPIO controlled contactors is inherently safer than manual A/B/C triggering.
+> New hardware requirement for Fronius :warning: Battery voltage is reported towards Fronius inverters only after contactors are engaged. **This means that old legacy installls using manual A/B/C switches for turning on battery contactors will no longer function with Fronius inverters.** Only automatically controlled  contactors via GPIO will work. This is a new stricter safety requirement to get the Fronius inverter to startup faster and with less errors. The bonus is that GPIO controlled contactors is inherently safer than manual A/B/C triggering.
 
 ## Periodic restart of BMS
 The Nissan LEAF BMS is not able to operate 24/7 under all conditions. Over time the SOC% will become less and less accurate, and in some conditions even the GIDS (Wh remaining) becomes confused (see [Issue 86](https://github.com/dalathegreat/Battery-Emulator/issues/86)).
