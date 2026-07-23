@@ -27,7 +27,7 @@ recorder: # add this to prevent HA database to fill with battery cell data of th
       - sensor.battery_emulator_a1b2_cells
 ```
 
-For double and triple battery setups, create separate sensors pointing at `spec_data_2` and `spec_data_3` topics respectively.
+For double and triple battery setups, create separate sensors pointing at `spec_data_2` and `spec_data_3` topics respectively. Restart Home Assistant after adding this config.
 
 And in Lovelace, add a custom card for the battery:
 
