@@ -1,85 +1,5 @@
 # Home Assistant goodies
 
-## Pause Charge/Discharge switch (instead of just two buttons)
-
-Create a manually configured template switch which not only will toggle Battery Emulator paused state, but will also reflect this in reality.
-
-```yaml
-template:
-  - switch:
-      - name: Pause Charge/Discharge
-        default_entity_id: switch.battery_emulator_a1b2_charge_discharge_paused
-        availability: "{{ states('sensor.battery_emulator_a1b2_pause_status') in ['RUNNING', 'RESUMING', 'PAUSED', 'PAUSING'] }}" # Unavailable when the state is unknown or BE is offline
-        state: "{{ states('sensor.battery_emulator_a1b2_pause_status') in ['PAUSED', 'PAUSING'] }}" # OFF = running/resuming, ON = paused/pausing — reflects the real state
-        icon: mdi:battery-remove
-        turn_off:
-          - action: mqtt.publish
-            data:
-              topic: "battery_emulator_a1b2/command/RESUME"
-              payload: "PRESS"
-        turn_on:
-          - action: mqtt.publish
-            data:
-              topic: "battery_emulator_a1b2/command/PAUSE"
-              payload: "PRESS"
-```
-
-## [SET_LIMITS](https://github.com/dalathegreat/Battery-Emulator/wiki/MQTT#set_limits) user interface
-
-Use an input number helper to select the **limit timeout**, and create two MQTT number entities to select the desired current limits. Always set the desired timeout first, and change the current values after.
-
-```yaml
-input_number:
-  - be_limit_timeout:
-      name: BE limit timeout
-      min: 1
-      max: 86400
-      step: 1
-      icon: mdi:camera-timer
-      mode: box
-      unit_of_measurement: 's'
-
-mqtt:
-  - number:
-      - name: "BE charge current limit"
-        unique_id: be_charge_current_limit
-        command_topic: "battery_emulator_a1b2/command/SET_LIMITS"
-        availability_topic: "battery_emulator_a1b2/status"
-        payload_available: "online"
-        payload_not_available: "offline"
-        device:
-          identifiers: ["battery_emulator_a1b2"]
-        min: 0
-        max: 30          # set to your battery/inverter max
-        step: 0.5
-        unit_of_measurement: "A"
-        icon: mdi:battery-arrow-up
-        retain: false
-        command_template: >-
-          {"max_charge": {{ ((value | float(0)) * 10) | round(0) | int }},
-           "max_discharge": {{ ((states('number.be_discharge_current_limit') | float(0)) * 10) | round(0) | int }},
-           "timeout": {{ states('input_number.be_limit_timeout') | float(30) | int }}}
-
-  - number:
-      - name: "BE discharge current limit"
-        unique_id: be_discharge_current_limit
-        command_topic: "battery_emulator_a1b2/command/SET_LIMITS"
-        availability_topic: "battery_emulator_a1b2/status"
-        payload_available: "online"
-        payload_not_available: "offline"
-        device:
-          identifiers: ["battery_emulator_a1b2"]
-        min: 0
-        max: 30
-        step: 0.5
-        unit_of_measurement: "A"
-        icon: mdi:battery-arrow-down
-        retain: false
-        command_template: >-
-          {"max_charge": {{ ((states('number.be_charge_current_limit') | float(0)) * 10) | round(0) | int }},
-           "max_discharge": {{ ((value | float(0)) * 10) | round(0) | int }},
-           "timeout": {{ states('input_number.be_limit_timeout') | float(30) | int }}}
-```
 ## Chart examples
 
 Using the [Plotly Graph Card](https://github.com/dbuezas/lovelace-plotly-graph-card) you can generate much better graphics than Home Assistant's built-in ones.
@@ -88,7 +8,7 @@ Using the [Plotly Graph Card](https://github.com/dbuezas/lovelace-plotly-graph-c
 
 <img width="504" height="327" alt="image" src="https://github.com/user-attachments/assets/da58bb2b-43f6-4a1c-9bc2-d65d4c183417" />
 
-Add to your Home Assistant `configuration.yaml` a manual MQTT sensor to read all the cell data into a single sensor's attributes:
+Add to your Home Assistant `configuration.yaml` a manual MQTT sensor to read all the cell data of the battery into a single sensor's attributes:
 
 ```yaml
 mqtt:
@@ -102,7 +22,9 @@ mqtt:
       icon: mdi:battery-high
 ```
 
-And in Lovelace, add a custom card:
+For double and triple battery setups, create separate sensors pointing at `spec_data_2` and `spec_data_3` topics respectively.
+
+And in Lovelace, add a custom card for the battery:
 
 ```yaml
 type: custom:plotly-graph
@@ -326,6 +248,85 @@ entities:
         size: 10
       #x: 1
 ```
-
-
 (Ref: https://github.com/dbuezas/lovelace-plotly-graph-card/discussions/487)
+
+## Pause Charge/Discharge switch (instead of just two buttons)
+
+Create a manually configured template switch which not only will toggle Battery Emulator paused state, but will also reflect this in reality.
+
+```yaml
+template:
+  - switch:
+      - name: Pause Charge/Discharge
+        default_entity_id: switch.battery_emulator_a1b2_charge_discharge_paused
+        availability: "{{ states('sensor.battery_emulator_a1b2_pause_status') in ['RUNNING', 'RESUMING', 'PAUSED', 'PAUSING'] }}" # Unavailable when the state is unknown or BE is offline
+        state: "{{ states('sensor.battery_emulator_a1b2_pause_status') in ['PAUSED', 'PAUSING'] }}" # OFF = running/resuming, ON = paused/pausing — reflects the real state
+        icon: mdi:battery-remove
+        turn_off:
+          - action: mqtt.publish
+            data:
+              topic: "battery_emulator_a1b2/command/RESUME"
+              payload: "PRESS"
+        turn_on:
+          - action: mqtt.publish
+            data:
+              topic: "battery_emulator_a1b2/command/PAUSE"
+              payload: "PRESS"
+```
+
+## [SET_LIMITS](https://github.com/dalathegreat/Battery-Emulator/wiki/MQTT#set_limits) user interface
+
+Use an input number helper to select the **limit timeout**, and create two MQTT number entities to select the desired current limits. Always set the desired timeout first, and change the current values after.
+
+```yaml
+input_number:
+  - be_limit_timeout:
+      name: BE limit timeout
+      min: 1
+      max: 86400
+      step: 1
+      icon: mdi:camera-timer
+      mode: box
+      unit_of_measurement: 's'
+
+mqtt:
+  - number:
+      - name: "BE charge current limit"
+        unique_id: be_charge_current_limit
+        command_topic: "battery_emulator_a1b2/command/SET_LIMITS"
+        availability_topic: "battery_emulator_a1b2/status"
+        payload_available: "online"
+        payload_not_available: "offline"
+        device:
+          identifiers: ["battery_emulator_a1b2"]
+        min: 0
+        max: 30          # set to your battery/inverter max
+        step: 0.5
+        unit_of_measurement: "A"
+        icon: mdi:battery-arrow-up
+        retain: false
+        command_template: >-
+          {"max_charge": {{ ((value | float(0)) * 10) | round(0) | int }},
+           "max_discharge": {{ ((states('number.be_discharge_current_limit') | float(0)) * 10) | round(0) | int }},
+           "timeout": {{ states('input_number.be_limit_timeout') | float(30) | int }}}
+
+  - number:
+      - name: "BE discharge current limit"
+        unique_id: be_discharge_current_limit
+        command_topic: "battery_emulator_a1b2/command/SET_LIMITS"
+        availability_topic: "battery_emulator_a1b2/status"
+        payload_available: "online"
+        payload_not_available: "offline"
+        device:
+          identifiers: ["battery_emulator_a1b2"]
+        min: 0
+        max: 30
+        step: 0.5
+        unit_of_measurement: "A"
+        icon: mdi:battery-arrow-down
+        retain: false
+        command_template: >-
+          {"max_charge": {{ ((states('number.be_charge_current_limit') | float(0)) * 10) | round(0) | int }},
+           "max_discharge": {{ ((value | float(0)) * 10) | round(0) | int }},
+           "timeout": {{ states('input_number.be_limit_timeout') | float(30) | int }}}
+```
