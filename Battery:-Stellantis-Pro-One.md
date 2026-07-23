@@ -3,7 +3,7 @@
 
 ### Supported Stellantis Pro One / MCA batteries
 
-110kWh - 90S 
+110kWh - 90S - min ~270V max ~380V 
 
 The following vehicles are supported
 - E-Ducato 110kWh
