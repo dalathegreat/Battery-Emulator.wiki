@@ -8,7 +8,7 @@ Using the [Plotly Graph Card](https://github.com/dbuezas/lovelace-plotly-graph-c
 
 <img width="504" height="327" alt="image" src="https://github.com/user-attachments/assets/da58bb2b-43f6-4a1c-9bc2-d65d4c183417" />
 
-Add to your Home Assistant `configuration.yaml` a manual MQTT sensor to read all the cell data of the battery into a single sensor's attributes:
+Add to your Home Assistant `configuration.yaml` a manual MQTT sensor to read all the cell data of the battery into a single sensor's attributes (and a recorder exclusion to save database from load):
 
 ```yaml
 mqtt:
