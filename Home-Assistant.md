@@ -20,6 +20,11 @@ mqtt:
       json_attributes_topic: "battery-emulator-1/spec_data"
       json_attributes_template: "{{ value_json | tojson }}"
       icon: mdi:battery-high
+
+recorder: # add this to prevent HA database to fill with battery cell data of this sensor
+  exclude:
+    entities:
+      - sensor.battery_emulator_a1b2_cells
 ```
 
 For double and triple battery setups, create separate sensors pointing at `spec_data_2` and `spec_data_3` topics respectively.
