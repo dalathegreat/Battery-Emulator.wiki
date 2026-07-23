@@ -82,47 +82,57 @@ mqtt:
 ```
 ## Chart examples
 
-### 2D cell monitor
+### 2D cell monitor with balancing info
 
-<img width="386" height="312" alt="image" src="https://github.com/user-attachments/assets/ef9aebaf-bc9b-45c4-a8e4-7b9e799b7b2f" />
+<img width="504" height="327" alt="image" src="https://github.com/user-attachments/assets/da58bb2b-43f6-4a1c-9bc2-d65d4c183417" />
+
+Add to your Home Assistant `configuration.yaml` a manual MQTT sensor to read all the cell data into a single sensor's attributes:
+
+```yaml
+mqtt:
+  sensor:
+    - name: "Battery Cells"
+      unique_id: battery_emulator_a1b2_cells
+      state_topic: "battery_emulator_a1b2/spec_data"
+      value_template: "{{ value_json.cell_voltages | count }}"
+      json_attributes_topic: "battery-emulator-1/spec_data"
+      json_attributes_template: "{{ value_json | tojson }}"
+      icon: mdi:battery-high
+```
+
+And in Lovelace, add a custom card:
 
 ```yaml
 type: custom:plotly-graph
 raw_plotly_config: true
-title: Battery 0
 fn: |-
   $ex {
-    vars.cellnum = 96; // Adjust to the number of cells your battery reports through the emulator
-    vars.cellnam = "sensor.battery_emulator_a1b2_battery_voltage_cell";  // Adjust to entity_id without index number
-    vars.x = [];
-    vars.y = [];
-    vars.z = [];
-
-    for (let j = 0; j < vars.cellnum; j++) {
-      vars.z[j] = [];
-      let index = j;
-      vars.z[j][j] = hass.states[vars.cellnam + (index+1).toString()].state
-    }
-
-    for (let j = 0; j < vars.cellnum; j++) {
-      let index = j;
-      vars.x[index] = index;
-      vars.y[index] = hass.states[vars.cellnam + (index+1).toString()].state
-    }
-
-    vars.ymin = Math.min(...vars.y) - (20.0 / 1000);
-    vars.ymax = Math.max(...vars.y) + (20.0 / 1000);
+    vars.a     = hass.states["sensor.battery_emulator_a1b2_cells"]?.attributes || {};
+    vars.cells = vars.a.cell_voltages || [];
+    vars.bal   = vars.a.cell_balancing || [];
+    vars.x = vars.cells.map((_, i) => i + 1);
+    vars.y = vars.cells;
+    vars.colors = vars.cells.map((_, i) => vars.bal[i] === true ? "#BA6834" : "#2f7ed8");
+    vars.labels = vars.cells.map((_, i) => vars.bal[i] === true ? "balancing" : "idle");
+    vars.delta = vars.cells.length
+      ? (Math.max(...vars.cells) - Math.min(...vars.cells)) * 1000
+      : 0;
+    vars.ymin = vars.cells.length ? Math.min(...vars.cells) - 0.010 : 0;
+    vars.ymax = vars.cells.length ? Math.max(...vars.cells) + 0.005 : 1;
   }
 entities:
-  - entity: ""
-    color: "#ff0000"
+  - entity: sensor.be1_cell_voltages
     type: bar
     x: $ex vars.x
     "y": $ex vars.y
-    z: $ex vars.z
-    texttemplate: "%{y}"
+    marker:
+      color: $ex vars.colors
+    texttemplate: "%{y:.3f}"
+    hovertemplate: $ex "Cell %{x}<br>%{y:.3f} V<br>%{customdata}<extra></extra>"
+    customdata: "$ex vars.cells.map((_, i) => vars.bal[i] ? \"balancing\" : \"idle\")"
     refresh_interval: 2
 layout:
+  height: 300
   xaxis:
     showgrid: false
     zeroline: false
@@ -130,19 +140,34 @@ layout:
     ticks: false
     nticks: 1
     visible: false
-    height: 410
   margin:
     t: 10
-    l: 40
-    r: 10
-    b: 10
+    l: 15
+    r: 45
+    b: 35
+  annotations:
+    - text: >-
+        $ex "Cell Voltage Delta: " + (isNaN(vars.delta) ? "--" :
+        vars.delta.toFixed(0)) + "mV"
+      xref: paper
+      yref: paper
+      x: 0.5
+      "y": -0.02
+      xanchor: center
+      yanchor: top
+      showarrow: false
+      font:
+        size: 13
+        color: "#9e9e9e"
   yaxis:
+    side: right
     range:
       - $ex vars.ymin
       - $ex vars.ymax
 config:
   displayModeBar: false
   scrollZoom: false
+
 ```
 
 ### 3D Cell monitor (in relation with time) for 96 cells
