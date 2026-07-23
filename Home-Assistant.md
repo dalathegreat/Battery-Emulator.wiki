@@ -29,7 +29,7 @@ recorder: # add this to prevent HA database to fill with battery cell data of th
 
 For double and triple battery setups, create separate sensors pointing at `spec_data_2` and `spec_data_3` topics respectively. Restart Home Assistant after adding this config.
 
-And in Lovelace, add a custom card for the battery:
+In Lovelace, add a custom card for the battery:
 
 ```yaml
 type: custom:plotly-graph
@@ -50,7 +50,7 @@ fn: |-
     vars.ymax = vars.cells.length ? Math.max(...vars.cells) + 0.005 : 1;
   }
 entities:
-  - entity: sensor.be1_cell_voltages
+  - entity: sensor.battery_emulator_a1b2_cells
     type: bar
     x: $ex vars.x
     "y": $ex vars.y
