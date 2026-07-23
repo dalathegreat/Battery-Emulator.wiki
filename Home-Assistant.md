@@ -42,7 +42,6 @@ fn: |-
     vars.x = vars.cells.map((_, i) => i + 1);
     vars.y = vars.cells;
     vars.colors = vars.cells.map((_, i) => vars.bal[i] === true ? "#BA6834" : "#2f7ed8");
-    vars.labels = vars.cells.map((_, i) => vars.bal[i] === true ? "balancing" : "idle");
     vars.delta = vars.cells.length
       ? (Math.max(...vars.cells) - Math.min(...vars.cells)) * 1000
       : 0;
@@ -58,7 +57,7 @@ entities:
       color: $ex vars.colors
     texttemplate: "%{y:.3f}"
     hovertemplate: $ex "Cell %{x}<br>%{y:.3f} V<br>%{customdata}<extra></extra>"
-    customdata: "$ex vars.cells.map((_, i) => vars.bal[i] ? \"balancing\" : \"idle\")"
+    customdata: "$ex vars.cells.map((_, i) => vars.bal[i] ? \"balancing/pending\" : \"idle\")"
     refresh_interval: 2
 layout:
   height: 300
