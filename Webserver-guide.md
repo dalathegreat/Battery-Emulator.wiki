@@ -118,7 +118,7 @@ This protection level is not particularly robust (Digest access authentication),
 
 <img width="573" height="247" alt="image" src="https://github.com/user-attachments/assets/afe30cac-f433-4410-bfe6-822d4dce4c9e" />
 
-From the appropriate dropdown lists you select the Inverter protocol and the interface you wish the Emulator to talk with your inverter.
+From the appropriate dropdown lists select the Inverter protocol and the interface you wish the Emulator to talk with your inverter.
 
 **Ramp up charge limits gradually** filter smooths sudden increases in the battery's charge power limits before sending them to the inverter to prevent oscillation, using a low pass filter in the software. For this to properly work, you have set correctly your battery charge/discharge limits as described further.
 
@@ -128,6 +128,12 @@ From the appropriate dropdown lists you select the Inverter protocol and the int
 > Certain battery integrations will enable **Charge power tapering based on SOC** automatically, making it mandatory to use this function. 
 
 ### Battery
+
+<img width="570" height="164" alt="image" src="https://github.com/user-attachments/assets/3c55bbcf-99f7-4803-b0c6-9fe85187faf1" />
+
+From the appropriate dropdown lists select the driver you'd like to use when communicating with your battery. An intersting type is **Fake battery for testing purposes** which simulates the setup of a single, double or triple battery towards the inverter and the integration plaftforms. This "battery" offers a "Fake battery voltage:" configurable option at the bottom of the page: you can simulate various SOCs, even balancing of simulated cells if you set SOC above 85%.
+
+Certain settings allow customizing the battery parameters:
 
 ![image](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/fb09db6b-72e2-46cb-a9b4-c3e7dfbe738a)
 
