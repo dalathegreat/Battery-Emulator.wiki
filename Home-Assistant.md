@@ -82,6 +82,8 @@ mqtt:
 ```
 ## Chart examples
 
+Using the [Plotly Graph Card](https://github.com/dbuezas/lovelace-plotly-graph-card) you can generate much better graphics than Home Assistant's built-in ones.
+
 ### 2D cell monitor with balancing info
 
 <img width="504" height="327" alt="image" src="https://github.com/user-attachments/assets/da58bb2b-43f6-4a1c-9bc2-d65d4c183417" />
