@@ -11,7 +11,7 @@ Generally it can be said than EV batteries have to comply to at least 100 Ω per
 > [!TIP]  
 > **Why the difference exists**: EV packs are designed to operate inside a vehicle occupants sit in (they don't contact with ground), so the 100 Ω/V rule is tuned to the "worst case single fault while a person is present" scenario - automotive points of view. PV/home energy storage installations are stationary, often outdoors, and the people at risk are typically installers/technicians during maintenance — these standards are imposing stricter values with regards to the conditions.
 
-See this excellent Youtube video explaining insulation resistance on EV side: https://www.youtube.com/watch?v=00eEj_EgMas
+See [this excellent Youtube video](https://www.youtube.com/watch?v=00eEj_EgMas) explaining insulation resistance on EV side. 
 
 ## Insulation monitoring on solar inverter side
 All solar inverters perform insulation monitoring. The inverter keeps track of PV panel strings, and if these leak high voltage DC to protective earth, error codes are set. The solar inverter also keeps track of HV Battery, and if either HV+ or HV- is leaking towards protective earth, error codes are set and operation might be halted.
