@@ -6,6 +6,8 @@
 ## Isolation monitoring inside an EV battery
 All EVs have some form of isolation monitoring. The vehicle/battery constantly checks the isolation resistance between the HV+ to chassis ground, along with HV- to chassis ground. If a high voltage leak is detected, the vehicle will set a fault code, and if the leak is severe it will halt the operation of the vehicle.
 
+Generally it can be said than EV batteries (ISO 6469-3 / UNECE R100) have to comply to at least 100 Ω per volt for DC, meaning that a 400V battery needs to provide at least 40 kΩ insulation resistance. PV inverters / stationary energy storage systems may be stricter, tend to be designed to comply to 1kΩ per volt, thus they offer measurement ranges between 100 kΩ and 1 MΩ. 
+
 See this excellent Youtube video explaining isolation resistance on EV side: https://www.youtube.com/watch?v=00eEj_EgMas
 
 ## Isolation monitoring on solar inverter side
