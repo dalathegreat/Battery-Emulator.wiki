@@ -48,7 +48,7 @@ Some batteries do have Y-capacitors between the HV terminals and ground, for int
 In stationary use, insulation resistance cam be a key early indicator of the battery pack health (moisture ingress, degrading waterproofing). For several supported battery types it is visible in the More Battery Info page, but that's just the momentary value, which is completely irrelevant in the majority of the cases. Being exposed over MQTT integration allowing long-term trending, dashboards and alerting in various third patry systems.
 
 > [!NOTE]  
-> Whenever the inverter does insulation measurement the value reported by the battery dips low. How often this is done depends on the inverter type. Usually it correlates with the tests imposed by the PV inputs of the inverter. This will influence the insulation resistance seen by Battery Emulator. Evaluation of the insulation resistance needs to be done on long term, not by finding unique outlier peaks!
+> Whenever the inverter does insulation measurement the value reported by the battery dips low. How often this is done depends on the inverter type. Usually it correlates with the tests imposed by the PV inputs of the inverter. This will influence the insulation resistance seen by the battery BMS is passed to Battery Emulator. Evaluation of the insulation resistance needs to be done on long term, not by finding unique outlier peaks!
 
 For critical failure prevention it's enough to rely on the inverter, plus the earth bonding which grounds the battery case, ensuring safety and detecting any true insulation failures.
 
