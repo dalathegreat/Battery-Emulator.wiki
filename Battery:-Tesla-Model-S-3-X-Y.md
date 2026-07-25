@@ -254,7 +254,7 @@ There is an ongoing open source project called the CellKeeper that aims to repla
 
 ## Example integration
 Check out this excellent summary from user "k" on the Discord server 🙌 
-[Tesla battery for solar storage - tips and resources.pdf](https://github.com/user-attachments/files/16316246/Tesla.battery.for.solar.storage.-.tips.and.resources.pdf)
+[Tesla battery for solar storage - tips and resources.pdf](https://github.com/user-attachments/files/16316246/Tesla.battery.for.solar.storage.-.tips.and.resources.pdf) **Be careful, this PDF shows a red wire going to the negative terminal of the 12V PCS input**
 
 Or this installation option, simpler wiring example, with reference to the Charge Port ECU: 
 [Battery installation.pdf](https://github.com/user-attachments/files/16918052/Battery.installation.pdf)
