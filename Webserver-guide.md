@@ -124,7 +124,7 @@ From the appropriate dropdown lists select the Inverter protocol and the interfa
 
 **Charge power tapering based on SOC** will start gradually reducing the allowed charge power when approaching top of SOC, from full allowed power down to 0W at 100% SOC, for a smooth approach to full instead of an abrupt cutoff. Also works with Scaled SOC. It has two settings: **Start tapering at SOC, percent**, this is the (scaled) SOC where charge power tapering begins; and **Float charge power, W** which is the minimum charge power held during tapering until 100% SOC is reached. Recommended to set it to 5-10% of the inverter's max power. 0 disables this, tapering will go linearly to 0W.
 
-> [!TIP]
+> [!IMPORTANT]
 > Remember to set **Max charge speed (A)** and **Max discharge speed (A)** correctly to match your setup for these options to work properly!
 
 > [!NOTE]
