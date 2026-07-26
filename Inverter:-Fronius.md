@@ -74,7 +74,7 @@ For this inverter type, use the option called "BYD 11kWh HVM battery over Modbus
 <img width="490" height="65" alt="image" src="https://github.com/user-attachments/assets/bc1d1e6b-3fec-437e-b2c5-74f48c652b49" />
 
 > [!NOTE]  
-> If you intend to use the [Periodic Reset page](https://github.com/dalathegreat/Battery-Emulator/wiki/Periodic-BMS-reset) option with your battery, make sure to enable the "Defer reset if SOC less than 15%" option to avoid charging from grid if you reached the reserved level, and if Battery Emulator would want to do that at night.
+> If you intend to use the [Periodic Reset](https://github.com/dalathegreat/Battery-Emulator/wiki/Periodic-BMS-reset) option with your battery, make sure to enable the "Defer reset if SOC less than 15%" option to avoid charging from grid if you reached the reserved level, and if Battery Emulator would want to do that at night.
 
 ## Starting and stopping the system
 When turning the system on, follow this startup procedure. Work quick, to avoid the inverter getting stuck in battery not detected mode.
