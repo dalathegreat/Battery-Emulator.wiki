@@ -57,9 +57,6 @@ Example of double-rescaling:
 
 ![scaled](https://github.com/user-attachments/assets/8bc93e51-742a-4342-ae87-820147ad44cd)
 
-> [!NOTE]  
-> If you intend to use the [Periodic Reset page](https://github.com/dalathegreat/Battery-Emulator/wiki/Periodic-BMS-reset) option with your battery, make sure to enable the "Defer reset if SOC less than 15%" option to avoid charging from grid if you reached the reserved level, and if Battery Emulator would want to do that at night.
-
 After adding the battery, connect the LilyGo Modbus terminals to the inverter according to this diagram (LEAF battery example)
 
 ![FroniusWiring](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/2f461d3b-d8ee-4bd9-84b4-c99cc4fdbe0b)
@@ -75,6 +72,9 @@ When the low voltage communication is handled, also connect the high voltage sid
 For this inverter type, use the option called "BYD 11kWh HVM battery over Modbus" under the "Inverter Protocol" setting. Also select the Inverter interface as "Modbus"
 
 <img width="490" height="65" alt="image" src="https://github.com/user-attachments/assets/bc1d1e6b-3fec-437e-b2c5-74f48c652b49" />
+
+> [!NOTE]  
+> If you intend to use the [Periodic Reset page](https://github.com/dalathegreat/Battery-Emulator/wiki/Periodic-BMS-reset) option with your battery, make sure to enable the "Defer reset if SOC less than 15%" option to avoid charging from grid if you reached the reserved level, and if Battery Emulator would want to do that at night.
 
 ## Starting and stopping the system
 When turning the system on, follow this startup procedure. Work quick, to avoid the inverter getting stuck in battery not detected mode.
