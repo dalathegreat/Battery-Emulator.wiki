@@ -81,9 +81,7 @@ Battery Emulator's [MQTT](https://github.com/dalathegreat/Battery-Emulator/wiki/
 
 The `BMSRESET` command (and the auto-discovered "Reset BMS" Home Assistant button) is only acted upon when **Allow remote BMS reset via MQTT** (`REMBMSRESET`) is enabled. If it is disabled, the command is silently ignored. Note that the HA button is published regardless of this setting, so it can appear in Home Assistant but do nothing until the option is enabled.
 
-With **Allow remote BMS reset via MQTT** option enabled, the GPIO pin will be toggled ON upon boot. It will be toggled OFF and back ON after the configured time when the command arrives.
+<img width="579" height="32" alt="image" src="https://github.com/user-attachments/assets/921b56cc-4d0f-400b-8abe-f0c5da91c694" />
 
-<img width="498" height="41" alt="image" src="https://github.com/user-attachments/assets/f43a7689-f67c-4793-8850-5fe2d7622cf5" />
-
-It doesn't send any battery protocol/CAN message. It performs a **hardware power-cycle of the BMS** by toggling the `BMS_POWER` GPIO pin, using the exact same routine as the optional *Periodic BMS reset every 24h* feature. 
+With **Allow remote BMS reset via MQTT** option enabled, the GPIO pin will be toggled ON upon boot. It will be toggled OFF and back ON after the configured time when the command arrives. It doesn't send any battery protocol/CAN message. It performs a **hardware power-cycle of the BMS** by toggling the `BMS_POWER` GPIO pin, using the exact same routine as the built-in feature. 
 
