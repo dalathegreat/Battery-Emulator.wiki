@@ -59,9 +59,19 @@ Local triggering has the benefit of operating completely standalone, without any
 
 ### Local trigger on Battery Emulator
 
-<img width="448" height="39" alt="image" src="https://github.com/user-attachments/assets/85f72732-a5b4-4b2e-b6b4-8ee18ca57609" />
+<img width="721" height="170" alt="image" src="https://github.com/user-attachments/assets/4ca7300c-aef2-48b0-84df-3a1b634681c9" />
 
-Enable the **"Periodic BMS reset every 24h"** option. When this is enabled, the GPIO pin will be toggled ON upon start, and after 24 hours it will turn off for 30seconds.
+Enable the **"Periodic BMS reset"** option. This will reveal 3 options:
+
+- Do the reset once per 24h or once per 48h
+- Defer reset if SOC (either real or scaled) is less than 15%
+- Skip reset for one period if balancing
+
+Deferring in case of low SOC is useful for cases when reset causes the calculated SOC to differ from the value it was before the reset. In such a case, if the battery was stalling at a min. SOC imposed by the inverter (usually 5%), and BMS would come up with a lower SOC than it had before the reset, it could trigger the inverter to start charging to grid if no sun available, to reach back up to the level required. You can avoid this situation by performing the BMS reset automatically later, when the battery charged back to above 15%.
+
+Skipping one period (of either 24h or 48h) if balancing can be useful for battery packs which report balancing state correctly. Resetting the BMS while balancing is in progress could be counter-productive on packs which spent a lot of time measuring the cells before balancing. This option gives a chance to the balancing process to actually finish, and only perform the reset a cycle later.
+
+With this option enabled, the GPIO pin will be toggled ON upon boot, and when the time comes to reset the BMS, the pin will be turned OFF for the number of seconds configured (default 30).
 
 The day starts when Battery Emulator is powered on and booted successfully. After 24 hours of uptime, the reset will be triggered.
 
