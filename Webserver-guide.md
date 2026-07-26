@@ -120,9 +120,12 @@ This protection level is not particularly robust (Digest access authentication),
 
 From the appropriate dropdown lists select the Inverter protocol and the interface you wish the Emulator to talk with your inverter.
 
-**Ramp up charge limits gradually** filter smooths sudden increases in the battery's charge power limits before sending them to the inverter to prevent oscillation, using a low pass filter in the software. For this to properly work, you have set correctly your battery charge/discharge limits as described further.
+**Ramp up charge limits gradually** filter smooths sudden increases in the battery's charge power limits before sending them to the inverter to prevent oscillation, using a low pass filter in the software. 
 
 **Charge power tapering based on SOC** will start gradually reducing the allowed charge power when approaching top of SOC, from full allowed power down to 0W at 100% SOC, for a smooth approach to full instead of an abrupt cutoff. Also works with Scaled SOC. It has two settings: **Start tapering at SOC, percent**, this is the (scaled) SOC where charge power tapering begins; and **Float charge power, W** which is the minimum charge power held during tapering until 100% SOC is reached. Recommended to set it to 5-10% of the inverter's max power. 0 disables this, tapering will go linearly to 0W.
+
+> [!TIP]
+> Remember to set **Max charge speed (A)** and **Max discharge speed (A)** correctly to match your setup for these options to work properly!
 
 > [!NOTE]
 > Certain battery integrations will enable **Charge power tapering based on SOC** automatically, making it mandatory to use this function. 
@@ -161,7 +164,7 @@ If enabled, the system will rescale SOC% between the configured min/max-percenta
 - Max charge speed (A)
 - Max discharge speed (A)
 
-This setting caps the amount of power that can go in/out of the battery. Even though most EV packs can push out hundreds of ampere, most inverters will not handle so large amounts of current. Some inverters even stop functioning in case they see allowed a large value. By default this is set to 30A on charge and discharge. Set this value to correspond to the parameters of your inverter (Inverter Power / Vmin), the wiring or the fuses in your system (whichever the lowest). It is important for these numbers to be correct, in order for the filters to operate correctly. 
+This setting caps the amount of power that can go in/out of the battery. Even though most EV packs can push out hundreds of ampere, most inverters will not handle so large amounts of current. Some inverters even stop functioning in case they see allowed a large value. By default this is set to 30A on charge and discharge. Set this value to correspond to the parameters of your inverter (Inverter Power / Vmin), the wiring or the fuses in your system (whichever the lowest). It is important for these numbers to be correct, in order for the filters and the taper to operate correctly. 
 
 > [!TIP]
 > If you have a 3kW inverter, the Max charge/discharge speed would be 3000W / 300Vmin = 10A
