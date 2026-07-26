@@ -79,7 +79,9 @@ The day starts when Battery Emulator is powered on and booted successfully. Afte
 
 Battery Emulator's [MQTT](https://github.com/dalathegreat/Battery-Emulator/wiki/MQTT#button-command-discovery) implementation subscribes to the `BMSRESET` command topic to trigger a hardware power-cycle of the BMS. 
 
-The `BMSRESET` command (and the auto-discovered "Reset BMS" Home Assistant button) is only acted upon when **"Remote BMS reset via MQTT allowed"** (`REMBMSRESET`) is enabled. If it is disabled, the command is silently ignored. Note that the HA button is published regardless of this setting, so it can appear in Home Assistant but do nothing until the option is enabled.
+The `BMSRESET` command (and the auto-discovered "Reset BMS" Home Assistant button) is only acted upon when **Allow remote BMS reset via MQTT** (`REMBMSRESET`) is enabled. If it is disabled, the command is silently ignored. Note that the HA button is published regardless of this setting, so it can appear in Home Assistant but do nothing until the option is enabled.
+
+With **Allow remote BMS reset via MQTT** option enabled, the GPIO pin will be toggled ON upon boot. It will be toggled OFF and back ON after the configured time when the command arrives.
 
 <img width="498" height="41" alt="image" src="https://github.com/user-attachments/assets/f43a7689-f67c-4793-8850-5fe2d7622cf5" />
 
