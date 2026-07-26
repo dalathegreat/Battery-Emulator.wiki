@@ -118,13 +118,20 @@ defaults:
        }
 fn: $ex vars.data = []
 layout:
-  height: 410
+  height: 380
   margin:
     t: 0
     l: 0
-    r: 60
+    r: 40
     b: 0
   scene:
+    domain:
+      x:
+        - 0
+        - 1
+      "y":
+        - 0
+        - 1
     xaxis:
       title: Hour of Day
       tickformat: "%H:%M"
@@ -250,9 +257,10 @@ entities:
       outlinewidth: 0
       tickfont:
         size: 10
-      #x: 1
+      x: 1
+      xpad: 1
+      xanchor: left
 ```
-(Ref: https://github.com/dbuezas/lovelace-plotly-graph-card/discussions/487)
 
 ## Pause Charge/Discharge switch (instead of just two buttons)
 
