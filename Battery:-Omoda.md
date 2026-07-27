@@ -55,8 +55,8 @@ The connection on the battery has following Pins
 | 15:| A+ Charge wakeup | White & Green  | 
 | 19:| Ground ???       | 1.2mm Black    | 
 | 20:| PSS- Air Bag     | Blue & Black   | Twisted Pair (3)
-| 23:| <!-- -->         | Not Connected  | Pin on battery but no connection 
-| 24:| <!-- -->         | Not Connected  | Pin on battery but no connection 
+| 23:| Not Connected    | Not Connected  | Pin on battery but no connection 
+| 24:| Not Connected    | Not Connected  | Pin on battery but no connection 
 | 25:| <!-- -->         | Red & Blue     | Beware 25 & 28 Same colour wire !!
 | 26:| <!-- -->         | White & Red    | 1.2mm 
 | 27:| PSS+ Air Bag     | Red & Black    | Twisted Pair (3)
