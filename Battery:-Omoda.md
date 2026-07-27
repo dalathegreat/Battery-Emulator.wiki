@@ -49,15 +49,12 @@ The connection on the battery has following Pins
 | 7: | Ground ???       | 1.2mm Black    | 
 | 9: | CAN H            | Green & White  | Twisted Pair (1)
 | 10:| CAN L            | Yellow & Blue  | Twisted Pair (1)
-| 11:| <!-- -->         |
 | 12:| <!-- -->         | Green & Yellow | Twisted Pair (2)
 | 13:| <!-- -->         | Purple & Yellow| Twisted Pair (2)
 | 14:| <!-- -->         | Blue & White   | 1.2mm
 | 15:| A+ Charge wakeup | White & Green  | 
 | 19:| Ground ???       | 1.2mm Black    | 
 | 20:| PSS- Air Bag     | Blue & Black   | Twisted Pair (3)
-| 23:| <!-- -->         |
-| 24:| <!-- -->         |
 | 25:| <!-- -->         | Red & Blue     | Beware 25 & 28 Same colour wire !!
 | 26:| <!-- -->         | White & Red    | 1.2mm 
 | 27:| PSS+ Air Bag     | Red & Black    | Twisted Pair (3)
