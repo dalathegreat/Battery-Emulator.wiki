@@ -15,9 +15,11 @@ To get contactor closing to function, start BYD battery first, and Battery-Emula
 | P48 | Atto 3 | 60.48kWh | 150Ah | 403.2V | ✅ 
 | VD6 | Seal U DM-i | 18,32kWh | 54Ah | 339.2V | :x: (Type B LV connector)
 | PA4 | Tang | 86.4kWh  | 135Ah | 640V | :x: (Type B LV connector)
+| PE2 | Han | 85.4kWh  | 150Ah | 659.6V | :x: (Type B LV connector)
 | PE5 | Seal   | 82.56kWh | 150Ah | 550.4V | ✅ 
 | PE6 | Seal   | 82.56kWh | 150Ah | 550.4V | ✅ 
 | PK3 | Dolphin | 49.92kWh | 150Ah | 332.8V | -
+| P0B | Dolphin | 43.2kWh | 150Ah | 288V | -
 | P07 | T3     | 50.37kWh | 115Ah | 438V | -
 | P94 | Dolphin | 44.928kWh | 135Ah | 332.8V | ✅ 
 | P99 | ? | 44.928kWh | 135Ah | 320.0V | -
