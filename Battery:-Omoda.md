@@ -60,7 +60,7 @@ The connection on the battery has following Pins
 | 25:| <!-- -->         | Red & Blue     | Beware 25 & 28 Same colour wire !!
 | 26:| <!-- -->         | White & Red    | 1.2mm 
 | 27:| PSS+ Air Bag     | Red & Black    | Twisted Pair (3)
-| 28:| <!-- -->         | Red & Blue     |
+| 28:| <!-- -->         | Red & Blue     | Beware 25 & 28 Same colour wire !!
 | 29:| HVIL2 Out        | Solid Orange   |
 | 30:| HVIL2 IN         | Solid Green    |
 | 31:| Ground ???       | 0.85mm Black   |
