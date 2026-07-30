@@ -6,8 +6,7 @@
       <img width="165" height="126" src="https://github.com/user-attachments/assets/ce241f65-9ae7-435b-b516-cdae80f5e34f"/>
     </td>
     <td style="padding-left: 20px;">
-      <p"><b>Equipment Stop</b>, is a critical safety feature implemented in various systems, including the battery emulator project. Its primary purpose is to halt all operations immediately in case of an emergency or potentially hazardous situation.
-The <b>Equipment Stop</b> feature is designed to enhance safety by immediately halting all operations. When activated, it opens battery contactors controlled by the emulator, interrupting high-voltage connections to prevent potential hazards. Additionally it signals pause, effectively ceasing any ongoing charging or discharging processes by setting the maximum charge and discharge values to zero.</p>
+<p><b>Equipment Stop</b> is a critical safety feature that immediately pauses all operations and sets maximum charge and discharge values to zero. Once current reaches zero, the battery contactors are opened immediately — interrupting all high-voltage connections. If current does not reach zero, the contactors are opened unconditionally after 7 seconds regardless.</p>
     </td>
   </tr>
 </table>
