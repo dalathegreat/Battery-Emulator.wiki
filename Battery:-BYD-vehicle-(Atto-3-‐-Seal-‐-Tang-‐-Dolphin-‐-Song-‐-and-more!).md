@@ -107,6 +107,13 @@ PC5B pinout from manual:
 - 31 - DC charging negative contactor control signal
 - 32 - DC charging sensor signal
 - 33 - Charging connection confirmation CC2
+
+## LV Connector Type C
+VM7
+<img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/a469c67e-6820-42c8-b559-14a3be8599b3" />
+*pinout mostly unknown at the moment*
+
+
 ## HV Connectors
 High voltage connectors vary a bit between the different BYD variants. Due to this, it is best to try and source the high voltage cable from the same type of vehicle that the battery came from.
 
