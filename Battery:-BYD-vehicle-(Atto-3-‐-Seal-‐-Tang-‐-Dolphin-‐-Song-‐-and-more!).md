@@ -109,8 +109,13 @@ PC5B pinout from manual:
 - 33 - Charging connection confirmation CC2
 
 ## LV Connector Type C
-VM7
+
+Plug appears to be identical to type B but the pins are distinct
+
+VM7:
+
 <img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/a469c67e-6820-42c8-b559-14a3be8599b3" />
+
 *pinout mostly unknown at the moment*
 
 
