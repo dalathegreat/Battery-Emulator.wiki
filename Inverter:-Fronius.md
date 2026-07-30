@@ -117,6 +117,8 @@ Then verify the following
 
 ![image](https://github.com/user-attachments/assets/1b670acc-237d-4edc-b206-bbc0dd0294da)
 
+- Make sure the Precharge/Positive has not been accidentally swapped (Easy mistake on GPIO controlled packs). This will show up as voltage still on inverter pins, but as soon as any load is put on the system the voltage will sag heavily and inverter will r eport "Battery not detected"
+
 - Next step is checking that Modbus connection is active. Check the Events page, if you see this MODBUS_INVERTER_MISSING event;
 
 ![image](https://github.com/user-attachments/assets/ca1404c1-fd57-4d1d-b435-1e9ad640b8bf)
