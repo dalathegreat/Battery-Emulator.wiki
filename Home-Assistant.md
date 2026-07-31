@@ -17,7 +17,7 @@ mqtt:
       unique_id: battery_emulator_a1b2_cells
       state_topic: "battery_emulator_a1b2/spec_data"
       value_template: "{{ value_json.cell_voltages | count }}"
-      json_attributes_topic: "battery-emulator-1/spec_data"
+      json_attributes_topic: "battery-emulator-a1b2/spec_data"
       json_attributes_template: "{{ value_json | tojson }}"
       icon: mdi:battery-high
 
