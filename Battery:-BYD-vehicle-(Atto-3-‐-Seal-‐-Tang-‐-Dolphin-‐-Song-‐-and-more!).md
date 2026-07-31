@@ -68,56 +68,23 @@ The connection diagram is derived from reverse engineering the pins. The followi
 <img width="489" height="257" alt="BYD_Atto_BK51_wiring" src="https://github.com/user-attachments/assets/d7a6202b-e222-40bd-8775-baa04a1be094"/>
 
 <img alt="image" src="https://github.com/user-attachments/assets/7ec4c2c3-e985-4ef6-9ad6-307e1721f642" />
+<html><body>
 
 ## LV Connector Type B
-This connector appears on newer battery types, such as the PA4. The software does NOT have support for TypeB batteries yet :x: 
+This connector appears on newer battery types, such as the PA4. The software does NOT have full support for TypeB batteries yet. :x:
+Pinout varies between different batteries despite the plug & socket being the same.
 
-PA4:
+*Development ongoing, many details can be found in the Discord*
 
-<img width="958" height="628" alt="image" src="https://github.com/user-attachments/assets/82f97ce5-716c-4893-a2cb-d6a0627cbc69" />
+<!-- sorry formatting this table in MD is a PITA-->
+| Battery | Plug Image | Wiring Diagram | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **PA4** | <img width="560" alt="PA4 plug" src="https://github.com/user-attachments/assets/82f97ce5-716c-4893-a2cb-d6a0627cbc69" /> | — | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| **PC5B** (upside down compared to PA4) | <img width="560" alt="PC5B plug" src="https://github.com/user-attachments/assets/d35c27e4-4f72-4dec-82f9-182f6e7bb3a5" /> | <img width="560" alt="PC5B wiring diagram" src="https://github.com/user-attachments/assets/bb074af4-adb4-491d-97ed-309b1b9b32cd" /> | — | — | — | Constant 12V power | Ignition 12V power | — | — | Charging Subnet CAN-L | — | Energy Subnet CAN-L | — | DC charging pos/neg power supply (12V in) | HV interlock signal 1 | DC+ temp sensor signal | Charging Subnet CAN-H | GND | Energy Subnet CAN-H | HV interlock signal 2 | — | DC- temp sensor signal | DC charging port temp sensor GND | Collision signal | GND | DC charging pos contactor control signal | Charging connection confirmation CC | DC charging aux power supply wakeup A+ | — | — | Ignition 12V power | On board charging connection signal | DC charging negative contactor control signal | DC charging sensor signal | Charging connection confirmation CC2 |
+| **VD6** | <img width="560" alt="VD6 plug" src="https://github.com/user-attachments/assets/740d8205-a944-4000-a5f7-281cf09f5f6a" /> | <img width="560" alt="VD6 wiring diagram" src="https://github.com/user-attachments/assets/0b42a59d-3b7d-490c-a862-3bd5e4194a9f" /> | — | — | — | Constant power supply | Power network CAN-H | Power network CAN-L | — | IG3 | Vehicle battery GND | Vehicle battery GND | Charging connection signal | — | Collision signal | — | — | — | Charging CAN-H | Charging CAN-L | Temperature test 1+ | Temperature test 2+ | Fast-charging positive/negative contactor GND | Fast-charging positive contactor 1 | Fast-charging negative contactor 1 | — | CC contactor burn-detection point | DC charging port voltage status signal CC+ | Temperature detection GND | — | — | HV interlock input signal 1 | HV interlock output signal 1 | — | CC contactor burn-detection GND |
+| **VM7** | <img width="560" alt="VM7 plug" src="https://github.com/user-attachments/assets/ccfcdf03-dabd-47ab-80b6-302ec1a43130" /> | — | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 
-PC5B (upside down compared to PA4):
-
-<img width="600" height="594" alt="image" src="https://github.com/user-attachments/assets/d35c27e4-4f72-4dec-82f9-182f6e7bb3a5" />
-
-<img width="250" height="170" alt="image" src="https://github.com/user-attachments/assets/bb074af4-adb4-491d-97ed-309b1b9b32cd" />
-
-PC5B pinout from manual:
-
-- 4 - Constant 12V power
-- 5 - Ignition 12V power
-- 8 - Charging Subnet CAN-L
-- 10 - Energy Subnet CAN-L
-- 12 - DC charging pos/neg power supply (12V in)
-- 13 - HV interlock signal 1
-- 14 - DC+ temp sensor signal
-- 15 - Charging Subnet CAN-H
-- 16 - GND
-- 17 - Energy Subnet CAN-H
-- 18 - HV interlock signal 2
-- 20 - DC- temp sensor signal
-- 21 - DC charging port temp sensor GND
-- 22 - Collision signal
-- 23 - GND
-- 24 - DC charging pos contactor control signal
-- 25 - Charging connection confirmation CC
-- 26 - DC charging aux power supply wakeup A+
-- 29 - Ignition 12V power
-- 30 - On board charging connection signal
-- 31 - DC charging negative contactor control signal
-- 32 - DC charging sensor signal
-- 33 - Charging connection confirmation CC2
-
-## LV Connector Type C
-
-Plug appears to be identical to type B but the pins are distinct
-
-VM7:
-
-<img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/a469c67e-6820-42c8-b559-14a3be8599b3" />
-
-*pinout mostly unknown at the moment*
-
+`?` = unknown/undocumented (no manual source yet for PA4/VM7). `—` = confirmed unused, per the manual.
 
 ## HV Connectors
 High voltage connectors vary a bit between the different BYD variants. Due to this, it is best to try and source the high voltage cable from the same type of vehicle that the battery came from.
