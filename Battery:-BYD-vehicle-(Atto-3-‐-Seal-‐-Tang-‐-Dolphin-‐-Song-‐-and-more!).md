@@ -76,15 +76,50 @@ Pinout varies between different batteries despite the plug & socket being the sa
 
 *Development ongoing, many details can be found in the Discord*
 
-<!-- sorry formatting this table in MD is a PITA-->
-| Battery | Plug Image | Wiring Diagram | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **PA4** | <img width="560" alt="PA4 plug" src="https://github.com/user-attachments/assets/82f97ce5-716c-4893-a2cb-d6a0627cbc69" /> | — | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-| **PC5B** (upside down compared to PA4) | <img width="560" alt="PC5B plug" src="https://github.com/user-attachments/assets/d35c27e4-4f72-4dec-82f9-182f6e7bb3a5" /> | <img width="560" alt="PC5B wiring diagram" src="https://github.com/user-attachments/assets/bb074af4-adb4-491d-97ed-309b1b9b32cd" /> | — | — | — | Constant 12V power | Ignition 12V power | — | — | Charging Subnet CAN-L | — | Energy Subnet CAN-L | — | DC charging pos/neg power supply (12V in) | HV interlock signal 1 | DC+ temp sensor signal | Charging Subnet CAN-H | GND | Energy Subnet CAN-H | HV interlock signal 2 | — | DC- temp sensor signal | DC charging port temp sensor GND | Collision signal | GND | DC charging pos contactor control signal | Charging connection confirmation CC | DC charging aux power supply wakeup A+ | — | — | Ignition 12V power | On board charging connection signal | DC charging negative contactor control signal | DC charging sensor signal | Charging connection confirmation CC2 |
-| **VD6** | <img width="560" alt="VD6 plug" src="https://github.com/user-attachments/assets/740d8205-a944-4000-a5f7-281cf09f5f6a" /> | <img width="560" alt="VD6 wiring diagram" src="https://github.com/user-attachments/assets/0b42a59d-3b7d-490c-a862-3bd5e4194a9f" /> | — | — | — | Constant power supply | Power network CAN-H | Power network CAN-L | — | IG3 | Vehicle battery GND | Vehicle battery GND | Charging connection signal | — | Collision signal | — | — | — | Charging CAN-H | Charging CAN-L | Temperature test 1+ | Temperature test 2+ | Fast-charging positive/negative contactor GND | Fast-charging positive contactor 1 | Fast-charging negative contactor 1 | — | CC contactor burn-detection point | DC charging port voltage status signal CC+ | Temperature detection GND | — | — | HV interlock input signal 1 | HV interlock output signal 1 | — | CC contactor burn-detection GND |
-| **VM7** | <img width="560" alt="VM7 plug" src="https://github.com/user-attachments/assets/ccfcdf03-dabd-47ab-80b6-302ec1a43130" /> | — | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Battery | Plug Image | Wiring Diagram | Pinout |
+|---|---|---|---|
+| **PA4** | <img width="280" alt="PA4 plug" src="https://github.com/user-attachments/assets/82f97ce5-716c-4893-a2cb-d6a0627cbc69" /> | — | Not yet documented |
+| **PC5B** (upside down compared to PA4) | <img width="280" alt="PC5B plug" src="https://github.com/user-attachments/assets/d35c27e4-4f72-4dec-82f9-182f6e7bb3a5" /> | <img width="280" alt="PC5B wiring diagram" src="https://github.com/user-attachments/assets/bb074af4-adb4-491d-97ed-309b1b9b32cd" /> | [See below](#pc5b-pinout-from-manual) |
+| **VD6** | <img width="280" alt="VD6 plug" src="https://github.com/user-attachments/assets/740d8205-a944-4000-a5f7-281cf09f5f6a" /> | <img width="280" alt="VD6 wiring diagram" src="https://github.com/user-attachments/assets/0b42a59d-3b7d-490c-a862-3bd5e4194a9f" /> | [See below](#vd6-pinout-from-manual) |
+| **VM7** | <img width="280" alt="VM7 plug" src="https://github.com/user-attachments/assets/ccfcdf03-dabd-47ab-80b6-302ec1a43130" /> | — | Mostly unknown at the moment, derived from in car measurements and comparison to VD6 |
 
-`?` = unknown/undocumented (no manual source yet for PA4/VM7). `—` = confirmed unused, per the manual.
+### Pinout comparison
+
+| Pin | PC5B | VD6 | VM7 |
+|---|---|---|---|
+| 1 | — | — | — |
+| 2 | — | — | — |
+| 3 | — | — | — |
+| 4 | Constant 12V power | Constant power supply | Constant 12V |
+| 5 | Ignition 12V power | Power network CAN-H | Power network CAN-H |
+| 6 | — | Power network CAN-L | Power network CAN-L |
+| 7 | — | — | GND (CAN twisted pair shield) |
+| 8 | Charging Subnet CAN-L | IG3 | ? (maybe IG, based on VD6) |
+| 9 | — | Vehicle battery GND | GND |
+| 10 | Energy Subnet CAN-L | Vehicle battery GND | GND |
+| 11 | — | Charging connection signal | ? |
+| 12 | DC charging pos/neg power supply (12V in) | — | ? |
+| 13 | HV interlock signal 1 | Collision signal | ? |
+| 14 | DC+ temp sensor signal | — | ? |
+| 15 | Charging Subnet CAN-H | — | — |
+| 16 | GND | — | — |
+| 17 | Energy Subnet CAN-H | Charging CAN-H | Charging CAN-H |
+| 18 | HV interlock signal 2 | Charging CAN-L | Charging CAN-L |
+| 19 | — | Temperature test 1+ | ? |
+| 20 | DC- temp sensor signal | Temperature test 2+ | ? |
+| 21 | DC charging port temp sensor GND | Fast-charging pos/neg contactor GND | — |
+| 22 | Collision signal | Fast-charging positive contactor 1 | — |
+| 23 | GND | Fast-charging negative contactor 1 | — |
+| 24 | DC charging pos contactor control signal | — | — |
+| 25 | Charging connection confirmation CC | CC contactor burn-detection point | — |
+| 26 | DC charging aux power supply wakeup A+ | DC charging port voltage status signal CC+ | — |
+| 27 | — | Temperature detection GND | ? |
+| 28 | — | — | — |
+| 29 | Ignition 12V power | — | — |
+| 30 | On board charging connection signal | HV interlock input signal 1 | ? (Interlock +?) |
+| 31 | DC charging negative contactor control signal | HV interlock output signal 1 | ? (Interlock -?) |
+| 32 | DC charging sensor signal | — | — |
+| 33 | Charging connection confirmation CC2 | CC contactor burn-detection GND | — |
 
 ## HV Connectors
 High voltage connectors vary a bit between the different BYD variants. Due to this, it is best to try and source the high voltage cable from the same type of vehicle that the battery came from.
