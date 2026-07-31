@@ -1,5 +1,7 @@
 # Home Assistant goodies
 
+> In the examples below, replace in the topics the example hostname **battery-emulator-a1b2** with the hostname of your own Battery Emulator device!
+
 ## Chart examples
 
 Using the [Plotly Graph Card](https://github.com/dbuezas/lovelace-plotly-graph-card) you can generate much better graphics than Home Assistant's built-in ones.
