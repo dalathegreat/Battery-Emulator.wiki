@@ -1,6 +1,7 @@
 # Home Assistant goodies
 
-> In the examples below, replace in the topics the example hostname **battery-emulator-a1b2** with the hostname of your own Battery Emulator device!
+> [!TIP]
+> In the examples below, replace in the topics the example hostname `battery-emulator-a1b2` with the hostname of your own Battery Emulator device!
 
 ## Chart examples
 
