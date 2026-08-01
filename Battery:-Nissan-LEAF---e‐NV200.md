@@ -161,9 +161,11 @@ The 2013-2023 batteries have an external high voltage heater port. The socket ca
 
 ## Alternative Service Disconnect Switch
 
-Here is an [3D printed SDS for 2013-2023 batteries](https://www.printables.com/model/1337831-nissan-leaf-ze1-service-disconnect-plug)
+Here is a [3D printed SDS for 2013-2025 batteries](https://www.printables.com/model/1337831-nissan-leaf-ze1-service-disconnect-plug) (AZE0, ZE1)
 
 ![3d_ZE1_SDS](https://github.com/user-attachments/assets/86266cc2-61f1-42b6-b13b-f9d8cf6ccf30)
+<img width="900" height="675" alt="3d_AZE0_ZE1_SDS" src="https://github.com/user-attachments/assets/81b53264-7b47-492f-ad7a-c169eda83a48" />
+
 
 ## Examples of wiring installs
 Here are some examples on how to wire up the high voltage output from the battery, into a fusebox or DC junction box.
