@@ -149,6 +149,7 @@ Useful BECM diagnostic data:
 - DID `0x483E` — Hybrid battery variation in state of charge between battery modules. This is a big-endian 16-bit value with a scale of `0.002%` per count. For example, raw value `0x01D4` is 468 counts, or `0.936%`, which FORScan displays as `0.94%`.
 
 The `0x483E` module-SOC variation is not the same measurement as subtracting the lowest instantaneous cell voltage from the highest. This distinction is particularly important for LFP cells because their voltage curve is very flat through most of their usable SOC range and becomes steep near the top.
+<img width="787" height="261" alt="balancing active even after mv reduces" src="https://github.com/user-attachments/assets/309bc0fc-31c5-483a-9b4f-105146bdd377" />
 
 The `Successfully` state has also been observed when the pack had not been charged high enough for the upper LFP voltage knee to expose the larger imbalance. This may mean that the BECM considered the maintenance-rebalance request complete or found no balancing action necessary under those conditions. The exact completion criteria remain to be confirmed.
 
