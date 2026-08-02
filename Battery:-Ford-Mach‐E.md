@@ -70,7 +70,7 @@ Connect the following pins:
 - Pin 15 or 21 to CAN-L on Battery-Emulator
 - Pin 16 or 22 to CAN-H on Battery-Emulator
 
-Tip: use pin 15 and 16 for CAN Communication. Use pin 21 and 22 to add a 120Ω terminating resistor
+Tip: use pin 15 and 16 for CAN Communication. Use pin 21 and 22 to add a 120Ω terminating resistor
 
 Battery uses 1.4 amps to run the 12v 1mm2 cable should be enough.
 
@@ -89,11 +89,88 @@ Jumpers need to be fitted on interlock detection pins, to make the battery belie
 
 ## High voltage Isolation Monitoring
 
-Depending on your inverter choice high voltage isolation monitoring of the pack will cause a DTC. If the 12 V side is grounded to earth through its power supply this can result in the BMS stopping communication. This will then cause the inverter to error out.
+Depending on the inverter, the inverter and Ford BMS may both operate their own high-voltage isolation-monitoring systems. These systems can interfere with each other: each system injects or measures signals relative to ground, so one monitor can make the other interpret the installation as having an isolation fault even when neither system would report a fault by itself. In effect, the two isolation-monitoring systems can fight each other.
 
-To avoid the issue use Y safety capacitors between the high voltage and ground. Under test 10nf 400v 
+The confirmed experimental stationary-storage arrangement keeps the battery enclosure correctly connected to protective ground while disconnecting and insulating the Ford BMS isolation-monitoring ground/reference wire shown below. Y safety capacitors are not required for this arrangement.
 
-## Faults stopping pack use (UNDER DEVELOPMENT)
+> [!WARNING]
+> **Removing and insulating the wire shown above the BMS has been confirmed to disable the battery's high-voltage isolation-monitoring function.** The BMS may then be unable to detect a dangerous insulation breakdown between the high-voltage system and the battery enclosure, vehicle chassis or earth. This can conceal a potentially lethal electric-shock condition. Other effects of disconnecting this circuit are not yet known.
+>
+> Treat this only as an experimental stationary-storage modification. Do not return a modified battery to a vehicle, transfer it to another person as an unmodified pack, or rely on the original BMS for isolation protection until the circuit has been restored and the complete isolation-monitoring system has been tested by a suitably qualified person.
+
+The disconnected wire must be individually insulated, secured against movement and prevented from contacting the enclosure or any other conductor. The modification must be recorded in the system documentation.
+
+Because there is no obvious external indication that isolation monitoring has been disabled, attach a durable, clearly visible warning label to the outside of the battery enclosure. Suggested minimum wording:
+
+> **DANGER — HIGH VOLTAGE**  
+> **BATTERY ISOLATION MONITORING HAS BEEN DISABLED**  
+> See the Battery Emulator Ford Mach-E / E-Transit wiki before servicing, moving or installing this battery.  
+> Do not install in a vehicle until the isolation-monitoring circuit has been restored and tested.
+
+The label should be weather-resistant, difficult to remove accidentally and positioned near the low-voltage/service connection or another location that will be seen before the pack is energised or installed.
+
+<!-- Upload the two isolation-disable photographs to the GitHub wiki/repository, then replace these placeholders with their GitHub user-attachments URLs. -->
+
+**Overview — location of the disconnected and insulated isolation-monitoring wire above the BMS:**
+
+![Overview showing the disconnected isolation-monitoring wire above the Ford BMS]<img width="600" height="800" alt="IMG_0215" src="https://github.com/user-attachments/assets/bd78cbc7-cdf3-4d7e-b30d-8932a8b73cce" />
+
+**Detail — disconnected wire protected by red insulation:**
+
+![Close-up of the disconnected Ford isolation-monitoring wire with red insulation]
+<img width="900" height="675" alt="IMG_0214" src="https://github.com/user-attachments/assets/c48606ee-71d2-467a-a4af-9ad6487d148e" />
+
+## Cell balancing
+
+### LFP battery balancing
+
+Balancing has been physically confirmed on the 78.2 kWh, 108-series-cell LFP pack. The Ford BECM initiates balancing itself when the pack reaches a sufficiently high state of charge and presents enough imbalance. Battery Emulator does not need to transmit any of the experimental charging or charge-mode CAN frames for balancing to operate.
+
+The following points have been confirmed during testing:
+
+- The high-voltage isolation fault must be cleared. When an isolation fault is active, the BECM reports that maintenance rebalance was aborted because of a pack fault.
+- The ten communication and coolant-related DTCs normally present in the current standalone installation do not prevent balancing.
+- Balancing starts after the pack reaches a high state of charge with a significant cell/module deviation.
+- Balancing continued while the pack was discharged at approximately 1-3 kW. It remained active after the cells returned to the normal flat operating region around 3.3 V with an instantaneous cell-voltage spread of only approximately 3 mV.
+- Continued balancing at only approximately 3 mV strongly suggests that the BECM is not controlling maintenance balancing solely from instantaneous maximum-minus-minimum cell voltage. The leading hypothesis is that it uses its calculated/learned module-SOC variation, or a balancing quantity derived from it, to decide how long the selected cells require bleeding.
+<img width="363" height="61" alt="rebalance active and deviation reported" src="https://github.com/user-attachments/assets/a7e25224-75e0-4ac7-8620-9e5aa350ab93" />
+
+- Removing all optional experimental charging CAN frames did not stop balancing. The standard Ford Battery Emulator CAN implementation is sufficient once the BECM has decided that balancing is required.
+- Actual bleed-resistor operation was confirmed independently by observing temperatures of approximately 60 °C on the active balancing resistors.
+- An interruption to 12 V power stopped the test, but balancing could be initiated again after restoring power and returning the pack to the required state.
+
+Useful BECM diagnostic data:
+
+- DID `0x4818` — Maintenance Rebalance Status:
+  - `0x04` — Initializing
+  - `0x01` — In progress
+  - `0x02` — Successfully
+  - `0x03` — Aborted pack fault
+- DID `0x483E` — Hybrid battery variation in state of charge between battery modules. This is a big-endian 16-bit value with a scale of `0.002%` per count. For example, raw value `0x01D4` is 468 counts, or `0.936%`, which FORScan displays as `0.94%`.
+
+The `0x483E` module-SOC variation is not the same measurement as subtracting the lowest instantaneous cell voltage from the highest. This distinction is particularly important for LFP cells because their voltage curve is very flat through most of their usable SOC range and becomes steep near the top.
+
+The `Successfully` state has also been observed when the pack had not been charged high enough for the upper LFP voltage knee to expose the larger imbalance. This may mean that the BECM considered the maintenance-rebalance request complete or found no balancing action necessary under those conditions. The exact completion criteria remain to be confirmed.
+
+The balance resistors are marked `3680`, corresponding to 368 ohm. PCB inspection suggests that two resistors may be connected in parallel for each balancing channel, giving approximately 184 ohm and 18.5-19.8 mA bleed current at 3.40-3.65 V. This connection remains to be confirmed electrically. With 225 Ah cells, the estimated continuous bleed rate would be approximately 0.21% cell SOC per 24 hours. Actual balancing may take longer because the BECM can duty-cycle channels or stop them according to voltage, temperature and time limits.
+
+Still to confirm:
+
+- Getting the pack into an official charge mode and automating the balance process (big task to do see lessons from BYD)
+- Balancing has now been confirmed to continue at approximately 3 mV instantaneous spread in the flat LFP voltage region. Confirm how long it continues and which internal value eventually causes it to stop.
+- Whether the BECM uses its calculated module-SOC variation (0.94% at the start of this test) to calculate a required balancing/bleed duration, rather than controlling balancing only from the live cell-voltage difference.
+- Whether balancing stops after that calculated duration, or at a fixed maintenance-session time limit such as approximately 24 hours, even if the BECM still reports some module-SOC variation.
+- The relationship between balancing finishing changing DID `0x4818` from `In progress` to `Successfully`, and cell deviation.
+- The exact voltage/SOC threshold at which the BECM permits balancing to start.
+- Whether both `3680` resistors in each apparent channel are electrically in parallel.
+
+### NMC battery balancing
+
+Balancing behaviour has not yet been characterized or physically confirmed on the Ford NMC packs. Do not assume that the LFP thresholds, maintenance-rebalance behaviour, resistor timing or required pack state also apply to the 75.7 kWh and 98.8 kWh NMC variants.
+
+To confirm NMC balancing, record DID `0x4818`, individual cell voltages, highest/lowest cell identity, pack SOC and balancing-resistor temperatures through a complete high-SOC charge and rest period. DID `0x483E` should also be checked on an NMC pack to confirm that it uses the same scaling and meaning.
+
+## Faults stopping pack use
 
 If the battery 12 V is powered up with an interlock not connected when you try to get the contactors to close they will not. 
 
