@@ -44,7 +44,7 @@ There are also two other fuses inside the pack. There is a fuse under the cover 
 | :--------: | :---------: |
 | Battery communication connector, Yazaki 7282-8854-30 |  [AliExpress](https://de.aliexpress.com/item/4000174903780.html)  OR [Aliexpress wired](https://www.aliexpress.com/item/1005006870591288.html) - You need the Female plug|
 | High voltage connector 80kW 297A6-5SH1A OR 297A22581R |  [Ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=297A65SH1A&_sacat=0)   |
-| Safety switch/fuse OEM Part no.297C13111R for 22kWh. 297C12645R for 40kWh|
+| Safety switch/fuse | OEM Part no.297C13111R for 22kWh. 297C12645R for 40kWh |
 | Relays | [Aliexpress DIN](https://www.aliexpress.com/item/1005007825084745.html) - get the "DC control DC CN" version (schematic to be added to this page)|
 
 ## Wiring diagrams
