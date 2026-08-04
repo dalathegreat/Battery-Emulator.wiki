@@ -206,6 +206,7 @@ The following DTCs have been decoded
 - P1A43 - Hybrid/EV Battery Contactor Request Signal Performance
 - P0C48 - Hybrid/EV Battery Pack Coolant Pump 'A' Control Circuit Low
 - P1627 - Module Supply Voltage Out Of Range
+- P0C45 - Hybrid/EV Battery Pack Coolant Temperature Sensor 'A' Circuit High
 
 #### Status codes
 Status (-2F):
