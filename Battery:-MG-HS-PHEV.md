@@ -42,9 +42,7 @@ You will need:
  - Battery Emulator hardware with a CAN channel
 
 ## Software configuration
-For this battery type, use the option called "MG HS PHEV 16.6kWh battery" under the "Battery Protocol" setting
-
-<img width="590" height="75" alt="image" src="https://github.com/user-attachments/assets/44fd103c-55ff-4b2e-b0c6-bd4a6d11bdd0" />
+For this battery type, use the option called "MG Gen1 (HS/ZS/MG5/MarvelR)" under the "Battery Protocol" setting
 
 ## Connections
 
