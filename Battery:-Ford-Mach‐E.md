@@ -62,6 +62,7 @@ Connect the following pins:
 For communication AND contactors:
 Connect the following pins:
 - Pin 1 to 12V constant (BMS+)
+- Pin 3 - 24 30ohm resistor (Coolant temperature sensor set to 25c)
 - Pin 5 to 12V constant
 - Pin 6 to 12V constant
 - Pin 8 to 12V constant (Closing battery contractors)
