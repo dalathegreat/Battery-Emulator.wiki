@@ -30,7 +30,7 @@ For this battery type, use the option called "Renault Zoe Gen1 22/40kWh" under t
 Note that you can also enable "Contactor Control via GPIO" to automate the closing/opening of contactors
 
 ## Safety fuse/switch
-Note the battery fuse. Do not confuse it with the version from the 52kWh battery, using the incorrect one could result in blown fuses or worse. Use OEM fuse, part no: **TBC** (This part no. is for the sticker not the fuse: 993B1 5333R)
+Note the battery fuse. Do not confuse it with the version from the 52kWh battery, using the incorrect one could result in blown fuses or worse. Use OEM fuse, part no: 297C13111R for 22kWh. 297C12645R for 40kWh
 
 ![image](https://github.com/user-attachments/assets/f416b569-c0d5-4b43-8d6c-c813ed43f15e)
 
