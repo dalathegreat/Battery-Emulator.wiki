@@ -5,7 +5,7 @@
 Zoe Generation 1 batteries have perfect support in the Battery-Emulator
 
 ## Variants of the Zoe
-There are 3x batteries available for the Zoe, this page focuses on the Gen1 22/41kWh batteries
+There are 3x batteries available for the Zoe, this page focuses on the Gen1 22/40kWh batteries
 * 22kWh 2012-2019, Gen1
 * 40kWh 2016-2019, Gen1
 * [52kWh 2019-, Gen2](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-Renault-Zoe-Gen2)
