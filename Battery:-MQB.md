@@ -4,13 +4,22 @@
 # Volkswagen MQB battery platform
 
 > [!IMPORTANT]
-> The MQB batteries do **not** have any precharge resistors built in. They need to see actual battery voltage on the high voltage terminals before the battery can turn on the contactors. Due to this requirement the MEB batteries are harder to re-use compared to most EV battery packs. To achieve this, a standalone lab PSU or high voltage isolated boost converter can be used to generate the high voltage needed to start the battery.
+> The MQB batteries do **not** have any precharge resistors built in. They need to see actual battery voltage on the high voltage terminals before the battery can turn on the contactors. Due to this requirement the MQB batteries are harder to re-use compared to most EV battery packs. To achieve this, a standalone lab PSU or high voltage isolated boost converter can be used to generate the high voltage needed to start the battery.
 
 This platform shares a lot of similarities with the [Volkswagen MEB platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-MEB)
 
 <img width="862" height="605" alt="image" src="https://github.com/user-attachments/assets/03674fb2-c0d7-46b5-a9e4-036f41a22041" />
 
 <img width="627" height="328" alt="image" src="https://github.com/user-attachments/assets/469122cc-0b60-462e-8dcc-e65da53f8320" />
+
+### Physical Dimensions
+
+| Parameter | Value |
+|----------|-------|
+| Pack Size (L × W × H) | <!-- e.g. 2400 × 1500 × 150 mm --> |
+| Weight | <!-- e.g. 540 kg --> |
+
+## Compatible batteries
 
 <details>
 <summary><strong>Vehicles using the MQB Evo 2024+ platform (Note only 2024+)</strong></summary>
@@ -42,4 +51,7 @@ This platform shares a lot of similarities with the [Volkswagen MEB platform](ht
 - Volkswagen T-Roc Mk2 (2025–present)
 
 </details>
+
+## Software configuration
+For this battery type, use the option called "VW Group MQB Evo 2024+ via CAN-FD" under the "Battery Protocol" section
 
