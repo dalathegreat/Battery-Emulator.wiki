@@ -8,3 +8,9 @@
 
 This platform shares a lot of similarities with the [Volkswagen MEB platform](https://github.com/dalathegreat/Battery-Emulator/wiki/Battery:-MEB)
 
+<img width="862" height="605" alt="image" src="https://github.com/user-attachments/assets/03674fb2-c0d7-46b5-a9e4-036f41a22041" />
+
+<img width="627" height="328" alt="image" src="https://github.com/user-attachments/assets/469122cc-0b60-462e-8dcc-e65da53f8320" />
+
+
+
