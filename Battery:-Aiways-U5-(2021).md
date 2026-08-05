@@ -25,7 +25,7 @@ suitable high-voltage battery cable for Mercedes, Various models fit (for exampl
 
 Suitable connector for the information port of the high-voltage - battery HC18B-S32
 <img width="1058" height="694" alt="AMPEHENOL32" src="https://github.com/user-attachments/assets/33b3c085-26a7-44cf-aa56-a9ab5d03aff8" />
-
+You can AMPHENOL 32 Core New Energy EV-Connector HC18B-S32 buy it on AliExpress at this link: https://a.aliexpress.com/_EIi8AZY
 
 
 
