@@ -25,7 +25,8 @@ suitable high-voltage battery cable for Mercedes, Various models fit (for exampl
 
 Suitable connector for the information port of the high-voltage - battery HC18B-S32
 
-<img width="550" height="362" alt="image" src="https://github.com/user-attachments/assets/fefb75ce-b222-40e1-8c30-431e7711d6ca" />
+<img width="257" height="235" alt="Signal_buchse" src="https://github.com/user-attachments/assets/67215fca-d23d-4170-9a9a-1d43ae6bef36" />
+
 
 Genuine Aiways adapter for reading battery data via the OBD2 port.
 <img width="1064" height="828" alt="ADAPTER_ODB2_" src="https://github.com/user-attachments/assets/78c72ab7-6cb0-4ddc-aae1-acc483a2532e" />
