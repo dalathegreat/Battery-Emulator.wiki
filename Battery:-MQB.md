@@ -12,5 +12,34 @@ This platform shares a lot of similarities with the [Volkswagen MEB platform](ht
 
 <img width="627" height="328" alt="image" src="https://github.com/user-attachments/assets/469122cc-0b60-462e-8dcc-e65da53f8320" />
 
+<details>
+<summary><strong>Vehicles using the MQB Evo 2024+ platform (Note only 2024+)</strong></summary>
 
+- Audi A3 Mk4 (2020–present)
+- Audi Q3 Mk3 (2025–present)
+- Audi Q3 Sportback Mk2 (2025–present)
+- Audi Q6 (2022–present)
+- Cupra Formentor (2021–present)
+- Cupra Terramar (2024–present)
+- Jetta VS8 (2025–present)
+- SEAT León Mk4 (2020–present)
+- Škoda Superb Mk4 (2023–present)
+- Škoda Octavia Mk4 (2020–present)
+- Škoda Kodiaq Mk2 (2023–present)
+- Volkswagen Atlas/Teramont Pro Mk2 (2025–present)
+- Volkswagen Caddy Mk4 (2020–present)
+- Ford Tourneo Connect Mk3 (2022–present)
+- Volkswagen Golf Mk8 (2019–present)
+- Volkswagen Lamando L (2022–present)
+- Volkswagen Lavida Pro (2025–present)
+- Volkswagen Multivan (T7) (2022–present)
+- Volkswagen Passat/Magotan/Passat Pro (B9) (2023–present)
+- Volkswagen Sagitar L (2025–present)
+- Volkswagen Talagon (2021–present)
+- Volkswagen Tavendor (2022–present)
+- Volkswagen Tiguan Mk3 (2023–present)
+- Volkswagen Tayron Mk2 (2024–present)
+- Volkswagen T-Roc Mk2 (2025–present)
+
+</details>
 
