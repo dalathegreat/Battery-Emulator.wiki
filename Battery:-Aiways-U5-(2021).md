@@ -32,5 +32,7 @@ You can AMPHENOL 32 Core New Energy EV-Connector HC18B-S32 buy it on AliExpress 
 Genuine Aiways adapter for reading battery data via the OBD2 port.
 <img width="1064" height="828" alt="ADAPTER_ODB2_" src="https://github.com/user-attachments/assets/78c72ab7-6cb0-4ddc-aae1-acc483a2532e" />
 
-
+Pinout for the adapter (Caution – not yet tested!!)
+<img width="743" height="756" alt="Adapterchema" src="https://github.com/user-attachments/assets/0e556bb7-d668-4328-9642-fec881e18eae" />
+I think two 12-volt connections are still missing on the 32-pin connector plug side for High voltage interlock+ and High voltage interlock-. 
 Connection to a hybrid inverter is coming soon...
