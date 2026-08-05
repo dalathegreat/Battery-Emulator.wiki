@@ -27,4 +27,8 @@ Suitable connector for the information port of the high-voltage - battery HC18B-
 
 <img width="550" height="362" alt="image" src="https://github.com/user-attachments/assets/fefb75ce-b222-40e1-8c30-431e7711d6ca" />
 
+Genuine Aiways adapter for reading battery data via the OBD2 port.
+<img width="1064" height="828" alt="ADAPTER_ODB2_" src="https://github.com/user-attachments/assets/78c72ab7-6cb0-4ddc-aae1-acc483a2532e" />
+
+
 Connection to a hybrid inverter is coming soon...
