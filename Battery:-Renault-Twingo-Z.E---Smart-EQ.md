@@ -31,7 +31,11 @@ Part numbers for connectors/cables, along with purchase links to ebay/aliexpress
 | <!-- e.g. HV Connector --> | <!-- e.g. TE 123456 --> | [eBay](#) / [AliExpress](#) |
 
 ## Wiring, Low voltage connector
-Post picture of LV connector
+
+Low Voltage connectors:
+
+<img width="810" height="621" alt="image" src="https://github.com/user-attachments/assets/d7d71e82-da35-40de-8447-60f4d37f8f1f" />
+
 Add diagram of LV connections needed
 
 | Parameter | Value |
