@@ -36,7 +36,10 @@ Low Voltage connectors:
 
 <img width="810" height="621" alt="image" src="https://github.com/user-attachments/assets/d7d71e82-da35-40de-8447-60f4d37f8f1f" />
 
-Add diagram of LV connections needed
+Diagram:
+- Yellow-Green: CAN-H and CAN-L
+- Yellow-Red pair: 12V in
+- White pair: GND
 
 | Parameter | Value |
 |----------|-------|
