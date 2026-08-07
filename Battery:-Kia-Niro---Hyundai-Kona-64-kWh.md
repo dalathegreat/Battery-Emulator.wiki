@@ -53,6 +53,7 @@ All the following options use
 - 37501 K4454 is Hyundai Kona 40kWh ✅ 
 - 37501 G7650 is Hyundai Ioniq 40kWh
 - 37501 Q4000 is Kia Niro 64kWh ✅ 
+- 37501 Q4002 64kWh ✅ 
 - 37501 Q4052 is Kia eSoul 64kWh ✅ 
 - 37501 Q4050 is Kia Niro 64kWh ✅ 
 - 37501 Q4053 is Kia eSoul/Niro 64kWh ✅ 
