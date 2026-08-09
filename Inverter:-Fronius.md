@@ -108,7 +108,7 @@ img
 ## Troubleshooting
 
 ### Battery not detected
-If you see "Battery not detected" in the Fronius apps;
+If you see "No Battery Detected" in the Fronius apps;
 
 ![bild](https://github.com/dalathegreat/Battery-Emulator/assets/26695010/ac6efc54-96fc-4345-948b-7cf0565bae5d)
 
@@ -118,6 +118,8 @@ Then verify the following
 ![image](https://github.com/user-attachments/assets/1b670acc-237d-4edc-b206-bbc0dd0294da)
 
 - Make sure the Precharge/Positive has not been accidentally swapped (Easy mistake on GPIO controlled packs). This will show up as voltage still on inverter pins, but as soon as any load is put on the system the voltage will sag heavily and inverter will r eport "Battery not detected"
+
+- If using PWM contactors, make sure they are not dropping voltage momentarily. Try disabling PWM
 
 - Next step is checking that Modbus connection is active. Check the Events page, if you see this MODBUS_INVERTER_MISSING event;
 
