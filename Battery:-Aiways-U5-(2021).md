@@ -1,1 +1,0 @@
-# New Wiki here https://dalathegreat.github.io/Battery-Emulator-Wiki/battery/aiways_u5_2021/

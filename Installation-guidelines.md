@@ -1,1 +1,0 @@
-# New Wiki here https://dalathegreat.github.io/Battery-Emulator-Wiki/setup/installation_guidelines/

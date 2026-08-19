@@ -1,1 +1,0 @@
-# New wiki here: https://dalathegreat.github.io/Battery-Emulator-Wiki/battery/bmw_i3/
